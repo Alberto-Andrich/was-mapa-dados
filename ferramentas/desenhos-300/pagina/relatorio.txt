@@ -1,10 +1,10 @@
-pt: 584 KB, 145.9 KB em gzip; título 44, descrição 130, abertura 108 palavras
-en: 580 KB, 143.1 KB em gzip; título 43, descrição 145, abertura 115 palavras
-es: 592 KB, 146.5 KB em gzip; título 45, descrição 141, abertura 111 palavras
-fr: 607 KB, 150.0 KB em gzip; título 45, descrição 146, abertura 121 palavras
-328 obras na página
+pt: 925 KB, 229.1 KB em gzip; título 54, descrição 127, abertura 108 palavras
+en: 917 KB, 225.0 KB em gzip; título 54, descrição 142, abertura 115 palavras
+es: 937 KB, 230.2 KB em gzip; título 55, descrição 139, abertura 111 palavras
+fr: 961 KB, 235.6 KB em gzip; título 56, descrição 145, abertura 121 palavras
+532 obras na página
 
-com "fora": true: 31
+com "fora": true: 46
   altamira-bisao
   ventos-de-hildegarda
   guerreiro-benin
@@ -36,11 +36,25 @@ com "fora": true: 31
   mestre-shantarakshita
   caca-marfim-alasca
   tigela-yupik
+  himalaia-sikkim-roerich
+  geleira-stettler
+  baleia-franca-garneray
+  canoa-maori-parkinson
+  navio-al-wasiti
+  canoa-tasmania-lesueur
+  canna-marianne-north
+  mantos-barak
+  festa-inhame-bowdich
+  verao-na-mongolia
+  estradas-de-roma
+  zodiaco-de-murad
+  atlantida-de-kircher
+  etna-de-kircher
+  ipupiara-de-sao-vicente
 
 repetidas: 0
 
-licença por conferir no Commons (ficam fora; quando souber, pôr {"licenca": "...", "foto": "..."} em AJUSTES): 1
-  pedra-tjangvide (CC BY-SA 1.0)
+licença por conferir no Commons (ficam fora; quando souber, pôr {"licenca": "...", "foto": "..."} em AJUSTES): 0
 
 PROBLEMAS: 0
 

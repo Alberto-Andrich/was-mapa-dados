@@ -1,0 +1,222 @@
+@meta
+nome=Yeda Pessoa de Castro
+slug=yeda-pessoa-de-castro
+genero=f
+curto=Yeda
+categorias=Ciência, Sertão e povos indígenas
+ordem=Castro, Yeda Pessoa de
+paises=br ng cd ao
+pais=br
+nasc=1936-10-03
+morte=
+sameAs=https://en.wikipedia.org/wiki/Yeda_Pessoa_de_Castro
+arq1=Salvador, museo afro-brasileiro, sala 02.JPG
+arq2=TerreiroJesus-Salvador1.jpg
+bbox=-55,40,-28,16
+pts=-38.5,-12.97,Salvador,r;-38.71,-12.55,Santo Amaro,l;-43.5,-20.39,Ouro Preto,l;4.52,7.48,Ifé/Ife/Ifé/Ifé,r;27.48,-11.66,Lubumbashi,r;13.23,-8.83,Luanda,r
+@nacionalidade
+Brasil
+Brazil
+Brasil
+Brésil
+@resumo
+Etnolinguista baiana. Foi estudar na Nigéria e no antigo Zaire para entender o português que se fala no Brasil. Mostrou que caçula, dengo e cafuné vieram de línguas bantas e que a África está também no jeito de pronunciar.
+Ethnolinguist from Bahia. She went to study in Nigeria and in the former Zaire to understand the Portuguese spoken in Brazil. She showed that everyday Brazilian words such as caçula, dengo and cafuné came from Bantu languages, and that Africa is in the pronunciation as well as in the words.
+Etnolingüista de Bahía. Fue a estudiar a Nigeria y al antiguo Zaire para entender el portugués que se habla en Brasil. Mostró que palabras brasileñas de todos los días, como caçula, dengo y cafuné, vinieron de lenguas bantúes, y que África está también en la manera de pronunciar.
+Ethnolinguiste de Bahia. Elle alla étudier au Nigeria et dans l'ancien Zaïre pour comprendre le portugais parlé au Brésil. Elle montra que des mots brésiliens de tous les jours, comme caçula, dengo et cafuné, venaient de langues bantoues, et que l'Afrique est aussi dans la prononciation.
+@seo_t
+Yeda Pessoa de Castro e a África na nossa fala | WAS
+Yeda Pessoa de Castro and Africa in Brazil's speech | WAS
+Yeda Pessoa de Castro y África en el habla de Brasil | WAS
+Yeda Pessoa de Castro, l'Afrique dans le brésilien | WAS
+@seo_d
+Quem é Yeda Pessoa de Castro: a baiana que estudou línguas na Nigéria e no Zaire e mostrou quanto de África há no português que se fala no Brasil.
+Who is Yeda Pessoa de Castro: the scholar from Bahia who studied languages in Nigeria and Zaire and showed how much Africa there is in Brazilian speech.
+Quién es Yeda Pessoa de Castro: la bahiana que estudió lenguas en Nigeria y en Zaire y mostró cuánta África hay en el portugués de Brasil.
+Qui est Yeda Pessoa de Castro : la chercheuse de Bahia qui étudia les langues au Nigeria et au Zaïre et montra la part d'Afrique du portugais brésilien.
+@headline
+Yeda Pessoa de Castro, a baiana que ouviu a África na nossa fala
+Yeda Pessoa de Castro, the scholar who heard Africa in Brazil's speech
+Yeda Pessoa de Castro, la bahiana que oyó a África en el habla de Brasil
+Yeda Pessoa de Castro, celle qui entendit l'Afrique dans le parler du Brésil
+@lead
+Yeda queria estudar as línguas africanas que ouvia em volta, em Salvador, e a universidade não ensinava. Foi buscá-las do outro lado do mar. Fez o mestrado na Nigéria e o doutorado no antigo Zaire. Voltou com uma resposta: o português do Brasil é como é também por causa de quem veio nos navios, e sobretudo das mulheres que criaram os filhos dos outros.
+Yeda wanted to study the African languages she heard around her in Salvador, and the university did not teach them. She went to look for them across the sea. She took her master's degree in Nigeria and her doctorate in the former Zaire. She came back with an answer: Brazilian Portuguese is as it is also because of those who came in the slave ships, and above all of the women who raised other people's children.
+Yeda quería estudiar las lenguas africanas que oía a su alrededor, en Salvador, y la universidad no las enseñaba. Fue a buscarlas al otro lado del mar. Hizo la maestría en Nigeria y el doctorado en el antiguo Zaire. Volvió con una respuesta: el portugués de Brasil es como es también por quienes llegaron en los barcos negreros, y sobre todo por las mujeres que criaron a los hijos de otros.
+Yeda voulait étudier les langues africaines qu'elle entendait autour d'elle, à Salvador, et l'université ne les enseignait pas. Elle alla les chercher de l'autre côté de la mer. Elle fit son master au Nigeria et son doctorat dans l'ancien Zaïre. Elle revint avec une réponse : le portugais du Brésil est ce qu'il est aussi à cause de ceux qui vinrent dans les navires négriers, et surtout des femmes qui élevèrent les enfants des autres.
+@foto
+Sala do Museu Afro-Brasileiro de Salvador, com peças em vitrines
+Room of the Afro-Brazilian Museum in Salvador, with pieces in display cases
+Sala del Museo Afro-Brasileño de Salvador, con piezas en vitrinas
+Salle du Musée afro-brésilien de Salvador, avec des pièces en vitrine
+O Museu Afro-Brasileiro da Universidade Federal da Bahia, em Salvador, aberto em 1982, quando Yeda dirigia o centro de estudos ligado a ele. Foto de Sailko, 2013, CC BY-SA 4.0, via Wikimedia Commons.
+The Afro-Brazilian Museum of the Federal University of Bahia, in Salvador, opened in 1982, when Yeda headed the study centre linked to it. Photo by Sailko, 2013, CC BY-SA 4.0, via Wikimedia Commons.
+El Museo Afro-Brasileño de la Universidad Federal de Bahía, en Salvador, abierto en 1982, cuando Yeda dirigía el centro de estudios vinculado a él. Foto de Sailko, 2013, CC BY-SA 4.0, vía Wikimedia Commons.
+Le Musée afro-brésilien de l'université fédérale de Bahia, à Salvador, ouvert en 1982, quand Yeda dirigeait le centre d'études qui lui est lié. Photo de Sailko, 2013, CC BY-SA 4.0, via Wikimedia Commons.
+@foto2
+Praça do Terreiro de Jesus, em Salvador, com a catedral ao fundo
+Terreiro de Jesus square in Salvador, with the cathedral in the background
+Plaza del Terreiro de Jesus, en Salvador, con la catedral al fondo
+Place du Terreiro de Jesus, à Salvador, avec la cathédrale au fond
+O Terreiro de Jesus, no centro de Salvador, onde fica o museu. Foto de lilap, 2007, CC BY 2.0, via Wikimedia Commons.
+Terreiro de Jesus, in the centre of Salvador, where the museum stands. Photo by lilap, 2007, CC BY 2.0, via Wikimedia Commons.
+El Terreiro de Jesus, en el centro de Salvador, donde está el museo. Foto de lilap, 2007, CC BY 2.0, vía Wikimedia Commons.
+Le Terreiro de Jesus, au centre de Salvador, où se trouve le musée. Photo de lilap, 2007, CC BY 2.0, via Wikimedia Commons.
+@fatos
+Yeda Antonita Pessoa de Castro
+Yeda Antonita Pessoa de Castro
+Yeda Antonita Pessoa de Castro
+Yeda Antonita Pessoa de Castro
+3 de outubro de 1936, em Salvador
+3 October 1936, in Salvador
+3 de octubre de 1936, en Salvador
+3 octobre 1936, à Salvador
+Viva
+Living
+Viva
+Vivante
+Etnolinguista e professora
+Ethnolinguist and professor
+Etnolingüista y profesora
+Ethnolinguiste et professeure
+Mostrou o peso das línguas bantas no português do Brasil
+Showed the weight of Bantu languages in Brazilian Portuguese
+Mostró el peso de las lenguas bantúes en el portugués de Brasil
+Montra le poids des langues bantoues dans le portugais du Brésil
+@s caderno
+O caderno e o candomblé
+The notebook and the candomblé house
+El cuaderno y el candomblé
+Le carnet et le candomblé
+Nos anos 1950, na faculdade, Yeda saiu a campo com o professor Nelson Rossi, que fazia o atlas dos falares da Bahia. Aprendeu ali a ouvir e a anotar. Em 1961 entrou no curso de iorubá que o centro de estudos africanos de Salvador começava a dar.
+In the 1950s, as a student, Yeda went into the field with Professor Nelson Rossi, who was making the atlas of the dialects of Bahia. There she learned to listen and take notes. In 1961 she joined the Yoruba course that the African studies centre in Salvador was starting.
+En los años 1950, en la facultad, Yeda salió al campo con el profesor Nelson Rossi, que hacía el atlas de las hablas de Bahía. Allí aprendió a escuchar y a anotar. En 1961 entró en el curso de yoruba que empezaba a dar el centro de estudios africanos de Salvador.
+Dans les années 1950, étudiante, Yeda partit sur le terrain avec le professeur Nelson Rossi, qui préparait l'atlas des parlers de Bahia. Elle y apprit à écouter et à noter. En 1961, elle suivit le cours de yoruba que lançait le centre d'études africaines de Salvador.
+Depois escolheu um lugar em que as palavras antigas tinham ficado: as casas de candomblé. Conviveu com as lideranças de várias delas. Uma dessas casas, em Santo Amaro, no Recôncavo, virou o assunto do seu mestrado.
+Then she chose a place where the old words had stayed: the houses of candomblé, the Afro-Brazilian religion. She came to know the leaders of several. One of those houses, at Santo Amaro in the Recôncavo, became the subject of her master's thesis.
+Después eligió un lugar donde las palabras antiguas se habían quedado: las casas de candomblé, la religión afrobrasileña. Convivió con las líderes de varias. Una de esas casas, en Santo Amaro, en el Recôncavo, fue el tema de su maestría.
+Elle choisit ensuite un lieu où les mots anciens étaient restés : les maisons de candomblé, la religion afro-brésilienne. Elle côtoya les responsables de plusieurs d'entre elles. L'une de ces maisons, à Santo Amaro, dans le Recôncavo, devint le sujet de son master.
+@s travessia stats
+A travessia ao contrário
+The crossing in reverse
+La travesía al revés
+La traversée à l'envers
+Em 1972 ela foi para a Universidade de Ifé, na Nigéria, terra do iorubá. De 1974 a 1976 viveu no Zaire, hoje República Democrática do Congo, e fez o doutorado em Lubumbashi. Era ao mesmo tempo aluna e leitora brasileira, num acordo entre os países. Lá estudou de perto as línguas bantas.
+In 1972 she went to the University of Ife in Nigeria, in the land of Yoruba. From 1974 to 1976 she lived in Zaire, now the Democratic Republic of the Congo, and took her doctorate at Lubumbashi. She was both student and Brazilian lecturer, under an agreement between the countries. There she studied Bantu languages at close quarters.
+En 1972 fue a la Universidad de Ifé, en Nigeria, tierra del yoruba. De 1974 a 1976 vivió en Zaire, hoy República Democrática del Congo, e hizo el doctorado en Lubumbashi. Era a la vez alumna y lectora brasileña, en un acuerdo entre los países. Allí estudió de cerca las lenguas bantúes.
+En 1972, elle alla à l'université d'Ifé, au Nigeria, pays du yoruba. De 1974 à 1976, elle vécut au Zaïre, aujourd'hui République démocratique du Congo, et fit son doctorat à Lubumbashi. Elle était à la fois étudiante et lectrice brésilienne, dans le cadre d'un accord entre les pays. Elle y étudia de près les langues bantoues.
+No Brasil daquele tempo, quem pesquisava África olhava quase só para o iorubá, a língua dos terreiros mais famosos. Yeda voltou com outro peso na balança. Para ela, o quimbundo e o quicongo, de Angola e do Congo, marcaram mais fundo a fala de todo dia, a do quintal, da cozinha e do berço.
+In the Brazil of that time, those who studied Africa looked almost only at Yoruba, the language of the best-known candomblé houses. Yeda came back with another weight for the scales. For her, Kimbundu and Kikongo, from Angola and the Congo, left a deeper mark on everyday speech, that of the yard, the kitchen and the cradle.
+En el Brasil de aquel tiempo, quien investigaba África miraba casi solo el yoruba, la lengua de las casas de candomblé más famosas. Yeda volvió con otro peso para la balanza. Para ella, el kimbundu y el kikongo, de Angola y del Congo, marcaron más hondo el habla de todos los días, la del patio, la cocina y la cuna.
+Dans le Brésil d'alors, ceux qui étudiaient l'Afrique ne regardaient guère que le yoruba, la langue des maisons de candomblé les plus célèbres. Yeda revint avec un autre poids pour la balance. Pour elle, le kimbundu et le kikongo, d'Angola et du Congo, ont marqué plus profondément la parole de tous les jours, celle de la cour, de la cuisine et du berceau.
+@s palavras foto
+Caçula, cafuné, dengo
+Caçula, cafuné, dengo
+Caçula, cafuné, dengo
+Caçula, cafuné, dengo
+Em Portugal, o filho mais novo é o benjamim. No Brasil é o caçula, palavra que veio do quimbundo. Cafuné também. Dengo é do quicongo. Yeda atribui essas palavras às mulheres negras escravizadas, que cuidavam das crianças da casa-grande.
+In Portugal the youngest child is o benjamim. In Brazil it is o caçula, a word that came from Kimbundu. So did cafuné, stroking someone's hair. Dengo, tender coaxing, is from Kikongo. Yeda credits these words to the enslaved Black women who looked after the children of the masters' houses.
+En Portugal, el hijo menor es o benjamim. En Brasil es o caçula, palabra que vino del kimbundu. También cafuné, la caricia en el pelo. Dengo, el mimo, es del kikongo. Yeda atribuye esas palabras a las mujeres negras esclavizadas que cuidaban a los niños de las casas de los amos.
+Au Portugal, le dernier-né est o benjamim. Au Brésil, c'est o caçula, mot venu du kimbundu. Cafuné aussi, la caresse dans les cheveux. Dengo, la câlinerie, vient du kikongo. Yeda attribue ces mots aux femmes noires réduites en esclavage qui s'occupaient des enfants des maîtres.
+Ela foi além. Propõe que a nossa mania de abrir as sílabas, como em "pineu" e "adivogado", tenha a ver com as línguas bantas, em que as sílabas terminam em vogal. Há linguistas que preferem outras explicações. A conversa continua. É a mesma em que entrou, no século 19, [[Samuel Ajayi Crowther|/explorers/samuel-ajayi-crowther]], com a gramática da sua língua, o iorubá.
+She went further. She proposes that the Brazilian habit of opening syllables, as in "pineu" for pneu and "adivogado" for advogado, has to do with Bantu languages, in which syllables end in a vowel. Some linguists prefer other explanations. The conversation goes on. It is the same one that [[Samuel Ajayi Crowther|/explorers/samuel-ajayi-crowther]] joined in the 19th century, with the grammar of his own language, Yoruba.
+Fue más allá. Propone que la costumbre brasileña de abrir las sílabas, como en "pineu" por pneu y "adivogado" por advogado, tenga que ver con las lenguas bantúes, en las que las sílabas terminan en vocal. Hay lingüistas que prefieren otras explicaciones. La conversación sigue. Es la misma en la que entró, en el siglo XIX, [[Samuel Ajayi Crowther|/explorers/samuel-ajayi-crowther]], con la gramática de su lengua, el yoruba.
+Elle alla plus loin. Elle propose que l'habitude brésilienne d'ouvrir les syllabes, comme dans « pineu » pour pneu et « adivogado » pour advogado, tienne aux langues bantoues, où les syllabes finissent par une voyelle. Des linguistes préfèrent d'autres explications. La discussion continue. C'est celle où entra, au XIXe siècle, [[Samuel Ajayi Crowther|/explorers/samuel-ajayi-crowther]], avec la grammaire de sa langue, le yoruba.
+@stats
+1961 | o ano em que começou a estudar iorubá | the year she began to study Yoruba | el año en que empezó a estudiar yoruba | l'année où elle commença à étudier le yoruba
+1976 | o ano do doutorado no Zaire | the year of her doctorate in Zaire | el año del doctorado en Zaire | l'année de son doctorat au Zaïre
+2001 | o ano do livro Falares africanos na Bahia | the year of the book Falares africanos na Bahia | el año del libro Falares africanos na Bahia | l'année du livre Falares africanos na Bahia
+50 | anos ou mais de pesquisa dos dois lados do Atlântico | years or more of research on both sides of the Atlantic | años o más de investigación a los dos lados del Atlántico | ans ou plus de recherche des deux côtés de l'Atlantique
+@confirmado
+Fez o mestrado na Nigéria e o doutorado no Zaire, concluído em 1976.
+She took her master's in Nigeria and her doctorate in Zaire, completed in 1976.
+Hizo la maestría en Nigeria y el doctorado en Zaire, terminado en 1976.
+Elle fit son master au Nigeria et son doctorat au Zaïre, achevé en 1976.
+Publicou em 2001 Falares africanos na Bahia, a partir da tese.
+In 2001 she published Falares africanos na Bahia, based on her thesis.
+Publicó en 2001 Falares africanos na Bahia, a partir de la tesis.
+Elle publia en 2001 Falares africanos na Bahia, à partir de sa thèse.
+É membro da Academia de Letras da Bahia.
+She is a member of the Academy of Letters of Bahia.
+Es miembro de la Academia de Letras de Bahía.
+Elle est membre de l'Académie des lettres de Bahia.
+@nao
+Quanto as línguas bantas pesaram na pronúncia brasileira. É a hipótese dela, e há quem discorde.
+How much Bantu languages weighed on Brazilian pronunciation. It is her hypothesis, and some disagree.
+Cuánto pesaron las lenguas bantúes en la pronunciación brasileña. Es su hipótesis, y hay quien discrepa.
+Combien les langues bantoues ont pesé sur la prononciation brésilienne. C'est son hypothèse, et certains ne la partagent pas.
+@espec
+Por que não nasceu no Brasil uma língua crioula geral. Yeda sugere que o português antigo e o banto se pareciam demais para isso.
+Why no general creole language arose in Brazil. Yeda suggests that old Portuguese and Bantu were too much alike for that.
+Por qué no nació en Brasil una lengua criolla general. Yeda sugiere que el portugués antiguo y el bantú se parecían demasiado para eso.
+Pourquoi aucune langue créole générale n'est née au Brésil. Yeda suggère que le portugais ancien et le bantou se ressemblaient trop pour cela.
+@mapa
+No mapa: de Salvador a Ifé e a Lubumbashi
+On the map: from Salvador to Ife and Lubumbashi
+En el mapa: de Salvador a Ifé y a Lubumbashi
+Sur la carte : de Salvador à Ifé et à Lubumbashi
+Os pontos são os lugares de estudo e de pesquisa, dos dois lados do Atlântico. As posições são aproximadas.
+The points are the places of study and research, on both sides of the Atlantic. Positions are approximate.
+Los puntos son los lugares de estudio y de investigación, a los dos lados del Atlántico. Las posiciones son aproximadas.
+Les points sont les lieux d'étude et de recherche, des deux côtés de l'Atlantique. Les positions sont approximatives.
+Mapa do Atlântico Sul com Salvador, Santo Amaro, Ouro Preto, Ifé, Luanda e Lubumbashi
+Map of the South Atlantic with Salvador, Santo Amaro, Ouro Preto, Ife, Luanda and Lubumbashi
+Mapa del Atlántico Sur con Salvador, Santo Amaro, Ouro Preto, Ifé, Luanda y Lubumbashi
+Carte de l'Atlantique Sud avec Salvador, Santo Amaro, Ouro Preto, Ifé, Luanda et Lubumbashi
+Os lugares de Yeda Pessoa de Castro. Pontos aproximados.
+The places of Yeda Pessoa de Castro. Approximate points.
+Los lugares de Yeda Pessoa de Castro. Puntos aproximados.
+Les lieux de Yeda Pessoa de Castro. Points approximatifs.
+@feitos
+O vocabulário afro-brasileiro
+An Afro-Brazilian vocabulary
+El vocabulario afrobrasileño
+Un vocabulaire afro-brésilien
+Reuniu num livro as palavras africanas da Bahia, com a origem de cada uma.
+She gathered in one book the African words of Bahia, with the origin of each.
+Reunió en un libro las palabras africanas de Bahía, con el origen de cada una.
+Elle réunit dans un livre les mots africains de Bahia, avec l'origine de chacun.
+Um manuscrito de Minas
+A manuscript from Minas Gerais
+Un manuscrito de Minas Gerais
+Un manuscrit du Minas Gerais
+Estudou a língua mina-jeje falada por africanos em Ouro Preto no século 18.
+She studied the Mina-Jeje language spoken by Africans in Ouro Preto in the 18th century.
+Estudió la lengua mina-jeje hablada por africanos en Ouro Preto en el siglo XVIII.
+Elle étudia la langue mina-jeje parlée par des Africains à Ouro Preto au XVIIIe siècle.
+O museu de Salvador
+The Salvador museum
+El museo de Salvador
+Le musée de Salvador
+À frente do centro de estudos africanos, participou da criação do Museu Afro-Brasileiro, em 1982.
+As head of the African studies centre she took part in creating the Afro-Brazilian Museum, in 1982.
+Al frente del centro de estudios africanos, participó en la creación del Museo Afro-Brasileño, en 1982.
+À la tête du centre d'études africaines, elle participa à la création du Musée afro-brésilien, en 1982.
+@tl
+1936 | Nasce em Salvador. | Born in Salvador. | Nace en Salvador. | Naît à Salvador.
+1961 | Começa a estudar iorubá. | Begins to study Yoruba. | Empieza a estudiar yoruba. | Commence à étudier le yoruba.
+1972 | Vai para a Universidade de Ifé. | Goes to the University of Ife. | Va a la Universidad de Ifé. | Part à l'université d'Ifé.
+1976 | Conclui o doutorado no Zaire. | Completes her doctorate in Zaire. | Termina el doctorado en Zaire. | Achève son doctorat au Zaïre.
+1982 | Participa da criação do Museu Afro-Brasileiro. | Takes part in creating the Afro-Brazilian Museum. | Participa en la creación del Museo Afro-Brasileño. | Participe à la création du Musée afro-brésilien.
+2001 | Publica Falares africanos na Bahia. | Publishes Falares africanos na Bahia. | Publica Falares africanos na Bahia. | Publie Falares africanos na Bahia.
+2008 | Toma posse na Academia de Letras da Bahia. | Takes her seat in the Academy of Letters of Bahia. | Ingresa en la Academia de Letras de Bahía. | Entre à l'Académie des lettres de Bahia.
+2022 | Publica Camões com dendê. | Publishes Camões com dendê. | Publica Camões com dendê. | Publie Camões com dendê.
+2025 | Recebe títulos da Ufba e da Uneb. | Is honoured by two universities, Ufba and Uneb. | Recibe títulos de la Ufba y de la Uneb. | Est honorée par deux universités, l'Ufba et l'Uneb.
+@legado
+Yeda aconselhou o Museu da Língua Portuguesa, em São Paulo, e defende que as escolas ensinem línguas africanas. O seu livro de 2022 tem no nome o poeta português e o azeite da cozinha baiana. É um bom resumo do que ela passou a vida mostrando.
+Yeda has advised the Museum of the Portuguese Language in São Paulo and argues that schools should teach African languages. The title of her 2022 book joins the poet Camões with dendê, the palm oil of Bahian cooking. It is a good summary of what she has spent her life showing.
+Yeda asesoró al Museo de la Lengua Portuguesa, en São Paulo, y defiende que las escuelas enseñen lenguas africanas. Su libro de 2022 une en el título al poeta Camões y el dendé, el aceite de la cocina bahiana. Es un buen resumen de lo que ha pasado la vida mostrando.
+Yeda a conseillé le Musée de la langue portugaise, à São Paulo, et défend l'enseignement des langues africaines à l'école. Le titre de son livre de 2022 unit le poète Camões et le dendê, l'huile de palme de la cuisine bahianaise. C'est un bon résumé de ce qu'elle a passé sa vie à montrer.
+@porque
+Porque atravessou o Atlântico no sentido contrário ao dos navios negreiros e trouxe de volta o nome das coisas.
+Because she crossed the Atlantic in the opposite direction to the slave ships and brought back the names of things.
+Porque cruzó el Atlántico en sentido contrario al de los barcos negreros y trajo de vuelta el nombre de las cosas.
+Parce qu'elle traversa l'Atlantique en sens inverse des navires négriers et rapporta le nom des choses.
+@botoes
+/explorers/samuel-ajayi-crowther | Samuel Ajayi Crowther e a gramática do iorubá | Samuel Ajayi Crowther and Yoruba grammar | Samuel Ajayi Crowther y la gramática del yoruba | Samuel Ajayi Crowther et la grammaire du yoruba
+/destinations/salvador | Veja o guia de Salvador | See the guide to Salvador | Mira la guía de Salvador | Voir le guide de Salvador
+@fontes
+Uneb, memorial da professora Yeda Pessoa de Castro (2025); revista Pontos de Interrogação, entrevista; A Tarde, entrevista (2022); A Gazeta, sobre palavras e mulheres negras; artigo Marcas de africania no português do Brasil (2016).
+Uneb, memorial of Professor Yeda Pessoa de Castro (2025); Pontos de Interrogação journal, interview; A Tarde, interview (2022); A Gazeta, on words and Black women; article Marcas de africania no português do Brasil (2016).
+Uneb, memorial de la profesora Yeda Pessoa de Castro (2025); revista Pontos de Interrogação, entrevista; A Tarde, entrevista (2022); A Gazeta, sobre palabras y mujeres negras; artículo Marcas de africania no português do Brasil (2016).
+Uneb, mémorial de la professeure Yeda Pessoa de Castro (2025) ; revue Pontos de Interrogação, entretien ; A Tarde, entretien (2022) ; A Gazeta, sur les mots et les femmes noires ; article Marcas de africania no português do Brasil (2016).

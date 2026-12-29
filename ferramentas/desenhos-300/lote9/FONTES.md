@@ -1,6 +1,6 @@
 # Fontes do lote 9: história natural
 
-"Confirma" é o que o trecho lido da página, no resultado da busca, diz. Nome, tamanho e licença vieram da API do Commons em 28/12/2026, pelo navegador da nuvem. As 44 imagens foram vistas só em miniatura (cerca de 180 px de altura, algumas cortadas pela grade): falta olhar cada uma em tamanho grande.
+"Confirma" é o que o trecho lido da página, no resultado da busca, diz. Nome, tamanho e licença vieram da API do Commons em 28/12/2026, pelo navegador da nuvem. As 44 imagens foram olhadas uma a uma em 28/12/2026 (ver IMAGENS.md).
 
 ## camaleao-mansur
 - Arquivo: https://commons.wikimedia.org/wiki/File:A_chameleon_by_Ustad_Mansur.jpg
@@ -27,7 +27,7 @@
   confirma: datas da artista e plantas e bichos do dia a dia
 - https://www.koreatimes.co.kr/pages/article.asp?newsIdx=225097
   confirma: que era poeta e calígrafa, e a história da galinha
-- Dúvidas e conferência (28/12): O arquivo não diz qual folha do biombo é; atribuição pela série do museu. A licença KOGL tipo 1 pede crédito ao museu.
+- Dúvidas e conferência (28/12): O arquivo não diz qual folha do biombo é; atribuição pela série do museu. Licença KOGL tipo 1 aceita, com crédito ao museu: falta pôr essa licença na lista LIC de pagina/textos.py, senão o gerador tira a obra.
 
 ## elefante-jakuchu
 - Arquivo: https://commons.wikimedia.org/wiki/File:It%C5%8D_Jakuch%C5%AB_-_Animals_in_the_Flower_garden_(Right-hand_screen).jpg
@@ -59,7 +59,7 @@
   confirma: 92 volumes e mais de 1.900 plantas
 - https://guimet.fr/en/our-collections/treasures-historic-library/honzo-zufu-japanese-flora
   confirma: o autor e o livro
-- Dúvidas e conferência (28/12): O Commons chama de nenúfar; pode ser lótus. O texto diz só flor aquática. As fontes variam: 1.900, 2.000 ou 2.920 plantas.
+- Dúvidas e conferência (28/12): O Commons chama de nenúfar, mas a própria página traz o nome 天竺白蓮, lótus branco da Índia (leitura nossa). As fontes variam: 1.900, 2.000 ou 2.920 plantas.
 
 ## estorninho-zain-ud-din
 - Arquivo: https://commons.wikimedia.org/wiki/File:Shaikh_Zain_ud-Din_-_Brahminy_Starling_with_Two_Antheraea_Moths,_Caterpillar,_and_Cocoon_on_an_Indian_Jujube_Tree.jpg
@@ -68,7 +68,7 @@
   confirma: os Impey, o papel inglês, Patna e a mistura das duas tradições
 - https://collections.artsmia.org/search/Sheikh Zain al-Din
   confirma: título, data de 1777 e acervo
-- Dúvidas e conferência (28/12): O Commons diz cerca de 1780; o museu diz 1777.
+- Dúvidas e conferência (28/12): O Commons diz cerca de 1780; o museu diz 1777, e a folha traz 1777 escrito.
 
 ## garca-ram-das
 - Arquivo: https://commons.wikimedia.org/wiki/File:Ram_Das_-_Grey_Heron_-_2018.53.11_-_Minneapolis_Institute_of_Art.jpg
@@ -77,7 +77,7 @@
   confirma: os três pintores, 326 desenhos e 197 aves
 - https://www.ashmolean.org/node/563821
   confirma: o tamanho natural e os três nomes
-- Dúvidas e conferência (28/12): Título, data e número do museu vêm do arquivo no Commons.
+- Dúvidas e conferência (28/12): Título e número do museu vêm do arquivo no Commons. A data de 1781 está escrita na folha, junto da assinatura em persa.
 
 ## cobra-bhawani-das
 - Arquivo: https://commons.wikimedia.org/wiki/File:Snake,_boldly_cross-banded._Watercolour_by_Bhawani_Das_Wellcome_L0019941.jpg
@@ -88,7 +88,7 @@
   confirma: a ficha irmã do grande morcego, de Bhawani Das ou seguidor
 - https://www.dawn.com/news/1555856
   confirma: o morcego de Bhawani Das no álbum Impey
-- Dúvidas e conferência (28/12): Arquivo em preto e branco (reprodução da Wellcome). Data pela série; a folha não traz data no Commons.
+- Dúvidas e conferência (28/12): Arquivo em preto e branco (reprodução da Wellcome), com 1114 px de largura. Assinatura e ano de 1782 lidos na própria folha.
 
 ## sabia-e-mariposa-zain
 - Arquivo: https://commons.wikimedia.org/wiki/File:An_Orange-Headed_Ground_Thrush_and_a_Death's-Head_Moth_on_a_Purple_Ebony_Orchid_Branch_MET_DP261704.jpg
@@ -117,7 +117,7 @@
   confirma: a língua télugo, o crédito em cada desenho e Govindoo como sucessor
 - https://websites.rbge.org.uk/wight/
   confirma: as datas: Rungiah até cerca de 1845, Govindoo até 1853
-- Dúvidas e conferência (28/12): Autor e ano de 1854 vêm do arquivo no Commons.
+- Dúvidas e conferência (28/12): O arquivo no Commons diz Rungiah, mas a prancha traz impresso “Govindoo, del.” e “Dumphy, Lith”: vale a prancha. O id ficou com rungiah. O ano de 1854 vem do Commons.
 
 ## coco-hortus-malabaricus
 - Arquivo: https://commons.wikimedia.org/wiki/File:Tenga,_Hortus_Indicus_Malabaricus_Wellcome_L0038484.jpg
@@ -167,6 +167,7 @@
   confirma: a girafa de 12 de outubro de 1779 e o sumiço dela na região
 - https://informahealthcare.com/doi/abs/10.1080/00359190909519234
   confirma: peles, desenhos e esqueletos mandados à Holanda
+- Dúvidas e conferência (28/12): Altura lida na folha: “15 voet vier duim”, em medida do Reno. O texto manuscrito fala da terra dos Einiqua; o lugar geral (Namaqualand) é o da fonte. O homem está de manto e tanga, de lado.
 
 ## caracal-balugani
 - Arquivo: https://commons.wikimedia.org/wiki/File:Luigi_Balugani_-_Caracal_caracal_(desert_lynx)_-_B1977.14.8488(2)_-_Yale_Center_for_British_Art.jpg
@@ -250,7 +251,7 @@
   confirma: as idades, a mudança para a ilha e o trabalho com o pai
 - https://collections.museumsvictoria.com.au/items/2210375
   confirma: o título completo com o nome das duas e as datas da pesquisa
-- Dúvidas e conferência (28/12): Autoria de Harriet, espécies e número (PXE 78/11) vêm do arquivo no Commons.
+- Dúvidas e conferência (28/12): Autoria de Harriet Scott e nomes das espécies lidos na própria prancha; o número (PXE 78/11) vem do Commons.
 
 ## huia-gould
 - Arquivo: https://commons.wikimedia.org/wiki/File:Huia_pair_illustration.jpg
@@ -303,7 +304,7 @@
   confirma: a fragata pintada no Caribe
 - https://www.smithsonianmag.com/travel/sketching-the-earliest-views-of-the-new-world-92306407/
   confirma: a parada no Caribe, o vaga-lume e o peso das aquarelas
-- Dúvidas e conferência (28/12): Há uma régua de cores na borda da foto: pede recorte. Pode encostar no lote 8 (mar).
+- Dúvidas e conferência (28/12): Régua e escala de cores nas bordas da foto: o recorte tira as duas. Pode encostar no lote 8 (mar).
 
 ## guara-sarah-stone
 - Arquivo: https://commons.wikimedia.org/wiki/File:Sarah_Stone_-_A_Scarlet_Ibis_-_B2006.14.31_-_Yale_Center_for_British_Art.jpg
@@ -340,10 +341,14 @@
 - Arquivo: https://commons.wikimedia.org/wiki/File:Palm_species_-_scenic_lithographs_(3769285464).jpg
 - CC BY 2.0, 1500 x 2044, foto de Paul K (reprodução, Flickr)
 - https://en.wikipedia.org/wiki/Historia_naturalis_palmarum
-  confirma: as datas, 240 pranchas, os mapas e a autoria dos desenhos do Brasil
+  confirma: as datas, 240 pranchas, os mapas, a autoria dos desenhos do Brasil e as vistas de outros para terras que Martius não visitou
 - https://parnassusbooks.net/book/9783836556231
   confirma: o caixão com folhas de palmeira, os mapas e a viagem de 1817 a 1820
-- Dúvidas e conferência (28/12): O lado maior passa de 1600 (2044 px). O Commons não diz o número da prancha nem as espécies: o texto não as nomeia.
+- https://apps.worldagroforestry.org/treedb2/speciesprofile.php?Spid=82
+  confirma: Caryota urens é da Ásia tropical
+- https://genebank.ilri.org/gringlobal/taxon/taxonomydetail?id=7425
+  confirma: Borassus flabellifer é nativa da Ásia tropical
+- Dúvidas e conferência (28/12): Prancha 108, lida na folha, com os nomes das cinco palmeiras, “Sir Alex. Johnson ad. nat. pinx.” e “F. Hohe lith.”. Não é o Brasil: a região passou para Ásia. O ano 1835 é só para ordenar.
 
 ## beija-flor-descourtilz
 - Arquivo: https://commons.wikimedia.org/wiki/File:Beija-flor_AN.tif
@@ -354,7 +359,7 @@
   confirma: o último livro, publicado no Rio
 - https://blog.biodiversitylibrary.org/2015/08/brilliant-and-remarkable-birds-of-brazil
   confirma: as edições e as aquarelas de beija-flores
-- Dúvidas e conferência (28/12): A data de 1860 é do Arquivo Nacional, depois da morte do autor. A espécie não está na ficha. Conferir o topete na imagem grande.
+- Dúvidas e conferência (28/12): A data de 1860 é do Arquivo Nacional, depois da morte do autor. A espécie não está na ficha. Topete conferido: verde, com a ponta azul e fina.
 
 ## vitoria-regia-rosenberg
 - Arquivo: https://commons.wikimedia.org/wiki/File:The_flower_of_a_giant_water_lily_(Victoria_amazonica)._Colou_Wellcome_V0044474.jpg
@@ -402,7 +407,7 @@
   confirma: a primeira cena do tempo profundo e a ajuda a Mary Anning
 - https://www.lindahall.org/about/news/scientist-of-the-day/henry-thomas-de-la-beche
   confirma: a renda para ela e os animais da cena
-- Dúvidas e conferência (28/12): O papel tem manchas e a foto tem fundo preto nos cantos: pede recorte. A cena inspirou a de Riou, que já está na página.
+- Dúvidas e conferência (28/12): Papel com manchas. O recorte tira o fundo preto, o título e a lista de nomes. A cena inspirou a de Riou, que já está na página.
 
 ## laelaps-knight
 - Arquivo: https://commons.wikimedia.org/wiki/File:Laelaps-Charles_Knight-1897.jpg
@@ -424,9 +429,13 @@
   confirma: 1787, Luján, o primeiro grande mamífero fóssil montado, Bru e Cuvier
 - https://read.uolpress.co.uk/read/new-world-objects-of-knowledge/section/b0ff48f3-48a5-46e4-b008-5cff58c03beb
   confirma: Manuel de Torres e o trabalho de Bru
-- https://www.nationalgeographic.com/science/article/the-majestic-megatherium
-  confirma: Cuvier trabalhando pelas ilustrações
-- Dúvidas e conferência (28/12): A coleção não diz de que livro é a prancha nem quem a desenhou; ano 1820 é só para ordenar.
+- https://www.archive.org/download/memoironmegather00owenuoft/memoironmegather00owenuoft_bw.pdf
+  confirma: Pander e d’Alton examinaram e desenharam o esqueleto em Madri, 1821; Cuvier não viu o esqueleto
+- https://publicdomainreview.org/collection/comparative-osteology
+  confirma: d’Alton (1772 a 1840) fez os desenhos dos livros com Pander
+- https://preview.wellcomecollection.org/works/kvsz8wra
+  confirma: o livro Das Riesen-Faulthier, Bradypus giganteus, Bonn, 1821
+- Dúvidas e conferência (28/12): A ficha não diz o autor, mas alguém escreveu a lápis na folha o nome do desenhista e “Bradypus giganteus Taf. I”, o título do livro de Pander e d’Alton. A atribuição vem daí. A ponta do focinho encosta na borda da folha.
 
 ## marianinha-lear
 - Arquivo: https://commons.wikimedia.org/wiki/File:Pionites_leucogaster_-Psittacus_badiceps_Bay-headed_parrot_-by_Edward_Lear_1812-1888.jpg
@@ -451,6 +460,7 @@
 - https://artsandculture.google.com/asset/marianne-north-doing-what-she-did-best-painting/RAE6IDJnVk3L5Q
   confirma: que viajava quase sempre sozinha
 - Dúvidas e conferência (28/12): A ficha do Commons é pobre: foto de visitante numa exposição de 2026, sem data nem número. Mesma artista de nepenthes-north.
+- FORA: Sem ficha segura: três buscas não acharam título, data nem número desta pintura na galeria de Kew, e o Commons não abre aqui. Volta se alguém achar a ficha.
 
 ## abeto-ellis-rowan
 - Arquivo: https://commons.wikimedia.org/wiki/File:Abies_fraseri_by_Ellis_Rowan_1901.jpg
@@ -461,4 +471,4 @@
   confirma: as duas idas à Nova Guiné, os guias e as 25 espécies
 - https://mail.berghahnbooks.com/downloads/OpenAccess/BienvenueAnimals/BienvenueAnimals_12.pdf
   confirma: a procura de plantas raras no lugar onde nascem
-- Dúvidas e conferência (28/12): A publicação no livro de 1901 é dedução pela data e pelo título do arquivo.
+- Dúvidas e conferência (28/12): A folha traz impresso “Plate III. Silver Fir. Abies Fraseri”; que o livro seja o de 1901 é dedução pela data e pelo título do arquivo.

@@ -1,0 +1,223 @@
+@meta
+nome=Henrique Morize
+slug=henrique-morize
+genero=m
+curto=Morize
+categorias=Ciência, Sertão e povos indígenas
+ordem=Morize, Henrique
+paises=br fr
+pais=br
+nasc=1860-12-31
+morte=1930-03-19
+sameAs=https://pt.wikipedia.org/wiki/Henrique_Morize https://mathshistory.st-andrews.ac.uk/Societies/Brazilian_Academy
+arq1=Morize - Comissão Cruls.jpg
+arq2=Eclipse instruments at Sobral.jpg
+bbox=-56,-33,-26,0
+pts=-43.2,-22.9,Rio de Janeiro,r;-47.9,-15.8,Planalto Central/Central Plateau/Meseta Central/Plateau central,l;-40.35,-3.69,Sobral,l;-40.84,-2.9,Camocim,r;-44.97,-22.39,Passa Quatro,l
+rotas=-43.2,-22.9 -41.0,-23.4 -38.2,-17.5 -34.4,-8 -35,-5 -40.84,-2.9 -40.35,-3.69
+@nacionalidade
+Brasil (nascido na França)
+Brazil (born in France)
+Brasil (nacido en Francia)
+Brésil (né en France)
+@resumo
+Astrônomo, engenheiro e fotógrafo nascido na França e naturalizado brasileiro. Percorreu o Planalto Central com a comissão que demarcou o lugar da futura capital, dirigiu o Observatório Nacional por vinte anos e chefiou a expedição brasileira ao eclipse de Sobral, em 1919.
+Astronomer, engineer and photographer, born in France and naturalised Brazilian. He crossed the Central Plateau with the commission that marked out the site of the future capital, ran the National Observatory for twenty years and led the Brazilian expedition to the Sobral eclipse of 1919.
+Astrónomo, ingeniero y fotógrafo nacido en Francia y naturalizado brasileño. Recorrió la Meseta Central con la comisión que demarcó el lugar de la futura capital, dirigió el Observatorio Nacional durante veinte años y encabezó la expedición brasileña al eclipse de Sobral, en 1919.
+Astronome, ingénieur et photographe né en France et naturalisé brésilien. Il parcourut le Plateau central avec la commission qui délimita le site de la future capitale, dirigea l'Observatoire national pendant vingt ans et mena l'expédition brésilienne à l'éclipse de Sobral, en 1919.
+@seo_t
+Henrique Morize e o eclipse de Sobral | WAS
+Henrique Morize and the Sobral eclipse | WAS
+Henrique Morize y el eclipse de Sobral | WAS
+Henrique Morize et l'éclipse de Sobral | WAS
+@seo_d
+Quem foi Henrique Morize: o astrônomo que fotografou o Planalto Central em 1892 e chefiou os brasileiros no eclipse de Sobral, em 29 de maio de 1919.
+Who was Henrique Morize: the astronomer who photographed Brazil's Central Plateau in 1892 and led the Brazilians at the Sobral eclipse of 29 May 1919.
+Quién fue Henrique Morize: el astrónomo que fotografió la Meseta Central en 1892 y encabezó a los brasileños en el eclipse de Sobral de 1919.
+Qui était Henrique Morize : l'astronome qui photographia le Plateau central en 1892 et mena les Brésiliens à l'éclipse de Sobral, le 29 mai 1919.
+@headline
+Henrique Morize, o astrônomo que levou o Brasil ao eclipse
+Henrique Morize, the astronomer who took Brazil to the eclipse
+Henrique Morize, el astrónomo que llevó a Brasil al eclipse
+Henrique Morize, l'astronome qui emmena le Brésil à l'éclipse
+@lead
+Quando se conta que o eclipse de Sobral confirmou Einstein, fala-se dos ingleses. Os brasileiros também estavam lá, com outra pergunta e muita paciência. Quem os chefiava era Henrique Morize. Ele tinha chegado ao Brasil adolescente, vindo da França, e já conhecia o sertão: 27 anos antes, tinha atravessado o Planalto Central medindo estrelas e fotografando.
+When people tell how the Sobral eclipse confirmed Einstein, they talk about the British. The Brazilians were there too, with another question and a great deal of patience. Their leader was Henrique Morize. He had come to Brazil from France as a teenager and already knew the backlands: 27 years earlier he had crossed the Central Plateau measuring stars and taking photographs.
+Cuando se cuenta que el eclipse de Sobral confirmó a Einstein, se habla de los ingleses. Los brasileños también estaban allí, con otra pregunta y muchísima paciencia. Los encabezaba Henrique Morize. Había llegado a Brasil de adolescente, desde Francia, y ya conocía el interior: 27 años antes había cruzado la Meseta Central midiendo estrellas y sacando fotos.
+Quand on raconte que l'éclipse de Sobral confirma Einstein, on parle des Anglais. Les Brésiliens y étaient aussi, avec une autre question et beaucoup de patience. Leur chef était Henrique Morize. Venu de France adolescent, il connaissait déjà l'intérieur du pays : 27 ans plus tôt, il avait traversé le Plateau central en mesurant les étoiles et en prenant des photos.
+@foto
+Grupo de homens da Comissão Cruls em foto antiga, uns sentados e outros em pé, diante de uma árvore
+Group of men of the Cruls Commission in an old photograph, some seated and others standing, in front of a tree
+Grupo de hombres de la Comisión Cruls en una foto antigua, unos sentados y otros de pie, delante de un árbol
+Groupe d'hommes de la commission Cruls sur une photo ancienne, certains assis et d'autres debout, devant un arbre
+A Comissão Cruls em foto feita por Henrique Morize e publicada em 1894. Domínio público, via Wikimedia Commons.
+The Cruls Commission in a photograph taken by Henrique Morize and published in 1894. Public domain, via Wikimedia Commons.
+La Comisión Cruls en una foto hecha por Henrique Morize y publicada en 1894. Dominio público, vía Wikimedia Commons.
+La commission Cruls sur une photo prise par Henrique Morize et publiée en 1894. Domaine public, via Wikimedia Commons.
+@foto2
+Instrumentos do eclipse montados ao ar livre em Sobral, com tubos compridos deitados, saindo de um abrigo, diante de espelhos
+Eclipse instruments set up outdoors at Sobral, with long tubes lying flat, coming out of a shed, in front of mirrors
+Instrumentos del eclipse montados al aire libre en Sobral, con tubos largos tendidos, que salen de un cobertizo, ante espejos
+Instruments de l'éclipse montés en plein air à Sobral, avec de longs tubes couchés qui sortent d'un abri, devant des miroirs
+Os instrumentos da expedição inglesa em Sobral, em 1919. Foto de C. Davidson. Domínio público, via Wikimedia Commons.
+The instruments of the British expedition at Sobral in 1919. Photo by C. Davidson. Public domain, via Wikimedia Commons.
+Los instrumentos de la expedición inglesa en Sobral, en 1919. Foto de C. Davidson. Dominio público, vía Wikimedia Commons.
+Les instruments de l'expédition anglaise à Sobral, en 1919. Photo de C. Davidson. Domaine public, via Wikimedia Commons.
+@fatos
+Henrique Charles Morize
+Henrique Charles Morize
+Henrique Charles Morize
+Henrique Charles Morize
+31 de dezembro de 1860, em Beaune, na França
+31 December 1860, in Beaune, France
+31 de diciembre de 1860, en Beaune, Francia
+31 décembre 1860, à Beaune, en France
+19 de março de 1930, no Rio de Janeiro
+19 March 1930, in Rio de Janeiro
+19 de marzo de 1930, en Río de Janeiro
+19 mars 1930, à Rio de Janeiro
+Astrônomo, engenheiro e professor de física
+Astronomer, engineer and professor of physics
+Astrónomo, ingeniero y profesor de física
+Astronome, ingénieur et professeur de physique
+Chefiou a expedição brasileira ao eclipse de Sobral, em 1919
+Led the Brazilian expedition to the Sobral eclipse of 1919
+Encabezó la expedición brasileña al eclipse de Sobral, en 1919
+Dirigea l'expédition brésilienne à l'éclipse de Sobral, en 1919
+@s planalto
+Do cometa ao Planalto Central
+From comets to the Central Plateau
+Del cometa a la Meseta Central
+Des comètes au Plateau central
+A família Morize chegou ao Rio em 1874. Dez anos depois, Henrique entrou no observatório imperial como aluno, para procurar cometas. No mesmo ano naturalizou-se brasileiro.
+The Morize family reached Rio in 1874. Ten years later Henrique joined the imperial observatory as a student, to look for comets. The same year he became a Brazilian citizen.
+La familia Morize llegó a Río en 1874. Diez años después, Henrique entró en el observatorio imperial como alumno, para buscar cometas. Ese mismo año se naturalizó brasileño.
+La famille Morize arriva à Rio en 1874. Dix ans plus tard, Henrique entra à l'observatoire impérial comme élève, pour chercher des comètes. La même année, il devint brésilien.
+Em 1892, [[Luiz Cruls|/explorers/luiz-cruls]] o levou na comissão que foi escolher o lugar da nova capital. Morize chefiou uma das quatro turmas e foi o fotógrafo da viagem. Suas chapas mostram os acampamentos, os rios e as vilas de Goiás.
+In 1892 [[Luiz Cruls|/explorers/luiz-cruls]] took him on the commission sent to choose the site of the new capital. Morize led one of its four parties and was the photographer of the journey. His plates show the camps, the rivers and the small towns of Goiás.
+En 1892, [[Luiz Cruls|/explorers/luiz-cruls]] lo llevó en la comisión que fue a elegir el lugar de la nueva capital. Morize encabezó uno de los cuatro grupos y fue el fotógrafo del viaje. Sus placas muestran los campamentos, los ríos y las villas de Goiás.
+En 1892, [[Luiz Cruls|/explorers/luiz-cruls]] l'emmena dans la commission chargée de choisir le site de la nouvelle capitale. Morize dirigea l'une des quatre équipes et fut le photographe du voyage. Ses plaques montrent les campements, les rivières et les bourgs du Goiás.
+@s chuva
+1912: a chuva em Passa Quatro
+1912: rain at Passa Quatro
+1912: la lluvia en Passa Quatro
+1912 : la pluie à Passa Quatro
+Morize ensinava física experimental na Escola Politécnica e fez a sua tese de 1898 sobre os raios X, descobertos havia pouco. Em 1908, com a morte de Cruls, passou a dirigir o observatório. Cuidou de criar uma rede de estações do tempo pelo país.
+Morize taught experimental physics at the Polytechnic School, and his thesis of 1898 was on X-rays, discovered not long before. In 1908, on the death of Cruls, he became director of the observatory. He worked to set up a network of weather stations across the country.
+Morize enseñaba física experimental en la Escuela Politécnica, y su tesis de 1898 trató de los rayos X, descubiertos poco antes. En 1908, con la muerte de Cruls, pasó a dirigir el observatorio. Se ocupó de crear una red de estaciones del tiempo por el país.
+Morize enseignait la physique expérimentale à l'École polytechnique, et sa thèse de 1898 porta sur les rayons X, découverts peu avant. En 1908, à la mort de Cruls, il prit la direction de l'observatoire. Il s'employa à créer un réseau de stations météorologiques dans le pays.
+Em 1912, preparou tudo para um eclipse total em Passa Quatro, no sul de Minas. Vieram astrônomos de fora. Choveu, e ninguém viu nada.
+In 1912 he prepared everything for a total eclipse at Passa Quatro, in the south of Minas Gerais. Astronomers came from abroad. It rained, and nobody saw a thing.
+En 1912 preparó todo para un eclipse total en Passa Quatro, en el sur de Minas Gerais. Vinieron astrónomos de fuera. Llovió, y nadie vio nada.
+En 1912, il prépara tout pour une éclipse totale à Passa Quatro, dans le sud du Minas Gerais. Des astronomes vinrent de l'étranger. Il plut, et personne ne vit rien.
+@s sobral foto stats
+29 de maio de 1919: cinco minutos em Sobral
+29 May 1919: five minutes at Sobral
+29 de mayo de 1919: cinco minutos en Sobral
+29 mai 1919 : cinq minutes à Sobral
+A sombra seguinte passaria por Sobral, no Ceará. Morize avisou os observatórios de fora, estudou o clima e escolheu o lugar. A comissão brasileira saiu do Rio em 25 de abril no vapor João Alfredo e chegou em 9 de maio. Iam astrônomos, um matemático, um químico, um meteorologista, um mecânico e um carpinteiro. A mulher dele, Rosa, foi junto. Os dois tinham se conhecido no Ceará, no eclipse de 1893.
+The next shadow would pass over Sobral, in Ceará. Morize told the observatories abroad, studied the climate and chose the place. The Brazilian commission left Rio on 25 April in the steamer João Alfredo and arrived on 9 May. It had astronomers, a mathematician, a chemist, a meteorologist, a mechanic and a carpenter. His wife, Rosa, went too. The two had met in Ceará at the eclipse of 1893.
+La sombra siguiente pasaría por Sobral, en Ceará. Morize avisó a los observatorios de fuera, estudió el clima y eligió el lugar. La comisión brasileña salió de Río el 25 de abril en el vapor João Alfredo y llegó el 9 de mayo. Iban astrónomos, un matemático, un químico, un meteorólogo, un mecánico y un carpintero. Su mujer, Rosa, fue también. Los dos se habían conocido en Ceará, en el eclipse de 1893.
+L'ombre suivante devait passer sur Sobral, au Ceará. Morize avertit les observatoires étrangers, étudia le climat et choisit le lieu. La commission brésilienne quitta Rio le 25 avril à bord du vapeur João Alfredo et arriva le 9 mai. Elle comptait des astronomes, un mathématicien, un chimiste, un météorologue, un mécanicien et un charpentier. Son épouse, Rosa, l'accompagnait. Tous deux s'étaient rencontrés au Ceará, à l'éclipse de 1893.
+Os ingleses mediriam a posição das estrelas. Os brasileiros queriam saber do que é feita a coroa do Sol. O maior dos três espectrógrafos não registrou nada, provavelmente porque as chapas foram mal colocadas. Os dois menores funcionaram, e as fotos mostraram uma grande labareda na borda do Sol. Já a [[resposta sobre Einstein|/duel-of-ideas/newton-einstein-sobral-eclipse]] veio das chapas inglesas, meses depois. O relatório britânico agradeceu a Morize pelo nome.
+The British would measure the position of the stars. The Brazilians wanted to know what the Sun's corona is made of. The largest of the three spectrographs recorded nothing, probably because the plates were loaded wrongly. The two smaller ones worked, and the photographs showed a great flame on the edge of the Sun. The [[answer about Einstein|/duel-of-ideas/newton-einstein-sobral-eclipse]] came from the British plates, months later. The British report thanked Morize by name.
+Los ingleses medirían la posición de las estrellas. Los brasileños querían saber de qué está hecha la corona del Sol. El mayor de los tres espectrógrafos no registró nada, probablemente porque las placas se colocaron mal. Los dos menores funcionaron, y las fotos mostraron una gran llamarada en el borde del Sol. La [[respuesta sobre Einstein|/duel-of-ideas/newton-einstein-sobral-eclipse]] vino de las placas inglesas, meses después. El informe británico agradeció a Morize por su nombre.
+Les Anglais devaient mesurer la position des étoiles. Les Brésiliens voulaient savoir de quoi est faite la couronne du Soleil. Le plus grand des trois spectrographes n'enregistra rien, sans doute parce que les plaques avaient été mal placées. Les deux petits fonctionnèrent, et les photos montrèrent une grande flamme au bord du Soleil. La [[réponse sur Einstein|/duel-of-ideas/newton-einstein-sobral-eclipse]] vint des plaques anglaises, des mois plus tard. Le rapport britannique remercia Morize nommément.
+@stats
+1892 | o ano em que partiu com Cruls para o Planalto Central | the year he left with Cruls for the Central Plateau | el año en que partió con Cruls hacia la Meseta Central | l'année où il partit avec Cruls pour le Plateau central
+14 | dias de viagem do Rio a Sobral, em 1919 | days from Rio to Sobral in 1919 | días de viaje de Río a Sobral, en 1919 | jours de voyage de Rio à Sobral, en 1919
+3 | espectrógrafos levados para ler a luz da coroa | spectrographs taken to read the light of the corona | espectrógrafos llevados para leer la luz de la corona | spectrographes emportés pour lire la lumière de la couronne
+21 | anos à frente do Observatório Nacional, de 1908 a 1929 | years at the head of the National Observatory, from 1908 to 1929 | años al frente del Observatorio Nacional, de 1908 a 1929 | ans à la tête de l'Observatoire national, de 1908 à 1929
+@confirmado
+Morize integrou a Comissão Cruls em 1892 e foi o fotógrafo dela.
+Morize was a member of the Cruls Commission in 1892, and its photographer.
+Morize integró la Comisión Cruls en 1892 y fue su fotógrafo.
+Morize fit partie de la commission Cruls en 1892 et en fut le photographe.
+Chefiou a comissão brasileira em Sobral, em 1919, que estudou a coroa solar.
+He led the Brazilian commission at Sobral in 1919, which studied the solar corona.
+Encabezó la comisión brasileña en Sobral, en 1919, que estudió la corona solar.
+Il dirigea à Sobral, en 1919, la commission brésilienne, qui étudia la couronne solaire.
+Foi o primeiro presidente da Sociedade Brasileira de Ciências, fundada em 1916, hoje Academia.
+He was the first president of the Brazilian Society of Sciences, founded in 1916, now the Academy.
+Fue el primer presidente de la Sociedad Brasileña de Ciencias, fundada en 1916, hoy Academia.
+Il fut le premier président de la Société brésilienne des sciences, fondée en 1916, aujourd'hui Académie.
+@nao
+Por que o espectrógrafo maior falhou. O próprio Morize supôs que as chapas foram mal colocadas.
+Why the largest spectrograph failed. Morize himself supposed that the plates had been loaded wrongly.
+Por qué falló el espectrógrafo mayor. El propio Morize supuso que las placas se colocaron mal.
+Pourquoi le plus grand spectrographe échoua. Morize lui-même supposa que les plaques avaient été mal placées.
+@espec
+Que o Brasil teria testado Einstein se tivesse mais instrumentos. A comissão foi estudar a coroa, e não se conhece um plano nesse sentido.
+That Brazil would have tested Einstein with better instruments. The commission went to study the corona, and no such plan is known.
+Que Brasil habría puesto a prueba a Einstein con más instrumentos. La comisión fue a estudiar la corona, y no se conoce un plan en ese sentido.
+Que le Brésil aurait mis Einstein à l'épreuve avec plus d'instruments. La commission venait étudier la couronne, et l'on ne connaît pas de projet en ce sens.
+@mapa
+No mapa: do Rio ao sertão e ao Ceará
+On the map: from Rio to the backlands and Ceará
+En el mapa: de Río al interior y a Ceará
+Sur la carte : de Rio à l'intérieur et au Ceará
+A linha é o caminho aproximado de 1919, por mar até Camocim e por terra até Sobral. Os outros pontos são o Planalto Central, de 1892, e Passa Quatro, de 1912.
+The line is the approximate route of 1919, by sea to Camocim and overland to Sobral. The other points are the Central Plateau, of 1892, and Passa Quatro, of 1912.
+La línea es el camino aproximado de 1919, por mar hasta Camocim y por tierra hasta Sobral. Los otros puntos son la Meseta Central, de 1892, y Passa Quatro, de 1912.
+La ligne est le trajet approximatif de 1919, par mer jusqu'à Camocim puis par terre jusqu'à Sobral. Les autres points sont le Plateau central, de 1892, et Passa Quatro, de 1912.
+Mapa do leste do Brasil com o Rio de Janeiro, o Planalto Central, Passa Quatro, Camocim e Sobral, e uma linha pelo mar até o Ceará
+Map of eastern Brazil with Rio de Janeiro, the Central Plateau, Passa Quatro, Camocim and Sobral, and a line by sea to Ceará
+Mapa del este de Brasil con Río de Janeiro, la Meseta Central, Passa Quatro, Camocim y Sobral, y una línea por mar hasta Ceará
+Carte de l'est du Brésil avec Rio de Janeiro, le Plateau central, Passa Quatro, Camocim et Sobral, et une ligne par mer jusqu'au Ceará
+As viagens de Morize pelo Brasil. Traçado esquemático.
+Morize's journeys in Brazil. Schematic line.
+Los viajes de Morize por Brasil. Trazado esquemático.
+Les voyages de Morize au Brésil. Tracé schématique.
+@feitos
+O retrato do Planalto Central
+A portrait of the Central Plateau
+El retrato de la Meseta Central
+Le portrait du Plateau central
+Mediu posições e deixou as fotos da comissão que escolheu a área de Brasília.
+He measured positions and left the photographs of the commission that chose the area of Brasília.
+Midió posiciones y dejó las fotos de la comisión que eligió el área de Brasilia.
+Il mesura des positions et laissa les photos de la commission qui choisit la zone de Brasilia.
+O eclipse de Sobral
+The Sobral eclipse
+El eclipse de Sobral
+L'éclipse de Sobral
+Escolheu o lugar, recebeu os estrangeiros e chefiou os brasileiros.
+He chose the place, received the foreigners and led the Brazilians.
+Eligió el lugar, recibió a los extranjeros y encabezó a los brasileños.
+Il choisit le lieu, reçut les étrangers et dirigea les Brésiliens.
+Uma casa para a ciência
+A home for science
+Una casa para la ciencia
+Une maison pour la science
+Ajudou a fundar em 1916 a sociedade que virou a Academia Brasileira de Ciências e foi o seu primeiro presidente.
+In 1916 he helped to found the society that became the Brazilian Academy of Sciences, and was its first president.
+Ayudó a fundar en 1916 la sociedad que se convirtió en la Academia Brasileña de Ciencias y fue su primer presidente.
+En 1916, il aida à fonder la société qui devint l'Académie brésilienne des sciences et en fut le premier président.
+@tl
+1860 | Nasce em Beaune, na Borgonha. | Born in Beaune, in Burgundy. | Nace en Beaune, en Borgoña. | Naît à Beaune, en Bourgogne.
+1874 | Chega ao Brasil com a família. | Arrives in Brazil with his family. | Llega a Brasil con su familia. | Arrive au Brésil avec sa famille.
+1884 | Entra no observatório como aluno. | Joins the observatory as a student. | Entra en el observatorio como alumno. | Entre à l'observatoire comme élève.
+1892 | Parte com a Comissão Cruls. | Leaves with the Cruls Commission. | Parte con la Comisión Cruls. | Part avec la commission Cruls.
+1908 | Assume a direção do observatório. | Becomes director of the observatory. | Asume la dirección del observatorio. | Prend la direction de l'observatoire.
+1912 | A chuva esconde o eclipse em Passa Quatro. | Rain hides the eclipse at Passa Quatro. | La lluvia tapa el eclipse en Passa Quatro. | La pluie cache l'éclipse à Passa Quatro.
+1916 | Preside a nova Sociedade Brasileira de Ciências. | Presides over the new Brazilian Society of Sciences. | Preside la nueva Sociedad Brasileña de Ciencias. | Préside la nouvelle Société brésilienne des sciences.
+29 de maio de 1919/29 May 1919/29 de mayo de 1919/29 mai 1919 | Observa o eclipse total em Sobral. | Observes the total eclipse at Sobral. | Observa el eclipse total en Sobral. | Observe l'éclipse totale à Sobral.
+1930 | Morre no Rio de Janeiro. | Dies in Rio de Janeiro. | Muere en Río de Janeiro. | Meurt à Rio de Janeiro.
+@legado
+As chapas de vidro de Sobral estão guardadas no Observatório Nacional, no Rio, e já foram estudadas de novo. A biblioteca do Museu de Astronomia tem o nome dele. E as fotos de 1892 são hoje uma das poucas janelas para o lugar onde ficaria Brasília.
+The glass plates of Sobral are kept at the National Observatory in Rio and have been studied again. The library of the Museum of Astronomy bears his name. And the photographs of 1892 are today one of the few windows onto the place where Brasília would stand.
+Las placas de vidrio de Sobral se guardan en el Observatorio Nacional, en Río, y ya se han estudiado de nuevo. La biblioteca del Museo de Astronomía lleva su nombre. Y las fotos de 1892 son hoy una de las pocas ventanas al lugar donde estaría Brasilia.
+Les plaques de verre de Sobral sont conservées à l'Observatoire national, à Rio, et ont été étudiées de nouveau. La bibliothèque du Musée d'astronomie porte son nom. Et les photos de 1892 sont aujourd'hui l'une des rares fenêtres sur le lieu où s'élèverait Brasilia.
+@porque
+Porque juntou o céu e a estrada: mediu o sertão pelas estrelas e levou o Brasil para dentro de um dos eclipses mais lembrados da história.
+Because he brought sky and road together: he measured the backlands by the stars and took Brazil into one of the best remembered eclipses in history.
+Porque juntó el cielo y el camino: midió el interior por las estrellas y llevó a Brasil a uno de los eclipses más recordados de la historia.
+Parce qu'il réunit le ciel et la route : il mesura l'intérieur du pays par les étoiles et fit entrer le Brésil dans l'une des éclipses les plus célèbres de l'histoire.
+@botoes
+/explorers/luiz-cruls | Luiz Cruls e a missão do Planalto Central | Luiz Cruls and the Central Plateau mission | Luiz Cruls y la misión de la Meseta Central | Luiz Cruls et la mission du Plateau central
+/duel-of-ideas/newton-einstein-sobral-eclipse | Newton, Einstein e o eclipse de Sobral | Newton, Einstein and the Sobral eclipse | Newton, Einstein y el eclipse de Sobral | Newton, Einstein et l'éclipse de Sobral
+@fontes
+Gazeta de Física, artigos sobre Morize e sobre Sobral (2019); Universidade de St Andrews, história da Academia Brasileira de Ciências; Revista Brasileira de Geografia (IBGE); Pesquisa Fapesp, sobre o Observatório Nacional e Sobral.
+Gazeta de Física, articles on Morize and on Sobral (2019); University of St Andrews, history of the Brazilian Academy of Sciences; Revista Brasileira de Geografia (IBGE); Pesquisa Fapesp, on the National Observatory and Sobral.
+Gazeta de Física, artículos sobre Morize y sobre Sobral (2019); Universidad de St Andrews, historia de la Academia Brasileña de Ciencias; Revista Brasileira de Geografia (IBGE); Pesquisa Fapesp, sobre el Observatorio Nacional y Sobral.
+Gazeta de Física, articles sur Morize et sur Sobral (2019) ; université de St Andrews, histoire de l'Académie brésilienne des sciences ; Revista Brasileira de Geografia (IBGE) ; Pesquisa Fapesp, sur l'Observatoire national et Sobral.

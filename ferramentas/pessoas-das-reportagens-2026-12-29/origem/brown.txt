@@ -1,0 +1,222 @@
+@meta
+nome=Barnum Brown
+slug=barnum-brown
+genero=m
+curto=Brown
+categorias=Ciência, Desertos e grandes travessias
+ordem=Brown, Barnum
+paises=us ca ar cu et mm
+pais=us
+nasc=1873-02-12
+morte=1963-02-05
+sameAs=https://en.wikipedia.org/wiki/Barnum_Brown https://data.library.amnh.org/archives/agents/people/143
+arq1=Tyrannosaurus rex at the American Museum of Natural History.jpg
+arq2=Barnum Brown.jpg
+bbox=-125,-60,-56,60
+pts=-95.7,38.8,Carbondale,l;-107.0,47.5,Hell Creek,l;-112.7,51.5,Red Deer,l;-73.97,40.78,Nova York/New York/Nueva York/New York,l;-69.5,-48.5,Patagônia/Patagonia/Patagonia/Patagonie,l;-103.9,36.88,Folsom,l
+@nacionalidade
+Estados Unidos
+United States
+Estados Unidos
+États-Unis
+@resumo
+Caçador de fósseis americano. Nasceu numa fazenda do Kansas e passou uns sessenta anos no campo, do Canadá à Patagônia, quase sempre para o museu de história natural de Nova York. Em 1902, em Hell Creek, tirou do chão os ossos do primeiro Tyrannosaurus rex descrito pela ciência.
+American fossil hunter. Born on the Kansas frontier, he spent some sixty years in the field, from Canada to Patagonia, almost always for the natural history museum in New York. In 1902, at Hell Creek, he took from the ground the bones of the first Tyrannosaurus rex described by science.
+Buscador de fósiles estadounidense. Nació en la frontera de Kansas y pasó unos sesenta años en el campo, de Canadá a la Patagonia, casi siempre para el museo de historia natural de Nueva York. En 1902, en Hell Creek, sacó del suelo los huesos del primer Tyrannosaurus rex descrito por la ciencia.
+Chasseur de fossiles américain. Né sur la frontière du Kansas, il passa une soixantaine d'années sur le terrain, du Canada à la Patagonie, presque toujours pour le muséum d'histoire naturelle de New York. En 1902, à Hell Creek, il tira du sol les os du premier Tyrannosaurus rex décrit par la science.
+@seo_t
+Barnum Brown e o Tyrannosaurus rex | WAS
+Barnum Brown and Tyrannosaurus rex | WAS
+Barnum Brown y el Tyrannosaurus rex | WAS
+Barnum Brown et le Tyrannosaurus rex | WAS
+@seo_d
+Quem foi Barnum Brown: o homem do Kansas que naufragou na Patagônia, achou o Tyrannosaurus rex em 1902 e desceu um rio do Canadá atrás de dinossauros.
+Who was Barnum Brown: the man from Kansas who was shipwrecked in Patagonia, found Tyrannosaurus rex in 1902 and rafted a Canadian river for dinosaurs.
+Quién fue Barnum Brown: el hombre de Kansas que naufragó en la Patagonia, halló el Tyrannosaurus rex en 1902 y bajó un río de Canadá tras dinosaurios.
+Qui était Barnum Brown : l'homme du Kansas qui fit naufrage en Patagonie, trouva le Tyrannosaurus rex en 1902 et descendit un fleuve du Canada.
+@headline
+Barnum Brown, o homem que achou o tiranossauro
+Barnum Brown, the man who found T. rex
+Barnum Brown, el hombre que halló el tiranosaurio
+Barnum Brown, l'homme qui trouva le tyrannosaure
+@lead
+O chefe perguntou se ele podia embarcar para a Patagônia naquele mesmo dia, às onze da manhã. Barnum Brown respondeu que o aviso era curto, mas que, se desse tempo de ir em casa buscar as coisas, estaria no navio. Ficou fora quase um ano e meio. Era assim que ele vivia. Dois anos depois da volta, nas terras secas de Montana, cavou os ossos do bicho mais famoso dos museus.
+His boss asked if he could sail for Patagonia that very day, at eleven in the morning. Barnum Brown answered that it was short notice, but that if he had time to go home for his things he would be on the boat. He was away for almost a year and a half. That was how he lived. Two years after his return, in the dry lands of Montana, he dug up the bones of the most famous animal in any museum.
+Su jefe le preguntó si podía embarcar hacia la Patagonia ese mismo día, a las once de la mañana. Barnum Brown respondió que era poco aviso, pero que, si le daba tiempo de ir a casa por sus cosas, estaría en el barco. Estuvo fuera casi un año y medio. Así vivía. Dos años después de volver, en las tierras secas de Montana, desenterró los huesos del animal más famoso de los museos.
+Son chef lui demanda s'il pouvait s'embarquer pour la Patagonie le jour même, à onze heures du matin. Barnum Brown répondit que c'était un peu court, mais que, s'il avait le temps de passer chez lui prendre ses affaires, il serait à bord. Il resta absent près d'un an et demi. Il vivait ainsi. Deux ans après son retour, dans les terres sèches du Montana, il déterra les os de l'animal le plus célèbre des musées.
+@foto
+Esqueleto de Tyrannosaurus rex montado num salão de museu
+Skeleton of Tyrannosaurus rex mounted in a museum hall
+Esqueleto de Tyrannosaurus rex montado en una sala de museo
+Squelette de Tyrannosaurus rex monté dans une salle de musée
+O Tyrannosaurus rex do museu de Nova York, achado por Brown em 1908. Foto de Ryan Schwark, 2024, CC0, via Wikimedia Commons.
+The Tyrannosaurus rex of the New York museum, found by Brown in 1908. Photo by Ryan Schwark, 2024, CC0, via Wikimedia Commons.
+El Tyrannosaurus rex del museo de Nueva York, hallado por Brown en 1908. Foto de Ryan Schwark, 2024, CC0, vía Wikimedia Commons.
+Le Tyrannosaurus rex du muséum de New York, trouvé par Brown en 1908. Photo de Ryan Schwark, 2024, CC0, via Wikimedia Commons.
+@foto2
+Barnum Brown trabalhando no campo em Montana, em foto antiga
+Barnum Brown at work in the field in Montana, in an old photograph
+Barnum Brown trabajando en el campo en Montana, en una foto antigua
+Barnum Brown au travail sur le terrain dans le Montana, sur une photo ancienne
+Barnum Brown em trabalho de campo em Montana, em 1914. Domínio público nos Estados Unidos, via Wikimedia Commons.
+Barnum Brown doing fieldwork in Montana in 1914. Public domain in the United States, via Wikimedia Commons.
+Barnum Brown en trabajo de campo en Montana, en 1914. Dominio público en los Estados Unidos, vía Wikimedia Commons.
+Barnum Brown sur le terrain dans le Montana, en 1914. Domaine public aux États-Unis, via Wikimedia Commons.
+@fatos
+Barnum Brown
+Barnum Brown
+Barnum Brown
+Barnum Brown
+12 de fevereiro de 1873, em Carbondale, Kansas
+12 February 1873, in Carbondale, Kansas
+12 de febrero de 1873, en Carbondale, Kansas
+12 février 1873, à Carbondale, dans le Kansas
+5 de fevereiro de 1963, em Nova York
+5 February 1963, in New York
+5 de febrero de 1963, en Nueva York
+5 février 1963, à New York
+Paleontólogo e caçador de fósseis
+Palaeontologist and fossil hunter
+Paleontólogo y buscador de fósiles
+Paléontologue et chasseur de fossiles
+Achou o primeiro Tyrannosaurus rex descrito pela ciência, em 1902
+Found the first Tyrannosaurus rex described by science, in 1902
+Halló el primer Tyrannosaurus rex descrito por la ciencia, en 1902
+Trouva le premier Tyrannosaurus rex décrit par la science, en 1902
+@s kansas
+O museu de conchas do menino do Kansas
+The Kansas boy's museum of shells
+El museo de conchas del niño de Kansas
+Le musée de coquillages du garçon du Kansas
+Os pais lhe deram o nome de um dono de circo, P. T. Barnum. Ele juntava conchas fósseis dos terrenos em volta e montou em casa um museu. Na Universidade do Kansas, o professor Samuel Williston o levou para o campo. Em 1896 entrou numa turma do museu americano de história natural e, no ano seguinte, foi contratado.
+His parents named him after a circus owner, P. T. Barnum. He gathered fossil shells from the land around and set up a museum at home. At the University of Kansas, Professor Samuel Williston took him into the field. In 1896 he joined a crew of the American Museum of Natural History, and the next year he was hired.
+Sus padres le pusieron el nombre de un dueño de circo, P. T. Barnum. Juntaba conchas fósiles de los terrenos de alrededor y montó en casa un museo. En la Universidad de Kansas, el profesor Samuel Williston lo llevó al campo. En 1896 entró en un equipo del museo estadounidense de historia natural y al año siguiente lo contrataron.
+Ses parents lui donnèrent le nom d'un patron de cirque, P. T. Barnum. Il ramassait des coquillages fossiles dans les terrains alentour et monta chez lui un musée. À l'université du Kansas, le professeur Samuel Williston l'emmena sur le terrain. En 1896, il rejoignit une équipe du Muséum américain d'histoire naturelle, qui l'engagea l'année suivante.
+Em dezembro de 1898 veio o convite da Patagônia. Lá, uma onda virou o barquinho em que viajava pela costa. Ele chegou à praia agarrado a um barril. Mandou para Nova York 4,5 toneladas de ossos de mamíferos.
+In December 1898 came the call to Patagonia. There a wave capsized the small boat in which he was travelling along the coast. He reached the beach clinging to a barrel. He sent 4.5 tons of mammal bones to New York.
+En diciembre de 1898 llegó la llamada de la Patagonia. Allí, una ola volcó el barquito en que viajaba por la costa. Llegó a la playa agarrado a un barril. Mandó a Nueva York 4,5 toneladas de huesos de mamíferos.
+En décembre 1898 vint l'appel de la Patagonie. Là-bas, une vague renversa la petite embarcation dans laquelle il longeait la côte. Il gagna la plage accroché à un tonneau. Il envoya à New York 4,5 tonnes d'os de mammifères.
+@s hellcreek foto stats
+Hell Creek, 1902
+Hell Creek, 1902
+Hell Creek, 1902
+Hell Creek, 1902
+Montana, nos Estados Unidos, tem umas terras rasgadas e sem sombra que se chamam Hell Creek, o riacho do inferno. Brown foi até lá em 1902 e encontrou, num morro de arenito, partes de um carnívoro enorme. Para tirar a rocha de cima, a equipe usava dinamite. Os blocos saíam em carroças puxadas por cavalos.
+In Montana, in the United States, there is a torn, shadeless land called Hell Creek. Brown went there in 1902 and in a hill of sandstone found parts of an enormous meat-eater. To remove the rock above, the crew used dynamite. The blocks left in wagons drawn by horses.
+En Montana, en los Estados Unidos, hay unas tierras rasgadas y sin sombra que se llaman Hell Creek, el arroyo del infierno. Brown fue hasta allí en 1902 y encontró, en un cerro de arenisca, partes de un carnívoro enorme. Para quitar la roca de encima, el equipo usaba dinamita. Los bloques salían en carretas tiradas por caballos.
+Dans le Montana, aux États-Unis, il existe des terres déchirées et sans ombre appelées Hell Creek, le ruisseau de l'enfer. Brown s'y rendit en 1902 et trouva, dans une colline de grès, des parties d'un énorme carnivore. Pour enlever la roche au-dessus, l'équipe employait la dynamite. Les blocs partaient dans des chariots tirés par des chevaux.
+Em 1905, o chefe dele, Henry Osborn, deu nome ao bicho: Tyrannosaurus rex, o rei dos lagartos tiranos. Em 1908, Brown achou outro, bem mais completo e com o crânio. É o que está de pé até hoje no museu de Nova York.
+In 1905 his boss, Henry Osborn, gave the animal its name: Tyrannosaurus rex, king of the tyrant lizards. In 1908 Brown found another, far more complete and with its skull. It still stands in the New York museum.
+En 1905, su jefe, Henry Osborn, dio nombre al animal: Tyrannosaurus rex, el rey de los lagartos tiranos. En 1908, Brown halló otro, mucho más completo y con el cráneo. Es el que sigue en pie en el museo de Nueva York.
+En 1905, son chef, Henry Osborn, donna son nom à l'animal : Tyrannosaurus rex, le roi des lézards tyrans. En 1908, Brown en trouva un autre, bien plus complet et avec son crâne. C'est celui qui se dresse encore au muséum de New York.
+@s canada
+Dinossauros rio abaixo
+Dinosaurs downriver
+Dinosaurios río abajo
+Des dinosaures au fil de l'eau
+A partir de 1910, Brown foi para Alberta, no Canadá. O rio Red Deer corta paredões cheios de ossos. Ele desceu a água com a equipe, parando para subir as encostas. Logo apareceu um rival, Charles Sternberg, que trabalhava com os filhos para o Canadá. A disputa foi quase sempre amigável, e os dois encheram museus. Em 1912, Brown achou o Corythosaurus, um dinossauro com uma crista em forma de capacete.
+From 1910 Brown went to Alberta, in Canada. The Red Deer River cuts through cliffs full of bones. He went down the water with his crew, stopping to climb the slopes. Soon a rival appeared, Charles Sternberg, who worked with his sons for Canada. The contest was mostly friendly, and the two filled museums. In 1912 Brown found Corythosaurus, a dinosaur with a crest shaped like a helmet.
+Desde 1910, Brown fue a Alberta, en Canadá. El río Red Deer corta paredones llenos de huesos. Bajó por el agua con el equipo, parando para subir las laderas. Pronto apareció un rival, Charles Sternberg, que trabajaba con sus hijos para Canadá. La disputa fue casi siempre amistosa, y los dos llenaron museos. En 1912, Brown halló el Corythosaurus, un dinosaurio con una cresta en forma de casco.
+À partir de 1910, Brown alla en Alberta, au Canada. La rivière Red Deer entaille des falaises pleines d'os. Il la descendit avec son équipe, s'arrêtant pour gravir les pentes. Un rival apparut bientôt, Charles Sternberg, qui travaillait avec ses fils pour le Canada. La concurrence resta le plus souvent amicale, et tous deux remplirent des musées. En 1912, Brown trouva le Corythosaurus, un dinosaure à la crête en forme de casque.
+Trabalhou também em Cuba, na Etiópia, na Índia e na Birmânia, muitas vezes com a segunda mulher, Lilian, que escreveu livros divertidos sobre a vida no acampamento. Num desses verões americanos, contratou por um dólar ao dia um rapaz brasileiro, [[Llewellyn Ivor Price|/explorers/llewellyn-ivor-price]].
+He also worked in Cuba, Ethiopia, India and Burma, often with his second wife, Lilian, who wrote amusing books about life in camp. During one American season he hired, at a dollar a day, a young Brazilian, [[Llewellyn Ivor Price|/explorers/llewellyn-ivor-price]].
+Trabajó también en Cuba, en Etiopía, en la India y en Birmania, muchas veces con su segunda mujer, Lilian, que escribió libros divertidos sobre la vida en el campamento. En una de esas temporadas estadounidenses contrató, por un dólar al día, a un joven brasileño, [[Llewellyn Ivor Price|/explorers/llewellyn-ivor-price]].
+Il travailla aussi à Cuba, en Éthiopie, en Inde et en Birmanie, souvent avec sa seconde épouse, Lilian, qui écrivit des livres amusants sur la vie de camp. Lors d'une saison américaine, il embaucha, pour un dollar par jour, un jeune Brésilien, [[Llewellyn Ivor Price|/explorers/llewellyn-ivor-price]].
+@stats
+4,5 toneladas/4.5 tons/4,5 toneladas/4,5 tonnes | de ossos enviados da Patagônia | of bones sent from Patagonia | de huesos enviados desde la Patagonia | d'os envoyées de Patagonie
+1902 | o ano do primeiro tiranossauro | the year of the first T. rex | el año del primer tiranosaurio | l'année du premier tyrannosaure
+1908 | o ano do que está no museu | the year of the one in the museum | el año del que está en el museo | l'année de celui qui est au musée
+60 | anos, mais ou menos, atrás de fósseis | years or so in search of fossils | años, más o menos, en busca de fósiles | ans environ à la recherche de fossiles
+@confirmado
+Brown escavou em 1902, em Hell Creek, os ossos que serviram para dar nome ao Tyrannosaurus rex.
+In 1902, at Hell Creek, Brown dug up the bones used to name Tyrannosaurus rex.
+Brown excavó en 1902, en Hell Creek, los huesos que sirvieron para dar nombre al Tyrannosaurus rex.
+Brown dégagea en 1902, à Hell Creek, les os qui servirent à nommer le Tyrannosaurus rex.
+Achou em 1908 o esqueleto que está em exposição em Nova York.
+In 1908 he found the skeleton on show in New York.
+Halló en 1908 el esqueleto que se expone en Nueva York.
+Il trouva en 1908 le squelette exposé à New York.
+@nao
+O ano de nascimento em algumas páginas. O museu e o biógrafo dão 1873; há quem escreva 1866.
+The year of birth on some pages. The museum and his biographer give 1873; some write 1866.
+El año de nacimiento en algunas páginas. El museo y su biógrafo dan 1873; hay quien escribe 1866.
+L'année de naissance sur certaines pages. Le muséum et son biographe donnent 1873 ; certains écrivent 1866.
+A posição exata de muitos fósseis. As equipes daquele tempo quase não anotavam os dados do lugar.
+The exact position of many fossils. The crews of the time hardly recorded any site data.
+La posición exacta de muchos fósiles. Los equipos de aquel tiempo casi no anotaban los datos del lugar.
+La position exacte de nombreux fossiles. Les équipes de l'époque ne notaient presque aucune donnée sur les lieux.
+@espec
+Que ele tenha sido espião. Biógrafos contam que passou informações a companhias de petróleo e ao governo, sem que se saiba quanto.
+That he was a spy. Biographers say he passed information to oil companies and to the government; how much is not known.
+Que fuera espía. Los biógrafos cuentan que pasó información a compañías petroleras y al gobierno, sin que se sepa cuánta.
+Qu'il ait été espion. Des biographes racontent qu'il transmit des informations à des compagnies pétrolières et au gouvernement, sans que l'on sache dans quelle mesure.
+@mapa
+No mapa: do Canadá à Patagônia
+On the map: from Canada to Patagonia
+En el mapa: de Canadá a la Patagonia
+Sur la carte : du Canada à la Patagonie
+Os pontos são alguns lugares de trabalho de Brown nas Américas, a cidade natal e o museu. As posições são aproximadas.
+The points are some of Brown's workplaces in the Americas, his home town and the museum. Positions are approximate.
+Los puntos son algunos lugares de trabajo de Brown en América, su pueblo natal y el museo. Las posiciones son aproximadas.
+Les points sont quelques lieux de travail de Brown en Amérique, sa ville natale et le muséum. Les positions sont approximatives.
+Mapa das Américas com Carbondale, Hell Creek, o rio Red Deer, Nova York, Folsom e a Patagônia
+Map of the Americas with Carbondale, Hell Creek, the Red Deer River, New York, Folsom and Patagonia
+Mapa de América con Carbondale, Hell Creek, el río Red Deer, Nueva York, Folsom y la Patagonia
+Carte des Amériques avec Carbondale, Hell Creek, la rivière Red Deer, New York, Folsom et la Patagonie
+Os lugares de Barnum Brown nas Américas. Pontos aproximados.
+Barnum Brown's places in the Americas. Approximate points.
+Los lugares de Barnum Brown en América. Puntos aproximados.
+Les lieux de Barnum Brown en Amérique. Points approximatifs.
+@feitos
+O tiranossauro
+T. rex
+El tiranosaurio
+Le tyrannosaure
+Achou os ossos que deram nome à espécie e o esqueleto que a tornou famosa.
+He found the bones that gave the species its name and the skeleton that made it famous.
+Halló los huesos que dieron nombre a la especie y el esqueleto que la hizo famosa.
+Il trouva les os qui donnèrent leur nom à l'espèce et le squelette qui la rendit célèbre.
+O rio Red Deer
+The Red Deer River
+El río Red Deer
+La rivière Red Deer
+Desceu o rio e tirou dos paredões dinossauros de bico de pato e de crista.
+He went down the river and took duck-billed and crested dinosaurs out of the cliffs.
+Bajó el río y sacó de los paredones dinosaurios de pico de pato y de cresta.
+Il descendit la rivière et tira des falaises des dinosaures à bec de canard et à crête.
+Folsom
+Folsom
+Folsom
+Folsom
+Em 1928, escavou no Novo México pontas de lança junto de ossos de bisão antigo, prova de caçadores no fim da Era do Gelo.
+In 1928, in New Mexico, he excavated spear points beside the bones of ancient bison, proof of hunters at the end of the Ice Age.
+En 1928 excavó en Nuevo México puntas de lanza junto a huesos de bisonte antiguo, prueba de cazadores al final de la Edad de Hielo.
+En 1928, il dégagea au Nouveau-Mexique des pointes de lance près d'os de bisons anciens, preuve de chasseurs à la fin de l'âge de glace.
+@tl
+1873 | Nasce em Carbondale. | Born in Carbondale. | Nace en Carbondale. | Naît à Carbondale.
+1897 | É contratado pelo museu de Nova York. | Is hired by the New York museum. | Lo contrata el museo de Nueva York. | Est engagé par le muséum de New York.
+1898 | Parte para a Patagônia. | Leaves for Patagonia. | Parte hacia la Patagonia. | Part pour la Patagonie.
+1902 | Acha o primeiro tiranossauro. | Finds the first T. rex. | Halla el primer tiranosaurio. | Trouve le premier tyrannosaure.
+1908 | Acha o segundo, com o crânio. | Finds the second, with its skull. | Halla el segundo, con el cráneo. | Trouve le second, avec son crâne.
+1912 | Acha o Corythosaurus no Canadá. | Finds Corythosaurus in Canada. | Halla el Corythosaurus en Canadá. | Trouve le Corythosaurus au Canada.
+1928 | Escava em Folsom. | Excavates at Folsom. | Excava en Folsom. | Fouille à Folsom.
+1942 | Aposenta-se do museu. | Retires from the museum. | Se jubila del museo. | Prend sa retraite du muséum.
+1963 | Morre em Nova York. | Dies in New York. | Muere en Nueva York. | Meurt à New York.
+@legado
+Quem entra no salão dos dinossauros em Nova York anda no meio do trabalho dele. O jeito de proteger os ossos para a viagem, com panos e gesso, que ele ajudou a espalhar, ainda se usa. Hell Creek continua a dar fósseis, e é lá que se estuda o fim dos dinossauros.
+Anyone who enters the dinosaur hall in New York walks through his work. The way of protecting bones for the journey, with cloth and plaster, which he helped to spread, is still used. Hell Creek goes on giving fossils, and it is there that the end of the dinosaurs is studied.
+Quien entra en la sala de los dinosaurios en Nueva York camina en medio de su trabajo. La manera de proteger los huesos para el viaje, con telas y yeso, que él ayudó a difundir, todavía se usa. Hell Creek sigue dando fósiles, y es allí donde se estudia el fin de los dinosaurios.
+Qui entre dans la salle des dinosaures à New York marche au milieu de son travail. La façon de protéger les os pour le voyage, avec du tissu et du plâtre, qu'il contribua à répandre, sert encore. Hell Creek continue de livrer des fossiles, et c'est là que l'on étudie la fin des dinosaures.
+@porque
+Porque passou a vida com a mala pronta e deu a milhões de crianças o bicho com que elas sonham.
+Because he lived with his bag packed and gave millions of children the animal they dream about.
+Porque vivió con la maleta lista y dio a millones de niños el animal con el que sueñan.
+Parce qu'il vécut la valise prête et donna à des millions d'enfants l'animal dont ils rêvent.
+@botoes
+/explorers/llewellyn-ivor-price | Llewellyn Ivor Price, o ajudante brasileiro | Llewellyn Ivor Price, the Brazilian helper | Llewellyn Ivor Price, el ayudante brasileño | Llewellyn Ivor Price, l'aide brésilien
+/duel-of-ideas/alvarez-officer-dinosaurs | O que acabou com os dinossauros? | What ended the dinosaurs? | ¿Qué acabó con los dinosaurios? | Qu'est-ce qui mit fin aux dinosaures ?
+@fontes
+Museu Americano de História Natural, arquivos sobre Barnum Brown; Smithsonian Magazine, sobre Brown e sobre Hell Creek; Discover Magazine, artigo de Lowell Dingus e Mark Norell (2007); Linda Hall Library (2016).
+American Museum of Natural History, archives on Barnum Brown; Smithsonian Magazine, on Brown and on Hell Creek; Discover Magazine, article by Lowell Dingus and Mark Norell (2007); Linda Hall Library (2016).
+Museo Americano de Historia Natural, archivos sobre Barnum Brown; Smithsonian Magazine, sobre Brown y sobre Hell Creek; Discover Magazine, artículo de Lowell Dingus y Mark Norell (2007); Linda Hall Library (2016).
+Muséum américain d'histoire naturelle, archives sur Barnum Brown ; Smithsonian Magazine, sur Brown et sur Hell Creek ; Discover Magazine, article de Lowell Dingus et Mark Norell (2007) ; Linda Hall Library (2016).

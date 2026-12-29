@@ -1,0 +1,221 @@
+@meta
+nome=Ang Rita Sherpa
+slug=ang-rita-sherpa
+genero=m
+curto=Ang Rita
+categorias=Montanhas
+ordem=Ang Rita Sherpa
+paises=np
+pais=np
+nasc=1948
+morte=2020-09-21
+sameAs=https://en.wikipedia.org/wiki/Ang_Rita_Sherpa https://www.guinnessworldrecords.com/news/2020/9/record-breaking-mountaineer-ang-rita-sherpa-dies-aged-72-632142
+arq1=Mount Everest, Nepal, Himalayas.jpg
+arq2=Everest North Face toward Base Camp Tibet Luca Galuzzi 2006.jpg
+bbox=82.5,89.5,26,30
+pts=86.65,27.83,Thame,l;86.925,27.99,Everest,r;83.49,28.7,Dhaulagiri,l;86.66,28.09,Cho Oyu,l;88.15,27.7,Kangchenjunga,l;85.32,27.71,Katmandu/Kathmandu/Katmandú/Katmandou,l
+@nacionalidade
+Nepal
+Nepal
+Nepal
+Népal
+@resumo
+Alpinista sherpa do Nepal, filho de criadores de iaques. Subiu o Everest dez vezes entre 1983 e 1996, sem usar oxigênio engarrafado na subida. Em 22 de dezembro de 1987 chegou ao topo no inverno, coisa que ninguém mais fez sem oxigênio.
+Sherpa climber from Nepal, son of yak herders. He climbed Everest ten times between 1983 and 1996 without using bottled oxygen on the climb. On 22 December 1987 he reached the top in winter, which no one else has done without oxygen.
+Alpinista sherpa de Nepal, hijo de criadores de yaks. Subió el Everest diez veces entre 1983 y 1996 sin usar oxígeno embotellado en la subida. El 22 de diciembre de 1987 llegó a la cima en invierno, algo que nadie más ha hecho sin oxígeno.
+Alpiniste sherpa du Népal, fils d'éleveurs de yaks. Il gravit l'Everest dix fois entre 1983 et 1996 sans utiliser d'oxygène en bouteille pendant l'ascension. Le 22 décembre 1987, il atteignit le sommet en hiver, ce que nul autre n'a fait sans oxygène.
+@seo_t
+Ang Rita Sherpa, dez vezes no Everest | WAS
+Ang Rita Sherpa, ten times up Everest | WAS
+Ang Rita Sherpa, diez veces en el Everest | WAS
+Ang Rita Sherpa, dix fois sur l'Everest | WAS
+@seo_d
+Quem foi Ang Rita Sherpa: o Leopardo-das-neves do Nepal, dez cumes do Everest e a noite de dezembro de 1987 a 8.600 metros, no inverno, sem oxigênio.
+Who was Ang Rita Sherpa: Nepal's Snow Leopard, ten summits of Everest and the December night of 1987 at 8,600 metres, in winter, without oxygen.
+Quién fue Ang Rita Sherpa: el Leopardo de las nieves de Nepal, diez cumbres del Everest y la noche de diciembre de 1987 a 8.600 metros, sin oxígeno.
+Qui était Ang Rita Sherpa : le Léopard des neiges du Népal, dix sommets de l'Everest et la nuit de décembre 1987 à 8 600 mètres, sans oxygène.
+@headline
+Ang Rita Sherpa, o Leopardo-das-neves
+Ang Rita Sherpa, the Snow Leopard
+Ang Rita Sherpa, el Leopardo de las nieves
+Ang Rita Sherpa, le Léopard des neiges
+@lead
+Aos 15 anos, Ang Rita entrou numa expedição para levar peso na parte baixa da montanha. Mandaram que subisse mais, e ele foi, sem treino e sem calçado próprio. Os companheiros passaram a chamá-lo de Leopardo-das-neves. Nas três décadas seguintes, enquanto os clientes punham a máscara, ele dizia que se sentia melhor sem a garrafa.
+At 15 Ang Rita joined an expedition to carry loads on the lower part of the mountain. He was told to go higher, and he went, with no training and no proper shoes. His companions began to call him the Snow Leopard. Over the next three decades, while the clients put on their masks, he said he felt better without the bottle.
+A los 15 años, Ang Rita entró en una expedición para llevar carga en la parte baja de la montaña. Le mandaron subir más, y fue, sin entrenamiento y sin calzado adecuado. Los compañeros empezaron a llamarlo Leopardo de las nieves. En las tres décadas siguientes, mientras los clientes se ponían la máscara, él decía que se sentía mejor sin la botella.
+À 15 ans, Ang Rita rejoignit une expédition pour porter des charges au bas de la montagne. On lui dit de monter plus haut, et il y alla, sans entraînement et sans chaussures adaptées. Ses compagnons se mirent à l'appeler le Léopard des neiges. Pendant les trois décennies suivantes, tandis que les clients mettaient leur masque, il disait se sentir mieux sans la bouteille.
+@foto
+O Everest visto do lado do Nepal, com nuvens e neve soprada no topo
+Everest seen from the Nepalese side, with cloud and blown snow at the top
+El Everest visto del lado de Nepal, con nubes y nieve levantada por el viento en la cima
+L'Everest vu du côté népalais, avec des nuages et de la neige soufflée au sommet
+O Everest, em foto de Vyacheslav Argenberg, 2009, CC BY 4.0, via Wikimedia Commons. Não achamos retrato de Ang Rita com licença segura.
+Everest, in a photo by Vyacheslav Argenberg, 2009, CC BY 4.0, via Wikimedia Commons. We found no portrait of Ang Rita with a safe licence.
+El Everest, en una foto de Vyacheslav Argenberg, 2009, CC BY 4.0, vía Wikimedia Commons. No encontramos un retrato de Ang Rita con licencia segura.
+L'Everest, photo de Vyacheslav Argenberg, 2009, CC BY 4.0, via Wikimedia Commons. Nous n'avons pas trouvé de portrait d'Ang Rita à la licence sûre.
+@foto2
+A face norte do Everest, do lado do Tibete, sob céu limpo
+The north face of Everest, from the Tibetan side, under a clear sky
+La cara norte del Everest, del lado del Tíbet, bajo un cielo despejado
+La face nord de l'Everest, du côté tibétain, sous un ciel clair
+A face norte do Everest. Ang Rita subiu quase sempre pelo lado sul. Foto de Luca Galuzzi, 2006, CC BY-SA 2.5, via Wikimedia Commons.
+The north face of Everest. Ang Rita almost always climbed from the south. Photo by Luca Galuzzi, 2006, CC BY-SA 2.5, via Wikimedia Commons.
+La cara norte del Everest. Ang Rita subió casi siempre por el lado sur. Foto de Luca Galuzzi, 2006, CC BY-SA 2.5, vía Wikimedia Commons.
+La face nord de l'Everest. Ang Rita monta presque toujours par le sud. Photo de Luca Galuzzi, 2006, CC BY-SA 2.5, via Wikimedia Commons.
+@fatos
+Ang Rita Sherpa
+Ang Rita Sherpa
+Ang Rita Sherpa
+Ang Rita Sherpa
+1948, no Khumbu, no Nepal
+1948, in the Khumbu, Nepal
+1948, en el Khumbu, Nepal
+1948, dans le Khumbu, au Népal
+21 de setembro de 2020, em Katmandu
+21 September 2020, in Kathmandu
+21 de septiembre de 2020, en Katmandú
+21 septembre 2020, à Katmandou
+Alpinista e guia de altitude
+Climber and high-altitude guide
+Alpinista y guía de altura
+Alpiniste et guide de haute altitude
+Subiu o Everest no inverno sem oxigênio engarrafado, em 1987
+Climbed Everest in winter without bottled oxygen, in 1987
+Subió el Everest en invierno sin oxígeno embotellado, en 1987
+Gravit l'Everest en hiver sans oxygène en bouteille, en 1987
+@s iaques
+Dos iaques às expedições
+From yaks to expeditions
+De los yaks a las expediciones
+Des yaks aux expéditions
+Ang Rita nasceu em 1948 num povoado do Khumbu, o vale dos sherpas ao pé do Everest. Não havia escola. Cuidava de iaques e levava mercadoria até o Tibete pelas passagens altas. Perdeu os pais na adolescência e foi ser carregador para ajudar em casa.
+Ang Rita was born in 1948 in a village of the Khumbu, the valley of the Sherpas at the foot of Everest. There was no school. He looked after yaks and took goods over the high passes to Tibet. He lost his parents in his teens and became a porter to help at home.
+Ang Rita nació en 1948 en un pueblo del Khumbu, el valle de los sherpas al pie del Everest. No había escuela. Cuidaba yaks y llevaba mercancía hasta el Tíbet por los pasos altos. Perdió a sus padres en la adolescencia y se hizo porteador para ayudar en casa.
+Ang Rita naquit en 1948 dans un village du Khumbu, la vallée des Sherpas au pied de l'Everest. Il n'y avait pas d'école. Il gardait les yaks et portait des marchandises jusqu'au Tibet par les hauts cols. Il perdit ses parents à l'adolescence et devint porteur pour aider les siens.
+Durante uns quinze anos, os chefes o deixaram nos trechos baixos. No Dhaulagiri, precisaram dele mais acima, e ele chegou ao terceiro acampamento, a mais de 7.000 metros. Em 1979 pisou nesse mesmo cume, o seu primeiro acima dos 8 mil.
+For some fifteen years the head porters kept him on the lower stretches. On Dhaulagiri they needed him higher, and he reached the third camp, above 7,000 metres. In 1979 he stood on that same summit, his first above 8,000.
+Durante unos quince años, los jefes lo dejaron en los tramos bajos. En el Dhaulagiri lo necesitaron más arriba, y llegó al tercer campamento, a más de 7.000 metros. En 1979 pisó esa misma cumbre, la primera suya por encima de los 8.000.
+Pendant une quinzaine d'années, les chefs le laissèrent dans les parties basses. Au Dhaulagiri, on eut besoin de lui plus haut, et il atteignit le troisième camp, à plus de 7 000 mètres. En 1979, il foula ce même sommet, son premier au-dessus de 8 000.
+@s inverno stats foto
+22 de dezembro de 1987: uma noite a 8.600 metros
+22 December 1987: a night at 8,600 metres
+22 de diciembre de 1987: una noche a 8.600 metros
+22 décembre 1987 : une nuit à 8 600 mètres
+Em 7 de maio de 1983 chegou ao topo do [[Everest|/destinations/mount-everest]] com uma equipe de alemães e americanos. No ano seguinte ajudou a abrir uma variante nova na face sul, com os eslovacos Zoltán Demján e Jozef Psotka. Psotka morreu na descida.
+On 7 May 1983 he reached the top of [[Everest|/destinations/mount-everest]] with a team of Germans and Americans. The next year he helped to open a new variation on the south side, with the Slovaks Zoltán Demján and Jozef Psotka. Psotka died on the way down.
+El 7 de mayo de 1983 llegó a la cima del [[Everest|/destinations/mount-everest]] con un equipo de alemanes y estadounidenses. Al año siguiente ayudó a abrir una variante nueva en el lado sur, con los eslovacos Zoltán Demján y Jozef Psotka. Psotka murió en el descenso.
+Le 7 mai 1983, il atteignit le sommet de l'[[Everest|/destinations/mount-everest]] avec une équipe d'Allemands et d'Américains. L'année suivante, il aida à ouvrir une variante nouvelle du côté sud, avec les Slovaques Zoltán Demján et Jozef Psotka. Psotka mourut à la descente.
+Em dezembro de 1987 subiu com o coreano Heo Young-ho, que usava oxigênio. Chegaram ao cume no dia 22. Na volta, o tempo fechou e eles se perderam por volta dos 8.600 metros. Passaram a noite ao relento, mexendo o corpo sem parar para não congelar. De manhã, desceram. Ninguém repetiu até hoje um cume de inverno sem oxigênio.
+In December 1987 he climbed with the Korean Heo Young-ho, who was using oxygen. They reached the summit on the 22nd. On the way back the weather closed in and they lost their way at about 8,600 metres. They spent the night in the open, moving without pause so as not to freeze. In the morning they came down. No one has yet repeated a winter summit without oxygen.
+En diciembre de 1987 subió con el coreano Heo Young-ho, que usaba oxígeno. Llegaron a la cumbre el día 22. A la vuelta, el tiempo se cerró y se perdieron hacia los 8.600 metros. Pasaron la noche a la intemperie, moviendo el cuerpo sin parar para no congelarse. Por la mañana bajaron. Nadie ha repetido hasta hoy una cumbre de invierno sin oxígeno.
+En décembre 1987, il monta avec le Coréen Heo Young-ho, qui utilisait de l'oxygène. Ils atteignirent le sommet le 22. Au retour, le temps se gâta et ils se perdirent vers 8 600 mètres. Ils passèrent la nuit dehors, à bouger sans arrêt pour ne pas geler. Au matin, ils descendirent. Personne n'a encore répété un sommet hivernal sans oxygène.
+@s dezounove
+Dez ou nove?
+Ten or nine?
+¿Diez o nueve?
+Dix ou neuf ?
+O Guinness registra dez cumes sem oxigênio engarrafado. O jornalista Stefan Nestler foi conferir. Em 1983, David Breashears, que dividiu a barraca com Ang Rita, contou que os dois respiraram oxigênio para dormir no último acampamento, antes e depois do cume. Nas outras nove vezes, nem isso. A base de dados do Himalaia prefere dizer nove.
+Guinness records ten summits without bottled oxygen. The journalist Stefan Nestler went to check. David Breashears, who shared a tent with Ang Rita in 1983, said that the two breathed oxygen to sleep at the last camp, before and after the summit. On the other nine occasions, not even that. The Himalayan Database prefers to say nine.
+El Guinness registra diez cumbres sin oxígeno embotellado. El periodista Stefan Nestler fue a comprobarlo. David Breashears, que en 1983 compartió tienda con Ang Rita, contó que los dos respiraron oxígeno para dormir en el último campamento, antes y después de la cumbre. En las otras nueve veces, ni eso. La base de datos del Himalaya prefiere decir nueve.
+Le Guinness enregistre dix sommets sans oxygène en bouteille. Le journaliste Stefan Nestler alla vérifier. David Breashears, qui partagea sa tente avec Ang Rita en 1983, raconta que tous deux avaient respiré de l'oxygène pour dormir au dernier camp, avant et après le sommet. Les neuf autres fois, pas même cela. La base de données de l'Himalaya préfère dire neuf.
+Ele subiu pela última vez em 23 de maio de 1996, com o sueco Göran Kropp, dias depois da tempestade que matou oito pessoas na montanha. Somou também quatro cumes no Cho Oyu, quatro no Dhaulagiri e o Kangchenjunga.
+He climbed for the last time on 23 May 1996, with the Swede Göran Kropp, days after the storm that killed eight people on the mountain. He also counted four summits of Cho Oyu, four of Dhaulagiri and Kangchenjunga.
+Subió por última vez el 23 de mayo de 1996, con el sueco Göran Kropp, días después de la tormenta que mató a ocho personas en la montaña. Sumó también cuatro cumbres en el Cho Oyu, cuatro en el Dhaulagiri y el Kangchenjunga.
+Il monta pour la dernière fois le 23 mai 1996, avec le Suédois Göran Kropp, quelques jours après la tempête qui tua huit personnes sur la montagne. Il comptait aussi quatre sommets au Cho Oyu, quatre au Dhaulagiri et le Kangchenjunga.
+@stats
+10 | cumes do Everest, de 1983 a 1996 | summits of Everest, from 1983 to 1996 | cumbres del Everest, de 1983 a 1996 | sommets de l'Everest, de 1983 à 1996
+9 | deles sem oxigênio nem para dormir | of them without oxygen even for sleeping | de ellas sin oxígeno ni para dormir | d'entre eux sans oxygène, même pour dormir
+8.600 m/8,600 m/8.600 m/8 600 m | a altura da noite ao relento, em 1987 | the height of the night in the open, in 1987 | la altura de la noche a la intemperie, en 1987 | l'altitude de la nuit dehors, en 1987
+15 | anos tinha quando começou como carregador | was his age when he started as a porter | años tenía cuando empezó como porteador | ans, son âge à ses débuts de porteur
+@confirmado
+Chegou dez vezes ao topo do Everest entre 1983 e 1996.
+He reached the top of Everest ten times between 1983 and 1996.
+Llegó diez veces a la cima del Everest entre 1983 y 1996.
+Il atteignit dix fois le sommet de l'Everest entre 1983 et 1996.
+Em 22 de dezembro de 1987 fez o único cume de inverno sem oxigênio engarrafado.
+On 22 December 1987 he made the only winter summit without bottled oxygen.
+El 22 de diciembre de 1987 hizo la única cumbre de invierno sin oxígeno embotellado.
+Le 22 décembre 1987, il réalisa le seul sommet hivernal sans oxygène en bouteille.
+@nao
+O dia e o lugar do nascimento. As fontes dão datas de julho e de setembro de 1948, e povoados vizinhos: Yillajung, Thame ou Thamo.
+The day and place of his birth. The sources give dates in July and September 1948, and neighbouring villages: Yillajung, Thame or Thamo.
+El día y el lugar de nacimiento. Las fuentes dan fechas de julio y de septiembre de 1948, y pueblos vecinos: Yillajung, Thame o Thamo.
+Le jour et le lieu de naissance. Les sources donnent des dates de juillet et de septembre 1948, et des villages voisins : Yillajung, Thame ou Thamo.
+Se são dez ou nove cumes sem oxigênio. Depende de contar o que se usa para dormir.
+Whether it is ten or nine summits without oxygen. It depends on counting what is used for sleeping.
+Si son diez o nueve cumbres sin oxígeno. Depende de contar lo que se usa para dormir.
+S'il s'agit de dix ou de neuf sommets sans oxygène. Cela dépend si l'on compte celui qui sert à dormir.
+@espec
+Que o corpo dele fosse diferente do dos outros. Falava-se muito nisso na montanha, e não achamos estudo que o tenha medido.
+That his body was different from others'. It was much talked of on the mountain, and we found no study that measured it.
+Que su cuerpo fuera distinto del de los demás. Se hablaba mucho de eso en la montaña, y no encontramos un estudio que lo midiera.
+Que son corps fût différent de celui des autres. On en parlait beaucoup en montagne, et nous n'avons trouvé aucune étude qui l'ait mesuré.
+@mapa
+No mapa: as montanhas de Ang Rita
+On the map: Ang Rita's mountains
+En el mapa: las montañas de Ang Rita
+Sur la carte : les montagnes d'Ang Rita
+Os pontos são a região em que nasceu, a cidade em que morreu e as montanhas de mais de 8 mil metros que subiu. As posições são aproximadas.
+The points are the area where he was born, the city where he died and the mountains above 8,000 metres that he climbed. Positions are approximate.
+Los puntos son la región en que nació, la ciudad en que murió y las montañas de más de 8.000 metros que subió. Las posiciones son aproximadas.
+Les points sont la région où il naquit, la ville où il mourut et les montagnes de plus de 8 000 mètres qu'il gravit. Les positions sont approximatives.
+Mapa do Nepal com Thame, Katmandu, Everest, Cho Oyu, Dhaulagiri e Kangchenjunga
+Map of Nepal with Thame, Kathmandu, Everest, Cho Oyu, Dhaulagiri and Kangchenjunga
+Mapa de Nepal con Thame, Katmandú, Everest, Cho Oyu, Dhaulagiri y Kangchenjunga
+Carte du Népal avec Thame, Katmandou, l'Everest, le Cho Oyu, le Dhaulagiri et le Kangchenjunga
+Os lugares de Ang Rita Sherpa. Pontos aproximados.
+The places of Ang Rita Sherpa. Approximate points.
+Los lugares de Ang Rita Sherpa. Puntos aproximados.
+Les lieux d'Ang Rita Sherpa. Points approximatifs.
+@feitos
+O Everest no inverno
+Everest in winter
+El Everest en invierno
+L'Everest en hiver
+O único a chegar ao topo no inverno sem oxigênio engarrafado.
+The only person to reach the top in winter without bottled oxygen.
+El único en llegar a la cima en invierno sin oxígeno embotellado.
+Le seul à atteindre le sommet en hiver sans oxygène en bouteille.
+Dez cumes
+Ten summits
+Diez cumbres
+Dix sommets
+Foi a primeira pessoa a subir o Everest dez vezes.
+He was the first person to climb Everest ten times.
+Fue la primera persona en subir el Everest diez veces.
+Il fut la première personne à gravir l'Everest dix fois.
+Quem abre o caminho
+The one who opens the way
+Quien abre el camino
+Celui qui ouvre la voie
+Mostrou que entre os sherpas, contratados para levar carga, havia alguns dos maiores alpinistas do mundo.
+He showed that among the Sherpas, hired to carry loads, were some of the world's greatest climbers.
+Mostró que entre los sherpas, contratados para llevar carga, había algunos de los mayores alpinistas del mundo.
+Il montra que parmi les Sherpas, engagés pour porter des charges, se trouvaient certains des plus grands alpinistes du monde.
+@tl
+1948 | Nasce no Khumbu. | Born in the Khumbu. | Nace en el Khumbu. | Naît dans le Khumbu.
+1979 | Chega ao topo do Dhaulagiri. | Reaches the top of Dhaulagiri. | Llega a la cima del Dhaulagiri. | Atteint le sommet du Dhaulagiri.
+1983 | Primeiro cume do Everest. | First summit of Everest. | Primera cumbre del Everest. | Premier sommet de l'Everest.
+1984 | Abre uma variante na face sul. | Opens a variation on the south side. | Abre una variante en el lado sur. | Ouvre une variante du côté sud.
+22 de dezembro de 1987/22 December 1987/22 de diciembre de 1987/22 décembre 1987 | Cume de inverno sem oxigênio. | Winter summit without oxygen. | Cumbre de invierno sin oxígeno. | Sommet hivernal sans oxygène.
+1996 | Décimo e último cume do Everest. | Tenth and last summit of Everest. | Décima y última cumbre del Everest. | Dixième et dernier sommet de l'Everest.
+2020 | Morre em Katmandu. | Dies in Kathmandu. | Muere en Katmandú. | Meurt à Katmandou.
+@legado
+O governo do Nepal lhe deu honras e um terreno, mas ele terminou a vida com pouco dinheiro. A história dele costuma aparecer quando se pergunta quem ganha com o Everest. Outros sherpas já têm muito mais cumes do que ele, quase todos com oxigênio, porque a regra do trabalho mudou.
+The government of Nepal gave him honours and a plot of land, but he ended his life with little money. His story often comes up when people ask who gains from Everest. Other Sherpas now have many more summits than he did, almost all with oxygen, because the rules of the job have changed.
+El gobierno de Nepal le dio honores y un terreno, pero terminó la vida con poco dinero. Su historia suele aparecer cuando se pregunta quién gana con el Everest. Otros sherpas tienen ya muchas más cumbres que él, casi todas con oxígeno, porque la regla del trabajo cambió.
+Le gouvernement du Népal lui accorda des honneurs et un terrain, mais il finit sa vie avec peu d'argent. On cite souvent son histoire quand on demande qui profite de l'Everest. D'autres Sherpas ont aujourd'hui bien plus de sommets que lui, presque tous avec oxygène, car la règle du métier a changé.
+@porque
+Porque foi buscar no inverno o que o mundo achava impossível, e depois voltou para casa sem fazer barulho.
+Because he went in winter for what the world thought impossible, and then went home without making a noise about it.
+Porque fue a buscar en invierno lo que el mundo creía imposible, y después volvió a casa sin hacer ruido.
+Parce qu'il alla chercher en hiver ce que le monde croyait impossible, puis rentra chez lui sans faire de bruit.
+@botoes
+/explorers/tenzing-norgay | Tenzing Norgay, o primeiro cume | Tenzing Norgay, the first summit | Tenzing Norgay, la primera cumbre | Tenzing Norgay, le premier sommet
+/duel-of-ideas/margaria-messner-habeler-everest-without-oxygen | Dá para subir o Everest sem oxigênio? | Can Everest be climbed without oxygen? | ¿Se puede subir el Everest sin oxígeno? | Peut-on gravir l'Everest sans oxygène ?
+/explorers/pasang-lhamu-sherpa | Pasang Lhamu Sherpa | Pasang Lhamu Sherpa | Pasang Lhamu Sherpa | Pasang Lhamu Sherpa
+@fontes
+Guinness World Records (2020); Abenteuer Berg, Stefan Nestler (2020); The Daily Telegraph, obituário (2020); Adventure Journal (2024); Al Jazeera, obituário (2020); Himalayan Database, em consulta da nossa pesquisa sobre o Everest sem oxigênio.
+Guinness World Records (2020); Abenteuer Berg, Stefan Nestler (2020); The Daily Telegraph, obituary (2020); Adventure Journal (2024); Al Jazeera, obituary (2020); Himalayan Database, consulted for our research on Everest without oxygen.
+Guinness World Records (2020); Abenteuer Berg, Stefan Nestler (2020); The Daily Telegraph, obituario (2020); Adventure Journal (2024); Al Jazeera, obituario (2020); Himalayan Database, consultada para nuestra investigación sobre el Everest sin oxígeno.
+Guinness World Records (2020) ; Abenteuer Berg, Stefan Nestler (2020) ; The Daily Telegraph, nécrologie (2020) ; Adventure Journal (2024) ; Al Jazeera, nécrologie (2020) ; Himalayan Database, consultée pour notre enquête sur l'Everest sans oxygène.

@@ -23,7 +23,7 @@ def main():
         if l.startswith('- '):
             c=l[2:].rstrip('\n').split(' | '); ei.add(c[0].strip()); ea.add(norma(c[-1]))
     if len(ei)<300: av.append(f'EXISTENTES.md lido pela metade: {len(ei)}')
-    out=[]; md=['# Fontes do lote 11\n\n"confirma" é o que o trecho lido da página diz, por busca na internet em 28/12/2026. Nome do arquivo, tamanho e licença foram lidos na API do Commons, no navegador da nuvem, no mesmo dia. As imagens foram vistas em prova reduzida (ver IMAGENS.md).\n']
+    out=[]; md=['# Fontes do lote 11\n\n"confirma" é o que o trecho lido da página diz, por busca na internet em 28/12/2026. Nome do arquivo, tamanho e licença foram lidos na API do Commons, no navegador da nuvem, no mesmo dia. As imagens foram olhadas uma a uma, a 1600 px, em 28/12/2026 (ver IMAGENS.md).\n']
     for o in ent:
         i=o['id']
         for k in CAMPOS:
@@ -48,6 +48,7 @@ def main():
         pg='https://commons.wikimedia.org/wiki/File:'+urllib.parse.quote(o['arq'].replace(' ','_'),safe="(),!:'")
         x={'id':i,'arquivo':o['arq'],'w':o['w'],'h':o['h'],'pagina':pg,'autor':L4(o['autor']),'foto':o['foto'],'data':L4(o['data']),'ano':o['ano'],'seculo':o['sec'],'epoca':o['epoca'],'regiao':o['regiao'],'tema':o['tema'],'tecnica':o['tecnica'],'artista':o['artista'],'povo':o['povo'],'lugar':L4(o['lugar']),'acervo':L4(o['acervo']),'licenca':o['lic'],'link':'','titulo':L4(o['t']),'legenda':L4(o['c']),'importa':L4(o['i']),'alt':L4(o['a']),'aviso':'','fontes':o['fontes']}
         if o.get('recorte'): x['recorte']=o['recorte']
+        if o.get('fora'): x['fora']=True; x['motivo']=o['motivo']
         out.append(x)
         md.append(f"## {i}\n- Arquivo: {pg}\n- {o['lic']}, {o['w']} x {o['h']}"+(f", foto de {o['foto']}" if o['foto'] else '')+'\n'+'\n'.join(f'- {f}\n  confirma: {c}' for f,c in zip(o['fontes'],o['conf']))+(f"\n- A conferir: {o['conferir']}" if o.get('conferir') else '')+'\n')
     ids=[x['id'] for x in out]; ars=[norma(x['arquivo']) for x in out]
@@ -62,5 +63,5 @@ def main():
     json.dump(out,open(os.path.join(D,'obras.json'),'w',encoding='utf8'),ensure_ascii=False,indent=1)
     open(os.path.join(D,'lista-commons.txt'),'w',encoding='utf8').write('\n'.join(x['arquivo'] for x in out)+'\n')
     open(os.path.join(D,'FONTES.md'),'w',encoding='utf8').write('\n'.join(md))
-    print(len(out),'obras;',len(ei),'existentes comparadas'); print('\n'.join(av) or 'sem avisos')
+    print(len(out),'obras,',sum(1 for x in out if x.get('fora')),'fora;',len(ei),'existentes comparadas'); print('\n'.join(av) or 'sem avisos')
 main()

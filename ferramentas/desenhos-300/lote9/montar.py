@@ -18,7 +18,7 @@ def q(v): return [v]*4 if isinstance(v,str) else v
 def main():
     ent=[]; av=[]; out=[]
     for p in sorted(glob.glob(os.path.join(D,'partes/p*.py'))): ent+=carrega(p)
-    md=['# Fontes do lote 9: história natural\n\n"Confirma" é o que o trecho lido da página, no resultado da busca, diz. Nome, tamanho e licença vieram da API do Commons em 28/12/2026, pelo navegador da nuvem. As 44 imagens foram vistas só em miniatura (cerca de 180 px de altura, algumas cortadas pela grade): falta olhar cada uma em tamanho grande.\n']
+    md=['# Fontes do lote 9: história natural\n\n"Confirma" é o que o trecho lido da página, no resultado da busca, diz. Nome, tamanho e licença vieram da API do Commons em 28/12/2026, pelo navegador da nuvem. As 44 imagens foram olhadas uma a uma em 28/12/2026 (ver IMAGENS.md).\n']
     for o in ent:
         i=o['id']; o['autor']=q(o['autor']); o['data']=q(o['data'])
         for k in ('autor','data','lugar','acervo','t','c','i','a'):
@@ -43,7 +43,9 @@ def main():
         L4=lambda v: dict(zip(LG,v))
         pg='https://commons.wikimedia.org/wiki/File:'+urllib.parse.quote(o['arq'].replace(' ','_'),safe="(),!:'")
         out.append({'id':i,'arquivo':o['arq'],'w':o['w'],'h':o['h'],'pagina':pg,'autor':L4(o['autor']),'foto':o.get('foto',''),'data':L4(o['data']),'ano':o['ano'],'seculo':SEC[o['epoca']] or 'Século %d'%((o['ano']-1)//100+1),'epoca':o['epoca'],'regiao':o['regiao'],'tema':o['tema'],'tecnica':o['tecnica'],'artista':o['artista'],'povo':o.get('povo',''),'lugar':L4(o['lugar']),'acervo':L4(o['acervo']),'licenca':o['lic'],'link':'','titulo':L4(o['t']),'legenda':L4(o['c']),'importa':L4(o['i']),'alt':L4(o['a']),'aviso':'','fontes':[u for u,_ in o['f']]})
-        md.append(f"## {i}\n- Arquivo: {pg}\n- {o['lic']}, {o['w']} x {o['h']}"+(f", foto de {o['foto']}" if o.get('foto') else '')+'\n'+'\n'.join(f'- {u}\n  confirma: {c}' for u,c in o['f'])+(f"\n- Dúvidas e conferência (28/12): {o['conferir']}" if o.get('conferir') else '')+'\n')
+        for k in ('recorte','fora','motivo'):
+            if o.get(k): out[-1][k]=o[k]
+        md.append(f"## {i}\n- Arquivo: {pg}\n- {o['lic']}, {o['w']} x {o['h']}"+(f", foto de {o['foto']}" if o.get('foto') else '')+'\n'+'\n'.join(f'- {u}\n  confirma: {c}' for u,c in o['f'])+(f"\n- Dúvidas e conferência (28/12): {o['conferir']}" if o.get('conferir') else '')+(f"\n- FORA: {o['motivo']}" if o.get('fora') else '')+'\n')
     if len(out)!=TOTAL: av.append(f'{len(out)} obras, e não {TOTAL}')
     for k in ('id','arquivo'):
         for x,c in Counter(o[k] for o in out).items():

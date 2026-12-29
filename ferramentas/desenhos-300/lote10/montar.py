@@ -47,6 +47,10 @@ def main():
         L4=lambda v: dict(zip(LG,v))
         pg='https://commons.wikimedia.org/wiki/File:'+urllib.parse.quote(o['arq'].replace(' ','_'),safe="(),!:'")
         out.append({'id':i,'arquivo':o['arq'],'w':o['w'],'h':o['h'],'pagina':pg,'autor':L4(o['autor']),'foto':o.get('foto',''),'data':L4(o['data']),'ano':o['ano'],'seculo':o['sec'],'epoca':o['epoca'],'regiao':o['regiao'],'tema':o['tema'],'tecnica':o['tecnica'],'artista':o['artista'],'povo':o['povo'],'lugar':L4(o['lugar']),'acervo':L4(o['acervo']),'licenca':o['lic'],'link':'','titulo':L4(o['t']),'legenda':L4(o['c']),'importa':L4(o['i']),'alt':L4(o['a']),'aviso':L4(o['aviso']) if o.get('aviso') else '','fontes':o['fontes']})
+        if o.get('recorte'):
+            r=o['recorte']; out[-1]['recorte']=r
+            if not(len(r)==4 and all(0<=x<=1 for x in r) and r[0]+r[2]<=1.0001 and r[1]+r[3]<=1.0001): av.append(f'{i}: recorte')
+        if o.get('fora'): out[-1]['fora']=True; out[-1]['motivo']=o['motivo']
         md.append(f"## {i}\n- Arquivo: {pg}\n- {o['lic']}, {o['w']} x {o['h']}"+(f", foto de {o['foto']}" if o.get('foto') else '')+'\n'+'\n'.join(f'- {f}\n  confirma: {c}' for f,c in zip(o['fontes'],o['conf']))+(f"\n- Dúvidas e conferência: {o['conferir']}" if o.get('conferir') else '')+'\n')
     if len(out)!=TOTAL: av.append(f'{len(out)} obras, e não {TOTAL}')
     ids=[x['id'] for x in out]; arq=[chave(x['arquivo']) for x in out]
@@ -72,6 +76,6 @@ def main():
     open(os.path.join(D,'lista-commons.txt'),'w',encoding='utf8').write('\n'.join(x['arquivo'] for x in out)+'\n')
     open(os.path.join(D,'FONTES.md'),'w',encoding='utf8').write('\n'.join(md))
     import collections
-    print(len(out),'obras;',len(vi),'ids conferidos;',dict(collections.Counter(o['regiao'] for o in ent)))
+    print(len(out),'obras,',sum(1 for x in out if x.get('fora')),'fora;',len(vi),'ids conferidos;',dict(collections.Counter(o['regiao'] for o in ent)))
     print('\n'.join(av) or 'sem avisos')
 main()

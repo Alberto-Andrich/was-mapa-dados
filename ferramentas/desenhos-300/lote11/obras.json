@@ -184,16 +184,16 @@
   "licenca": "Domínio público",
   "link": "",
   "titulo": {
-   "pt": "Santos-Dumont no gramado",
-   "en": "Santos-Dumont on the grass",
-   "es": "Santos-Dumont en el césped",
-   "fr": "Santos-Dumont sur la pelouse"
+   "pt": "Santos-Dumont ao lado do 14-bis",
+   "en": "Santos-Dumont beside the 14-bis",
+   "es": "Santos-Dumont junto al 14-bis",
+   "fr": "Santos-Dumont près du 14-bis"
   },
   "legenda": {
-   "pt": "Alberto Santos-Dumont está de pé, de roupa escura, ao lado de rodas de raios finos. Atrás dele, no gramado, conversa gente elegante, e há um cachorro branco. O pintor parisiense François Flameng fez este retrato a óleo do aeronauta brasileiro em 1914 e o deu ao museu de Barcelona em 1917.",
-   "en": "Alberto Santos-Dumont stands in dark clothes beside wheels with thin spokes. Behind him, on the grass, elegant people are talking, and there is a white dog. The Parisian painter François Flameng made this oil portrait of the Brazilian aeronaut in 1914 and gave it to the Barcelona museum in 1917.",
-   "es": "Alberto Santos-Dumont está de pie, con ropa oscura, junto a ruedas de radios finos. Detrás de él, en el césped, conversa gente elegante, y hay un perro blanco. El pintor parisino François Flameng hizo este retrato al óleo del aeronauta brasileño en 1914 y lo donó al museo de Barcelona en 1917.",
-   "fr": "Alberto Santos-Dumont se tient debout, en vêtements sombres, près de roues à rayons fins. Derrière lui, sur la pelouse, des gens élégants bavardent, et l’on voit un chien blanc. Le peintre parisien François Flameng fit ce portrait à l’huile de l’aéronaute brésilien en 1914 et l’offrit au musée de Barcelone en 1917."
+   "pt": "Alberto Santos-Dumont, de chapéu e roupa escura, aponta para nós e segura uma corda. Acima dele, na lona, se lê 14 BIS, o nome do seu avião; atrás, no gramado, gente elegante espera. O pintor parisiense François Flameng fez este retrato a óleo do aeronauta brasileiro em 1914 e o deu ao museu de Barcelona em 1917.",
+   "en": "Alberto Santos-Dumont, in a hat and dark clothes, points at us and holds a rope. Above him, on the canvas, we read 14 BIS, the name of his aeroplane; behind, on the grass, elegant people wait. The Parisian painter François Flameng made this oil portrait of the Brazilian aeronaut in 1914 and gave it to the Barcelona museum in 1917.",
+   "es": "Alberto Santos-Dumont, con sombrero y ropa oscura, nos señala y sujeta una cuerda. Sobre él, en la lona, se lee 14 BIS, el nombre de su avión; detrás, en el césped, espera gente elegante. El pintor parisino François Flameng hizo este retrato al óleo del aeronauta brasileño en 1914 y lo donó al museo de Barcelona en 1917.",
+   "fr": "Alberto Santos-Dumont, en chapeau et vêtements sombres, nous montre du doigt et tient une corde. Au-dessus de lui, sur la toile, on lit 14 BIS, le nom de son avion ; derrière, sur la pelouse, attendent des gens élégants. Le peintre parisien François Flameng fit ce portrait à l’huile en 1914 et l’offrit au musée de Barcelone en 1917."
   },
   "importa": {
    "pt": "O brasileiro aparece como homem de oficina, de roupa simples junto às rodas, e o público fino fica para trás. O quadro guarda o tempo em que voar era experiência feita à vista de todos.",
@@ -202,10 +202,10 @@
    "fr": "Le Brésilien apparaît en homme d’atelier, vêtu simplement près des roues, tandis que le beau monde reste en arrière. Le tableau garde le temps où voler était une expérience faite sous les yeux de tous."
   },
   "alt": {
-   "pt": "Pintura de um homem de roupa escura em pé junto a rodas de raios, com pessoas elegantes e um cachorro branco no gramado ao fundo",
-   "en": "Painting of a man in dark clothes standing beside spoked wheels, with elegant people and a white dog on the grass behind",
-   "es": "Pintura de un hombre con ropa oscura de pie junto a ruedas de radios, con gente elegante y un perro blanco en el césped al fondo",
-   "fr": "Peinture d’un homme en vêtements sombres debout près de roues à rayons, avec des gens élégants et un chien blanc sur la pelouse au fond"
+   "pt": "Pintura de Santos-Dumont, de chapéu e bigode, apontando para a frente ao lado do 14-bis, com pessoas elegantes e um cachorro branco ao fundo",
+   "en": "Painting of Santos-Dumont, with hat and moustache, pointing forward beside the 14-bis, with elegant people and a white dog behind",
+   "es": "Pintura de Santos-Dumont, con sombrero y bigote, señalando al frente junto al 14-bis, con gente elegante y un perro blanco detrás",
+   "fr": "Peinture de Santos-Dumont, chapeau et moustache, pointant le doigt devant lui près du 14-bis, avec des gens élégants et un chien blanc derrière"
   },
   "aviso": "",
   "fontes": [
@@ -421,10 +421,10 @@
    "fr": "Fulton craignait qu’un accident n’efface ses études et laissa donc des dessins complets. Grâce à eux, on voit comment quelqu’un imagina, il y a plus de deux cents ans, regarder le monde depuis l’eau."
   },
   "alt": {
-   "pt": "Desenho técnico aquarelado: um homem sentado dentro de uma pequena torre e peças de máquina em corte",
-   "en": "Watercoloured technical drawing: a man seated inside a small tower and machine parts in section",
-   "es": "Dibujo técnico en acuarela: un hombre sentado dentro de una pequeña torre y piezas de máquina en corte",
-   "fr": "Dessin technique aquarellé : un homme assis dans une petite tour et des pièces de machine en coupe"
+   "pt": "Desenho técnico aquarelado: um homem sentado numa pequena torre debaixo d’água, dois homens num bote acima e peças de máquina em corte",
+   "en": "Watercoloured technical drawing: a man seated in a small tower under water, two men in a boat above and machine parts in section",
+   "es": "Dibujo técnico en acuarela: un hombre sentado en una pequeña torre bajo el agua, dos hombres en un bote arriba y piezas de máquina en corte",
+   "fr": "Dessin technique aquarellé : un homme assis dans une petite tour sous l’eau, deux hommes dans une barque au-dessus et des pièces de machine en coupe"
   },
   "aviso": "",
   "fontes": [
@@ -573,6 +573,12 @@
   "fontes": [
    "https://cudl.lib.cam.ac.uk/view/PR-M-00008-00033-00004",
    "https://prints.royalsociety.org/products/tycho-brahes-mural-quadrant-rs-9129"
+  ],
+  "recorte": [
+   0.06,
+   0.035,
+   0.89,
+   0.9
   ]
  },
  {
@@ -582,10 +588,10 @@
   "h": 2256,
   "pagina": "https://commons.wikimedia.org/wiki/File:The_open_air_Observatory,_Peking,_China_Wellcome_V0024775.jpg",
   "autor": {
-   "pt": "Gravador inglês, a partir da imagem do padre Louis Le Comte",
-   "en": "English engraver, after the image by Father Louis Le Comte",
-   "es": "Grabador inglés, a partir de la imagen del padre Louis Le Comte",
-   "fr": "Graveur anglais, d’après l’image du père Louis Le Comte"
+   "pt": "W. H. Toms, gravador, a partir da imagem do padre Louis Le Comte",
+   "en": "W. H. Toms, engraver, after the image by Father Louis Le Comte",
+   "es": "W. H. Toms, grabador, a partir de la imagen del padre Louis Le Comte",
+   "fr": "W. H. Toms, graveur, d’après l’image du père Louis Le Comte"
   },
   "foto": "Wellcome Collection",
   "data": {
@@ -646,6 +652,12 @@
    "https://web.bc.edu/ricci/indexSubject.php?id=18322",
    "https://www.christies.com.cn/lot/lot-6463256",
    "https://asd.gsfc.nasa.gov/blueshift/?p=1287"
+  ],
+  "recorte": [
+   0.045,
+   0.1,
+   0.895,
+   0.885
   ]
  },
  {
@@ -860,6 +872,12 @@
   "fontes": [
    "https://www.cha.go.kr/eng_webzine/2012/spring/page/session02.html",
    "https://link.springer.com/chapter/10.1007/978-1-4419-8161-5_11"
+  ],
+  "recorte": [
+   0.035,
+   0.018,
+   0.92,
+   0.95
   ]
  },
  {
@@ -947,10 +965,10 @@
   },
   "foto": "",
   "data": {
-   "pt": "fim do século 17",
-   "en": "late 17th century",
-   "es": "finales del siglo XVII",
-   "fr": "fin du XVIIe siècle"
+   "pt": "16 de agosto de 1695",
+   "en": "16 August 1695",
+   "es": "16 de agosto de 1695",
+   "fr": "16 août 1695"
   },
   "ano": 1695,
   "seculo": "Século 17",
@@ -967,10 +985,10 @@
    "fr": "Nuremberg, Allemagne"
   },
   "acervo": {
-   "pt": "Feito para Johann Jakob Scheuchzer; acervo não informado",
-   "en": "Made for Johann Jakob Scheuchzer; holding not stated",
-   "es": "Hecho para Johann Jakob Scheuchzer; colección no informada",
-   "fr": "Fait pour Johann Jakob Scheuchzer ; collection non précisée"
+   "pt": "Do livro de amizade de Johann Jakob Scheuchzer",
+   "en": "From the friendship book of Johann Jakob Scheuchzer",
+   "es": "Del libro de amistad de Johann Jakob Scheuchzer",
+   "fr": "Du livre d’amitié de Johann Jakob Scheuchzer"
   },
   "licenca": "Domínio público",
   "link": "",
@@ -987,10 +1005,10 @@
    "fr": "Une demi-Lune claire, avec cratères et taches, brille sur un fond bleu foncé. L’autre moitié n’est qu’un contour, entouré de notes en latin. Maria Clara Eimmart apprit à dessiner avec son père, qui possédait un observatoire à Nuremberg. Elle regardait dans le télescope et mettait sur le papier ce qu’elle voyait."
   },
   "importa": {
-   "pt": "Ela fez mais de 350 desenhos da Lua entre 1693 e 1698, num tempo em que as escolas de ciência não aceitavam mulheres. O crédito pelo trabalho demorou a chegar.",
-   "en": "She made over 350 drawings of the Moon between 1693 and 1698, at a time when schools of science did not admit women. Credit for the work was slow to come.",
-   "es": "Hizo más de 350 dibujos de la Luna entre 1693 y 1698, en un tiempo en que las escuelas de ciencia no aceptaban mujeres. El crédito por el trabajo tardó en llegar.",
-   "fr": "Elle fit plus de 350 dessins de la Lune entre 1693 et 1698, à une époque où les écoles de sciences n’acceptaient pas les femmes. La reconnaissance de son travail tarda à venir."
+   "pt": "Entre 1693 e 1698 ela fez centenas de desenhos da Lua, num tempo em que as escolas de ciência não aceitavam mulheres. O crédito pelo trabalho demorou a chegar.",
+   "en": "Between 1693 and 1698 she made hundreds of drawings of the Moon, at a time when schools of science did not admit women. Credit for the work was slow to come.",
+   "es": "Entre 1693 y 1698 hizo cientos de dibujos de la Luna, en un tiempo en que las escuelas de ciencia no aceptaban mujeres. El crédito por el trabajo tardó en llegar.",
+   "fr": "Entre 1693 et 1698, elle fit des centaines de dessins de la Lune, à une époque où les écoles de sciences n’acceptaient pas les femmes. La reconnaissance de son travail tarda à venir."
   },
   "alt": {
    "pt": "Desenho de meia-lua amarelada com crateras sobre fundo azul-escuro, com anotações à mão em latim",
@@ -1002,7 +1020,8 @@
   "fontes": [
    "https://scientificwomen.net/women/eimmart-maria-clara-168",
    "https://www.themarginalian.org/2019/01/06/maria-clara-eimmart/",
-   "https://www.lpod.org/wiki/June_4,_2012"
+   "https://www.lpod.org/wiki/June_4,_2012",
+   "https://geo.phys.spbu.ru/~ned/Maria.html"
   ]
  },
  {
@@ -1352,15 +1371,21 @@
    "fr": "L’atlas met côte à côte les univers de Ptolémée, de Tycho et de Copernic, comme trois routes possibles. En le feuilletant, on pouvait comparer et changer de place dans le monde sans quitter la table."
   },
   "alt": {
-   "pt": "Livro aberto com um mapa redondo do céu, o Sol no centro, anéis dos planetas e a faixa do zodíaco em cores",
-   "en": "Open book with a round map of the sky, the Sun at the centre, rings of the planets and the zodiac band in colour",
-   "es": "Libro abierto con un mapa redondo del cielo, el Sol en el centro, anillos de los planetas y la franja del zodíaco en colores",
-   "fr": "Livre ouvert avec une carte ronde du ciel, le Soleil au centre, les anneaux des planètes et la bande du zodiaque en couleurs"
+   "pt": "Mapa redondo do céu, com o Sol no centro, anéis dos planetas, a faixa do zodíaco em cores e dois astrônomos sentados embaixo",
+   "en": "Round map of the sky, with the Sun at the centre, rings of the planets, the zodiac band in colours and two astronomers seated below",
+   "es": "Mapa redondo del cielo, con el Sol en el centro, anillos de los planetas, la franja del zodíaco en colores y dos astrónomos sentados abajo",
+   "fr": "Carte ronde du ciel, avec le Soleil au centre, les anneaux des planètes, la bande du zodiaque en couleurs et deux astronomes assis en bas"
   },
   "aviso": "",
   "fontes": [
    "https://purl.stanford.edu/vz051vp9707",
    "https://publicdomainreview.org/collections/the-celestial-atlas-of-andreas-cellarius-1660"
+  ],
+  "recorte": [
+   0.1,
+   0.06,
+   0.815,
+   0.9
   ]
  },
  {
@@ -1432,7 +1457,9 @@
   "fontes": [
    "https://www.ee.bilkent.edu.tr/~history/Ext/Zubdat.html",
    "https://www.getdailyart.com/en/24828/seyyid-loqman-ashur/celestial-map"
-  ]
+  ],
+  "fora": true,
+  "motivo": "Em tamanho grande, a roda de fora e os signos trazem muitas figuras nuas, homens, mulheres e crianças, em dourado. O recorte deixaria só os anéis coloridos do centro."
  },
  {
   "id": "mundo-de-qazwini",
@@ -1503,6 +1530,12 @@
   "fontes": [
    "https://beinecke.library.yale.edu/node/69736",
    "https://news.yale.edu/2023/05/19/world-wonders-exploring-13th-century-muslim-guide-cosmos"
+  ],
+  "recorte": [
+   0.018,
+   0.018,
+   0.968,
+   0.957
   ]
  },
  {
@@ -1647,6 +1680,12 @@
    "https://blogs.loc.gov/maps/2021/03/journey-to-the-center-of-the-earth/",
    "https://digital.library.cornell.edu/catalog/ss:18167905",
    "https://publicdomainreview.org/2012/11/01/athanasius-underground/"
+  ],
+  "recorte": [
+   0.015,
+   0.146,
+   0.97,
+   0.84
   ]
  },
  {
@@ -1718,7 +1757,9 @@
   "fontes": [
    "https://publicdomainreview.org/2012/11/01/athanasius-underground/",
    "https://www.biodiversitylibrary.org/bibliography/46148"
-  ]
+  ],
+  "fora": true,
+  "motivo": "Falta só o nome no crédito (CC BY 2.0). A imagem é boa. Pelo nome do arquivo, deve ser da Biblioteca da Universidade de Sevilha, Fondo Antiguo, no Flickr, como a China de Kircher (22629197626), mas a página do Commons não abre daqui. Confirmado o nome, pôr em foto e tirar o fora."
  },
  {
   "id": "etna-de-kircher",
@@ -1789,7 +1830,9 @@
   "fontes": [
    "https://quod.lib.umich.edu/e/eebo/A65153.0001.001/1:12?view=toc",
    "https://www.biodiversitylibrary.org/bibliography/46148"
-  ]
+  ],
+  "fora": true,
+  "motivo": "Falta só o nome no crédito (CC BY 2.0), como na Atlântida: deve ser a Biblioteca da Universidade de Sevilha, Fondo Antiguo. A sombra da dobra do livro passa no meio, mas a imagem se lê. Confirmado o nome, pôr em foto e tirar o fora."
  },
  {
   "id": "camadas-de-gill",
@@ -1861,6 +1904,12 @@
    "https://consecratedeminence.wordpress.amherst.edu/2015/07/02/orra-white-hitchcock",
    "https://artofweather.wordpress.amherst.edu/2025/06/05/orra-white-hitchcocks-drawing-of-vallies",
    "https://www.wikipedia.com/wiki/Orra_White_Hitchcock"
+  ],
+  "recorte": [
+   0.008,
+   0.052,
+   0.99,
+   0.71
   ]
  },
  {
@@ -1933,6 +1982,12 @@
    "https://www.metmuseum.org/art/collection/search/351662",
    "https://collections.mfa.org/objects/696321/plates-illustrating-the-geology-and-scenery-of-massachusetts",
    "https://www.digitalcommonwealth.org/search/commonwealth-oai:5712p135s"
+  ],
+  "recorte": [
+   0.125,
+   0.125,
+   0.76,
+   0.72
   ]
  },
  {
@@ -2076,6 +2131,12 @@
    "https://www.nps.gov/people/stephen-bishop.htm",
    "https://filsonhistorical.org/wp-content/uploads/Unearthing-Mammoth-Cave-Collections.pdf",
    "https://en.wikipedia.org/wiki/Stephen_Bishop_(cave_explorer)"
+  ],
+  "recorte": [
+   0.015,
+   0.02,
+   0.94,
+   0.955
   ]
  },
  {
@@ -2586,10 +2647,10 @@
   "h": 2091,
   "pagina": "https://commons.wikimedia.org/wiki/File:Verne_-_Autour_de_la_Lune_(page_45_crop).jpg",
   "autor": {
-   "pt": "Émile Bayard ou Alphonse de Neuville, gravura de Hildibrand",
-   "en": "Émile Bayard or Alphonse de Neuville, engraved by Hildibrand",
-   "es": "Émile Bayard o Alphonse de Neuville, grabado de Hildibrand",
-   "fr": "Émile Bayard ou Alphonse de Neuville, gravure de Hildibrand"
+   "pt": "Émile Bayard, gravura de Hildibrand",
+   "en": "Émile Bayard, engraved by Hildibrand",
+   "es": "Émile Bayard, grabado de Hildibrand",
+   "fr": "Émile Bayard, gravure de Hildibrand"
   },
   "foto": "",
   "data": {
@@ -2621,16 +2682,16 @@
   "licenca": "Domínio público",
   "link": "",
   "titulo": {
-   "pt": "Dois homens e um cachorro a caminho da Lua",
-   "en": "Two men and a dog on the way to the Moon",
-   "es": "Dos hombres y un perro camino de la Luna",
-   "fr": "Deux hommes et un chien en route vers la Lune"
+   "pt": "A comida do cachorro a caminho da Lua",
+   "en": "The dog’s dinner on the way to the Moon",
+   "es": "La comida del perro camino de la Luna",
+   "fr": "Le repas du chien en route vers la Lune"
   },
   "legenda": {
-   "pt": "Um cachorro malhado pula de alegria diante de um homem de cabelo revolto, numa sala de paredes acolchoadas. Atrás, outro homem, de cartola, está sentado. A gravura ilustra Autour de la Lune, em que Júlio Verne conta uma viagem ao redor da Lua, muito antes de alguém poder fazê-la.",
-   "en": "A spotted dog jumps for joy in front of a man with wild hair, in a room with padded walls. Behind, another man sits in a top hat. The print illustrates Around the Moon, in which Jules Verne tells of a journey around the Moon, long before anyone could make it.",
-   "es": "Un perro manchado salta de alegría ante un hombre de pelo revuelto, en una sala de paredes acolchadas. Detrás, otro hombre, con chistera, está sentado. El grabado ilustra Autour de la Lune, en que Julio Verne cuenta un viaje alrededor de la Luna, mucho antes de que alguien pudiera hacerlo.",
-   "fr": "Un chien tacheté saute de joie devant un homme aux cheveux en bataille, dans une pièce aux murs capitonnés. Derrière, un autre homme, en haut-de-forme, est assis. La gravure illustre Autour de la Lune, où Jules Verne raconte un voyage autour de la Lune, bien avant que quelqu’un puisse le faire."
+   "pt": "Um cachorro malhado pula para alcançar a vasilha de comida que um homem de cabelo revolto segura, numa sala de paredes acolchoadas. Atrás, outro homem, de cartola, está sentado. A gravura ilustra Autour de la Lune, em que Júlio Verne conta uma viagem ao redor da Lua, muito antes de alguém poder fazê-la.",
+   "en": "A spotted dog leaps for the bowl of food held by a man with wild hair, in a room with padded walls. Behind, another man sits in a top hat. The print illustrates Around the Moon, in which Jules Verne tells of a journey around the Moon, long before anyone could make it.",
+   "es": "Un perro manchado salta hacia la vasija de comida que sostiene un hombre de pelo revuelto, en una sala de paredes acolchadas. Detrás, otro hombre, con chistera, está sentado. El grabado ilustra Autour de la Lune, en que Julio Verne cuenta un viaje alrededor de la Luna, mucho antes de que alguien pudiera hacerlo.",
+   "fr": "Un chien tacheté bondit vers le plat que tient un homme aux cheveux en bataille, dans une pièce aux murs capitonnés. Derrière, un autre homme, en haut-de-forme, est assis. La gravure illustre Autour de la Lune, où Jules Verne raconte un voyage autour de la Lune, bien avant que quelqu’un puisse le faire."
   },
   "importa": {
    "pt": "As gravuras deste livro estão entre as primeiras a mostrar uma viagem espacial pensada com base na ciência. O cachorro lembra que, na imaginação, ninguém vai longe sem levar um pouco de casa.",
@@ -2639,10 +2700,10 @@
    "fr": "Les gravures de ce livre sont parmi les premières à montrer un voyage spatial conçu sur une base scientifique. Le chien rappelle qu’en imagination, nul ne va loin sans emporter un peu de chez soi."
   },
   "alt": {
-   "pt": "Gravura de um homem em pé com um cachorro saltando à frente e outro homem de cartola sentado, em sala acolchoada",
-   "en": "Print of a standing man with a dog leaping before him and another man in a top hat seated, in a padded room",
-   "es": "Grabado de un hombre de pie con un perro que salta delante y otro hombre con chistera sentado, en una sala acolchada",
-   "fr": "Gravure d’un homme debout devant un chien qui bondit et d’un autre homme assis en haut-de-forme, dans une pièce capitonnée"
+   "pt": "Gravura de um homem em pé com uma vasilha de comida, um cachorro saltando e outro homem de cartola sentado, em sala acolchoada",
+   "en": "Print of a standing man with a bowl of food, a leaping dog and another man in a top hat seated, in a padded room",
+   "es": "Grabado de un hombre de pie con una vasija de comida, un perro que salta y otro hombre con chistera sentado, en una sala acolchada",
+   "fr": "Gravure d’un homme debout avec un plat de nourriture, d’un chien qui bondit et d’un autre homme assis en haut-de-forme, dans une pièce capitonnée"
   },
   "aviso": "",
   "fontes": [
@@ -2720,6 +2781,12 @@
    "https://artsandculture.google.com/asset/map-of-treasure-island-stevenson-robert-louis-1850-1894/TwENKzPKRX-pZw",
    "https://exhibits.lib.berkeley.edu/spotlight/visualizing-place/catalog/68-3923",
    "https://fulltable.com/VTS/t/tisland/menu.htm"
+  ],
+  "recorte": [
+   0,
+   0.24,
+   1,
+   0.76
   ]
  },
  {
@@ -2770,10 +2837,10 @@
    "fr": "Les pirates sortis de la couverture"
   },
   "legenda": {
-   "pt": "Piratas de braços cruzados encaram quem olha, com a bandeira negra da caveira atrás e um céu em fogo. N. C. Wyeth pintou esta capa para A Ilha do Tesouro nas duas primeiras semanas de abril de 1911. Tinha pressa: a editora queria uma amostra do livro para os vendedores.",
-   "en": "Pirates with folded arms stare at the viewer, with the black skull flag behind them and a fiery sky. N. C. Wyeth painted this cover for Treasure Island in the first two weeks of April 1911. He was in a hurry: the publisher wanted a sample of the book for its salesmen.",
-   "es": "Piratas de brazos cruzados miran a quien los mira, con la bandera negra de la calavera detrás y un cielo en llamas. N. C. Wyeth pintó esta portada para La isla del tesoro en las dos primeras semanas de abril de 1911. Tenía prisa: la editorial quería una muestra del libro para sus vendedores.",
-   "fr": "Des pirates aux bras croisés fixent le spectateur, le drapeau noir à tête de mort derrière eux et un ciel en feu. N. C. Wyeth peignit cette couverture pour L’Île au trésor pendant les deux premières semaines d’avril 1911. Il était pressé : l’éditeur voulait un exemplaire modèle pour ses vendeurs."
+   "pt": "Um pirata cruza os braços com uma pistola em cada mão, outro segura um sabre, e um terceiro iça a bandeira negra da caveira. N. C. Wyeth pintou esta capa para A Ilha do Tesouro nas duas primeiras semanas de abril de 1911. Tinha pressa: a editora queria uma amostra do livro para os vendedores.",
+   "en": "One pirate folds his arms with a pistol in each hand, another holds a cutlass, and a third hoists the black skull flag. N. C. Wyeth painted this cover for Treasure Island in the first two weeks of April 1911. He was in a hurry: the publisher wanted a sample of the book for its salesmen.",
+   "es": "Un pirata cruza los brazos con una pistola en cada mano, otro sostiene un sable y un tercero iza la bandera negra de la calavera. N. C. Wyeth pintó esta portada para La isla del tesoro en las dos primeras semanas de abril de 1911. Tenía prisa: la editorial quería una muestra del libro para sus vendedores.",
+   "fr": "Un pirate croise les bras, un pistolet dans chaque main, un autre tient un sabre et un troisième hisse le drapeau noir à tête de mort. N. C. Wyeth peignit cette couverture pour L’Île au trésor pendant les deux premières semaines d’avril 1911. Il était pressé : l’éditeur voulait un exemplaire modèle pour ses vendeurs."
   },
   "importa": {
    "pt": "O primeiro livro que Wyeth ilustrou para a Scribner’s foi um grande sucesso. É a aventura vista de frente: gente que vive no mar e não pede licença.",
@@ -2782,10 +2849,10 @@
    "fr": "Le premier livre que Wyeth illustra pour Scribner’s fut un grand succès. C’est l’aventure vue de face : des gens qui vivent en mer et ne demandent la permission à personne."
   },
   "alt": {
-   "pt": "Capa de livro com piratas de braços cruzados, bandeira negra com caveira e o título Treasure Island",
-   "en": "Book cover with pirates with folded arms, a black flag with a skull and the title Treasure Island",
-   "es": "Portada de libro con piratas de brazos cruzados, bandera negra con calavera y el título Treasure Island",
-   "fr": "Couverture de livre avec des pirates aux bras croisés, un drapeau noir à tête de mort et le titre Treasure Island"
+   "pt": "Capa de livro com três piratas, um de braços cruzados com pistolas e outro com sabre, bandeira negra com caveira e o título Treasure Island",
+   "en": "Book cover with three pirates, one with folded arms and pistols and another with a cutlass, a black skull flag and the title Treasure Island",
+   "es": "Portada de libro con tres piratas, uno de brazos cruzados con pistolas y otro con sable, bandera negra con calavera y el título Treasure Island",
+   "fr": "Couverture de livre avec trois pirates, l’un bras croisés avec des pistolets, l’autre avec un sabre, un drapeau noir à tête de mort et le titre Treasure Island"
   },
   "aviso": "",
   "fontes": [
@@ -3008,6 +3075,8 @@
    "https://run.unl.pt/bitstreams/eecbc848-8c6b-4113-aad8-a58efd2e0e03/download",
    "https://www.diariodolitoral.com.br/variedades/ela-viu-a-silhueta-de-35-metros-andando-na-areia-e-gritando-na-madrugada-a-historia-real-do-ipupiara-o-monstro-que-aterrorizou-a-primeira-cidade-do-brasil/",
    "https://www.diariodolitoral.com.br/cotidiano/monstro-em-sao-vicente-a-historia-real-do-ser-de-3-metros-que/"
-  ]
+  ],
+  "fora": true,
+  "motivo": "Em tamanho grande, a espada entra no peito do bicho e um fio escuro, que parece sangue, desce da ferida; o monstro tem seios à mostra. Falta também o nome para o crédito (CC BY-SA 4.0), que não achei na web."
  }
 ]

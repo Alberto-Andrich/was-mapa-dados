@@ -105,10 +105,10 @@
    "fr": "Côte de la Grande-Bretagne"
   },
   "acervo": {
-   "pt": "Desenho número 809/1997/5",
-   "en": "Drawing number 809/1997/5",
-   "es": "Dibujo número 809/1997/5",
-   "fr": "Dessin numéro 809/1997/5"
+   "pt": "Royal Albert Memorial Museum, Exeter",
+   "en": "Royal Albert Memorial Museum, Exeter",
+   "es": "Royal Albert Memorial Museum, Exeter",
+   "fr": "Royal Albert Memorial Museum, Exeter"
   },
   "licenca": "Domínio público",
   "link": "",
@@ -138,7 +138,8 @@
   },
   "aviso": "",
   "fontes": [
-   "https://commons.wikimedia.org/wiki/File:Untitled_sea_anemones_stalked_jellyfish_-_Philip_Henry_Gosse_-_809_1997_5.jpg"
+   "https://commons.wikimedia.org/wiki/File:Untitled_sea_anemones_stalked_jellyfish_-_Philip_Henry_Gosse_-_809_1997_5.jpg",
+   "https://artsandculture.google.com/asset/untitled-sea-anemones-stalked-jellyfish-philip-henry-gosse-1810-1888/zwER5KjE6VCMxQ"
   ],
   "chave": "Untitled_sea_anemones_stalked_jellyfish_-_Philip_Henry_Gosse-433216ef"
  },
@@ -370,7 +371,7 @@
    "es": "Frances Anne Hopkins",
    "fr": "Frances Anne Hopkins"
   },
-  "foto": "",
+  "foto": "Library and Archives Canada",
   "data": {
    "pt": "1879",
    "en": "1879",
@@ -428,7 +429,13 @@
    "https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/heirloom_series/volume5/292-295.htm",
    "https://blog.ontarioparks.ca/?p=37545"
   ],
-  "chave": "_Shooting_the_Rapids__by_Frances_Anne_Hopkins___Descente_des-42e78fcc"
+  "chave": "_Shooting_the_Rapids__by_Frances_Anne_Hopkins___Descente_des-42e78fcc",
+  "recorte": [
+   0.015,
+   0.015,
+   0.968,
+   0.968
+  ]
  },
  {
   "id": "partida-moncao-almeida-junior",
@@ -573,7 +580,13 @@
    "https://www.metmuseum.org/en/art/collection/search/10159",
    "https://EN.wikipedia.com/wiki/Fur_Traders_Descending_the_Missouri"
   ],
-  "chave": "Fur_Traders_Descending_the_Missouri_MET_DT73-7d74b75a"
+  "chave": "Fur_Traders_Descending_the_Missouri_MET_DT73-7d74b75a",
+  "recorte": [
+   0.015,
+   0.013,
+   0.968,
+   0.965
+  ]
  },
  {
   "id": "baleia-guanabara-leandro-joaquim",
@@ -623,10 +636,10 @@
    "fr": "Des baleines dans la baie de Guanabara"
   },
   "legenda": {
-   "pt": "Barquinhos a vela e a remo cercam baleias dentro da Baía de Guanabara. Ao fundo fica a Ponta da Armação, com a fábrica que tirava o óleo. A tela oval é atribuída a Leandro Joaquim, que fez painéis assim para um pavilhão do Passeio Público, o jardim à beira-mar do Rio colonial.",
-   "en": "Small boats under sail and oar surround whales inside Guanabara Bay. In the background lies Ponta da Armação, with the factory that boiled down the oil. The oval canvas is attributed to Leandro Joaquim, who painted panels like this for a pavilion in the Passeio Público, colonial Rio’s seaside garden.",
-   "es": "Barquitos de vela y remo rodean ballenas dentro de la Bahía de Guanabara. Al fondo está Ponta da Armação, con la fábrica que sacaba el aceite. El lienzo oval se atribuye a Leandro Joaquim, que pintó paneles así para un pabellón del Passeio Público, el jardín junto al mar del Río colonial.",
-   "fr": "De petits bateaux à voile et à rames entourent des baleines dans la baie de Guanabara. Au fond, la Ponta da Armação et la fabrique d’où sortait l’huile. La toile ovale est attribuée à Leandro Joaquim, qui peignit de tels panneaux pour un pavillon du Passeio Público, le jardin de bord de mer du Rio colonial."
+   "pt": "Barquinhos cercam baleias dentro da Baía de Guanabara. Uma delas solta um jato vermelho: foi ferida. Outras duas já boiam junto à Ponta da Armação, à esquerda, onde ficava a fábrica de óleo. A tela oval é atribuída a Leandro Joaquim, que fez painéis assim para um pavilhão do Passeio Público, no Rio colonial.",
+   "en": "Small boats surround whales inside Guanabara Bay. One of them blows a red spout: it has been wounded. Two more already float near Ponta da Armação, on the left, where the oil factory stood. The oval canvas is attributed to Leandro Joaquim, who painted panels like this for a pavilion in colonial Rio’s Passeio Público.",
+   "es": "Barquitos rodean ballenas dentro de la Bahía de Guanabara. Una de ellas lanza un chorro rojo: está herida. Otras dos ya flotan junto a la Ponta da Armação, a la izquierda, donde estaba la fábrica de aceite. El lienzo oval se atribuye a Leandro Joaquim, que pintó paneles así para un pabellón del Passeio Público, en el Río colonial.",
+   "fr": "De petits bateaux entourent des baleines dans la baie de Guanabara. L’une d’elles lance un jet rouge : elle est blessée. Deux autres flottent déjà près de la Ponta da Armação, à gauche, où se trouvait la fabrique d’huile. La toile ovale est attribuée à Leandro Joaquim, auteur de panneaux semblables pour le Passeio Público du Rio colonial."
   },
   "importa": {
    "pt": "É a única cena conhecida da pesca de baleia na Guanabara. Prova, com tinta, que as baleias entravam na baía aos olhos da cidade e que o Rio vivia também do óleo delas.",
@@ -635,10 +648,10 @@
    "fr": "C’est la seule scène connue de la pêche à la baleine à Guanabara. Elle montre, en peinture, que les baleines entraient dans la baie sous les yeux de la ville et que Rio vivait aussi de leur huile."
   },
   "alt": {
-   "pt": "Pintura oval de uma baía azul com muitos barquinhos, dorsos de baleias na água, casario branco e morros verdes ao fundo",
-   "en": "Oval painting of a blue bay with many small boats, whales’ backs in the water, white houses and green hills beyond",
-   "es": "Pintura oval de una bahía azul con muchos barquitos, lomos de ballenas en el agua, casas blancas y cerros verdes al fondo",
-   "fr": "Peinture ovale d’une baie bleue avec de nombreux petits bateaux, des dos de baleines, des maisons blanches et des collines vertes"
+   "pt": "Pintura oval de uma baía azul com navios, barquinhos, baleias que esguicham, casario branco à esquerda e um forte numa ilha em primeiro plano",
+   "en": "Oval painting of a blue bay with ships, small boats, spouting whales, white buildings on the left and an island fort in the foreground",
+   "es": "Pintura oval de una bahía azul con navíos, barquitos, ballenas que lanzan chorros, casas blancas a la izquierda y un fuerte en una isla en primer plano",
+   "fr": "Peinture ovale d’une baie bleue avec des navires, de petits bateaux, des baleines qui soufflent, des maisons blanches à gauche et un fort sur une île au premier plan"
   },
   "aviso": "",
   "fontes": [
@@ -646,7 +659,13 @@
    "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/joaquim-leandro-c-1738-c-1798",
    "https://artsandculture.google.com/story/YwVh7E_wpmtCIA"
   ],
-  "chave": "MHN_Leandro_Joaquim_-_Pesca_da_Baleia-cef8e388"
+  "chave": "MHN_Leandro_Joaquim_-_Pesca_da_Baleia-cef8e388",
+  "recorte": [
+   0.055,
+   0.058,
+   0.885,
+   0.885
+  ]
  },
  {
   "id": "carta-zheng-he-mao-yuanyi",
@@ -696,10 +715,10 @@
    "fr": "La route de Zheng He, page à page"
   },
   "legenda": {
-   "pt": "Montanhas, ilhas e linhas pontilhadas: a linha é o caminho do navio. Estas páginas fazem parte de uma carta que mostra a rota do almirante Zheng He, de Nanquim ao sudeste da Ásia, ao Índico, ao Mar Vermelho e ao Golfo Pérsico. Saiu no Wubei Zhi, livro militar organizado por Mao Yuanyi, com prefácio de 1621.",
-   "en": "Mountains, islands and dotted lines: the line is the ship’s path. These pages belong to a chart showing the route of the admiral Zheng He, from Nanjing to Southeast Asia, the Indian Ocean, the Red Sea and the Persian Gulf. It appeared in the Wubei Zhi, a military book compiled by Mao Yuanyi, with a preface of 1621.",
-   "es": "Montañas, islas y líneas de puntos: la línea es el camino del barco. Estas páginas son parte de una carta que muestra la ruta del almirante Zheng He, de Nankín al sudeste de Asia, el Índico, el Mar Rojo y el Golfo Pérsico. Salió en el Wubei Zhi, libro militar compilado por Mao Yuanyi, con prefacio de 1621.",
-   "fr": "Montagnes, îles et lignes pointillées : la ligne est le chemin du navire. Ces pages font partie d’une carte montrant la route de l’amiral Zheng He, de Nankin à l’Asie du Sud-Est, à l’océan Indien, à la mer Rouge et au golfe Persique. Elle parut dans le Wubei Zhi, livre militaire réuni par Mao Yuanyi, préfacé en 1621."
+   "pt": "Montanhas, ilhas e linhas pontilhadas: a linha é o caminho do navio. A ilha grande da esquerda, rodeada pela rota, é Ormuz, na entrada do Golfo Pérsico. A carta mostra a rota do almirante Zheng He, desde Nanquim, e saiu no Wubei Zhi, livro militar organizado por Mao Yuanyi, com prefácio de 1621.",
+   "en": "Mountains, islands and dotted lines: the line is the ship’s path. The large island on the left, circled by the route, is Hormuz, at the entrance to the Persian Gulf. The chart shows the route of the admiral Zheng He from Nanjing, and appeared in the Wubei Zhi, a military book by Mao Yuanyi, prefaced in 1621.",
+   "es": "Montañas, islas y líneas de puntos: la línea es el camino del barco. La isla grande de la izquierda, rodeada por la ruta, es Ormuz, a la entrada del Golfo Pérsico. La carta muestra la ruta del almirante Zheng He, desde Nankín, y salió en el Wubei Zhi, libro militar compilado por Mao Yuanyi, con prefacio de 1621.",
+   "fr": "Montagnes, îles et lignes pointillées : la ligne est le chemin du navire. La grande île de gauche, entourée par la route, est Ormuz, à l’entrée du golfe Persique. La carte montre la route de l’amiral Zheng He, depuis Nankin, et parut dans le Wubei Zhi, livre militaire réuni par Mao Yuanyi, préfacé en 1621."
   },
   "importa": {
    "pt": "Aqui o mar não é visto do alto, como nos mapas da Europa. A costa vai passando de lado, como para quem está no convés. É navegação chinesa contada do jeito de quem navega.",
@@ -708,16 +727,22 @@
    "fr": "Ici, la mer n’est pas vue d’en haut, comme sur les cartes d’Europe. La côte défile de côté, comme pour qui se tient sur le pont. C’est la navigation chinoise racontée à la manière des marins."
   },
   "alt": {
-   "pt": "Duas páginas de livro chinês com montanhas desenhadas em fila, uma ilha redonda e linhas pontilhadas de rota",
-   "en": "Two pages of a Chinese book with rows of drawn mountains, a round island and dotted route lines",
-   "es": "Dos páginas de libro chino con montañas dibujadas en fila, una isla redonda y líneas de puntos de ruta",
-   "fr": "Deux pages d’un livre chinois avec des montagnes en rangées, une île ronde et des lignes de route pointillées"
+   "pt": "Duas páginas de livro chinês com montanhas em fila, uma ilha grande cercada por uma linha pontilhada e nomes em chinês",
+   "en": "Two pages of a Chinese book with rows of mountains, a large island circled by a dotted line and names in Chinese",
+   "es": "Dos páginas de libro chino con montañas en fila, una isla grande rodeada por una línea de puntos y nombres en chino",
+   "fr": "Deux pages d’un livre chinois avec des montagnes en rangées, une grande île entourée d’une ligne pointillée et des noms en chinois"
   },
   "aviso": "",
   "fontes": [
    "https://commons.wikimedia.org/wiki/File:Wu_bei_zhi_LOC_2004633695-20.jpg"
   ],
-  "chave": "Wu_bei_zhi_LOC_2004633695-20-9ea9ae24"
+  "chave": "Wu_bei_zhi_LOC_2004633695-20-9ea9ae24",
+  "recorte": [
+   0.01,
+   0.2,
+   0.985,
+   0.7
+  ]
  },
  {
   "id": "bote-salva-vidas-ancher",
@@ -767,10 +792,10 @@
    "fr": "Le canot traverse les dunes"
   },
   "legenda": {
-   "pt": "Pescadores de casaco encerado levam o barco salva-vidas pelas dunas com neve, rumo à praia, porque há navio em perigo no mar. Michael Ancher vivia em Skagen, na ponta da Dinamarca, e conhecia aqueles homens. O museu comprou o quadro no mesmo ano em que ele ficou pronto, 1883.",
-   "en": "Fishermen in oilskins bring the lifeboat through snowy dunes towards the beach, because a ship is in danger at sea. Michael Ancher lived in Skagen, at the tip of Denmark, and knew these men. The museum bought the painting in the very year it was finished, 1883.",
-   "es": "Pescadores con ropa encerada llevan el bote salvavidas por las dunas nevadas hacia la playa, porque hay un barco en peligro en el mar. Michael Ancher vivía en Skagen, en la punta de Dinamarca, y conocía a aquellos hombres. El museo compró el cuadro el mismo año en que quedó listo, 1883.",
-   "fr": "Des pêcheurs en ciré mènent le canot de sauvetage à travers les dunes enneigées vers la plage, car un navire est en danger. Michael Ancher vivait à Skagen, à la pointe du Danemark, et connaissait ces hommes. Le musée acheta le tableau l’année même où il fut terminé, 1883."
+   "pt": "Cavalos puxam o barco salva-vidas pelas dunas com neve, rumo ao mar, e os pescadores vão junto, de casaco encerado. No horizonte, à direita, há um navio em apuros. Michael Ancher vivia em Skagen, na ponta da Dinamarca, e conhecia aqueles homens. O museu comprou o quadro no ano em que ele ficou pronto, 1883.",
+   "en": "Horses haul the lifeboat through snowy dunes towards the sea, and the fishermen go with it in their oilskins. On the horizon, to the right, a ship is in trouble. Michael Ancher lived in Skagen, at the tip of Denmark, and knew these men. The museum bought the painting in the year it was finished, 1883.",
+   "es": "Unos caballos tiran del bote salvavidas por las dunas nevadas, rumbo al mar, y los pescadores van con él, con ropa encerada. En el horizonte, a la derecha, hay un barco en apuros. Michael Ancher vivía en Skagen, en la punta de Dinamarca, y conocía a aquellos hombres. El museo compró el cuadro el año en que quedó listo, 1883.",
+   "fr": "Des chevaux tirent le canot de sauvetage à travers les dunes enneigées, vers la mer, et les pêcheurs l’accompagnent en ciré. À l’horizon, à droite, un navire est en difficulté. Michael Ancher vivait à Skagen, à la pointe du Danemark, et connaissait ces hommes. Le musée acheta le tableau l’année où il fut terminé, 1883."
   },
   "importa": {
    "pt": "Quadro grande assim costumava ser de rei ou de batalha. Ancher deu esse tamanho a pescadores que arriscavam a vida por desconhecidos. O resgate no mar começa em terra, carregando peso na areia.",
@@ -779,10 +804,10 @@
    "fr": "Une toile de cette taille était d’ordinaire pour les rois ou les batailles. Ancher la donna à des pêcheurs qui risquaient leur vie pour des inconnus. Le sauvetage en mer commence à terre, à tirer un poids dans le sable."
   },
   "alt": {
-   "pt": "Grupo de pescadores de chapéu e capa em dunas com neve; atrás deles, um barco de madeira vem sobre a areia",
-   "en": "Group of fishermen in hats and coats on snowy dunes; behind them a wooden boat comes over the sand",
-   "es": "Grupo de pescadores con sombrero y capa en dunas nevadas; detrás, un bote de madera viene sobre la arena",
-   "fr": "Groupe de pêcheurs en chapeau et manteau sur des dunes enneigées ; derrière eux, un canot de bois arrive sur le sable"
+   "pt": "Pescadores de chapéu e capa em dunas com neve; atrás deles, cavalos puxam um barco de madeira em direção ao mar",
+   "en": "Fishermen in hats and coats on snowy dunes; behind them, horses pull a wooden boat towards the sea",
+   "es": "Pescadores con sombrero y capa en dunas nevadas; detrás, unos caballos tiran de un bote de madera hacia el mar",
+   "fr": "Pêcheurs en chapeau et manteau sur des dunes enneigées ; derrière eux, des chevaux tirent un canot de bois vers la mer"
   },
   "aviso": "",
   "fontes": [
@@ -933,7 +958,9 @@
    "https://en.Wikipedia.com/wiki/Louis_Garneray",
    "https://metmuseum.org/en/art/collection/search/769243"
   ],
-  "chave": "Attacking_the_Right_Whale__by_Ambroise_Louis_Garneray__c__18-a51c8f7a"
+  "chave": "Attacking_the_Right_Whale__by_Ambroise_Louis_Garneray__c__18-a51c8f7a",
+  "fora": true,
+  "motivo": "Sangue bem visível: a baleia ferida solta um jato vermelho grande, e há vermelho no corpo e na água, em primeiro plano. O recorte não resolve."
  },
  {
   "id": "canoa-maori-parkinson",
@@ -1004,7 +1031,9 @@
   "fontes": [
    "https://commons.wikimedia.org/wiki/File:New_Zealand_war_canoe_-_Drawings_made_in_the_Countries_visited_by_Captain_Cook_in_his_First_Voyage_(1770),_f.50_-_BL_Add_MS_23920.jpg"
   ],
-  "chave": "New_Zealand_war_canoe_-_Drawings_made_in_the_Countries_visit-d4c3593a"
+  "chave": "New_Zealand_war_canoe_-_Drawings_made_in_the_Countries_visit-d4c3593a",
+  "fora": true,
+  "motivo": "Em tamanho grande, vários homens estão nus, de costas ou de lado, espalhados por toda a canoa. O recorte não resolve."
  },
  {
   "id": "canoa-ratak-choris",
@@ -1149,7 +1178,13 @@
    "https://dash.harvard.edu/bitstream/handle/1/24013725/89081/emanuel_2012_isbsa-13-crown-jewel-of-the-fleet-pre-columbian-sailing-balsa.pdf",
    "https://azer.com/aiweb/categories/magazine/ai144_folder/144_articles/144_guara_254.html"
   ],
-  "chave": "Jangada_de_Guayaquil__Leipzig__1751__vol__IX__XI-7822b839"
+  "chave": "Jangada_de_Guayaquil__Leipzig__1751__vol__IX__XI-7822b839",
+  "recorte": [
+   0.095,
+   0.085,
+   0.795,
+   0.745
+  ]
  },
  {
   "id": "juncos-siao-paris",
@@ -1336,16 +1371,16 @@
   "licenca": "Domínio público",
   "link": "",
   "titulo": {
-   "pt": "Dois praus, duas pontas",
-   "en": "Two prahus, two kinds of bow",
-   "es": "Dos praos, dos puntas",
-   "fr": "Deux praos, deux étraves"
+   "pt": "Praus de Java, com vento",
+   "en": "Prahus of Java, under sail",
+   "es": "Praos de Java, con viento",
+   "fr": "Praos de Java, sous le vent"
   },
   "legenda": {
-   "pt": "Dois praus de Besuki, no leste de Java, navegam com vento. São do tipo paduwang, e o desenho põe lado a lado as duas formas de acabar o casco: num barco a ponta é simples, no outro ela se abre em duas. François-Edmond Pâris reparava nessas diferenças onde outros viam só canoas.",
-   "en": "Two prahus from Besuki, in eastern Java, sail before the wind. They are of the paduwang type, and the drawing sets side by side two ways of finishing the hull: on one boat the end is plain, on the other it splits in two. François-Edmond Pâris noticed such differences where others saw only canoes.",
-   "es": "Dos praos de Besuki, en el este de Java, navegan con viento. Son del tipo paduwang, y el dibujo pone lado a lado las dos maneras de rematar el casco: en un barco la punta es simple, en el otro se abre en dos. François-Edmond Pâris notaba esas diferencias donde otros veían solo canoas.",
-   "fr": "Deux praos de Besuki, dans l’est de Java, naviguent au vent. Ils sont du type paduwang, et le dessin met côte à côte deux façons de finir la coque : sur un bateau, la pointe est simple ; sur l’autre, elle se fend en deux. François-Edmond Pâris voyait ces différences là où d’autres ne voyaient que des pirogues."
+   "pt": "Praus de Besuki, no leste de Java, navegam com vento, com flutuadores de bambu dos lados e velas compridas e inclinadas. São do tipo paduwang, que tinha duas formas de acabar o casco: com a ponta simples ou aberta em duas. François-Edmond Pâris reparava nessas diferenças onde outros viam só canoas.",
+   "en": "Prahus from Besuki, in eastern Java, sail before the wind, with bamboo floats at their sides and long slanting sails. They are of the paduwang type, which had two ways of finishing the hull: with a plain end or with one split in two. François-Edmond Pâris noticed such differences where others saw only canoes.",
+   "es": "Praos de Besuki, en el este de Java, navegan con viento, con flotadores de bambú a los lados y velas largas e inclinadas. Son del tipo paduwang, que tenía dos maneras de rematar el casco: con la punta simple o abierta en dos. François-Edmond Pâris notaba esas diferencias donde otros veían solo canoas.",
+   "fr": "Des praos de Besuki, dans l’est de Java, naviguent au vent, avec des flotteurs de bambou sur les côtés et de longues voiles inclinées. Ils sont du type paduwang, dont la coque se finissait de deux façons : pointe simple ou pointe fendue en deux. François-Edmond Pâris voyait ces différences là où d’autres ne voyaient que des pirogues."
   },
   "importa": {
    "pt": "A Indonésia é um país de milhares de ilhas, e cada costa criou o seu barco. Uma prancha como esta deixa comparar, ponta por ponta, o saber de construtores que não escreveram livros.",
@@ -1354,10 +1389,10 @@
    "fr": "L’Indonésie est un pays de milliers d’îles, et chaque côte a créé son bateau. Une planche comme celle-ci permet de comparer, pointe à pointe, le savoir de constructeurs qui n’ont pas écrit de livres."
   },
   "alt": {
-   "pt": "Litografia de dois barcos a vela javaneses no mar, um de pontas simples e outro de pontas partidas em duas",
-   "en": "Lithograph of two Javanese sailing boats at sea, one with plain ends and one with ends split in two",
-   "es": "Litografía de dos barcos de vela javaneses en el mar, uno de puntas simples y otro de puntas partidas en dos",
-   "fr": "Lithographie de deux voiliers javanais en mer, l’un aux pointes simples, l’autre aux pointes fendues en deux"
+   "pt": "Litografia de barcos a vela javaneses no mar; o da frente tem cobertura de palha, flutuadores de bambu e gente a bordo",
+   "en": "Lithograph of Javanese sailing boats at sea; the nearest has a thatched cover, bamboo floats and people on board",
+   "es": "Litografía de barcos de vela javaneses en el mar; el de delante tiene cubierta de paja, flotadores de bambú y gente a bordo",
+   "fr": "Lithographie de voiliers javanais en mer ; celui de devant a un toit de paille, des flotteurs de bambou et des gens à bord"
   },
   "aviso": "",
   "fontes": [
@@ -1503,10 +1538,10 @@
    "fr": "Le savoir des chasseurs de baleines devint science de l’océan. Les baleiniers disaient déjà aux capitaines de la poste de sortir du courant, sans être écoutés. Ceux-ci ignorèrent aussi largement cette carte."
   },
   "alt": {
-   "pt": "Mapa antigo e escurecido do Atlântico, com linhas de rumo e uma faixa escura curva junto à América do Norte",
-   "en": "Old, darkened map of the Atlantic with rhumb lines and a dark curved band beside North America",
-   "es": "Mapa antiguo y oscurecido del Atlántico, con líneas de rumbo y una franja oscura curva junto a América del Norte",
-   "fr": "Vieille carte assombrie de l’Atlantique, avec lignes de rhumb et une bande sombre courbe près de l’Amérique du Nord"
+   "pt": "Parte de um mapa antigo e escurecido do Atlântico Norte, com linhas de rumo e uma faixa escura curva que sai da Flórida",
+   "en": "Part of an old, darkened map of the North Atlantic, with rhumb lines and a dark curved band leaving Florida",
+   "es": "Parte de un mapa antiguo y oscurecido del Atlántico Norte, con líneas de rumbo y una franja oscura curva que sale de Florida",
+   "fr": "Partie d’une vieille carte assombrie de l’Atlantique Nord, avec des lignes de rhumb et une bande sombre courbe partant de la Floride"
   },
   "aviso": "",
   "fontes": [
@@ -1514,7 +1549,13 @@
    "https://blogs.loc.gov/maps/2016/01/charting-the-gulf-stream/",
    "https://founders.archives.gov/documents/Franklin/01-15-02-0138"
   ],
-  "chave": "Franklin-Folger_chart_of_the_Gulf_Stream__LOC_88696412-2167dd92"
+  "chave": "Franklin-Folger_chart_of_the_Gulf_Stream__LOC_88696412-2167dd92",
+  "recorte": [
+   0.005,
+   0.005,
+   0.715,
+   0.62
+  ]
  },
  {
   "id": "baleia-goto-hokusai",
@@ -1709,10 +1750,10 @@
    "fr": "La jeune fille qui répondit à Rembrandt"
   },
   "legenda": {
-   "pt": "Um cone-marmóreo gravado em cobre por Anna Lister, filha do naturalista inglês Martin Lister. Embaixo, à mão, vem a confissão: feito segundo o exemplo de Rembrandt, que também tinha gravado essa concha. Anna e a irmã Susanna eram adolescentes quando começaram a desenhar e gravar o grande livro de conchas do pai.",
-   "en": "A marbled cone engraved on copper by Anna Lister, daughter of the English naturalist Martin Lister. Below, by hand, comes the confession: made after the example of Rembrandt, who had also etched this shell. Anna and her sister Susanna were teenagers when they began drawing and engraving their father’s great book of shells.",
-   "es": "Un cono marmóreo grabado en cobre por Anna Lister, hija del naturalista inglés Martin Lister. Abajo, a mano, viene la confesión: hecho según el ejemplo de Rembrandt, que también había grabado esa concha. Anna y su hermana Susanna eran adolescentes cuando empezaron a dibujar y grabar el gran libro de conchas del padre.",
-   "fr": "Un cône marbré gravé sur cuivre par Anna Lister, fille du naturaliste anglais Martin Lister. En bas, à la main, l’aveu : fait d’après l’exemple de Rembrandt, qui avait lui aussi gravé ce coquillage. Anna et sa sœur Susanna étaient adolescentes quand elles commencèrent à dessiner et graver le grand livre de coquillages de leur père."
+   "pt": "Um cone-marmóreo gravado em cobre por Anna Lister, filha do naturalista inglês Martin Lister. Embaixo, em latim, vem a confissão: feito segundo o exemplo de Rembrandt, que também tinha gravado essa concha. Anna e a irmã Susanna eram adolescentes quando começaram a desenhar e gravar o grande livro de conchas do pai.",
+   "en": "A marbled cone engraved on copper by Anna Lister, daughter of the English naturalist Martin Lister. Below, in Latin, comes the confession: made after the example of Rembrandt, who had also etched this shell. Anna and her sister Susanna were teenagers when they began drawing and engraving their father’s great book of shells.",
+   "es": "Un cono marmóreo grabado en cobre por Anna Lister, hija del naturalista inglés Martin Lister. Abajo, en latín, viene la confesión: hecho según el ejemplo de Rembrandt, que también había grabado esa concha. Anna y su hermana Susanna eran adolescentes cuando empezaron a dibujar y grabar el gran libro de conchas del padre.",
+   "fr": "Un cône marbré gravé sur cuivre par Anna Lister, fille du naturaliste anglais Martin Lister. En bas, en latin, l’aveu : fait d’après l’exemple de Rembrandt, qui avait lui aussi gravé ce coquillage. Anna et sa sœur Susanna étaient adolescentes quand elles commencèrent à dessiner et graver le grand livre de coquillages de leur père."
   },
   "importa": {
    "pt": "O livro chegou a mais de mil pranchas, foi referência por mais de um século e Darwin ainda o citou. O nome das duas irmãs está na folha de rosto, coisa rara para mulheres na ciência daquele tempo.",
@@ -1721,10 +1762,10 @@
    "fr": "Le livre dépassa mille planches, fit référence plus d’un siècle et Darwin le cita encore. Le nom des deux sœurs figure sur la page de titre, chose rare pour des femmes dans la science de l’époque."
   },
   "alt": {
-   "pt": "Gravura de uma concha em cone, escura com manchas claras, dentro de moldura, com anotações em latim à mão",
-   "en": "Engraving of a cone shell, dark with pale patches, inside a frame, with handwritten Latin notes",
-   "es": "Grabado de una concha cónica, oscura con manchas claras, dentro de un marco, con notas en latín a mano",
-   "fr": "Gravure d’un coquillage en cône, sombre à taches claires, dans un cadre, avec des notes latines à la main"
+   "pt": "Gravura de uma concha em cone, escura com manchas claras, dentro de moldura enfeitada, com inscrições em latim",
+   "en": "Engraving of a cone shell, dark with pale patches, inside an ornamental frame, with Latin inscriptions",
+   "es": "Grabado de una concha cónica, oscura con manchas claras, dentro de un marco adornado, con inscripciones en latín",
+   "fr": "Gravure d’un coquillage en cône, sombre à taches claires, dans un cadre orné, avec des inscriptions latines"
   },
   "aviso": "",
   "fontes": [
@@ -1948,7 +1989,13 @@
    "https://www.metmuseum.org/art/collection/search/55564",
    "https://www.metmuseum.org/it/art/collection/search/73416"
   ],
-  "chave": "_______________-_Yokohama_Trade-_Westerners_Loading_Cargo__M-5375ea1d"
+  "chave": "_______________-_Yokohama_Trade-_Westerners_Loading_Cargo__M-5375ea1d",
+  "recorte": [
+   0.02,
+   0.028,
+   0.96,
+   0.93
+  ]
  },
  {
   "id": "cantao-rio-perolas",
@@ -2164,7 +2211,13 @@
    "https://commons.wikimedia.org/wiki/File:Snags_(im_Missouri_versunkene_Baumstämme)_-_Snags_(troncs_d'arbres_obstruant_le_cours_du_Missouri)_-_Snags_(sunken_trees_on_the_Missouri)_LCCN2003654234.jpg",
    "https://www.nps.gov/Museum/exhibits/landscape_art/exb/American_Experiences/Encountering_Nature/JEFF4767_Bodmer.html"
   ],
-  "chave": "Snags__im_Missouri_versunkene_Baumst_mme__-_Snags__troncs_d_-74c70863"
+  "chave": "Snags__im_Missouri_versunkene_Baumst_mme__-_Snags__troncs_d_-74c70863",
+  "recorte": [
+   0.175,
+   0.16,
+   0.65,
+   0.68
+  ]
  },
  {
   "id": "baia-todos-santos-albernaz",
@@ -2200,10 +2253,10 @@
    "fr": "Baie de Tous les Saints, Bahia, Brésil"
   },
   "acervo": {
-   "pt": "Atlas manuscrito de 1640",
-   "en": "Manuscript atlas of 1640",
-   "es": "Atlas manuscrito de 1640",
-   "fr": "Atlas manuscrit de 1640"
+   "pt": "Arquivo Nacional da Torre do Tombo, Lisboa (atlas de 1640)",
+   "en": "Torre do Tombo National Archive, Lisbon (atlas of 1640)",
+   "es": "Archivo Nacional de la Torre do Tombo, Lisboa (atlas de 1640)",
+   "fr": "Archives nationales de la Torre do Tombo, Lisbonne (atlas de 1640)"
   },
   "licenca": "Domínio público",
   "link": "",
@@ -2214,10 +2267,10 @@
    "fr": "La baie qui pouvait abriter une flotte"
   },
   "legenda": {
-   "pt": "A Baía de Todos os Santos aberta como uma mão, com rios, ilhas e nomes de fazendas e povoados pelo Recôncavo. A rosa dos ventos dá o rumo a quem entra. João Teixeira Albernaz era cosmógrafo do rei de Portugal e vinha de uma família que fez mapas por gerações. Este é do atlas de 1640.",
-   "en": "The Bay of All Saints open like a hand, with rivers, islands and the names of estates and settlements around the Recôncavo. The compass rose gives a heading to those coming in. João Teixeira Albernaz was cosmographer to the king of Portugal, from a family that made maps for generations. This is from the 1640 atlas.",
-   "es": "La Bahía de Todos los Santos abierta como una mano, con ríos, islas y nombres de haciendas y poblados por el Recôncavo. La rosa de los vientos da el rumbo a quien entra. João Teixeira Albernaz era cosmógrafo del rey de Portugal y venía de una familia que hizo mapas por generaciones. Este es del atlas de 1640.",
-   "fr": "La baie de Tous les Saints ouverte comme une main, avec rivières, îles et noms de domaines et de villages du Recôncavo. La rose des vents donne le cap à qui entre. João Teixeira Albernaz était cosmographe du roi du Portugal, d’une famille qui fit des cartes pendant des générations. Celle-ci vient de l’atlas de 1640."
+   "pt": "A Baía de Todos os Santos aberta como uma mão, com rios, ilhas e nomes de engenhos e de donos de terra pelo Recôncavo. A ilha de Itaparica fica à direita, junto da rosa dos ventos. João Teixeira Albernaz era cosmógrafo do rei de Portugal, de uma família que fez mapas por gerações. Este é do atlas de 1640.",
+   "en": "The Bay of All Saints open like a hand, with rivers, islands and the names of sugar mills and landowners around the Recôncavo. The island of Itaparica lies to the right, near the compass rose. João Teixeira Albernaz was cosmographer to the king of Portugal, from a family that made maps for generations. This is from the 1640 atlas.",
+   "es": "La Bahía de Todos los Santos abierta como una mano, con ríos, islas y nombres de ingenios y dueños de tierras por el Recôncavo. La isla de Itaparica está a la derecha, junto a la rosa de los vientos. João Teixeira Albernaz era cosmógrafo del rey de Portugal, de una familia de cartógrafos. Este mapa es del atlas de 1640.",
+   "fr": "La baie de Tous les Saints ouverte comme une main, avec rivières, îles et noms de moulins à sucre et de propriétaires du Recôncavo. L’île d’Itaparica est à droite, près de la rose des vents. João Teixeira Albernaz était cosmographe du roi du Portugal, d’une famille qui fit des cartes pendant des générations. Celle-ci vient de l’atlas de 1640."
   },
   "importa": {
    "pt": "Para a Coroa, carta assim era ferramenta de governo: mostrava as entradas, os rios e os povoados perto da água. Para nós, é um retrato dos lugares da Bahia no tempo do açúcar.",
@@ -2237,7 +2290,13 @@
    "https://seer.ufu.br/index.php/revistabrasileiracartografia/article/download/44872/23883/185308",
    "https://wikipedia.com/wiki/Joao_Teixeira_Albernaz_I"
   ],
-  "chave": "Atlas_de_Jo_o_Teixeira_Albernaz__1640_-_Bahia_de_Todos_os_Sa-438867f3"
+  "chave": "Atlas_de_Jo_o_Teixeira_Albernaz__1640_-_Bahia_de_Todos_os_Sa-438867f3",
+  "recorte": [
+   0.07,
+   0.115,
+   0.855,
+   0.77
+  ]
  },
  {
   "id": "nagasaki-tilesius",
@@ -2309,7 +2368,13 @@
    "https://commons.wikimedia.org/wiki/File:Ansicht_der_Stadt_Nangasaky.jpg",
    "https://raremaps.com/gallery/detail/70756"
   ],
-  "chave": "Ansicht_der_Stadt_Nangasaky-620ba8a1"
+  "chave": "Ansicht_der_Stadt_Nangasaky-620ba8a1",
+  "recorte": [
+   0.09,
+   0.15,
+   0.815,
+   0.755
+  ]
  },
  {
   "id": "baleias-cinzentas-scammon",
@@ -2432,10 +2497,10 @@
    "fr": "La carte qui dit Australie"
   },
   "legenda": {
-   "pt": "A costa inteira do continente, com o meio em branco: ali ninguém da Europa tinha ido. Matthew Flinders contornou a Austrália no Investigator, entre 1801 e 1803, com Bungaree, aborígine que fazia a ponte com os povos da costa. Na volta, ficou anos preso pelos franceses na ilha Maurício. O mapa saiu em 1814.",
-   "en": "The whole coast of the continent, its middle left blank: no European had gone there. Matthew Flinders sailed around Australia in the Investigator between 1801 and 1803 with Bungaree, an Aboriginal man who mediated with coastal peoples. On the way home the French held him for years on Mauritius. The chart came out in 1814.",
-   "es": "La costa entera del continente, con el centro en blanco: allí no había ido nadie de Europa. Matthew Flinders rodeó Australia en el Investigator, entre 1801 y 1803, con Bungaree, aborigen que mediaba con los pueblos de la costa. A la vuelta, los franceses lo retuvieron años en Mauricio. El mapa salió en 1814.",
-   "fr": "Toute la côte du continent, le milieu laissé blanc : aucun Européen n’y était allé. Matthew Flinders fit le tour de l’Australie sur l’Investigator, de 1801 à 1803, avec Bungaree, Aborigène qui servait de médiateur avec les peuples de la côte. Au retour, les Français le retinrent des années à Maurice. La carte parut en 1814."
+   "pt": "A costa do continente, quase toda fechada, com o meio em branco: ali ninguém da Europa tinha ido. Matthew Flinders contornou a Austrália no Investigator, entre 1801 e 1803, com Bungaree, aborígine que fazia a ponte com os povos da costa. Na volta, ficou anos preso pelos franceses na ilha Maurício. O mapa saiu em 1814.",
+   "en": "The coast of the continent, almost complete, its middle left blank: no European had gone there. Matthew Flinders sailed around Australia in the Investigator between 1801 and 1803 with Bungaree, an Aboriginal man who mediated with coastal peoples. On the way home the French held him for years on Mauritius. The chart came out in 1814.",
+   "es": "La costa del continente, casi cerrada, con el centro en blanco: allí no había ido nadie de Europa. Matthew Flinders rodeó Australia en el Investigator, entre 1801 y 1803, con Bungaree, aborigen que mediaba con los pueblos de la costa. A la vuelta, los franceses lo retuvieron años en Mauricio. El mapa salió en 1814.",
+   "fr": "La côte du continent, presque complète, le milieu laissé blanc : aucun Européen n’y était allé. Matthew Flinders fit le tour de l’Australie sur l’Investigator, de 1801 à 1803, avec Bungaree, Aborigène qui servait de médiateur avec les peuples de la côte. Au retour, les Français le retinrent des années à Maurice. La carte parut en 1814."
   },
   "importa": {
    "pt": "É a primeira carta publicada com o nome Austrália. Mostrou que leste e oeste eram uma terra só. O branco no centro era ignorância europeia: povos aborígines conheciam aquele interior havia muito tempo.",
@@ -2528,7 +2593,13 @@
    "https://www.uu.nl/en/special-collections/about-special-collections/maps-and-atlases/thresoor-der-zeevaert-by-waghenaer",
    "https://data.cerl.org/stcn/053950704?style=pp"
   ],
-  "chave": "Lucas_Janszoon_Waghenaer_Spieghel_der_Zeevaert_1584-d9c1a8a4"
+  "chave": "Lucas_Janszoon_Waghenaer_Spieghel_der_Zeevaert_1584-d9c1a8a4",
+  "recorte": [
+   0.075,
+   0.03,
+   0.885,
+   0.92
+  ]
  },
  {
   "id": "navio-al-wasiti",
@@ -2599,7 +2670,9 @@
   "fontes": [
    "https://commons.wikimedia.org/wiki/File:Arab_ship_or_Indian_ocean_ship_from_13th_century_Maqamat_al-Hariri,_reproduced_in_1883_French_edition_of_Ajayib_al-Hind.jpg"
   ],
-  "chave": "Arab_ship_or_Indian_ocean_ship_from_13th_century_Maqamat_al--ddc467a5"
+  "chave": "Arab_ship_or_Indian_ocean_ship_from_13th_century_Maqamat_al--ddc467a5",
+  "fora": true,
+  "motivo": "Um marinheiro ao pé do mastro está sem roupa, de corpo inteiro, em destaque, embora sem detalhe do corpo. Pela regra (nudez, mesmo pequena, fora). É cópia de 1883: volta se o dono aceitar, ou se aparecer o manuscrito original em bom tamanho."
  },
  {
   "id": "farol-dente-cachalote",
@@ -2670,7 +2743,13 @@
   "fontes": [
    "https://commons.wikimedia.org/wiki/File:Scrimshaw,_maker_unknown,_United_States,_1825-1835,_sperm_whale_tooth_and_pigment_-_Brooklyn_Museum_-_DSC09575.JPG"
   ],
-  "chave": "Scrimshaw__maker_unknown__United_States__1825-1835__sperm_wh-f4849368"
+  "chave": "Scrimshaw__maker_unknown__United_States__1825-1835__sperm_wh-f4849368",
+  "recorte": [
+   0.16,
+   0.07,
+   0.78,
+   0.86
+  ]
  },
  {
   "id": "canoa-tasmania-lesueur",
@@ -2747,7 +2826,9 @@
    0.2,
    0.58,
    0.68
-  ]
+  ],
+  "fora": true,
+  "motivo": "À esquerda, junto da fogueira, há uma criança nua em pé, de frente, e dois adultos nus. O recorte cortaria a ponta da canoa, que é o assunto."
  },
  {
   "id": "farol-eddystone-sailmaker",
@@ -2834,10 +2915,10 @@
   },
   "foto": "Dennis G. Jarvis",
   "data": {
-   "pt": "época do Império Romano",
-   "en": "Roman Empire",
-   "es": "época del Imperio romano",
-   "fr": "époque de l’Empire romain"
+   "pt": "entre 190 e 210, provavelmente",
+   "en": "probably between 190 and 210",
+   "es": "entre 190 y 210, probablemente",
+   "fr": "sans doute entre 190 et 210"
   },
   "ano": 200,
   "seculo": "Século 2",
@@ -2887,7 +2968,9 @@
   },
   "aviso": "",
   "fontes": [
-   "https://commons.wikimedia.org/wiki/File:Italy-0506_(5149068643).jpg"
+   "https://commons.wikimedia.org/wiki/File:Italy-0506_(5149068643).jpg",
+   "https://www.ostia-antica.org/piazzale/p-contents-oldmos-clarke.htm",
+   "https://ostia-antica.org/piazzale/p-contents-ships.htm"
   ],
   "chave": "Italy-0506__5149068643_-1adace69",
   "recorte": [
@@ -2936,7 +3019,7 @@
    "es": "Del libro de W. J. J. Spry, Londres, 1877",
    "fr": "Tiré du livre de W. J. J. Spry, Londres, 1877"
   },
-  "licenca": "Sem restrições conhecidas (livro de 1877)",
+  "licenca": "Domínio público",
   "link": "",
   "titulo": {
    "pt": "O laboratório que balançava",
@@ -2945,10 +3028,10 @@
    "fr": "Le laboratoire qui tanguait"
   },
   "legenda": {
-   "pt": "Frascos, tubos, gavetas e bancadas apertados entre as vigas de um navio: parece ser o laboratório de química do Challenger, que saiu da Inglaterra em dezembro de 1872 e só voltou em maio de 1876. A imagem está no livro de William Spry, oficial das máquinas, que contou a viagem do lado de quem trabalhava a bordo.",
-   "en": "Flasks, tubes, drawers and benches squeezed between a ship’s beams: this appears to be the chemical laboratory of the Challenger, which left England in December 1872 and returned only in May 1876. The picture is in the book by William Spry, an engineer officer, who told the voyage from the side of those working on board.",
-   "es": "Frascos, tubos, cajones y mesas apretados entre las vigas de un barco: parece ser el laboratorio de química del Challenger, que salió de Inglaterra en diciembre de 1872 y solo volvió en mayo de 1876. La imagen está en el libro de William Spry, oficial de máquinas, que contó el viaje desde quienes trabajaban a bordo.",
-   "fr": "Flacons, tubes, tiroirs et paillasses serrés entre les poutres d’un navire : ce serait le laboratoire de chimie du Challenger, parti d’Angleterre en décembre 1872 et rentré en mai 1876 seulement. L’image est dans le livre de William Spry, officier mécanicien, qui raconta le voyage du côté de ceux qui travaillaient à bord."
+   "pt": "Frascos, tubos, gavetas, um microscópio e bancadas apertados entre as vigas de um navio. É o laboratório de química do Challenger, que saiu da Inglaterra em dezembro de 1872 e só voltou em maio de 1876. A imagem está no livro de William Spry, oficial das máquinas, que contou a viagem do lado de quem trabalhava a bordo.",
+   "en": "Flasks, tubes, drawers, a microscope and benches squeezed between a ship’s beams. This is the chemical laboratory of the Challenger, which left England in December 1872 and returned only in May 1876. The picture is in the book by William Spry, an engineer officer, who told the voyage from the side of those working on board.",
+   "es": "Frascos, tubos, cajones, un microscopio y mesas apretados entre las vigas de un barco. Es el laboratorio de química del Challenger, que salió de Inglaterra en diciembre de 1872 y solo volvió en mayo de 1876. La imagen está en el libro de William Spry, oficial de máquinas, que contó el viaje desde quienes trabajaban a bordo.",
+   "fr": "Flacons, tubes, tiroirs, microscope et paillasses serrés entre les poutres d’un navire. C’est le laboratoire de chimie du Challenger, parti d’Angleterre en décembre 1872 et rentré en mai 1876 seulement. L’image est dans le livre de William Spry, officier mécanicien, qui raconta le voyage du côté de ceux qui travaillaient à bord."
   },
   "importa": {
    "pt": "Foi a primeira viagem a explorar o mar profundo pelo mundo todo, e a oceanografia nasceu dela. A ciência ali cabia num quartinho de madeira, com tudo preso para não rolar com as ondas.",
@@ -2966,7 +3049,8 @@
   "fontes": [
    "https://press-files.anu.edu.au/downloads/press/n5464/html/ch04.xhtml?page=10",
    "https://www.rmg.co.uk/collections/research-guides/research-guide-challenger-expedition-1872-1876",
-   "https://commons.wikimedia.org/wiki/File:The_cruise_of_Her_Majesty's_ship_\"Challenger\"_-_voyages_over_many_seas,_scenes_in_many_lands_(1877)_(14596848289).jpg"
+   "https://commons.wikimedia.org/wiki/File:The_cruise_of_Her_Majesty's_ship_\"Challenger\"_-_voyages_over_many_seas,_scenes_in_many_lands_(1877)_(14596848289).jpg",
+   "https://19thcenturyscience.org/HMSC/HMSC-Reports/1878-Spry/PDFpages/j0023.pdf"
   ],
   "chave": "The_cruise_of_Her_Majesty_s_ship__Challenger__-_voyages_over-784128f3"
  },
@@ -3009,7 +3093,7 @@
    "es": "Del libro de W. J. J. Spry, Londres, 1877",
    "fr": "Tiré du livre de W. J. J. Spry, Londres, 1877"
   },
-  "licenca": "Sem restrições conhecidas (livro de 1877)",
+  "licenca": "Domínio público",
   "link": "",
   "titulo": {
    "pt": "Ferramentas para tocar o fundo",

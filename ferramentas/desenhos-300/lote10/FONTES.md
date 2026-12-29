@@ -9,7 +9,7 @@
   confirma: quem foi McRae, o nome Yackaduna, o lago Moodemere e as datas
 - https://ergo.slv.vic.gov.au/william-barak
   confirma: que ele usou a arte para explicar o seu povo aos colonos
-- Dúvidas e conferência: O título antigo do caderno usa um termo ultrapassado; não foi repetido no texto. Conferir a década com o museu.
+- Dúvidas e conferência: Recorte obrigatório: embaixo da folha está escrito à mão um termo colonial ultrapassado. O recorte tira a frase, uma tartaruga e duas canoas; o texto avisa que é a parte de cima. Conferir a década com o museu.
 
 ## mantos-barak
 - Arquivo: https://commons.wikimedia.org/wiki/File:William_Barak_-_Figures_in_possum_skin_cloaks_-_Google_Art_Project.jpg
@@ -31,7 +31,7 @@
   confirma: 1790, a ilha deserta e a dúvida sobre o embarque forçado
 - https://historymatters.sydney.edu.au/2017/04/page/2
   confirma: as doze taitianas e o ofício da tapa
-- Dúvidas e conferência: A ficha do museu avisa que pode haver direitos culturais sobre a peça.
+- Dúvidas e conferência: A ficha do Museu Britânico traz a frase geral Cultural rights may apply. É pano comum, não sagrado, e as descendentes de Mauatua, na ilha Norfolk, estudam, refazem e expõem essas peças em público (norfolkisland.net): não achei dúvida real.
 
 ## te-aro-angas
 - Arquivo: https://commons.wikimedia.org/wiki/File:A_GROUP_AT_TE_ARO_PAH%3B_PORT_NICHOLSON,_The_New_Zealanders_Illustrated,_1847.jpg
@@ -68,7 +68,7 @@
 - Domínio público, 6108 x 3128
 - https://commons.wikimedia.org/wiki/File:Tahiti,_bearing_south-east_RMG_BHC1935.tiff
   confirma: texto do museu na página do arquivo: os três barcos, a ilha comprimida, a baía e o desenho de 1774
-- Dúvidas e conferência: IMAGEM NÃO VISTA nesta sessão: o alt vem do texto do museu. Olhar antes de publicar.
+- Dúvidas e conferência: Imagem agora vista em tamanho grande: bate com o texto do museu.
 
 ## festa-inhame-bowdich
 - Arquivo: https://commons.wikimedia.org/wiki/File:The_First_Day_of_the_Yam_Custom_RMG_F5774.tiff
@@ -118,7 +118,7 @@
   confirma: a chegada em 1799, a nomeação de 1801 e a busca de gado
 - https://frontend-production-assets.royalacademy.org.uk/art-artists/name/samuel-daniell
   confirma: que o termo antigo dos títulos de Daniell se refere aos xhosas
-- Dúvidas e conferência: Técnica (aquarela ou aguada sobre papel) e lugar exato: conferir na ficha de Yale. O nome do arquivo no Commons traz a palavra ofensiva.
+- Dúvidas e conferência: Recorte obrigatório: na beira de baixo há uma pessoa agachada e uma criança pequena, sem roupa, minúsculas. Técnica e lugar exato: conferir na ficha de Yale. O nome do arquivo no Commons traz a palavra ofensiva.
 
 ## peregrinos-belly
 - Arquivo: https://commons.wikimedia.org/wiki/File:L%C3%A9on_Belly_-_Pilgrims_going_to_Mecca_-_Google_Art_Project.jpg
@@ -135,7 +135,7 @@
   confirma: a revista, o tomo 25, a página e o acervo (dados repetidos na página do arquivo no Commons)
 - https://commons.wikimedia.org/wiki/File:The_First_Day_of_the_Yam_Custom_RMG_F5774.tiff
   confirma: a missão de Bowdich a Kumasi
-- Dúvidas e conferência: No Commons a licença aparece como “No restrictions” (Flickr Commons). Impresso dos anos 1820, autor anônimo: domínio público. Ano exato do tomo 25 por conferir.
+- Dúvidas e conferência: A data foi lida na própria folha: Tome 25, Cahier 76, Février 1825. No Commons a licença aparece como No restrictions (Flickr Commons); impresso de 1825, autor anônimo: domínio público.
 
 ## acampamento-mir-sayyid-ali
 - Arquivo: https://commons.wikimedia.org/wiki/File:Mir_Sayyid_Ali_1540.jpg
@@ -146,7 +146,7 @@
   confirma: as nove tendas e o tamanho da folha
 - https://www.artres.com/archive/-2UNTWAHW6PLX.html
   confirma: as cenas: ordenha, roupa lavada, cabras, camelos
-- Dúvidas e conferência: Fontes antigas ligam a folha à Khamsa de Nizami; o museu hoje diz Jami. Há uma cena de amamentação, pequena, segundo o banco de imagens: olhar em tamanho grande.
+- Dúvidas e conferência: Recorte obrigatório: na metade de cima, à direita, uma mulher amamenta com o peito à mostra. O recorte fica na metade de baixo, e o texto diz isso. Fontes antigas ligam a folha à Khamsa de Nizami; o museu hoje diz Jami.
 
 ## festa-na-agua-levni
 - Arquivo: https://commons.wikimedia.org/wiki/File:Surname-%C4%B1_H%C3%BCmayun_parade.png
@@ -166,7 +166,6 @@
   confirma: o manuscrito, o autor e o campo de Okmeydan
 - https://karger.silverchair-cdn.com/uin/article/75/4/300/309504/A-Magnificent-Circumcision-Carnival-in-the-Early
   confirma: os quinze dias no outono de 1720 e o acervo
-- Dúvidas e conferência: A cena foi lida só na miniatura pequena: olhar em tamanho grande se há mesmo gente no campo.
 
 ## bazar-seda-preziosi
 - Arquivo: https://commons.wikimedia.org/wiki/File:Amadeo_Preziosi_-_The_Silk_Bazaar_-_Google_Art_Project.jpg
@@ -175,6 +174,7 @@
   confirma: título, data, acervo, as cópias e os visitantes que compravam
 - https://collections.vam.ac.uk/item/O148085/a-turkish-coffee-house-constantinople-watercolour-preziosi-aloysius-rosarius/
   confirma: a origem maltesa e a vida em Istambul desde 1842
+- Dúvidas e conferência: A data foi lida na assinatura, embaixo à esquerda: Preziosi 1878.
 
 ## grande-bazar-preziosi
 - Arquivo: https://commons.wikimedia.org/wiki/File:Amadeo_Preziosi_-_The_Grand_Bazaar_-_Google_Art_Project.jpg
@@ -211,7 +211,7 @@
   confirma: data, a história de Wenji e a versão mais antiga com as dezoito canções
 - https://www.metmuseum.org/en/perspectives/show-and-tell-storytelling-in-chinese-painting
   confirma: o tamanho do rolo, o ano 195 e a volta doze anos depois
-- Dúvidas e conferência: Conferir qual das dezoito cenas está no arquivo.
+- Dúvidas e conferência: Cena identificada pelo poema escrito à direita, que é o da primeira canção (a captura), e pelas roupas khitan que o museu descreve nos invasores. Não se vê sangue. O texto antigo dizia que era a volta e falava em carroças, que não há.
 
 ## ippen-na-estrada
 - Arquivo: https://commons.wikimedia.org/wiki/File:Hogen_En%E2%80%99i_-_Illustrated_Biography_of_Priest_Ippen,_Vol._7_-_Google_Art_Project.jpg
@@ -238,7 +238,7 @@
   confirma: autor, data, técnica de desenho colorido, a página dupla e o acervo
 - https://collections.vam.ac.uk/item/O9531/akbar-painting-tulsi/
   confirma: outra versão da mesma cena, com homens e mulheres no canteiro
-- Dúvidas e conferência: Rampas, cordas e carroças foram lidas em miniatura pequena: olhar em tamanho grande. O museu publica a imagem com CC BY 4.0; o Commons diz domínio público.
+- Dúvidas e conferência: Akbar de branco: a cena irmã do Museu Victoria and Albert (O9531) o identifica assim; nesta folha é leitura da imagem, por isso o texto diz deve ser. O museu publica a imagem com CC BY 4.0; o Commons diz domínio público.
 
 ## estrada-tokaido
 - Arquivo: https://commons.wikimedia.org/wiki/File:NDL-DC_1287041_2_1287740_Tokaido_Bunken_Ezu_0012_0000crd.jpg
@@ -364,7 +364,7 @@
   confirma: a página, o mês e a tradução do título
 - https://tidsskrift.dk/fundogforskning/article/download/118877/166729/246618
   confirma: os quase quatrocentos desenhos e o achado de 1908 em Copenhague
-- Dúvidas e conferência: IMAGEM NÃO VISTA nesta sessão: alt e legenda não descrevem as figuras. Olhar e completar antes de publicar.
+- Dúvidas e conferência: Imagem agora vista em tamanho grande; a frase do tanque foi lida nela: agua del pozo para rregar.
 
 ## vaqueiro-landseer
 - Arquivo: https://commons.wikimedia.org/wiki/File:Certanjero_or_Cattle_Driver_from_the_certao_of_Pernambuco,_da_Cole%C3%A7%C3%A3o_Brasiliana_Iconogr%C3%A1fica.jpg
@@ -409,7 +409,7 @@
   confirma: os rios entre Porto Feliz e Cuiabá, as datas e o trabalho forçado
 - https://doaj.org/article/51098bd1d07c4c33ad6b1ec0ddf9fd94
   confirma: a reutilização dos desenhos no Museu Paulista
-- Dúvidas e conferência: Decidir se o aviso basta: parte das figuras pode representar gente escravizada em viagem. Autor morto em 1939.
+- Dúvidas e conferência: O texto agora diz quem está na cena, o que o quadro não diz e que havia gente à força nas monções. Autor morto em 1939. O estudo de referência é o de Carlos Lima Junior, Anais do Museu Paulista, 2018 (doi 10.1590/1982-02672018v26e34).
 
 ## estradas-de-roma
 - Arquivo: https://commons.wikimedia.org/wiki/File:TabulaPeutingeriana.jpg

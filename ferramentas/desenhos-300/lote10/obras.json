@@ -47,10 +47,10 @@
    "fr": "Une journée de pêche, par Tommy McRae"
   },
   "legenda": {
-   "pt": "Silhuetas pretas, quase sem detalhe: homens de pé em canoas, com lanças compridas, uma fila de cisnes e bichos na água. Tommy McRae, do povo Kwatkwat, também chamado Yackaduna, vivia com a família à beira do lago Moodemere e desenhava em cadernos.",
-   "en": "Black silhouettes with hardly any detail: men standing in canoes with long spears, a line of swans, animals in the water. Tommy McRae, a Kwatkwat man also called Yackaduna, lived with his family beside Lake Moodemere and drew in sketchbooks.",
-   "es": "Siluetas negras, casi sin detalle: hombres de pie en canoas, con lanzas largas, una fila de cisnes y animales en el agua. Tommy McRae, del pueblo Kwatkwat, llamado también Yackaduna, vivía con su familia junto al lago Moodemere y dibujaba en cuadernos.",
-   "fr": "Des silhouettes noires, presque sans détail : des hommes debout dans des canoës, de longues lances à la main, une file de cygnes, des bêtes dans l’eau. Tommy McRae, du peuple Kwatkwat, appelé aussi Yackaduna, vivait avec sa famille au bord du lac Moodemere."
+   "pt": "Silhuetas pretas, quase sem detalhe: cinco cisnes em fila, uma canoa com alguém remando e outra em que um homem de pé ergue a lança. Tommy McRae, do povo Kwatkwat, também chamado Yackaduna, vivia com a família à beira do lago Moodemere e desenhava em cadernos. Aqui se vê a parte de cima da folha.",
+   "en": "Black silhouettes with hardly any detail: five swans in a line, a canoe with someone paddling and another where a man stands and raises his spear. Tommy McRae, a Kwatkwat man also called Yackaduna, lived with his family beside Lake Moodemere and drew in sketchbooks. This is the upper part of the sheet.",
+   "es": "Siluetas negras, casi sin detalle: cinco cisnes en fila, una canoa con alguien que rema y otra en la que un hombre de pie levanta la lanza. Tommy McRae, del pueblo Kwatkwat, llamado también Yackaduna, vivía con su familia junto al lago Moodemere y dibujaba en cuadernos. Aquí se ve la parte de arriba de la hoja.",
+   "fr": "Des silhouettes noires, presque sans détail : cinq cygnes en file, un canoë où quelqu’un pagaie et un autre où un homme debout lève sa lance. Tommy McRae, du peuple Kwatkwat, appelé aussi Yackaduna, vivait avec sa famille au bord du lac Moodemere et dessinait dans des carnets. On voit ici le haut de la feuille."
   },
   "importa": {
    "pt": "Quase tudo o que se desenhou da vida aborígene no século 19 veio de colonos. Aqui quem conta como se pesca de canoa é um homem que conhecia aquelas águas e aquele jeito de viver.",
@@ -59,15 +59,21 @@
    "fr": "Au XIXe siècle, presque toutes les images de la vie aborigène viennent des colons. Ici, celui qui raconte la pêche en canoë est un homme qui connaissait ces eaux et cette vie."
   },
   "alt": {
-   "pt": "Desenho a tinta em papel rosado: pequenas silhuetas pretas de homens com lanças em canoas e uma fila de cisnes",
-   "en": "Ink drawing on pinkish paper: small black silhouettes of men with spears in canoes and a line of swans",
-   "es": "Dibujo a tinta sobre papel rosado: pequeñas siluetas negras de hombres con lanzas en canoas y una fila de cisnes",
-   "fr": "Dessin à l’encre sur papier rosé : petites silhouettes noires d’hommes armés de lances en canoë et une file de cygnes"
+   "pt": "Desenho a tinta em papel rosado: silhuetas pretas de cinco cisnes em fila e de duas canoas, uma com um homem de pé com lança",
+   "en": "Ink drawing on pinkish paper: black silhouettes of five swans in a line and two canoes, one with a man standing with a spear",
+   "es": "Dibujo a tinta sobre papel rosado: siluetas negras de cinco cisnes en fila y dos canoas, una con un hombre de pie con lanza",
+   "fr": "Dessin à l’encre sur papier rosé : silhouettes noires de cinq cygnes en file et de deux canoës, l’un avec un homme debout tenant une lance"
   },
   "aviso": "",
   "fontes": [
    "https://nga.gov.au/exhibitions/aboriginal-artists-of-the-nineteenth-century",
    "https://ergo.slv.vic.gov.au/william-barak"
+  ],
+  "recorte": [
+   0.02,
+   0.01,
+   0.97,
+   0.765
   ]
  },
  {
@@ -140,7 +146,9 @@
    "https://www.ngv.vic.gov.au/wp-content/uploads/2014/10/ngv_edu_edres_barak.pdf",
    "https://ergo.slv.vic.gov.au/william-barak",
    "https://www.ngv.vic.gov.au/exhibition/remembering-barak/"
-  ]
+  ],
+  "fora": true,
+  "motivo": "O museu descreve uma reunião cerimonial de homens, e não achei palavra dos wurundjeri sobre esta folha. Mesmo critério de corroboree-barak, no lote 6: na dúvida, fora."
  },
  {
   "id": "tapa-mauatua",
@@ -351,10 +359,10 @@
    "fr": "La pirogue coupée place le spectateur en pleine mer, à côté des Tahitiens. Cette composition, rare en 1776, fit sentir à l’Europe l’étendue et la lumière du Pacifique."
   },
   "alt": {
-   "pt": "Mar calmo e montanhas sob céu dourado; na borda de baixo, a proa de uma canoa e duas pessoas de costas",
-   "en": "Calm sea and mountains under a golden sky; at the lower edge, a canoe’s prow and two people seen from behind",
-   "es": "Mar en calma y montañas bajo un cielo dorado; en el borde inferior, la proa de una canoa y dos personas de espaldas",
-   "fr": "Mer calme et montagnes sous un ciel doré ; au bord inférieur, la proue d’une pirogue et deux personnes de dos"
+   "pt": "Mar calmo e montanhas sob céu dourado; na borda de baixo, a ponta de uma canoa e duas pessoas de turbante branco",
+   "en": "Calm sea and mountains under a golden sky; at the lower edge, the end of a canoe and two people in white turbans",
+   "es": "Mar en calma y montañas bajo un cielo dorado; en el borde inferior, la punta de una canoa y dos personas con turbante blanco",
+   "fr": "Mer calme et montagnes sous un ciel doré ; au bord inférieur, la pointe d’une pirogue et deux personnes en turban blanc"
   },
   "aviso": "",
   "fontes": [
@@ -562,10 +570,10 @@
    "fr": "Un peuple qui traversait le plus grand océan du monde avait un bateau pour chaque tâche. La toile sert de catalogue et apprend encore comment chacun était construit et mené."
   },
   "alt": {
-   "pt": "Vista do Taiti a partir do mar, com barcos taitianos em primeiro plano e montanhas ao fundo",
-   "en": "View of Tahiti from the sea, with Tahitian boats in the foreground and mountains behind",
-   "es": "Vista de Tahití desde el mar, con barcos tahitianos en primer plano y montañas al fondo",
-   "fr": "Vue de Tahiti depuis la mer, avec des bateaux tahitiens au premier plan et des montagnes au fond"
+   "pt": "Três barcos taitianos em água calma: um de vela alta à esquerda, um com gente e abrigo de palha no meio e uma canoa dupla de proas altíssimas à direita; atrás, uma ilha verde",
+   "en": "Three Tahitian boats on calm water: one with a tall sail on the left, one with people and a thatched shelter in the middle, and a double canoe with towering prows on the right; behind, a green island",
+   "es": "Tres barcos tahitianos en agua calma: uno de vela alta a la izquierda, uno con gente y techo de paja en el centro y una canoa doble de proas altísimas a la derecha; detrás, una isla verde",
+   "fr": "Trois bateaux tahitiens sur une eau calme : l’un à haute voile à gauche, un autre avec des gens et un abri de paille au centre, et une pirogue double aux proues très hautes à droite ; derrière, une île verte"
   },
   "aviso": "",
   "fontes": [
@@ -646,7 +654,9 @@
   "fontes": [
    "http://collections.rmg.co.uk/collections/objects/254961",
    "https://commons.wikimedia.org/wiki/File:The_First_Day_of_the_Yam_Custom_RMG_F5774.tiff"
-  ]
+  ],
+  "fora": true,
+  "motivo": "Em tamanho grande há caveiras presas aos tambores e nas mãos de quem dança, e um prisioneiro puxado por cordas no meio da festa. Restos humanos e castigo: as regras vetam."
  },
  {
   "id": "senhor-julio",
@@ -718,6 +728,12 @@
    "https://en.wikipedia.org/wiki/Mosaic_of_Dominus_Julius,_Carthage",
    "https://www.romeartlover.it/SidiGhrib.html",
    "https://www.romeartlover.it/Bardo.html"
+  ],
+  "recorte": [
+   0.075,
+   0.055,
+   0.81,
+   0.865
   ]
  },
  {
@@ -791,6 +807,12 @@
    "https://biblearchaeology.org/?p=70967",
    "https://www.metmuseum.org/art/collection/search/544548",
    "https://digitalcollections.nypl.org/items/510d47d9-58f5-a3d9-e040-e00a18064a99"
+  ],
+  "recorte": [
+   0.13,
+   0.105,
+   0.74,
+   0.735
   ]
  },
  {
@@ -912,10 +934,10 @@
    "fr": "Un village xhosa dans la vallée"
   },
   "legenda": {
-   "pt": "Casas redondas como colmeias se misturam às pedras e às árvores de um vale largo, em tons de sépia. Samuel Daniell chegou ao Cabo em 1799 e, em 1801, foi nomeado secretário e desenhista de uma expedição que seguiu para o norte em busca de gado.",
-   "en": "Round houses like beehives blend with the rocks and trees of a broad valley, in shades of sepia. Samuel Daniell reached the Cape in 1799 and in 1801 was appointed secretary and draughtsman to an expedition that headed north in search of cattle.",
-   "es": "Casas redondas como colmenas se mezclan con las piedras y los árboles de un valle amplio, en tonos sepia. Samuel Daniell llegó al Cabo en 1799 y en 1801 fue nombrado secretario y dibujante de una expedición que partió al norte en busca de ganado.",
-   "fr": "Des maisons rondes comme des ruches se fondent parmi les pierres et les arbres d’une large vallée, dans des tons sépia. Samuel Daniell arriva au Cap en 1799 et fut nommé en 1801 secrétaire et dessinateur d’une expédition partie au nord chercher du bétail."
+   "pt": "Casas redondas como colmeias se espalham por um vale largo, e o gado bebe na água, em primeiro plano. Os tons são de sépia, com pouca cor. Samuel Daniell chegou ao Cabo em 1799 e, em 1801, foi nomeado secretário e desenhista de uma expedição que seguiu para o norte em busca de gado.",
+   "en": "Round houses like beehives are scattered across a broad valley, and cattle drink at the water in the foreground. The tones are sepia, with little colour. Samuel Daniell reached the Cape in 1799 and in 1801 was appointed secretary and draughtsman to an expedition that headed north in search of cattle.",
+   "es": "Casas redondas como colmenas se reparten por un valle amplio, y el ganado bebe en el agua, en primer plano. Los tonos son sepia, con poco color. Samuel Daniell llegó al Cabo en 1799 y en 1801 fue nombrado secretario y dibujante de una expedición que partió al norte en busca de ganado.",
+   "fr": "Des maisons rondes comme des ruches parsèment une large vallée, et le bétail boit au premier plan. Les tons sont sépia, avec peu de couleur. Samuel Daniell arriva au Cap en 1799 et fut nommé en 1801 secrétaire et dessinateur d’une expédition partie au nord chercher du bétail."
   },
   "importa": {
    "pt": "Daniell pôs a aldeia dentro da paisagem, na escala das árvores e dos morros. Vê-se a escolha do lugar, abrigado e perto do pasto, e uma vida que tinha o seu desenho próprio.",
@@ -924,10 +946,10 @@
    "fr": "Daniell plaça le village dans le paysage, à l’échelle des arbres et des collines. On voit le choix du lieu, abrité et ouvert aux pâturages, et une vie qui avait son propre dessin."
   },
   "alt": {
-   "pt": "Aquarela em sépia de um vale com casas redondas entre pedras, árvores de copa larga e morros claros ao fundo",
-   "en": "Sepia watercolour of a valley with round houses among rocks, spreading trees and pale hills beyond",
-   "es": "Acuarela en sepia de un valle con casas redondas entre piedras, árboles de copa ancha y cerros claros al fondo",
-   "fr": "Aquarelle sépia d’une vallée avec des maisons rondes parmi les rochers, des arbres étalés et des collines pâles"
+   "pt": "Aquarela em tons de sépia de um vale com casas redondas, árvores de copa larga, bois na água e morros claros ao fundo",
+   "en": "Watercolour in sepia tones of a valley with round houses, spreading trees, cattle in the water and pale hills beyond",
+   "es": "Acuarela en tonos sepia de un valle con casas redondas, árboles de copa ancha, ganado en el agua y cerros claros al fondo",
+   "fr": "Aquarelle aux tons sépia d’une vallée avec des maisons rondes, des arbres étalés, du bétail dans l’eau et des collines pâles"
   },
   "aviso": {
    "pt": "O título inglês de 1801 usa uma palavra hoje ofensiva para os xhosas.",
@@ -939,6 +961,12 @@
    "https://collections.britishart.yale.edu/catalog/tms:9073",
    "https://library.soas.ac.uk/Record/CWM.LMS.01.09.05.04.12/Description",
    "https://frontend-production-assets.royalacademy.org.uk/art-artists/name/samuel-daniell"
+  ],
+  "recorte": [
+   0,
+   0,
+   1,
+   0.91
   ]
  },
  {
@@ -1026,10 +1054,10 @@
   },
   "foto": "",
   "data": {
-   "pt": "entre 1818 e 1829",
-   "en": "between 1818 and 1829",
-   "es": "entre 1818 y 1829",
-   "fr": "entre 1818 et 1829"
+   "pt": "fevereiro de 1825",
+   "en": "February 1825",
+   "es": "febrero de 1825",
+   "fr": "février 1825"
   },
   "ano": 1825,
   "seculo": "Século 19",
@@ -1125,34 +1153,40 @@
   "licenca": "Domínio público",
   "link": "",
   "titulo": {
-   "pt": "Um dia no acampamento dos nômades",
-   "en": "A day in the nomads’ camp",
-   "es": "Un día en el campamento de los nómadas",
-   "fr": "Une journée au campement des nomades"
+   "pt": "Visita na tenda dos nômades",
+   "en": "Guests in the nomads’ tent",
+   "es": "Visita en la tienda de los nómadas",
+   "fr": "Visite sous la tente des nomades"
   },
   "legenda": {
-   "pt": "Nove tendas de vários tipos e cores, cabras, camelos, gente que ordenha, lava roupa, conversa e cuida de criança. Tudo cabe numa folha de uns vinte e oito centímetros. É provável que ilustrasse um poema de Jami, a história de amor de Layla e Majnun.",
-   "en": "Nine tents of different kinds and colours, goats, camels, people milking, washing clothes, talking and minding children. It all fits on a sheet some twenty-eight centimetres high. It probably illustrated a poem by Jami, the love story of Layla and Majnun.",
-   "es": "Nueve tiendas de varios tipos y colores, cabras, camellos, gente que ordeña, lava ropa, conversa y cuida niños. Todo cabe en una hoja de unos veintiocho centímetros. Es probable que ilustrara un poema de Jami, la historia de amor de Layla y Majnun.",
-   "fr": "Neuf tentes de formes et de couleurs variées, des chèvres, des chameaux, des gens qui traient, lavent, bavardent et gardent les enfants. Tout tient sur une feuille d’environ vingt-huit centimètres. Elle illustrait sans doute un poème de Jami, l’histoire de Layla et Majnun."
+   "pt": "Homens de turbante se sentam em tapetes, debaixo de uma tenda branca forrada de azul, e os criados chegam com a comida. Ao lado, uma mulher fia. Aqui se vê a metade de baixo da folha; na de cima há mais tendas, cabras e camelos. É provável que ilustrasse um poema de Jami, a história de Layla e Majnun.",
+   "en": "Turbaned men sit on carpets under a white tent lined in blue, and servants arrive with food. To one side, a woman spins thread. This is the lower half of the sheet; the upper half has more tents, goats and camels. It probably illustrated a poem by Jami, the story of Layla and Majnun.",
+   "es": "Hombres con turbante se sientan en alfombras, bajo una tienda blanca forrada de azul, y los criados llegan con la comida. Al lado, una mujer hila. Aquí se ve la mitad inferior de la hoja; en la de arriba hay más tiendas, cabras y camellos. Es probable que ilustrara un poema de Jami, la historia de Layla y Majnun.",
+   "fr": "Des hommes en turban sont assis sur des tapis, sous une tente blanche doublée de bleu, et des serviteurs apportent à manger. À côté, une femme file. On voit ici la moitié basse de la feuille ; en haut, d’autres tentes, des chèvres et des chameaux. Elle illustrait sans doute un poème de Jami, l’histoire de Layla et Majnun."
   },
   "importa": {
-   "pt": "O pintor da corte gastou o seu talento em cordas de tenda, panelas e tarefas do dia. Por isso a folha ensina como se vivia em movimento, com casa que se arma e se desarma.",
-   "en": "A court painter spent his talent on tent ropes, pots and daily chores. That is why this sheet teaches how people lived on the move, in homes that are pitched and struck.",
-   "es": "El pintor de la corte gastó su talento en cuerdas de tienda, ollas y tareas del día. Por eso la hoja enseña cómo se vivía en movimiento, con casas que se arman y se desarman.",
-   "fr": "Le peintre de cour mit son talent dans des cordes de tente, des marmites et des tâches du jour. La feuille apprend ainsi comment on vivait en mouvement, dans des maisons qu’on monte et démonte."
+   "pt": "O pintor da corte gastou o seu talento em cordas de tenda, tapetes e tigelas. Por isso a folha ensina como se recebia uma visita em casa que se arma e se desarma.",
+   "en": "A court painter spent his talent on tent ropes, carpets and bowls. That is why this sheet teaches how guests were received in a home that is pitched and struck.",
+   "es": "El pintor de la corte gastó su talento en cuerdas de tienda, alfombras y cuencos. Por eso la hoja enseña cómo se recibía una visita en una casa que se arma y se desarma.",
+   "fr": "Le peintre de cour mit son talent dans des cordes de tente, des tapis et des bols. La feuille apprend ainsi comment on recevait dans une maison qui se monte et se démonte."
   },
   "alt": {
-   "pt": "Miniatura persa cheia de tendas coloridas, pessoas de turbante, mulheres em tarefas, cabras e camelos entre pedras",
-   "en": "Persian miniature full of colourful tents, turbaned people, women at work, goats and camels among rocks",
-   "es": "Miniatura persa llena de tiendas de colores, personas con turbante, mujeres en sus tareas, cabras y camellos entre rocas",
-   "fr": "Miniature persane pleine de tentes colorées, de gens en turban, de femmes au travail, de chèvres et de chameaux"
+   "pt": "Miniatura persa: homens de turbante sentados em tapetes sob uma tenda branca e azul, criados com bandejas, um jardim florido e uma mulher que fia",
+   "en": "Persian miniature: turbaned men seated on carpets under a white and blue tent, servants with trays, a garden in flower and a woman spinning",
+   "es": "Miniatura persa: hombres con turbante sentados en alfombras bajo una tienda blanca y azul, criados con bandejas, un jardín florido y una mujer que hila",
+   "fr": "Miniature persane : des hommes en turban assis sur des tapis sous une tente blanche et bleue, des serviteurs avec des plateaux, un jardin fleuri et une femme qui file"
   },
   "aviso": "",
   "fontes": [
    "https://hvrd.art/o/216252",
    "https://teachmideast.org/?p=1455",
    "https://www.artres.com/archive/-2UNTWAHW6PLX.html"
+  ],
+  "recorte": [
+   0.045,
+   0.505,
+   0.915,
+   0.465
   ]
  },
  {
@@ -1275,10 +1309,10 @@
    "fr": "Une ville de tentes pour quinze jours"
   },
   "legenda": {
-   "pt": "O campo da festa visto do alto, antes ou depois da multidão: cercados de pano, dezenas de tendas verdes, mastros, uma torre e um barco vermelho pousado na areia. Levni pintou assim o lugar que recebeu em Istambul a festa do sultão Ahmed III, no outono de 1720.",
-   "en": "The festival ground from above, without its crowd: cloth enclosures, dozens of green tents, masts, a tower and a red boat resting on the sand. This is how Levni painted the place in Istanbul that hosted Sultan Ahmed III’s festival in the autumn of 1720.",
-   "es": "El campo de la fiesta visto desde lo alto, sin la multitud: cercados de tela, decenas de tiendas verdes, mástiles, una torre y un barco rojo posado en la arena. Así pintó Levni el lugar que recibió en Estambul la fiesta del sultán Ahmed III, en el otoño de 1720.",
-   "fr": "Le terrain de la fête vu d’en haut, sans sa foule : des enceintes de toile, des dizaines de tentes vertes, des mâts, une tour et un bateau rouge posé sur le sable. Levni peignit ainsi le lieu d’Istanbul qui accueillit la fête du sultan Ahmed III, à l’automne 1720."
+   "pt": "O campo da festa visto do alto, quase vazio: cercados de pano, dezenas de tendas verdes, mastros, um barco vermelho pousado na areia e dois equilibristas lá no alto, na corda. Levni pintou assim o lugar que recebeu em Istambul a festa do sultão Ahmed III, no outono de 1720.",
+   "en": "The festival ground from above, almost empty: cloth enclosures, dozens of green tents, masts, a red boat resting on the sand and two acrobats high up on the rope. This is how Levni painted the place in Istanbul that hosted Sultan Ahmed III’s festival in the autumn of 1720.",
+   "es": "El campo de la fiesta visto desde lo alto, casi vacío: cercados de tela, decenas de tiendas verdes, mástiles, un barco rojo posado en la arena y dos equilibristas en lo alto, sobre la cuerda. Así pintó Levni el lugar que recibió en Estambul la fiesta del sultán Ahmed III, en el otoño de 1720.",
+   "fr": "Le terrain de la fête vu d’en haut, presque vide : des enceintes de toile, des dizaines de tentes vertes, des mâts, un bateau rouge posé sur le sable et deux équilibristes tout en haut, sur la corde. Levni peignit ainsi le lieu d’Istanbul qui accueillit la fête du sultan Ahmed III, à l’automne 1720."
   },
   "importa": {
    "pt": "É pintura e é planta: por ela se sabe como se montava, com pano e corda, uma cidade de poucos dias. Um império de exércitos em marcha tinha grande prática em acampar.",
@@ -1287,10 +1321,10 @@
    "fr": "C’est une peinture et un plan : on y apprend comment se montait, avec toile et corde, une ville de quelques jours. Un empire d’armées en marche savait bien camper."
   },
   "alt": {
-   "pt": "Miniatura em página dupla de um campo amarelo com tendas verdes em círculos, mastros, uma torre e um barco vermelho",
-   "en": "Double-page miniature of a yellow field with green tents in circles, masts, a tower and a red boat",
-   "es": "Miniatura a doble página de un campo amarillo con tiendas verdes en círculos, mástiles, una torre y un barco rojo",
-   "fr": "Miniature sur double page d’un champ jaune avec des tentes vertes en cercles, des mâts, une tour et un bateau rouge"
+   "pt": "Miniatura em página dupla de um campo amarelo com tendas verdes em círculos, mastros, um barco vermelho e equilibristas na corda",
+   "en": "Double-page miniature of a yellow field with green tents in circles, masts, a red boat and acrobats on a rope",
+   "es": "Miniatura a doble página de un campo amarillo con tiendas verdes en círculos, mástiles, un barco rojo y equilibristas en la cuerda",
+   "fr": "Miniature sur double page d’un champ jaune avec des tentes vertes en cercles, des mâts, un bateau rouge et des équilibristes sur la corde"
   },
   "aviso": "",
   "fontes": [
@@ -1312,12 +1346,12 @@
   },
   "foto": "",
   "data": {
-   "pt": "segunda metade do século 19",
-   "en": "second half of the 19th century",
-   "es": "segunda mitad del siglo XIX",
-   "fr": "seconde moitié du XIXe siècle"
+   "pt": "1878",
+   "en": "1878",
+   "es": "1878",
+   "fr": "1878"
   },
-  "ano": 1860,
+  "ano": 1878,
   "seculo": "Século 19",
   "epoca": "s19",
   "regiao": "oriente",
@@ -1560,10 +1594,10 @@
    "fr": "Le fils part rejoindre la caravane"
   },
   "legenda": {
-   "pt": "Um rapaz de vermelho conduz um carro puxado por dois bois malhados, num campo escuro de flores. Seguiu o conselho do pai e vai atrás de uma caravana. É o começo das fábulas de Kalila e Dimna, os dois chacais, numa cópia em árabe feita na Índia.",
-   "en": "A young man in red drives a cart drawn by two dappled oxen through a dark field of flowers. He has taken his father’s advice and is off to join a caravan. So begin the fables of Kalila and Dimna, the two jackals, in an Arabic copy made in India.",
-   "es": "Un joven de rojo conduce un carro tirado por dos bueyes manchados, en un campo oscuro de flores. Siguió el consejo de su padre y va tras una caravana. Así empiezan las fábulas de Kalila y Dimna, los dos chacales, en una copia en árabe hecha en la India.",
-   "fr": "Un jeune homme en rouge conduit un chariot tiré par deux bœufs tachetés, dans un champ sombre semé de fleurs. Il suit le conseil de son père et va rejoindre une caravane. Ainsi commencent les fables de Kalila et Dimna, les deux chacals, dans une copie arabe faite en Inde."
+   "pt": "Um rapaz de vermelho conduz um carro puxado por dois bois, um pardo e um malhado, num campo escuro de flores. Seguiu o conselho do pai e vai atrás de uma caravana. É o começo das fábulas de Kalila e Dimna, os dois chacais, numa cópia em árabe feita na Índia.",
+   "en": "A young man in red drives a cart drawn by two oxen, one brown and one dappled, through a dark field of flowers. He has taken his father’s advice and is off to join a caravan. So begin the fables of Kalila and Dimna, the two jackals, in an Arabic copy made in India.",
+   "es": "Un joven de rojo conduce un carro tirado por dos bueyes, uno pardo y otro manchado, en un campo oscuro de flores. Siguió el consejo de su padre y va tras una caravana. Así empiezan las fábulas de Kalila y Dimna, los dos chacales, en una copia en árabe hecha en la India.",
+   "fr": "Un jeune homme en rouge conduit un chariot tiré par deux bœufs, l’un brun, l’autre tacheté, dans un champ sombre semé de fleurs. Il suit le conseil de son père et va rejoindre une caravane. Ainsi commencent les fables de Kalila et Dimna, les deux chacals, dans une copie arabe faite en Inde."
   },
   "importa": {
    "pt": "O livro viajou mais que o rapaz. As histórias nasceram na Índia, ganharam o Oriente Médio, e esta cópia voltou para casa, talvez a partir de um modelo do Egito.",
@@ -1581,6 +1615,12 @@
   "fontes": [
    "https://www.metmuseum.org/art/collection/search/453078",
    "https://www.metmuseum.org/art/collection/search/453077"
+  ],
+  "recorte": [
+   0.03,
+   0.05,
+   0.93,
+   0.91
   ]
  },
  {
@@ -1625,16 +1665,16 @@
   "licenca": "Domínio público",
   "link": "",
   "titulo": {
-   "pt": "Wenji, doze anos longe de casa",
-   "en": "Wenji, twelve years far from home",
-   "es": "Wenji, doce años lejos de casa",
-   "fr": "Wenji, douze ans loin de chez elle"
+   "pt": "O dia em que levaram Wenji",
+   "en": "The day they took Wenji",
+   "es": "El día en que se llevaron a Wenji",
+   "fr": "Le jour où l’on enleva Wenji"
   },
   "legenda": {
-   "pt": "Gente, cavalos e carroças se juntam diante do portão de uma casa chinesa, num trecho do rolo de quase doze metros que conta a vida de Wenji. Poeta, foi levada por nômades do norte por volta do ano 195, casou com o chefe e só voltou doze anos depois.",
-   "en": "People, horses and carts gather at the gate of a Chinese house, in one stretch of a scroll nearly twelve metres long that tells the life of Wenji. A poet, she was carried off by northern nomads around the year 195, married their chief and returned only twelve years later.",
-   "es": "Gente, caballos y carros se juntan ante el portón de una casa china, en un tramo del rollo de casi doce metros que cuenta la vida de Wenji. Poeta, fue llevada por nómadas del norte hacia el año 195, se casó con el jefe y volvió doce años después.",
-   "fr": "Des gens, des chevaux et des chariots se pressent devant la porte d’une maison chinoise, dans un passage du rouleau de près de douze mètres qui conte la vie de Wenji. Poétesse, enlevée par des nomades du nord vers 195, mariée à leur chef, elle ne revint que douze ans après."
+   "pt": "Homens do norte, com cavalos cobertos de armadura escura, ocupam o pátio de uma casa chinesa. É a primeira cena de um rolo de quase doze metros que conta a vida de Wenji. Poeta, ela foi levada por nômades por volta do ano 195, casou com o chefe e só voltou doze anos depois.",
+   "en": "Men from the north, their horses covered in dark armour, fill the yard of a Chinese house. It is the first scene of a scroll nearly twelve metres long that tells the life of Wenji. A poet, she was carried off by nomads around the year 195, married their chief and returned only twelve years later.",
+   "es": "Hombres del norte, con caballos cubiertos de armadura oscura, ocupan el patio de una casa china. Es la primera escena de un rollo de casi doce metros que cuenta la vida de Wenji. Poeta, fue llevada por nómadas hacia el año 195, se casó con el jefe y volvió doce años después.",
+   "fr": "Des hommes du nord, aux chevaux couverts d’une armure sombre, occupent la cour d’une maison chinoise. C’est la première scène d’un rouleau de près de douze mètres qui conte la vie de Wenji. Poétesse, enlevée par des nomades vers 195, mariée à leur chef, elle ne revint que douze ans après."
   },
   "importa": {
    "pt": "É uma viagem contada pelo lado de quem não escolheu partir. O rolo se abre aos poucos, como estrada, e mostra tendas, estepe e saudade, com uma mulher no centro da história.",
@@ -1643,10 +1683,10 @@
    "fr": "C’est un voyage raconté par celle qui n’a pas choisi de partir. Le rouleau s’ouvre peu à peu, comme une route, avec tentes, steppe et nostalgie, et une femme au centre de l’histoire."
   },
   "alt": {
-   "pt": "Trecho de rolo com telhados chineses vistos do alto, um portão com bandeiras, carroças, animais e muitas pessoas",
-   "en": "Section of a scroll with Chinese roofs seen from above, a gate with banners, carts, animals and many people",
-   "es": "Tramo de rollo con tejados chinos vistos desde lo alto, un portón con banderas, carros, animales y mucha gente",
-   "fr": "Passage d’un rouleau avec des toits chinois vus d’en haut, une porte à bannières, des chariots, des animaux et une foule"
+   "pt": "Trecho de rolo com telhados chineses vistos do alto, um portão com bandeiras, homens a pé e cavalos cobertos de armadura escura",
+   "en": "Section of a scroll with Chinese roofs seen from above, a gate with banners, men on foot and horses covered in dark armour",
+   "es": "Tramo de rollo con tejados chinos vistos desde lo alto, un portón con banderas, hombres a pie y caballos cubiertos de armadura oscura",
+   "fr": "Passage d’un rouleau avec des toits chinois vus d’en haut, une porte à bannières, des hommes à pied et des chevaux couverts d’une armure sombre"
   },
   "aviso": {
    "pt": "A história é contada pelo lado chinês, que chamava de bárbaros os povos nômades.",
@@ -1728,6 +1768,12 @@
   "fontes": [
    "https://artsandculture.google.com/asset/illustrated-biography-of-priest-ippen-vol-7/bgFlF-_QcQaPOw",
    "https://jpsearch.go.jp/en/item/cobas-47595"
+  ],
+  "recorte": [
+   0.2,
+   0.02,
+   0.7,
+   0.94
   ]
  },
  {
@@ -1850,22 +1896,22 @@
    "fr": "Une capitale en chantier"
   },
   "legenda": {
-   "pt": "Pedreiros sobem rampas, carregam material e trabalham em cada andar da nova cidade do imperador Akbar. Embaixo, um elefante e carroças trazem a carga. Balchand fez a página para o livro que conta a vida do imperador, com pouca cor e muita linha, e ela é metade de uma cena dupla.",
-   "en": "Builders climb ramps, carry material and work on every level of Emperor Akbar’s new city. Below, an elephant and carts bring in the loads. Balchand made the page for the book of the emperor’s life, with little colour and much line, and it is half of a double scene.",
-   "es": "Albañiles suben rampas, cargan material y trabajan en cada piso de la nueva ciudad del emperador Akbar. Abajo, un elefante y carros traen la carga. Balchand hizo la página para el libro de la vida del emperador, con poco color y mucha línea, y es la mitad de una escena doble.",
-   "fr": "Des maçons gravissent des rampes, portent des matériaux et travaillent à chaque étage de la nouvelle ville de l’empereur Akbar. En bas, un éléphant et des chariots apportent les charges. Balchand fit cette page, peu colorée et très dessinée, pour le livre de la vie de l’empereur."
+   "pt": "Pedreiros sobem rampas, serram madeira e levam material na cabeça na nova cidade do imperador Akbar. O homem de branco, no alto, deve ser ele, vendo a obra. Mais abaixo, um portão com dois elefantes de trombas cruzadas. Balchand fez a página para o livro que conta a vida do imperador, e ela é metade de uma cena dupla.",
+   "en": "Builders climb ramps, saw timber and carry loads on their heads in Emperor Akbar’s new city. The man in white, near the top, is probably Akbar himself, looking over the work. Lower down is a gate with two elephants, trunks crossed. Balchand made the page for the book of the emperor’s life, and it is half of a double scene.",
+   "es": "Albañiles suben rampas, sierran madera y llevan material en la cabeza en la nueva ciudad del emperador Akbar. El hombre de blanco, arriba, debe de ser él, mirando la obra. Más abajo, un portón con dos elefantes de trompas cruzadas. Balchand hizo la página para el libro de la vida del emperador, y es la mitad de una escena doble.",
+   "fr": "Des maçons gravissent des rampes, scient du bois et portent des charges sur la tête dans la nouvelle ville de l’empereur Akbar. L’homme en blanc, en haut, est sans doute l’empereur, venu voir le chantier. Plus bas, une porte à deux éléphants aux trompes croisées. Balchand fit cette page pour le livre de la vie d’Akbar."
   },
   "importa": {
-   "pt": "Livro de imperador costuma mostrar batalha e trono. Aqui quem enche a página é quem constrói, e assim se aprende como se erguia uma cidade na Índia: com rampa, corda e elefante.",
-   "en": "An emperor’s book usually shows battles and thrones. Here the page is filled by those who build, and we learn how a city went up in India: with ramps, ropes and an elephant.",
-   "es": "Un libro de emperador suele mostrar batallas y tronos. Aquí quienes llenan la página son los que construyen, y así se aprende cómo se levantaba una ciudad en la India: con rampas, cuerdas y elefante.",
-   "fr": "Un livre d’empereur montre d’ordinaire batailles et trônes. Ici, ce sont les bâtisseurs qui remplissent la page, et l’on apprend comment une ville s’élevait en Inde : rampes, cordes et éléphant."
+   "pt": "Livro de imperador costuma mostrar batalha e trono. Aqui quem enche a página é quem constrói, e assim se aprende como se erguia uma cidade na Índia: com rampa, serra e cesto na cabeça.",
+   "en": "An emperor’s book usually shows battles and thrones. Here the page is filled by those who build, and we learn how a city went up in India: with ramps, saws and baskets on heads.",
+   "es": "Un libro de emperador suele mostrar batallas y tronos. Aquí quienes llenan la página son los que construyen, y así se aprende cómo se levantaba una ciudad en la India: con rampas, sierras y cestos en la cabeza.",
+   "fr": "Un livre d’empereur montre d’ordinaire batailles et trônes. Ici, ce sont les bâtisseurs qui remplissent la page, et l’on apprend comment une ville s’élevait en Inde : rampes, scies et paniers sur la tête."
   },
   "alt": {
-   "pt": "Página vertical com prédios rosados em construção, trabalhadores em rampas e andares e um elefante embaixo",
-   "en": "Vertical page with pinkish buildings under construction, workers on ramps and floors, and an elephant below",
-   "es": "Página vertical con edificios rosados en construcción, trabajadores en rampas y pisos y un elefante abajo",
-   "fr": "Page verticale avec des bâtiments roses en construction, des ouvriers sur des rampes et un éléphant en bas"
+   "pt": "Página vertical com prédios rosados em obras, trabalhadores em rampas, um homem de branco no alto e um portão com dois elefantes",
+   "en": "Vertical page with pinkish buildings under construction, workers on ramps, a man in white near the top and a gate with two elephants",
+   "es": "Página vertical con edificios rosados en obras, trabajadores en rampas, un hombre de blanco arriba y un portón con dos elefantes",
+   "fr": "Page verticale avec des bâtiments roses en chantier, des ouvriers sur des rampes, un homme en blanc en haut et une porte à deux éléphants"
   },
   "aviso": "",
   "fontes": [
@@ -2159,7 +2205,9 @@
    "https://artsandculture.google.com/asset/TAFKXEYSTSmkmQ",
    "https://artsandculture.google.com/story/1gWBmdLKe5N2pQ",
    "https://scholarworks.iupui.edu/bitstream/1805/21288/1/Tsultem_Cartographic.pdf"
-  ]
+  ],
+  "fora": true,
+  "motivo": "Em tamanho grande há gente nua no lago, à esquerda, crianças nuas entre os carneiros e mulheres de peito à mostra. O recorte não resolve."
  },
  {
   "id": "caminho-de-hera-roshu",
@@ -2429,10 +2477,10 @@
    "fr": "Nampeyo dialogue avec les ruines"
   },
   "legenda": {
-   "pt": "Um pote baixo e largo, cor de mel, com formas pretas e vermelhas que lembram asas e penas. É obra de Nampeyo, ceramista hopi-tewa do Arizona. Ela e o marido procuravam cacos em aldeias antigas, e ela criou os seus desenhos a partir do que via neles.",
-   "en": "A low, wide jar the colour of honey, with black and red shapes that recall wings and feathers. It is the work of Nampeyo, a Hopi-Tewa potter from Arizona. She and her husband looked for pottery at ancient villages, and she made her own designs from what she saw.",
-   "es": "Una vasija baja y ancha, color miel, con formas negras y rojas que recuerdan alas y plumas. Es obra de Nampeyo, ceramista hopi-tewa de Arizona. Ella y su marido buscaban cerámica en aldeas antiguas, y ella creó sus dibujos a partir de lo que veía.",
-   "fr": "Un pot bas et large, couleur de miel, orné de formes noires et rouges qui évoquent ailes et plumes. C’est l’œuvre de Nampeyo, potière hopi-tewa d’Arizona. Avec son mari, elle cherchait des poteries dans d’anciens villages, et elle créa ses propres dessins à partir d’elles."
+   "pt": "Um pote baixo e largo, cor de mel, com formas pretas que lembram asas e penas. É obra de Nampeyo, ceramista hopi-tewa do Arizona. Ela e o marido procuravam cacos em aldeias antigas, e ela criou os seus desenhos a partir do que via neles.",
+   "en": "A low, wide jar the colour of honey, with black shapes that recall wings and feathers. It is the work of Nampeyo, a Hopi-Tewa potter from Arizona. She and her husband looked for pottery at ancient villages, and she made her own designs from what she saw.",
+   "es": "Una vasija baja y ancha, color miel, con formas negras que recuerdan alas y plumas. Es obra de Nampeyo, ceramista hopi-tewa de Arizona. Ella y su marido buscaban cerámica en aldeas antiguas, y ella creó sus dibujos a partir de lo que veía.",
+   "fr": "Un pot bas et large, couleur de miel, orné de formes noires qui évoquent ailes et plumes. C’est l’œuvre de Nampeyo, potière hopi-tewa d’Arizona. Avec son mari, elle cherchait des poteries dans d’anciens villages, et elle créa ses propres dessins à partir d’elles."
   },
   "importa": {
    "pt": "Foi pesquisa de campo feita pela própria comunidade. Com as mãos e o barro, Nampeyo trouxe de volta uma cerâmica fina que tinha enfraquecido, e as mulheres pueblo seguiram por esse caminho.",
@@ -2441,10 +2489,10 @@
    "fr": "Ce fut une recherche de terrain menée par la communauté elle-même. Avec ses mains et l’argile, Nampeyo ranima une céramique fine qui avait décliné, et des femmes pueblo suivirent cette voie."
   },
   "alt": {
-   "pt": "Pote de barro largo, amarelado, com desenhos pretos e vermelhos em forma de asas, sobre fundo cinza",
-   "en": "Wide yellowish clay jar with black and red wing-shaped designs, against a grey background",
-   "es": "Vasija ancha de barro amarillento, con dibujos negros y rojos en forma de alas, sobre fondo gris",
-   "fr": "Large pot d’argile jaunâtre aux dessins noirs et rouges en forme d’ailes, sur fond gris"
+   "pt": "Pote de barro largo, cor de mel, com desenhos pretos em forma de asas e penas, sobre fundo cinza",
+   "en": "Wide honey-coloured clay jar with black designs shaped like wings and feathers, against a grey background",
+   "es": "Vasija ancha de barro color miel, con dibujos negros en forma de alas y plumas, sobre fondo gris",
+   "fr": "Large pot d’argile couleur de miel aux dessins noirs en forme d’ailes et de plumes, sur fond gris"
   },
   "aviso": "",
   "fontes": [
@@ -2500,10 +2548,10 @@
    "fr": "Le repas sur le feu, loin de chez soi"
   },
   "legenda": {
-   "pt": "Tendas altas de couro, uma fogueira com panela, uma mulher de pé e outras pessoas sentadas. Quem desenha é Etahdleuh Doanmoe, jovem kiowa preso pelo exército dos Estados Unidos em 1875 e levado para a Flórida, muito longe das planícies. O caderno foi comprado dele em 1877.",
-   "en": "Tall hide tipis, a pot over a fire, a woman standing and other people seated. The artist is Etahdleuh Doanmoe, a young Kiowa man taken prisoner by the United States army in 1875 and sent to Florida, very far from the Plains. The sketchbook was bought from him in 1877.",
-   "es": "Tiendas altas de cuero, una olla sobre el fuego, una mujer de pie y otras personas sentadas. Quien dibuja es Etahdleuh Doanmoe, joven kiowa apresado por el ejército de Estados Unidos en 1875 y llevado a Florida, muy lejos de las llanuras. El cuaderno le fue comprado en 1877.",
-   "fr": "De hauts tipis de peau, une marmite sur le feu, une femme debout et d’autres personnes assises. Le dessinateur est Etahdleuh Doanmoe, jeune Kiowa fait prisonnier par l’armée des États-Unis en 1875 et envoyé en Floride, très loin des Plaines. Le carnet lui fut acheté en 1877."
+   "pt": "Tendas altas de couro e um fogo com panela, cuidado por duas pessoas. Outras, sentadas em fila sobre um pano, recebem a comida. Quem desenha é Etahdleuh Doanmoe, jovem kiowa preso pelo exército dos Estados Unidos em 1875 e levado para a Flórida, muito longe das planícies. O caderno foi comprado dele em 1877.",
+   "en": "Tall hide tipis and a pot over a fire, tended by two people. Others, seated in a row on a cloth, are given food. The artist is Etahdleuh Doanmoe, a young Kiowa man taken prisoner by the United States army in 1875 and sent to Florida, very far from the Plains. The sketchbook was bought from him in 1877.",
+   "es": "Tiendas altas de cuero y una olla al fuego, cuidada por dos personas. Otras, sentadas en fila sobre una tela, reciben la comida. Quien dibuja es Etahdleuh Doanmoe, joven kiowa apresado por el ejército de Estados Unidos en 1875 y llevado a Florida, muy lejos de las llanuras. El cuaderno le fue comprado en 1877.",
+   "fr": "De hauts tipis de peau et une marmite sur le feu, surveillée par deux personnes. D’autres, assises en rang sur une étoffe, reçoivent à manger. Le dessinateur est Etahdleuh Doanmoe, jeune Kiowa fait prisonnier par l’armée des États-Unis en 1875 et envoyé en Floride, très loin des Plaines. Le carnet lui fut acheté en 1877."
   },
   "importa": {
    "pt": "Na prisão, os kiowas tiveram lápis e caderno, e muitos desenharam o que tinham perdido. A cena de casa, tão calma, é uma forma de voltar, e um retrato da vida kiowa feito por um kiowa.",
@@ -2512,16 +2560,22 @@
    "fr": "En prison, les Kiowas eurent crayons et carnets, et beaucoup dessinèrent ce qu’ils avaient perdu. Cette scène paisible est une façon de revenir, et une image de la vie kiowa par un Kiowa."
   },
   "alt": {
-   "pt": "Desenho a lápis de cor: tendas altas ao fundo, uma panela no fogo, uma mulher de pé e pessoas sentadas",
-   "en": "Coloured pencil drawing: tall tipis behind, a pot on a fire, a woman standing and people seated",
-   "es": "Dibujo a lápiz de color: tiendas altas al fondo, una olla al fuego, una mujer de pie y personas sentadas",
-   "fr": "Dessin au crayon de couleur : hauts tipis au fond, marmite sur le feu, une femme debout et des gens assis"
+   "pt": "Desenho a lápis de cor: duas tendas altas, duas pessoas junto a uma panela no fogo e outras sentadas em fila",
+   "en": "Coloured pencil drawing: two tall tipis, two people beside a pot on the fire and others seated in a row",
+   "es": "Dibujo a lápiz de color: dos tiendas altas, dos personas junto a una olla al fuego y otras sentadas en fila",
+   "fr": "Dessin au crayon de couleur : deux hauts tipis, deux personnes près d’une marmite sur le feu et d’autres assises en rang"
   },
   "aviso": "",
   "fontes": [
    "https://plainsledgerart.org/ledgers/provenance/194",
    "https://sova.si.edu/record/naa.ms290844",
    "https://westernartandarchitecture.com/?p=28215"
+  ],
+  "recorte": [
+   0.045,
+   0.04,
+   0.92,
+   0.9
   ]
  },
  {
@@ -2593,6 +2647,12 @@
   "fontes": [
    "https://plainsledgerart.org/ledgers/provenance/194",
    "https://sova.si.edu/record/naa.ms290844"
+  ],
+  "recorte": [
+   0.02,
+   0.06,
+   0.955,
+   0.89
   ]
  },
  {
@@ -2643,10 +2703,10 @@
    "fr": "Août, on ouvre la terre en chantant"
   },
   "legenda": {
-   "pt": "Homens em fila seguram o arado de pé dos Andes, enquanto as mulheres se ocupam do chão à frente deles. O título fala de cantos de vitória: agosto era o mês de virar a terra. Guamán Poma, cronista andino, incluiu a cena no longo relato que escreveu ao rei da Espanha.",
-   "en": "Men in a row hold the Andean foot plough while the women attend to the ground in front of them. The heading speaks of songs of triumph: August was the month for turning the soil. Guamán Poma, an Andean chronicler, put the scene in the long account he wrote to the king of Spain.",
-   "es": "Hombres en fila sostienen el arado de pie de los Andes, mientras las mujeres se ocupan del suelo delante de ellos. El título habla de cantos de triunfo: agosto era el mes de voltear la tierra. Guamán Poma, cronista andino, incluyó la escena en el largo relato que escribió al rey de España.",
-   "fr": "Des hommes alignés tiennent la charrue à pied des Andes, tandis que les femmes s’occupent du sol devant eux. Le titre parle de chants de triomphe : août était le mois où l’on retournait la terre. Guamán Poma, chroniqueur andin, plaça la scène dans son long récit au roi d’Espagne."
+   "pt": "Quatro homens seguram o arado de pé dos Andes. Diante deles, uma mulher traz bebida e outras, ajoelhadas, viram os torrões com as mãos. O título fala de cantos de vitória: agosto era o mês de abrir a terra. Guamán Poma, cronista andino, incluiu a cena no longo relato que escreveu ao rei da Espanha.",
+   "en": "Four men hold the Andean foot plough. Before them, one woman brings a drink and others, kneeling, turn the clods by hand. The heading speaks of songs of triumph: August was the month for opening the soil. Guamán Poma, an Andean chronicler, put the scene in the long account he wrote to the king of Spain.",
+   "es": "Cuatro hombres sostienen el arado de pie de los Andes. Ante ellos, una mujer trae bebida y otras, de rodillas, voltean los terrones con las manos. El título habla de cantos de triunfo: agosto era el mes de abrir la tierra. Guamán Poma, cronista andino, incluyó la escena en el largo relato que escribió al rey de España.",
+   "fr": "Quatre hommes tiennent la charrue à pied des Andes. Devant eux, une femme apporte à boire et d’autres, à genoux, retournent les mottes à la main. Le titre parle de chants de triomphe : août était le mois où l’on ouvrait la terre. Guamán Poma, chroniqueur andin, plaça la scène dans son long récit au roi d’Espagne."
   },
   "importa": {
    "pt": "O trabalho aparece em grupo e com música. São desenhos assim, feitos por quem falava a língua da roça, que ensinam hoje como se plantava nos Andes com a força das mãos e dos pés.",
@@ -2655,10 +2715,10 @@
    "fr": "Le travail apparaît en groupe et en musique. De tels dessins, faits par quelqu’un qui parlait la langue des champs, apprennent encore comment on cultivait les Andes à la main et au pied."
   },
   "alt": {
-   "pt": "Desenho a traço com três homens de túnica com arados de pé, mulheres à direita, sol e título escrito no alto",
-   "en": "Line drawing of three men in tunics with foot ploughs, women on the right, a sun and a heading at the top",
-   "es": "Dibujo a línea con tres hombres de túnica con arados de pie, mujeres a la derecha, sol y título en lo alto",
-   "fr": "Dessin au trait de trois hommes en tunique avec des charrues à pied, des femmes à droite, un soleil et un titre en haut"
+   "pt": "Desenho a traço com quatro homens de túnica com arados de pé, uma mulher com copos, outras ajoelhadas, sol e título no alto",
+   "en": "Line drawing of four men in tunics with foot ploughs, a woman with cups, others kneeling, a sun and a heading at the top",
+   "es": "Dibujo a línea con cuatro hombres de túnica con arados de pie, una mujer con vasos, otras de rodillas, sol y título en lo alto",
+   "fr": "Dessin au trait de quatre hommes en tunique avec des charrues à pied, une femme avec des gobelets, d’autres à genoux, un soleil et un titre en haut"
   },
   "aviso": "",
   "fontes": [
@@ -2786,10 +2846,10 @@
    "fr": "Novembre, le temps de veiller sur l’eau"
   },
   "legenda": {
-   "pt": "O título em quéchua resume o mês: hora de regar o milho, época de calor e de pouca água. É mais uma página do calendário do campo de Guamán Poma. O manuscrito, com cerca de quatrocentos desenhos de página inteira, ficou esquecido em Copenhague até ser achado em 1908.",
-   "en": "The heading in Quechua sums up the month: time to water the maize, a season of heat and scarce water. This is another page from Guamán Poma’s farming calendar. The manuscript, with about four hundred full-page drawings, lay forgotten in Copenhagen until it was found in 1908.",
-   "es": "El título en quechua resume el mes: hora de regar el maíz, época de calor y de poca agua. Es otra página del calendario del campo de Guamán Poma. El manuscrito, con unos cuatrocientos dibujos de página entera, quedó olvidado en Copenhague hasta que lo hallaron en 1908.",
-   "fr": "Le titre en quechua résume le mois : arroser le maïs, saison de chaleur et d’eau rare. C’est une autre page du calendrier agricole de Guamán Poma. Le manuscrit, avec près de quatre cents dessins en pleine page, resta oublié à Copenhague jusqu’à sa découverte en 1908."
+   "pt": "Uma mulher abre caminho para a água que sai de um tanque de pedra e corre entre os pés de milho. Dentro do tanque está escrito: água do poço para regar. O título, em quéchua, fala de calor e pouca água. O manuscrito de Guamán Poma ficou esquecido em Copenhague até ser achado em 1908.",
+   "en": "A woman opens a path for the water that leaves a stone tank and runs among the maize plants. Inside the tank is written: water from the well for irrigation. The heading, in Quechua, speaks of heat and scarce water. Guamán Poma’s manuscript lay forgotten in Copenhagen until it was found in 1908.",
+   "es": "Una mujer abre camino al agua que sale de un estanque de piedra y corre entre las matas de maíz. Dentro del estanque está escrito: agua del pozo para regar. El título, en quechua, habla de calor y poca agua. El manuscrito de Guamán Poma quedó olvidado en Copenhague hasta que lo hallaron en 1908.",
+   "fr": "Une femme ouvre un passage à l’eau qui sort d’un bassin de pierre et court entre les pieds de maïs. Dans le bassin, on lit : eau du puits pour arroser. Le titre, en quechua, parle de chaleur et d’eau rare. Le manuscrit de Guamán Poma resta oublié à Copenhague jusqu’à sa découverte en 1908."
   },
   "importa": {
    "pt": "Nos Andes, regar na seca exige canal, vigia e acordo entre vizinhos. A página guarda esse saber sobre a água, e volta a interessar quando o clima aperta de novo.",
@@ -2798,10 +2858,10 @@
    "fr": "Dans les Andes, arroser à la saison sèche demande des canaux, de la vigilance et l’accord des voisins. La page garde ce savoir de l’eau, qui redevient précieux quand le climat se durcit."
   },
   "alt": {
-   "pt": "Desenho a traço de página inteira, com título em quéchua no alto, sobre a rega do milho em novembro",
-   "en": "Full-page line drawing, with a Quechua heading at the top, about watering maize in November",
-   "es": "Dibujo a línea de página entera, con título en quechua en lo alto, sobre el riego del maíz en noviembre",
-   "fr": "Dessin au trait en pleine page, avec un titre en quechua en haut, sur l’arrosage du maïs en novembre"
+   "pt": "Desenho a traço: uma mulher de trança rega um campo de milho novo com a água de um tanque de pedra, sob o Sol e montanhas",
+   "en": "Line drawing: a woman with a braid waters a field of young maize from a stone tank, under the Sun and mountains",
+   "es": "Dibujo a línea: una mujer de trenza riega un campo de maíz joven con el agua de un estanque de piedra, bajo el Sol y montañas",
+   "fr": "Dessin au trait : une femme à tresse arrose un champ de jeune maïs avec l’eau d’un bassin de pierre, sous le Soleil et des montagnes"
   },
   "aviso": "",
   "fontes": [
@@ -2857,10 +2917,10 @@
    "fr": "Le vacher du sertão, en pied"
   },
   "legenda": {
-   "pt": "Chapéu, casaco e calça da mesma cor de terra, e na mão uma vara mais alta que ele. A legenda inglesa explica: é um sertanejo, que leva o gado do sertão de Pernambuco. Charles Landseer veio ao Brasil em 1825 como artista da missão diplomática de Charles Stuart.",
-   "en": "Hat, jacket and trousers all the colour of earth, and in his hand a pole taller than he is. The English caption explains that he is a sertanejo, who drives cattle from the backlands of Pernambuco. Charles Landseer came to Brazil in 1825 as artist to Charles Stuart’s diplomatic mission.",
-   "es": "Sombrero, chaqueta y pantalón del mismo color tierra, y en la mano una vara más alta que él. La leyenda inglesa explica: es un sertanejo, que lleva el ganado del sertón de Pernambuco. Charles Landseer vino a Brasil en 1825 como artista de la misión diplomática de Charles Stuart.",
-   "fr": "Chapeau, veste et pantalon couleur de terre, et à la main une perche plus haute que lui. La légende anglaise l’explique : c’est un sertanejo, qui mène le bétail du sertão de Pernambouc. Charles Landseer vint au Brésil en 1825 comme artiste de la mission diplomatique de Charles Stuart."
+   "pt": "Chapéu, casaco e calça da mesma cor de terra, e na mão uma vara com ponta de metal, bem mais alta que ele. A legenda inglesa explica: é um sertanejo, que leva o gado do sertão de Pernambuco. Charles Landseer veio ao Brasil em 1825 como artista da missão diplomática de Charles Stuart.",
+   "en": "Hat, jacket and trousers all the colour of earth, and in his hand a metal-tipped pole much taller than he is. The English caption explains that he is a sertanejo, who drives cattle from the backlands of Pernambuco. Charles Landseer came to Brazil in 1825 as artist to Charles Stuart’s diplomatic mission.",
+   "es": "Sombrero, chaqueta y pantalón del mismo color tierra, y en la mano una vara con punta de metal, mucho más alta que él. La leyenda inglesa explica: es un sertanejo, que lleva el ganado del sertón de Pernambuco. Charles Landseer vino a Brasil en 1825 como artista de la misión diplomática de Charles Stuart.",
+   "fr": "Chapeau, veste et pantalon couleur de terre, et à la main une perche à pointe de métal, bien plus haute que lui. La légende anglaise l’explique : c’est un sertanejo, qui mène le bétail du sertão de Pernambouc. Charles Landseer vint au Brésil en 1825 comme artiste de la mission diplomatique de Charles Stuart."
   },
   "importa": {
    "pt": "O homem está de pé, sozinho e sem enfeite, olhado com respeito. Foi gente assim que abriu os caminhos do interior do Nordeste, e poucos viajantes pararam para retratá-la.",
@@ -2869,10 +2929,10 @@
    "fr": "L’homme se tient seul, sans ornement, regardé avec respect. Des gens comme lui ouvrirent les chemins de l’intérieur du Nordeste, et peu de voyageurs s’arrêtèrent pour les représenter."
   },
   "alt": {
-   "pt": "Homem de pé com chapéu e roupa marrom, segurando uma vara comprida, em campo claro com poucas plantas",
-   "en": "Man standing in a hat and brown clothes, holding a long pole, on pale ground with a few plants",
-   "es": "Hombre de pie con sombrero y ropa marrón, con una vara larga, en un campo claro con pocas plantas",
-   "fr": "Homme debout en chapeau et habits bruns, tenant une longue perche, sur un sol clair avec quelques plantes"
+   "pt": "Homem de pé com chapéu e roupa de couro marrom, segurando uma vara comprida de ponta fina, em campo aberto com poucas plantas",
+   "en": "Man standing in a hat and brown leather clothes, holding a long thin-tipped pole, in open country with a few plants",
+   "es": "Hombre de pie con sombrero y ropa de cuero marrón, con una vara larga de punta fina, en campo abierto con pocas plantas",
+   "fr": "Homme debout en chapeau et vêtements de cuir brun, tenant une longue perche à pointe fine, en terrain ouvert avec quelques plantes"
   },
   "aviso": "",
   "fontes": [
@@ -2929,10 +2989,10 @@
    "fr": "D’où venait l’eau de Rio"
   },
   "legenda": {
-   "pt": "Mata alta e escura, um riacho que desce pelas pedras e um pouco de sol lá no fundo. O lugar se chamava Mãe d’Água. Félix-Émile Taunay, francês que viveu e morreu no Rio, ensinava pintura de paisagem na academia da cidade e pintou a floresta em volta dela.",
-   "en": "Tall, dark forest, a stream running down over rocks and a little sun far beyond. The place was called Mãe d’Água, Mother of Water. Félix-Émile Taunay, a Frenchman who lived and died in Rio, taught landscape painting at the city’s academy and painted the forest around it.",
-   "es": "Selva alta y oscura, un arroyo que baja entre piedras y un poco de sol al fondo. El lugar se llamaba Mãe d’Água, Madre del Agua. Félix-Émile Taunay, francés que vivió y murió en Río, enseñaba pintura de paisaje en la academia de la ciudad y pintó la selva cercana.",
-   "fr": "Une forêt haute et sombre, un ruisseau qui descend sur les pierres et un peu de soleil au loin. Le lieu s’appelait Mãe d’Água, Mère de l’Eau. Félix-Émile Taunay, Français qui vécut et mourut à Rio, enseignait le paysage à l’académie de la ville et peignit la forêt voisine."
+   "pt": "A água desce pela rocha, encontra um muro e cai em fios num poço. À direita há uma casinha coberta de verde; na pedra, gente pequenina descansa, com a mata alta em volta. O lugar se chamava Mãe d’Água. Félix-Émile Taunay, francês que viveu e morreu no Rio, ensinava pintura de paisagem na academia da cidade.",
+   "en": "Water runs down the rock, meets a wall and drops in threads into a pool. On the right is a small house covered in green; on the stone, tiny people rest, with tall forest all around. The place was called Mãe d’Água, Mother of Water. Félix-Émile Taunay, a Frenchman who lived and died in Rio, taught landscape painting there.",
+   "es": "El agua baja por la roca, encuentra un muro y cae en hilos en un pozo. A la derecha hay una casita cubierta de verde; en la piedra, gente pequeñita descansa, con la selva alta alrededor. El lugar se llamaba Mãe d’Água, Madre del Agua. Félix-Émile Taunay, francés que vivió y murió en Río, enseñaba allí pintura de paisaje.",
+   "fr": "L’eau descend sur la roche, rencontre un mur et tombe en filets dans un bassin. À droite, une maisonnette couverte de verdure ; sur la pierre, de petits personnages se reposent, entourés d’une haute forêt. Le lieu s’appelait Mãe d’Água, Mère de l’Eau. Félix-Émile Taunay, Français qui vécut et mourut à Rio, y enseignait le paysage."
   },
   "importa": {
    "pt": "Taunay também pintou uma mata do Rio virando carvão. Vistas juntas, as telas mostram um pintor atento ao que a cidade gastava, num tempo em que quase ninguém falava em proteger floresta.",
@@ -2941,10 +3001,10 @@
    "fr": "Taunay peignit aussi une forêt de Rio réduite en charbon. Vues ensemble, les toiles montrent un peintre attentif à ce que la ville consommait, quand presque personne ne parlait de protéger la forêt."
   },
   "alt": {
-   "pt": "Pintura vertical de mata fechada com árvores altas e um riacho que cai entre pedras",
-   "en": "Vertical painting of dense forest with tall trees and a stream falling between rocks",
-   "es": "Pintura vertical de selva cerrada con árboles altos y un arroyo que cae entre piedras",
-   "fr": "Peinture verticale d’une forêt dense avec de grands arbres et un ruisseau qui tombe entre les rochers"
+   "pt": "Pintura vertical de mata alta com uma rocha por onde desce água, um muro baixo com três fios de água, uma casinha e pessoas pequenas",
+   "en": "Vertical painting of tall forest with water running down a rock, a low wall with three threads of water, a small house and tiny people",
+   "es": "Pintura vertical de selva alta con agua que baja por una roca, un muro bajo con tres hilos de agua, una casita y personas pequeñas",
+   "fr": "Peinture verticale d’une haute forêt avec de l’eau qui descend sur la roche, un muret aux trois filets d’eau, une maisonnette et de petits personnages"
   },
   "aviso": "",
   "fontes": [
@@ -3001,10 +3061,10 @@
    "fr": "Chachapoyas, village par village"
   },
   "legenda": {
-   "pt": "Rios em verde, caminhos e dezenas de povoados com nome, na região de Chachapoyas, onde os Andes descem para a Amazônia. À esquerda, uma lista explica os sinais. O mapa nasceu da viagem que o bispo Martínez Compañón começou em junho de 1782 para percorrer a sua enorme diocese.",
-   "en": "Rivers in green, roads and dozens of named settlements in the region of Chachapoyas, where the Andes drop towards the Amazon. On the left, a list explains the signs. The map came out of the journey Bishop Martínez Compañón began in June 1782 to cover his enormous diocese.",
-   "es": "Ríos en verde, caminos y decenas de pueblos con nombre, en la región de Chachapoyas, donde los Andes bajan hacia la Amazonía. A la izquierda, una lista explica los signos. El mapa nació del viaje que el obispo Martínez Compañón empezó en junio de 1782 para recorrer su enorme diócesis.",
-   "fr": "Des rivières en vert, des chemins et des dizaines de villages nommés, dans la région de Chachapoyas, où les Andes descendent vers l’Amazonie. À gauche, une liste explique les signes. La carte est née du voyage commencé en juin 1782 par l’évêque Martínez Compañón dans son immense diocèse."
+   "pt": "Rios em verde e dezenas de povoados com nome, na região de Chachapoyas, onde os Andes descem para a Amazônia. À esquerda, uma lista explica os sinais: cidade, missão, fazenda, pouso. O mapa nasceu da viagem que o bispo Martínez Compañón começou em junho de 1782 para percorrer a sua enorme diocese.",
+   "en": "Rivers in green and dozens of named settlements in the region of Chachapoyas, where the Andes drop towards the Amazon. On the left, a list explains the signs: city, mission, estate, wayside inn. The map came out of the journey Bishop Martínez Compañón began in June 1782 to cover his enormous diocese.",
+   "es": "Ríos en verde y decenas de pueblos con nombre, en la región de Chachapoyas, donde los Andes bajan hacia la Amazonía. A la izquierda, una lista explica los signos: ciudad, misión, hacienda, tambo. El mapa nació del viaje que el obispo Martínez Compañón empezó en junio de 1782 para recorrer su enorme diócesis.",
+   "fr": "Des rivières en vert et des dizaines de villages nommés, dans la région de Chachapoyas, où les Andes descendent vers l’Amazonie. À gauche, une liste explique les signes : ville, mission, domaine, relais. La carte est née du voyage commencé en juin 1782 par l’évêque Martínez Compañón dans son immense diocèse."
   },
   "importa": {
    "pt": "A obra toda tem nove volumes e mais de mil e quatrocentas imagens, quase sem texto: gente, bichos, plantas, música e mapas. O bispo a chamava de museu, um museu feito de papel.",
@@ -3074,10 +3134,10 @@
    "fr": "Deux convois se rencontrent sur la rive"
   },
   "legenda": {
-   "pt": "Canoas com bandeiras encostadas na areia, uma barraca, panelas no fogo e muita gente reunida. As monções eram viagens de canoa entre Porto Feliz e Cuiabá, no século 18 e no começo do 19. Oscar Pereira da Silva pintou a cena em 1920, apoiado nos desenhistas da expedição Langsdorff.",
-   "en": "Canoes with flags drawn up on the sand, a tent, pots on the fire and a crowd of people. The monções were canoe journeys between Porto Feliz and Cuiabá in the 18th and early 19th centuries. Oscar Pereira da Silva painted this in 1920, drawing on the artists of the Langsdorff expedition.",
-   "es": "Canoas con banderas varadas en la arena, una tienda, ollas al fuego y mucha gente reunida. Las monções eran viajes en canoa entre Porto Feliz y Cuiabá, en el siglo XVIII y comienzos del XIX. Oscar Pereira da Silva pintó la escena en 1920, apoyado en los dibujantes de la expedición Langsdorff.",
-   "fr": "Des canoës à drapeaux tirés sur le sable, une tente, des marmites sur le feu et une foule réunie. Les monções étaient des voyages en canoë entre Porto Feliz et Cuiabá, au XVIIIe et au début du XIXe siècle. Oscar Pereira da Silva peignit la scène en 1920, d’après les dessinateurs de l’expédition Langsdorff."
+   "pt": "No centro, homens vestidos de paletó conversam de pé. Na frente, no chão e junto às panelas, estão homens negros e uma mulher que cozinha. O quadro não diz quem são, mas nas monções, as viagens de canoa de Porto Feliz a Cuiabá, muita gente ia à força. Oscar Pereira da Silva imaginou a cena em 1920.",
+   "en": "In the centre, men in jackets stand talking. In front, on the ground and by the cooking pots, are Black men and a woman who cooks. The painting does not say who they are, but on the monções, the canoe journeys from Porto Feliz to Cuiabá, many people travelled by force. Oscar Pereira da Silva imagined the scene in 1920.",
+   "es": "En el centro, hombres con chaqueta conversan de pie. Delante, en el suelo y junto a las ollas, hay hombres negros y una mujer que cocina. El cuadro no dice quiénes son, pero en las monções, los viajes en canoa de Porto Feliz a Cuiabá, mucha gente iba a la fuerza. Oscar Pereira da Silva imaginó la escena en 1920.",
+   "fr": "Au centre, des hommes en veste discutent debout. Devant, à terre et près des marmites, se trouvent des hommes noirs et une femme qui cuisine. Le tableau ne dit pas qui ils sont, mais dans les monções, voyages en canoë de Porto Feliz à Cuiabá, beaucoup allaient de force. Oscar Pereira da Silva imagina la scène en 1920."
   },
   "importa": {
    "pt": "Os rios foram a estrada do interior do Brasil antes de haver estrada. A tela leva para um quadro grande o que os viajantes tinham rabiscado em caderno, quase cem anos antes.",
@@ -3086,10 +3146,10 @@
    "fr": "Les rivières furent la route de l’intérieur du Brésil avant les routes. La toile transpose en grand ce que des voyageurs avaient esquissé dans leurs carnets presque cent ans plus tôt."
   },
   "alt": {
-   "pt": "Pintura de uma praia de rio com canoas embandeiradas, uma barraca, grupos de pessoas e gente cozinhando",
-   "en": "Painting of a river beach with flagged canoes, a tent, groups of people and some cooking",
-   "es": "Pintura de una playa de río con canoas embanderadas, una tienda, grupos de personas y gente cocinando",
-   "fr": "Peinture d’une rive avec des canoës pavoisés, une tente, des groupes de personnes et des gens qui cuisinent"
+   "pt": "Pintura de uma praia de rio: homens de pé conversam no centro, homens negros sentados e uma mulher na panela em primeiro plano, canoas com bandeiras à direita",
+   "en": "Painting of a river beach: men stand talking in the centre, seated Black men and a woman at a cooking pot in the foreground, canoes with flags on the right",
+   "es": "Pintura de una playa de río: hombres de pie conversan en el centro, hombres negros sentados y una mujer ante la olla en primer plano, canoas con banderas a la derecha",
+   "fr": "Peinture d’une plage de rivière : des hommes debout discutent au centre, des hommes noirs assis et une femme devant la marmite au premier plan, des canoës à drapeaux à droite"
   },
   "aviso": {
    "pt": "Cena imaginada em 1920 para celebrar São Paulo; as monções usavam trabalho forçado de indígenas e negros.",
@@ -3173,6 +3233,8 @@
    "https://www.unesco.at/en/communication/documentary-heritage/memory-of-the-world-in-austria/tabula-peutingeriana",
    "https://artsandculture.google.com/asset/vodnik-s-copy-of-the-tabula-pentingeriana-valentin-vodnik/fQHcxVUaUc7Q3Q",
    "https://www.livius.org/articles/concept/peutinger-map/"
-  ]
+  ],
+  "fora": true,
+  "motivo": "Ilegível: a versão da página tem 1600 por 122 pixels, e nenhuma parte dela serve com recorte. Volta se alguém gerar um pedaço, como a Itália, a partir do original de 26 mil pixels."
  }
 ]

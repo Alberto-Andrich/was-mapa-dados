@@ -1,0 +1,240 @@
+@meta
+nome=Kamoya Kimeu
+slug=kamoya-kimeu
+genero=m
+curto=Kimeu
+categorias=Ciência
+ordem=Kimeu, Kamoya
+paises=ke tz et
+pais=ke
+nasc=1938
+morte=2022-07-20
+sameAs=https://en.wikipedia.org/wiki/Kamoya_Kimeu
+arq1=Em - Homo erectus, Turkana boy - 1.jpg
+arq2=Homo habilis KNM ER 1813.jpg
+bbox=30,42,-6,8
+pts=37.6,-1.8,Makueni,r;35.35,-2.99,Olduvai,l;35.95,-2.35,Natron,l;36.0,5.4,Omo Kibish,l;36.3,3.95,Koobi Fora,r;35.9,4.15,Nariokotome,l;36.07,2.4,Kanapoi,l
+@nacionalidade
+Quênia
+Kenya
+Kenia
+Kenya
+@resumo
+Caçador de fósseis do Quênia, do povo kamba. Entrou no trabalho em 1960 pensando que ia abrir covas e virou chefe de uma equipe que mudou a história da nossa família. Em 1984, viu numa encosta de pedras o pedacinho de osso que levou ao menino de Turkana.
+Fossil hunter from Kenya, of the Kamba people. He took the job in 1960 thinking he would be digging graves and came to lead a team that changed the story of our family. In 1984, on a stony slope, he spotted the scrap of bone that led to Turkana Boy.
+Buscador de fósiles de Kenia, del pueblo kamba. Entró a trabajar en 1960 creyendo que iba a abrir tumbas y acabó al frente de un equipo que cambió la historia de nuestra familia. En 1984 vio en una ladera de piedras el trocito de hueso que llevó al niño de Turkana.
+Chercheur de fossiles kényan, du peuple kamba. Embauché en 1960, il croyait devoir creuser des tombes ; il finit à la tête d'une équipe qui changea l'histoire de notre famille. En 1984, sur une pente caillouteuse, il vit le petit bout d'os qui mena au garçon de Turkana.
+@seo_t
+Kamoya Kimeu e o menino de Turkana | WAS
+Kamoya Kimeu and Turkana Boy | WAS
+Kamoya Kimeu y el niño de Turkana | WAS
+Kamoya Kimeu et le garçon de Turkana | WAS
+@seo_d
+Quem foi Kamoya Kimeu: o queniano que lia o chão, chefiou a equipe dos Leakey e achou em 1984 o começo do esqueleto do menino de Turkana, no Quênia.
+Who was Kamoya Kimeu: the Kenyan who could read the ground, led the Leakeys' field team and in 1984 found the first piece of the Turkana Boy skeleton.
+Quién fue Kamoya Kimeu: el keniano que leía el suelo, dirigió el equipo de los Leakey y halló en 1984 el inicio del esqueleto del niño de Turkana.
+Qui était Kamoya Kimeu : le Kényan qui lisait le sol, dirigea l'équipe des Leakey et trouva en 1984 le premier os du garçon de Turkana.
+@headline
+Kamoya Kimeu, o homem que sabia ler o chão
+Kamoya Kimeu, the man who could read the ground
+Kamoya Kimeu, el hombre que sabía leer el suelo
+Kamoya Kimeu, l'homme qui savait lire le sol
+@lead
+Ele andava devagar, de cabeça baixa, olhando cada pedra. Onde os outros viam cascalho, Kamoya Kimeu via um dente, um pedaço de mandíbula, a borda de um crânio. Aprendeu a ler o terreno quando garoto, levando os animais atrás de água. Depois usou esse saber em Olduvai, no vale do Omo e em volta do lago Turkana. Alguns dos fósseis mais importantes da nossa história passaram primeiro pelos olhos dele.
+He walked slowly, head down, looking at every stone. Where others saw gravel, Kamoya Kimeu saw a tooth, a piece of jaw, the edge of a skull. He had learned to read the land as a boy, leading the animals to water. Later he used that knowledge at Olduvai, in the Omo valley and around Lake Turkana. Some of the most important fossils of our story passed first before his eyes.
+Caminaba despacio, con la cabeza baja, mirando cada piedra. Donde otros veían grava, Kamoya Kimeu veía un diente, un trozo de mandíbula, el borde de un cráneo. Aprendió a leer el terreno de niño, llevando los animales en busca de agua. Después usó ese saber en Olduvai, en el valle del Omo y alrededor del lago Turkana. Algunos de los fósiles más importantes de nuestra historia pasaron primero por sus ojos.
+Il marchait lentement, tête baissée, en regardant chaque pierre. Là où d'autres voyaient du gravier, Kamoya Kimeu voyait une dent, un morceau de mâchoire, le bord d'un crâne. Enfant, il avait appris à lire le terrain en menant les bêtes vers l'eau. Il se servit de ce savoir à Olduvai, dans la vallée de l'Omo et autour du lac Turkana. Certains des fossiles les plus importants de notre histoire sont d'abord passés sous ses yeux.
+@foto
+Esqueleto fóssil do menino de Turkana, quase completo, montado em pé
+Fossil skeleton of Turkana Boy, almost complete, mounted standing
+Esqueleto fósil del niño de Turkana, casi completo, montado de pie
+Squelette fossile du garçon de Turkana, presque complet, monté debout
+O menino de Turkana, Homo erectus. O primeiro pedaço foi visto por Kimeu em 1984. Não achamos retrato dele com licença livre. Foto de Emőke Dénes, CC BY-SA 4.0, via Wikimedia Commons.
+Turkana Boy, Homo erectus. Kimeu spotted the first piece in 1984. We found no freely licensed portrait of him. Photo by Emőke Dénes, CC BY-SA 4.0, via Wikimedia Commons.
+El niño de Turkana, Homo erectus. Kimeu vio el primer trozo en 1984. No encontramos un retrato suyo con licencia libre. Foto de Emőke Dénes, CC BY-SA 4.0, vía Wikimedia Commons.
+Le garçon de Turkana, Homo erectus. Kimeu en vit le premier morceau en 1984. Nous n'avons pas trouvé de portrait de lui sous licence libre. Photo d'Emőke Dénes, CC BY-SA 4.0, via Wikimedia Commons.
+@foto2
+Crânio fóssil de Homo habilis
+Fossil skull of Homo habilis
+Cráneo fósil de Homo habilis
+Crâne fossile d'Homo habilis
+O crânio KNM-ER 1813, achado por Kimeu em Koobi Fora em 1973. Foto de Akrasia25, 2018, CC BY-SA 4.0, via Wikimedia Commons.
+Skull KNM-ER 1813, found by Kimeu at Koobi Fora in 1973. Photo by Akrasia25, 2018, CC BY-SA 4.0, via Wikimedia Commons.
+El cráneo KNM-ER 1813, hallado por Kimeu en Koobi Fora en 1973. Foto de Akrasia25, 2018, CC BY-SA 4.0, vía Wikimedia Commons.
+Le crâne KNM-ER 1813, trouvé par Kimeu à Koobi Fora en 1973. Photo d'Akrasia25, 2018, CC BY-SA 4.0, via Wikimedia Commons.
+@fatos
+Kamoya Kimeu
+Kamoya Kimeu
+Kamoya Kimeu
+Kamoya Kimeu
+Por volta de 1938, em Makueni, no Quênia
+About 1938, in Makueni, Kenya
+Hacia 1938, en Makueni, Kenia
+Vers 1938, à Makueni, au Kenya
+20 de julho de 2022, em Nairóbi
+20 July 2022, in Nairobi
+20 de julio de 2022, en Nairobi
+20 juillet 2022, à Nairobi
+Caçador de fósseis e curador dos Museus Nacionais do Quênia
+Fossil hunter and curator at the National Museums of Kenya
+Buscador de fósiles y conservador de los Museos Nacionales de Kenia
+Chercheur de fossiles et conservateur aux Musées nationaux du Kenya
+Achou o primeiro pedaço do menino de Turkana, em 1984
+Found the first piece of Turkana Boy, in 1984
+Halló el primer trozo del niño de Turkana, en 1984
+Trouva le premier morceau du garçon de Turkana, en 1984
+@s covas
+O emprego que parecia de coveiro
+The job that sounded like grave digging
+El empleo que parecía de sepulturero
+L'emploi qui ressemblait à celui d'un fossoyeur
+Kamoya nasceu em Makueni, no sul do Quênia, filho de um criador de cabras. Estudou numa escola primária de missão e saiu no começo da adolescência. Falava kamba, suaíli, quicuio e inglês.
+Kamoya was born in Makueni, in southern Kenya, the son of a goat herder. He went to a mission primary school and left in his early teens. He spoke Kamba, Swahili, Kikuyu and English.
+Kamoya nació en Makueni, en el sur de Kenia, hijo de un criador de cabras. Estudió en una escuela primaria de misión y la dejó al comienzo de la adolescencia. Hablaba kamba, suajili, kikuyu e inglés.
+Kamoya naquit à Makueni, dans le sud du Kenya, fils d'un éleveur de chèvres. Il fréquenta l'école primaire d'une mission et la quitta au début de l'adolescence. Il parlait kamba, swahili, kikuyu et anglais.
+Em 1960, Louis Leakey procurava gente para cavar ossos em Olduvai, na atual Tanzânia. Kamoya achou que era para abrir covas. Foi assim mesmo. Louis lhe explicou a evolução, e Mary Leakey, que dirigia a escavação, lhe ensinou as técnicas de escavação.
+In 1960 Louis Leakey was looking for people to dig for bones at Olduvai, in present-day Tanzania. Kamoya thought it meant digging graves. He went all the same. Louis explained evolution to him, and Mary Leakey, who ran the excavation, taught him how to excavate.
+En 1960, Louis Leakey buscaba gente para cavar huesos en Olduvai, en la actual Tanzania. Kamoya creyó que se trataba de abrir tumbas. Fue de todos modos. Louis le explicó la evolución, y Mary Leakey, que dirigía la excavación, le enseñó las técnicas de excavación.
+En 1960, Louis Leakey cherchait des gens pour déterrer des os à Olduvai, dans l'actuelle Tanzanie. Kamoya crut qu'il s'agissait de creuser des tombes. Il y alla quand même. Louis lui expliqua l'évolution, et Mary Leakey, qui dirigeait la fouille, lui apprit les techniques de fouille.
+@s equipe foto stats
+Uma equipe que andava
+A team that walked
+Un equipo que caminaba
+Une équipe qui marchait
+Em janeiro de 1964, perto do lago Natron, veio o primeiro grande achado: uma mandíbula inteira de Paranthropus boisei. Começava ali a parceria com Richard Leakey, filho de Louis e Mary. Ela duraria meio século.
+In January 1964, near Lake Natron, came the first great find: a complete jaw of Paranthropus boisei. It was the start of his partnership with Richard Leakey, son of Louis and Mary. It would last half a century.
+En enero de 1964, cerca del lago Natron, llegó el primer gran hallazgo: una mandíbula entera de Paranthropus boisei. Empezaba allí la alianza con Richard Leakey, hijo de Louis y Mary. Duraría medio siglo.
+En janvier 1964, près du lac Natron, vint la première grande trouvaille : une mâchoire entière de Paranthropus boisei. Ainsi commença son association avec Richard Leakey, fils de Louis et de Mary. Elle allait durer un demi-siècle.
+Kamoya montou e treinou um grupo de quenianos que ficou conhecido como a turma dos hominídeos. O método era andar. Eles percorriam as encostas devagar, olhando cada coisa no chão. Nos anos 1970, em volta do lago Turkana, ele já comandava o acampamento quando Richard estava fora. Em 1973, achou em Koobi Fora o crânio KNM-ER 1813, de quase 2 milhões de anos.
+Kamoya built and trained a group of Kenyans known as the Hominid Gang. Their method was walking. They covered the slopes slowly, looking at every object on the ground. In the 1970s, around Lake Turkana, he was already running the camp when Richard was away. In 1973, at Koobi Fora, he found skull KNM-ER 1813, almost 2 million years old.
+Kamoya formó y entrenó a un grupo de kenianos conocido como la pandilla de los homínidos. El método era caminar. Recorrían las laderas despacio, mirando cada cosa en el suelo. En los años 1970, alrededor del lago Turkana, ya mandaba en el campamento cuando Richard no estaba. En 1973 halló en Koobi Fora el cráneo KNM-ER 1813, de casi 2 millones de años.
+Kamoya forma et entraîna un groupe de Kényans connu sous le nom de bande des hominidés. Leur méthode, c'était la marche. Ils parcouraient les pentes lentement, en regardant chaque chose au sol. Dans les années 1970, autour du lac Turkana, il dirigeait déjà le camp en l'absence de Richard. En 1973, il trouva à Koobi Fora le crâne KNM-ER 1813, vieux de près de 2 millions d'années.
+@s menino
+1984: um osso escuro entre pedras escuras
+1984: a dark bone among dark stones
+1984: un hueso oscuro entre piedras oscuras
+1984 : un os sombre parmi des pierres sombres
+Em 1984, a equipe acampou junto ao rio Nariokotome, a oeste do lago. Kamoya viu na encosta um pedacinho de osso escuro. Era de um crânio. Pelo rádio, avisou Richard Leakey.
+In 1984 the team camped beside the Nariokotome River, west of the lake. On the slope Kamoya saw a small piece of dark bone. It came from a skull. He told Richard Leakey by radio.
+En 1984, el equipo acampó junto al río Nariokotome, al oeste del lago. Kamoya vio en la ladera un trocito de hueso oscuro. Era de un cráneo. Por radio avisó a Richard Leakey.
+En 1984, l'équipe campa au bord de la rivière Nariokotome, à l'ouest du lac. Sur la pente, Kamoya vit un petit bout d'os sombre. Il venait d'un crâne. Par radio, il prévint Richard Leakey.
+A escavação revelou um esqueleto quase completo de Homo erectus. Era de um menino de uns 9 a 11 anos, que viveu há cerca de 1,5 ou 1,6 milhão de anos. É um dos esqueletos mais completos já achados de um antepassado tão antigo.
+The excavation revealed an almost complete skeleton of Homo erectus. It was a boy of about 9 to 11, who lived some 1.5 or 1.6 million years ago. It is one of the most complete skeletons ever found of so old an ancestor.
+La excavación reveló un esqueleto casi completo de Homo erectus. Era un niño de unos 9 a 11 años, que vivió hace alrededor de 1,5 o 1,6 millones de años. Es uno de los esqueletos más completos hallados de un antepasado tan antiguo.
+La fouille révéla un squelette presque complet d'Homo erectus. C'était un garçon de 9 à 11 ans environ, qui vécut il y a quelque 1,5 ou 1,6 million d'années. C'est l'un des squelettes les plus complets jamais trouvés d'un ancêtre aussi ancien.
+@s credito
+De quem é a descoberta?
+Whose discovery is it?
+¿De quién es el descubrimiento?
+À qui revient la découverte ?
+Por muito tempo, os livros deram o achado aos cientistas, e o nome de quem viu o osso ficava numa linha pequena. Com Kamoya, isso começou a mudar. Em 1977 ele se tornou curador dos sítios pré-históricos nos Museus Nacionais do Quênia. Em 1985 recebeu na Casa Branca a medalha John Oliver La Gorce, da National Geographic Society.
+For a long time the books gave the find to the scientists, and the name of the person who saw the bone went into a small line. With Kamoya, that began to change. In 1977 he became curator of prehistoric sites at the National Museums of Kenya. In 1985, at the White House, he received the John Oliver La Gorce Medal of the National Geographic Society.
+Durante mucho tiempo, los libros atribuyeron el hallazgo a los científicos, y el nombre de quien vio el hueso quedaba en una línea pequeña. Con Kamoya eso empezó a cambiar. En 1977 pasó a ser conservador de los sitios prehistóricos en los Museos Nacionales de Kenia. En 1985 recibió en la Casa Blanca la medalla John Oliver La Gorce, de la National Geographic Society.
+Pendant longtemps, les livres attribuèrent la trouvaille aux scientifiques, et le nom de celui qui avait vu l'os tenait dans une petite ligne. Avec Kamoya, cela commença à changer. En 1977, il devint conservateur des sites préhistoriques aux Musées nationaux du Kenya. En 1985, il reçut à la Maison-Blanche la médaille John Oliver La Gorce, de la National Geographic Society.
+Em 1994, com Meave Leakey, participou em Kanapoi dos achados que deram nome a outra espécie, Australopithecus anamensis, de uns 4 milhões de anos. Em 2021, uma universidade americana, a Case Western Reserve, lhe deu o título de doutor. A cerimônia foi acompanhada de Nairóbi.
+In 1994, with Meave Leakey, he took part at Kanapoi in the finds that gave a name to another species, Australopithecus anamensis, some 4 million years old. In 2021 an American university, Case Western Reserve, made him an honorary doctor. He followed the ceremony from Nairobi.
+En 1994, con Meave Leakey, participó en Kanapoi en los hallazgos que dieron nombre a otra especie, Australopithecus anamensis, de unos 4 millones de años. En 2021, una universidad estadounidense, la Case Western Reserve, le dio el título de doctor honoris causa. Siguió la ceremonia desde Nairobi.
+En 1994, avec Meave Leakey, il participa à Kanapoi aux trouvailles qui donnèrent son nom à une autre espèce, Australopithecus anamensis, vieille d'environ 4 millions d'années. En 2021, une université américaine, Case Western Reserve, le fit docteur honoris causa. Il suivit la cérémonie depuis Nairobi.
+@stats
+21 | anos, a idade dele em 1960, quando começou em Olduvai | years old in 1960, when he started at Olduvai | años tenía en 1960, cuando empezó en Olduvai | ans en 1960, quand il débuta à Olduvai
+1964 | o ano da mandíbula do lago Natron | the year of the Lake Natron jaw | el año de la mandíbula del lago Natron | l'année de la mâchoire du lac Natron
+1984 | o ano do menino de Turkana | the year of Turkana Boy | el año del niño de Turkana | l'année du garçon de Turkana
+2 | primatas fósseis levam o nome dele | fossil primates bear his name | primates fósiles llevan su nombre | primates fossiles portent son nom
+@confirmado
+Kimeu viu em 1984 o primeiro pedaço do esqueleto KNM-WT 15000, o menino de Turkana.
+In 1984 Kimeu spotted the first piece of skeleton KNM-WT 15000, Turkana Boy.
+Kimeu vio en 1984 el primer trozo del esqueleto KNM-WT 15000, el niño de Turkana.
+Kimeu vit en 1984 le premier morceau du squelette KNM-WT 15000, le garçon de Turkana.
+Achou a mandíbula do lago Natron em 1964 e o crânio KNM-ER 1813 em 1973.
+He found the Lake Natron jaw in 1964 and skull KNM-ER 1813 in 1973.
+Halló la mandíbula del lago Natron en 1964 y el cráneo KNM-ER 1813 en 1973.
+Il trouva la mâchoire du lac Natron en 1964 et le crâne KNM-ER 1813 en 1973.
+Recebeu a medalha La Gorce em 1985.
+He received the La Gorce Medal in 1985.
+Recibió la medalla La Gorce en 1985.
+Il reçut la médaille La Gorce en 1985.
+@nao
+A data de nascimento. Ele mesmo não a sabia ao certo e calculava ter uns 84 anos em 2022.
+His date of birth. He did not know it for certain and reckoned he was about 84 in 2022.
+La fecha de nacimiento. Él mismo no la sabía con certeza y calculaba tener unos 84 años en 2022.
+Sa date de naissance. Lui-même ne la connaissait pas avec certitude et pensait avoir environ 84 ans en 2022.
+O dia da morte. A maioria das fontes dá 20 de julho de 2022; a revista Nature Ecology & Evolution dá 21.
+The day he died. Most sources give 20 July 2022; the journal Nature Ecology & Evolution gives the 21st.
+El día de la muerte. La mayoría de las fuentes da el 20 de julio de 2022; la revista Nature Ecology & Evolution da el 21.
+Le jour de sa mort. La plupart des sources donnent le 20 juillet 2022 ; la revue Nature Ecology & Evolution donne le 21.
+@espec
+Quantos fósseis ele achou no total. Ninguém publicou uma conta fechada.
+How many fossils he found in all. No one has published a full count.
+Cuántos fósiles halló en total. Nadie ha publicado una cuenta cerrada.
+Combien de fossiles il trouva en tout. Personne n'a publié de compte complet.
+@mapa
+No mapa: de Olduvai ao lago Turkana
+On the map: from Olduvai to Lake Turkana
+En el mapa: de Olduvai al lago Turkana
+Sur la carte : d'Olduvai au lac Turkana
+Os pontos mostram a terra natal e os lugares dos achados, no Quênia, na Tanzânia e na Etiópia. As posições são aproximadas.
+The points show his birthplace and the places of the finds, in Kenya, Tanzania and Ethiopia. Positions are approximate.
+Los puntos muestran su tierra natal y los lugares de los hallazgos, en Kenia, Tanzania y Etiopía. Las posiciones son aproximadas.
+Les points montrent sa terre natale et les lieux des trouvailles, au Kenya, en Tanzanie et en Éthiopie. Les positions sont approximatives.
+Mapa da África oriental com Makueni, Olduvai, Natron, Omo Kibish, Koobi Fora, Nariokotome e Kanapoi
+Map of East Africa with Makueni, Olduvai, Natron, Omo Kibish, Koobi Fora, Nariokotome and Kanapoi
+Mapa de África oriental con Makueni, Olduvai, Natron, Omo Kibish, Koobi Fora, Nariokotome y Kanapoi
+Carte de l'Afrique de l'Est avec Makueni, Olduvai, Natron, Omo Kibish, Koobi Fora, Nariokotome et Kanapoi
+Os lugares de Kamoya Kimeu. Pontos aproximados.
+The places of Kamoya Kimeu. Approximate points.
+Los lugares de Kamoya Kimeu. Puntos aproximados.
+Les lieux de Kamoya Kimeu. Points approximatifs.
+@feitos
+O menino de Turkana
+Turkana Boy
+El niño de Turkana
+Le garçon de Turkana
+O pedaço que ele viu levou a um dos esqueletos antigos mais completos que se conhecem.
+The piece he spotted led to one of the most complete ancient skeletons known.
+El trozo que vio llevó a uno de los esqueletos antiguos más completos que se conocen.
+Le morceau qu'il vit mena à l'un des squelettes anciens les plus complets que l'on connaisse.
+A escola de campo
+A school in the field
+La escuela de campo
+Une école de terrain
+Treinou os quenianos que, com ele, acharam boa parte dos fósseis do lago Turkana.
+He trained the Kenyans who, with him, found many of the fossils of Lake Turkana.
+Entrenó a los kenianos que, con él, hallaron buena parte de los fósiles del lago Turkana.
+Il forma les Kényans qui, avec lui, trouvèrent une bonne part des fossiles du lac Turkana.
+O nome no crédito
+A name in the credits
+El nombre en el crédito
+Un nom au générique
+Foi dos primeiros caçadores de fósseis da África oriental a receber reconhecimento formal.
+He was among the first East African fossil hunters to receive formal recognition.
+Fue de los primeros buscadores de fósiles de África oriental en recibir reconocimiento formal.
+Il fut l'un des premiers chercheurs de fossiles d'Afrique de l'Est à recevoir une reconnaissance officielle.
+@tl
+1938 | Nasce em Makueni, por volta desse ano. | Born in Makueni, about this year. | Nace en Makueni, hacia ese año. | Naît à Makueni, vers cette année-là.
+1960 | Começa a trabalhar em Olduvai com os Leakey. | Starts work at Olduvai with the Leakeys. | Empieza a trabajar en Olduvai con los Leakey. | Commence à travailler à Olduvai avec les Leakey.
+1964 | Acha a mandíbula do lago Natron. | Finds the Lake Natron jaw. | Halla la mandíbula del lago Natron. | Trouve la mâchoire du lac Natron.
+1973 | Acha o crânio KNM-ER 1813, em Koobi Fora. | Finds skull KNM-ER 1813 at Koobi Fora. | Halla el cráneo KNM-ER 1813, en Koobi Fora. | Trouve le crâne KNM-ER 1813 à Koobi Fora.
+1977 | Torna-se curador nos Museus Nacionais do Quênia. | Becomes a curator at the National Museums of Kenya. | Pasa a ser conservador en los Museos Nacionales de Kenia. | Devient conservateur aux Musées nationaux du Kenya.
+1984 | Vê o primeiro osso do menino de Turkana. | Spots the first bone of Turkana Boy. | Ve el primer hueso del niño de Turkana. | Voit le premier os du garçon de Turkana.
+1985 | Recebe a medalha La Gorce na Casa Branca. | Receives the La Gorce Medal at the White House. | Recibe la medalla La Gorce en la Casa Blanca. | Reçoit la médaille La Gorce à la Maison-Blanche.
+1994 | Participa dos achados de Kanapoi. | Takes part in the Kanapoi finds. | Participa en los hallazgos de Kanapoi. | Participe aux trouvailles de Kanapoi.
+2021 | Recebe o doutorado honorário. | Receives an honorary doctorate. | Recibe el doctorado honoris causa. | Reçoit un doctorat honoris causa.
+2022 | Morre em Nairóbi. | Dies in Nairobi. | Muere en Nairobi. | Meurt à Nairobi.
+@legado
+Dois primatas fósseis têm o nome dele: Kamoyapithecus hamiltoni e Cercopithecoides kimeui. Quem trabalhou a seu lado, como Louise Leakey, o descreve como o centro da equipe. Richard Leakey dizia que aquilo não era mágica, e sim conhecimento acumulado.
+Two fossil primates bear his name: Kamoyapithecus hamiltoni and Cercopithecoides kimeui. Those who worked beside him, such as Louise Leakey, describe him as the heart of the team. Richard Leakey used to say that it was not magic but knowledge built up over time.
+Dos primates fósiles llevan su nombre: Kamoyapithecus hamiltoni y Cercopithecoides kimeui. Quienes trabajaron a su lado, como Louise Leakey, lo describen como el centro del equipo. Richard Leakey decía que aquello no era magia, sino conocimiento acumulado.
+Deux primates fossiles portent son nom : Kamoyapithecus hamiltoni et Cercopithecoides kimeui. Ceux qui travaillèrent à ses côtés, comme Louise Leakey, le décrivent comme le cœur de l'équipe. Richard Leakey disait que ce n'était pas de la magie, mais un savoir accumulé.
+@porque
+Porque o que ele aprendeu cuidando dos animais, sem diploma, ajudou a contar de onde viemos todos nós.
+Because what he learned herding animals, with no diploma, helped to tell where all of us come from.
+Porque lo que aprendió cuidando animales, sin diploma, ayudó a contar de dónde venimos todos.
+Parce que ce qu'il apprit en gardant les bêtes, sans diplôme, aida à raconter d'où nous venons tous.
+@botoes
+/explorers/mary-leakey | Mary Leakey, a mestra da escavação | Mary Leakey, his teacher in the trench | Mary Leakey, la maestra de la excavación | Mary Leakey, la maîtresse des fouilles
+/accidental-discoveries/homo-naledi-rising-star | A fenda do Homo naledi | The cave of Homo naledi | La grieta del Homo naledi | La faille d'Homo naledi
+@fontes
+The Leakey Foundation, perfil de Kamoya Kimeu (2018); Nature Ecology & Evolution, obituário por Louise Leakey e Robert Foley (2022); The New York Times, obituário, republicado por Artdaily (2022).
+The Leakey Foundation, profile of Kamoya Kimeu (2018); Nature Ecology & Evolution, obituary by Louise Leakey and Robert Foley (2022); The New York Times, obituary, reprinted by Artdaily (2022).
+The Leakey Foundation, perfil de Kamoya Kimeu (2018); Nature Ecology & Evolution, obituario de Louise Leakey y Robert Foley (2022); The New York Times, obituario, reproducido por Artdaily (2022).
+The Leakey Foundation, portrait de Kamoya Kimeu (2018) ; Nature Ecology & Evolution, nécrologie par Louise Leakey et Robert Foley (2022) ; The New York Times, nécrologie, reprise par Artdaily (2022).

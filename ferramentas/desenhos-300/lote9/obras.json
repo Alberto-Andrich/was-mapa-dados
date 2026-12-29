@@ -201,10 +201,10 @@
    "fr": "Toute exploration n’a pas besoin d’un navire. Une femme de la Corée du XVIe siècle regarda le sol de son jardin avec l’attention d’une naturaliste, et l’on raconte qu’une poule picora les insectes peints."
   },
   "alt": {
-   "pt": "Plantas com flores azuis, alaranjadas e vermelhas em papel pardo, com borboletas e uma libélula vermelha no alto",
-   "en": "Plants with blue, orange and red flowers on brownish paper, with butterflies and a red dragonfly above",
-   "es": "Plantas con flores azules, anaranjadas y rojas en papel pardo, con mariposas y una libélula roja arriba",
-   "fr": "Plantes aux fleurs bleues, orangées et rouges sur papier brun, avec des papillons et une libellule rouge en haut"
+   "pt": "Plantas com flores azuis, alaranjadas e vermelhas em fundo pardo, com borboletas, uma libélula vermelha no alto, um sapo e um gafanhoto no chão",
+   "en": "Plants with blue, orange and red flowers on a tan ground, with butterflies, a red dragonfly above, and a frog and a grasshopper on the ground",
+   "es": "Plantas con flores azules, anaranjadas y rojas sobre fondo pardo, con mariposas, una libélula roja arriba, y una rana y un saltamontes en el suelo",
+   "fr": "Plantes à fleurs bleues, orangées et rouges sur fond brun, avec des papillons, une libellule rouge en haut, une grenouille et un criquet au sol"
   },
   "aviso": "",
   "fontes": [
@@ -404,10 +404,10 @@
    "fr": "La fleur blanche du samouraï botaniste"
   },
   "legenda": {
-   "pt": "Uma grande flor aquática, branca, ocupa a página ao lado de notas em japonês. Vem do Honzō zufu, a enciclopédia de plantas de Iwasaki Tsunemasa, também chamado Kan’en. Ele servia ao xogunato como samurai do posto mais baixo, e juntou cerca de duas mil plantas em mais de noventa volumes.",
-   "en": "A large white water flower fills the page beside notes in Japanese. It comes from the Honzō zufu, the plant encyclopedia of Iwasaki Tsunemasa, also called Kan’en. He served the shogunate as a samurai of the lowest rank, and gathered about two thousand plants in more than ninety volumes.",
-   "es": "Una gran flor acuática, blanca, ocupa la página junto a notas en japonés. Viene del Honzō zufu, la enciclopedia de plantas de Iwasaki Tsunemasa, también llamado Kan’en. Servía al sogunato como samurái del rango más bajo y reunió unas dos mil plantas en más de noventa volúmenes.",
-   "fr": "Une grande fleur aquatique blanche remplit la page, à côté de notes en japonais. Elle vient du Honzō zufu, l’encyclopédie des plantes d’Iwasaki Tsunemasa, dit aussi Kan’en. Il servait le shogunat comme samouraï du rang le plus bas et réunit environ deux mille plantes en plus de quatre-vingt-dix volumes."
+   "pt": "Uma grande flor de lótus branca ocupa a página, e a nota em japonês a chama de lótus branco da Índia. Vem do Honzō zufu, a enciclopédia de plantas de Iwasaki Tsunemasa, também chamado Kan’en. Ele servia ao xogunato como samurai do posto mais baixo, e juntou cerca de duas mil plantas em mais de noventa volumes.",
+   "en": "A large white lotus fills the page, and the note in Japanese calls it the white lotus of India. It comes from the Honzō zufu, the plant encyclopedia of Iwasaki Tsunemasa, also called Kan’en. He served the shogunate as a samurai of the lowest rank, and gathered about two thousand plants in more than ninety volumes.",
+   "es": "Una gran flor de loto blanca ocupa la página, y la nota en japonés la llama loto blanco de la India. Viene del Honzō zufu, la enciclopedia de plantas de Iwasaki Tsunemasa, también llamado Kan’en. Servía al sogunato como samurái del rango más bajo y reunió unas dos mil plantas en más de noventa volúmenes.",
+   "fr": "Une grande fleur de lotus blanche remplit la page, et la note en japonais l’appelle lotus blanc de l’Inde. Elle vient du Honzō zufu, l’encyclopédie des plantes d’Iwasaki Tsunemasa, dit aussi Kan’en. Il servait le shogunat comme samouraï du rang le plus bas et réunit environ deux mille plantes en plus de quatre-vingt-dix volumes."
   },
   "importa": {
    "pt": "Em 1826, Kan’en encontrou várias vezes o médico Siebold, que vinha da feitoria holandesa. Duas tradições de estudar plantas conversaram ali, e este livro é o lado japonês da conversa.",
@@ -416,10 +416,10 @@
    "fr": "En 1826, Kan’en rencontra plusieurs fois le médecin Siebold, venu du comptoir hollandais. Deux traditions d’étude des plantes s’y parlèrent, et ce livre est le côté japonais de la conversation."
   },
   "alt": {
-   "pt": "Grande flor branca de muitas pétalas, vista de perto, com colunas de escrita japonesa no alto da página",
-   "en": "Large white flower with many petals, seen close up, with columns of Japanese writing at the top of the page",
-   "es": "Gran flor blanca de muchos pétalos, vista de cerca, con columnas de escritura japonesa en lo alto",
-   "fr": "Grande fleur blanche à nombreux pétales, vue de près, avec des colonnes d’écriture japonaise en haut"
+   "pt": "Grande flor de lótus branca, de muitas pétalas, vista de perto, com colunas de escrita japonesa no alto da página",
+   "en": "Large white lotus flower with many petals, seen close up, with columns of Japanese writing at the top of the page",
+   "es": "Gran flor de loto blanca, de muchos pétalos, vista de cerca, con columnas de escritura japonesa en lo alto",
+   "fr": "Grande fleur de lotus blanche à nombreux pétales, vue de près, avec des colonnes d’écriture japonaise en haut"
   },
   "aviso": "",
   "fontes": [
@@ -489,15 +489,21 @@
    "fr": "Longtemps, ces albums portèrent le nom de la famille anglaise qui les avait commandés. Aujourd’hui le peintre de Patna est reconnu pour son œuvre, et la vie du papillon tient entière sur une branche."
   },
   "alt": {
-   "pt": "Pássaro de peito claro num galho de folhas redondas e frutinhos, com duas mariposas grandes, cor de ferrugem e amarela",
-   "en": "Bird with a pale breast on a branch of round leaves and small fruit, with two large moths, one rust-coloured and one yellow",
-   "es": "Pájaro de pecho claro en una rama de hojas redondas y frutitos, con dos polillas grandes, una rojiza y otra amarilla",
-   "fr": "Oiseau à poitrine claire sur une branche aux feuilles rondes et petits fruits, avec deux grands papillons, l’un roux, l’autre jaune"
+   "pt": "Pássaro de cabeça preta e peito rosado num galho de folhas redondas e frutinhos, com duas mariposas grandes, uma cor de ferrugem e outra amarela, uma lagarta verde e um casulo",
+   "en": "Bird with a black head and pinkish breast on a branch with round leaves and small fruits, with two large moths, one rust-coloured and one yellow, a green caterpillar and a cocoon",
+   "es": "Pájaro de cabeza negra y pecho rosado en una rama de hojas redondas y frutitos, con dos polillas grandes, una color óxido y otra amarilla, una oruga verde y un capullo",
+   "fr": "Oiseau à tête noire et poitrine rosée sur une branche aux feuilles rondes et petits fruits, avec deux grands papillons de nuit, l’un rouille, l’autre jaune, une chenille verte et un cocon"
   },
   "aviso": "",
   "fontes": [
    "https://www.smithsonianmag.com/arts-culture/awe-inspiring-wildlife-drawings-shaikh-zain-uddin-180973502/",
    "https://collections.artsmia.org/search/Sheikh Zain al-Din"
+  ],
+  "recorte": [
+   0.012,
+   0.006,
+   0.978,
+   0.984
   ]
  },
  {
@@ -514,10 +520,10 @@
   },
   "foto": "",
   "data": {
-   "pt": "Cerca de 1780 a 1782",
-   "en": "About 1780 to 1782",
-   "es": "Hacia 1780 a 1782",
-   "fr": "Vers 1780-1782"
+   "pt": "1781",
+   "en": "1781",
+   "es": "1781",
+   "fr": "1781"
   },
   "ano": 1781,
   "seculo": "Século 18",
@@ -560,10 +566,10 @@
    "fr": "Les feuilles étaient immenses pour que les oiseaux y tiennent souvent grandeur nature. Des décennies plus tard, Audubon deviendrait célèbre pour le même entêtement, à l’autre bout du monde."
   },
   "alt": {
-   "pt": "Garça-cinzenta de perfil, em pé, de pescoço comprido, bico amarelado e penacho preto, em fundo claro",
-   "en": "Grey heron in profile, standing, with a long neck, yellowish bill and black crest, on a pale background",
-   "es": "Garza real de perfil, de pie, con cuello largo, pico amarillento y penacho negro, sobre fondo claro",
-   "fr": "Héron cendré de profil, debout, long cou, bec jaunâtre et aigrette noire, sur fond clair"
+   "pt": "Garça-cinzenta de perfil, em pé, de pescoço comprido, bico alaranjado e penacho preto, em fundo claro",
+   "en": "Grey heron in profile, standing, with a long neck, orange bill and black crest, on a pale background",
+   "es": "Garza real de perfil, de pie, con cuello largo, pico anaranjado y penacho negro, sobre fondo claro",
+   "fr": "Héron cendré de profil, debout, long cou, bec orangé et aigrette noire, sur fond clair"
   },
   "aviso": "",
   "fontes": [
@@ -585,12 +591,12 @@
   },
   "foto": "",
   "data": {
-   "pt": "Cerca de 1777 a 1783",
-   "en": "About 1777 to 1783",
-   "es": "Hacia 1777 a 1783",
-   "fr": "Vers 1777-1783"
+   "pt": "1782",
+   "en": "1782",
+   "es": "1782",
+   "fr": "1782"
   },
-  "ano": 1780,
+  "ano": 1782,
   "seculo": "Século 18",
   "epoca": "s18",
   "regiao": "asia",
@@ -619,13 +625,13 @@
    "fr": "Le serpent annelé de Bhawani Das"
   },
   "legenda": {
-   "pt": "Uma cobra de anéis claros e escuros desce pela folha em curvas largas. O número 2 mostra que fazia parte de uma série. Bhawani Das, pintor de Patna formado na tradição mogol, trabalhou em Calcutá para a família Impey e registrou também peixes, insetos e um grande morcego.",
-   "en": "A snake with pale and dark rings winds down the sheet in wide curves. Its number, 2, shows that it belonged to a series. Bhawani Das, a painter from Patna trained in the Mughal tradition, worked in Calcutta for the Impey family and also recorded fish, insects and a great bat.",
-   "es": "Una serpiente de anillos claros y oscuros baja por la hoja en curvas amplias. El número 2 indica que formaba parte de una serie. Bhawani Das, pintor de Patna formado en la tradición mogol, trabajó en Calcuta para la familia Impey y registró también peces, insectos y un gran murciélago.",
-   "fr": "Un serpent aux anneaux clairs et foncés descend la feuille en larges courbes. Son numéro, 2, indique qu’il faisait partie d’une série. Bhawani Das, peintre de Patna formé à la tradition moghole, travailla à Calcutta pour la famille Impey et peignit aussi des poissons, des insectes et une grande chauve-souris."
+   "pt": "Uma cobra de anéis claros e escuros desce pela folha em curvas largas. No canto estão a assinatura do pintor, em persa, e o ano de 1782. Esta reprodução é em preto e branco. Bhawani Das, de Patna, formado na tradição mogol, trabalhou em Calcutá para a família Impey e registrou também peixes, insetos e um grande morcego.",
+   "en": "A snake with pale and dark rings winds down the sheet in wide curves. In the corner are the painter’s signature, in Persian, and the year 1782. This reproduction is in black and white. Bhawani Das, from Patna and trained in the Mughal tradition, worked in Calcutta for the Impey family and also recorded fish, insects and a great bat.",
+   "es": "Una serpiente de anillos claros y oscuros baja por la hoja en curvas amplias. En la esquina están la firma del pintor, en persa, y el año 1782. Esta reproducción es en blanco y negro. Bhawani Das, de Patna, formado en la tradición mogol, trabajó en Calcuta para la familia Impey y registró también peces, insectos y un gran murciélago.",
+   "fr": "Un serpent aux anneaux clairs et foncés descend la feuille en larges courbes. Dans le coin, la signature du peintre, en persan, et l’année 1782. Cette reproduction est en noir et blanc. Bhawani Das, de Patna, formé à la tradition moghole, travailla à Calcutta pour la famille Impey et peignit aussi poissons, insectes et une grande chauve-souris."
   },
   "importa": {
-   "pt": "Cobra assusta, e por isso quase ninguém a olha com calma. Bhawani Das contou os anéis um por um, do pescoço à ponta do rabo, trabalho de quem queria que outro a reconhecesse.",
+   "pt": "Cobra assusta, e por isso quase ninguém a olha com calma. Bhawani Das seguiu os anéis um por um, do pescoço à ponta do rabo, trabalho de quem queria que outro a reconhecesse.",
    "en": "Snakes frighten people, so few look at them calmly. Bhawani Das followed the rings one by one, from neck to tail tip, the work of someone who wanted others to be able to recognise it.",
    "es": "Las serpientes asustan, y por eso casi nadie las mira con calma. Bhawani Das siguió los anillos uno por uno, del cuello a la punta de la cola, para que otros pudieran reconocerla.",
    "fr": "Le serpent fait peur, et peu de gens le regardent calmement. Bhawani Das suivit les anneaux un à un, du cou au bout de la queue, pour que d’autres puissent le reconnaître."
@@ -794,10 +800,10 @@
   "h": 4049,
   "pagina": "https://commons.wikimedia.org/wiki/File:Lobelia_trigona_Rungiah.jpg",
   "autor": {
-   "pt": "Rungiah, para o botânico Robert Wight",
-   "en": "Rungiah, for the botanist Robert Wight",
-   "es": "Rungiah, para el botánico Robert Wight",
-   "fr": "Rungiah, pour le botaniste Robert Wight"
+   "pt": "Govindoo, para o botânico Robert Wight",
+   "en": "Govindoo, for the botanist Robert Wight",
+   "es": "Govindoo, para el botánico Robert Wight",
+   "fr": "Govindoo, pour le botaniste Robert Wight"
   },
   "foto": "",
   "data": {
@@ -812,7 +818,7 @@
   "regiao": "asia",
   "tema": "plantas",
   "tecnica": "litografia",
-  "artista": "rungiah",
+  "artista": "govindoo",
   "povo": "",
   "lugar": {
    "pt": "Sul da Índia",
@@ -829,22 +835,22 @@
   "licenca": "Domínio público",
   "link": "",
   "titulo": {
-   "pt": "Rungiah tem nome",
-   "en": "Rungiah has a name",
-   "es": "Rungiah tiene nombre",
-   "fr": "Rungiah a un nom"
+   "pt": "Govindoo tem nome",
+   "en": "Govindoo has a name",
+   "es": "Govindoo tiene nombre",
+   "fr": "Govindoo a un nom"
   },
   "legenda": {
-   "pt": "Uma lobélia miúda, de flores azuis, mostrada da raiz à semente, com as partes da flor ampliadas em volta. Rungiah falava télugo e desenhou plantas do sul da Índia para o médico escocês Robert Wight, de 1826 até por volta de 1845. Depois dele veio Govindoo, que provavelmente foi seu aluno.",
-   "en": "A small blue-flowered lobelia, shown from root to seed, with enlarged parts of the flower around it. Rungiah spoke Telugu and drew the plants of South India for the Scottish surgeon Robert Wight from 1826 until about 1845. After him came Govindoo, who was probably his pupil.",
-   "es": "Una lobelia pequeña, de flores azules, mostrada de la raíz a la semilla, con las partes de la flor ampliadas alrededor. Rungiah hablaba télugu y dibujó plantas del sur de la India para el médico escocés Robert Wight, de 1826 hasta cerca de 1845. Después vino Govindoo, probablemente su alumno.",
-   "fr": "Une petite lobélie à fleurs bleues, de la racine à la graine, avec des détails agrandis de la fleur. Rungiah parlait télougou et dessina les plantes du sud de l’Inde pour le chirurgien écossais Robert Wight, de 1826 à 1845 environ. Après lui vint Govindoo, sans doute son élève."
+   "pt": "Uma lobélia miúda, de flores azuis, mostrada da raiz à semente, com as partes da flor ampliadas em volta. No canto de baixo está o nome do desenhista: Govindoo. Ele desenhou plantas do sul da Índia para o médico escocês Robert Wight, no lugar de Rungiah, que parou por volta de 1845 e provavelmente foi seu mestre.",
+   "en": "A small blue-flowered lobelia, shown from root to seed, with enlarged parts of the flower around it. In the lower corner is the artist’s name: Govindoo. He drew the plants of South India for the Scottish surgeon Robert Wight, taking over from Rungiah, who stopped about 1845 and was probably his teacher.",
+   "es": "Una lobelia pequeña, de flores azules, mostrada de la raíz a la semilla, con las partes de la flor ampliadas alrededor. En la esquina de abajo está el nombre del dibujante: Govindoo. Dibujó plantas del sur de la India para el médico escocés Robert Wight, después de Rungiah, que paró hacia 1845 y probablemente fue su maestro.",
+   "fr": "Une petite lobélie à fleurs bleues, de la racine à la graine, avec des détails agrandis de la fleur. Dans le coin inférieur figure le nom du dessinateur : Govindoo. Il dessina les plantes du sud de l’Inde pour le chirurgien écossais Robert Wight, à la suite de Rungiah, qui s’arrêta vers 1845 et fut sans doute son maître."
   },
   "importa": {
-   "pt": "Wight fez algo raro no seu tempo: pôs o nome do artista em cada desenho publicado. Por isso dá para seguir a mão de Rungiah por centenas de plantas do sul da Índia.",
-   "en": "Wight did something rare for his time: he credited the artist on every published drawing. That is why we can follow Rungiah’s hand through hundreds of South Indian plants.",
-   "es": "Wight hizo algo raro en su tiempo: puso el nombre del artista en cada dibujo publicado. Por eso se puede seguir la mano de Rungiah en cientos de plantas del sur de la India.",
-   "fr": "Wight fit une chose rare pour son temps : il nomma l’artiste sur chaque dessin publié. On peut ainsi suivre la main de Rungiah à travers des centaines de plantes du sud de l’Inde."
+   "pt": "Wight fez algo raro no seu tempo: pôs o nome do artista em cada desenho publicado. Por isso sabemos hoje quem olhou esta planta de perto, e podemos separar a mão de Govindoo da de Rungiah.",
+   "en": "Wight did something rare for his time: he credited the artist on every published drawing. That is why we know today who looked closely at this plant, and can tell Govindoo’s hand from Rungiah’s.",
+   "es": "Wight hizo algo raro en su tiempo: puso el nombre del artista en cada dibujo publicado. Por eso sabemos hoy quién miró de cerca esta planta, y podemos distinguir la mano de Govindoo de la de Rungiah.",
+   "fr": "Wight fit une chose rare pour son temps : il nomma l’artiste sur chaque dessin publié. Nous savons ainsi qui regarda cette plante de près, et pouvons distinguer la main de Govindoo de celle de Rungiah."
   },
   "alt": {
    "pt": "Prancha botânica de uma erva de folhas pequenas e flores azuis, com raízes embaixo e detalhes da flor ampliados",
@@ -918,10 +924,10 @@
    "fr": "Itty Achudan dicta en malayalam ce qu’il savait par des manuscrits de famille sur feuilles de palmier. Linné utilisa le livre et en tira plusieurs noms. La science européenne apprit des médecins du Kerala."
   },
   "alt": {
-   "pt": "Gravura em preto de um grande cacho de cocos pendurado entre hastes finas, com uma faixa de nomes no alto",
-   "en": "Black engraving of a large bunch of coconuts hanging among thin stems, with a banner of names above",
-   "es": "Grabado en negro de un gran racimo de cocos colgado entre tallos finos, con una banda de nombres arriba",
-   "fr": "Gravure en noir d’un gros régime de noix de coco parmi de fines tiges, avec une bannière de noms en haut"
+   "pt": "Gravura em preto de um grande cacho de cocos pendurado entre hastes finas, com uma fita no alto e o nome da planta em quatro escritas à direita",
+   "en": "Black engraving of a large bunch of coconuts hanging among thin stems, with a ribbon above and the plant’s name in four scripts at right",
+   "es": "Grabado en negro de un gran racimo de cocos colgado entre tallos finos, con una cinta arriba y el nombre de la planta en cuatro escrituras a la derecha",
+   "fr": "Gravure en noir d’un gros régime de noix de coco parmi de fines tiges, avec un ruban en haut et le nom de la plante en quatre écritures à droite"
   },
   "aviso": "",
   "fontes": [
@@ -1187,16 +1193,16 @@
   "licenca": "CC0",
   "link": "",
   "titulo": {
-   "pt": "A girafa medida com uma lança",
-   "en": "The giraffe measured with a spear",
-   "es": "La jirafa medida con una lanza",
-   "fr": "La girafe mesurée à la lance"
+   "pt": "A girafa de quinze pés",
+   "en": "The fifteen-foot giraffe",
+   "es": "La jirafa de quince pies",
+   "fr": "La girafe de quinze pieds"
   },
   "legenda": {
-   "pt": "Um homem khoikhoi ergue a lança ao lado da girafa: ela serve de régua. Gordon, oficial holandês do Cabo, viajava pela Namaqualand quando abateu o animal, em 12 de outubro de 1779, e o desenhou no dia seguinte. No papel há uma escala em pés e sete linhas de descrição na letra dele.",
-   "en": "A Khoikhoi man raises his spear beside the giraffe: it serves as a ruler. Gordon, a Dutch officer at the Cape, was travelling through Namaqualand when he shot the animal on 12 October 1779, and he drew it the next day. The sheet has a scale in feet and seven lines of description in his handwriting.",
-   "es": "Un hombre khoikhoi levanta la lanza junto a la jirafa: sirve de regla. Gordon, oficial holandés del Cabo, viajaba por Namaqualand cuando abatió al animal, el 12 de octubre de 1779, y lo dibujó al día siguiente. En el papel hay una escala en pies y siete líneas de descripción de su puño y letra.",
-   "fr": "Un homme khoïkhoï lève sa lance près de la girafe : elle sert de règle. Gordon, officier hollandais du Cap, voyageait au Namaqualand quand il abattit l’animal, le 12 octobre 1779, et il le dessina le lendemain. La feuille porte une échelle en pieds et sept lignes de description de sa main."
+   "pt": "Ao lado da girafa há uma régua em pés e um homem khoikhoi de lança e arco, que ajuda a ver o tamanho. Gordon, oficial holandês do Cabo, abateu o animal em 12 de outubro de 1779 e o desenhou no dia seguinte. Nas sete linhas de baixo ele anotou a altura: quinze pés e quatro polegadas.",
+   "en": "Beside the giraffe are a ruler in feet and a Khoikhoi man with spear and bow, who helps us see its size. Gordon, a Dutch officer at the Cape, shot the animal on 12 October 1779 and drew it the next day. In the seven lines below he noted its height: fifteen feet and four inches.",
+   "es": "Junto a la jirafa hay una regla en pies y un hombre khoikhoi con lanza y arco, que ayuda a ver el tamaño. Gordon, oficial holandés del Cabo, abatió al animal el 12 de octubre de 1779 y lo dibujó al día siguiente. En las siete líneas de abajo anotó la altura: quince pies y cuatro pulgadas.",
+   "fr": "Près de la girafe, une règle en pieds et un homme khoïkhoï avec lance et arc, qui aide à juger la taille. Gordon, officier hollandais du Cap, abattit l’animal le 12 octobre 1779 et le dessina le lendemain. Dans les sept lignes du bas, il nota la hauteur : quinze pieds et quatre pouces."
   },
   "importa": {
    "pt": "Peles e ossos de girafa enviados por Gordon ajudaram a Europa a deixar as lendas de lado. As girafas sumiram dessa região, e o desenho guarda também a memória de onde elas viviam.",
@@ -1205,16 +1211,22 @@
    "fr": "Les peaux et les os de girafe envoyés par Gordon aidèrent l’Europe à quitter les légendes. Les girafes ont disparu de cette région, et le dessin garde aussi la mémoire des lieux où elles vivaient."
   },
   "alt": {
-   "pt": "Girafa de perfil, em pé, ao lado de um homem pequeno que ergue uma lança; linhas escritas à mão embaixo e borda azul",
-   "en": "Giraffe in profile, standing beside a small man raising a spear; handwritten lines below and a blue border",
-   "es": "Jirafa de perfil, de pie, junto a un hombre pequeño que levanta una lanza; líneas manuscritas abajo y borde azul",
-   "fr": "Girafe de profil, debout, près d’un petit homme levant une lance ; lignes manuscrites en bas et bordure bleue"
+   "pt": "Girafa de perfil, em pé, ao lado de um homem pequeno de manto, com lança e arco, e de uma régua vertical; linhas escritas à mão embaixo",
+   "en": "Giraffe in profile, standing beside a small man in a cloak, with spear and bow, and a vertical ruler; handwritten lines below",
+   "es": "Jirafa de perfil, de pie, junto a un hombre pequeño con manto, lanza y arco, y una regla vertical; líneas manuscritas abajo",
+   "fr": "Girafe de profil, debout, près d’un petit homme en manteau, avec lance et arc, et d’une règle verticale ; lignes manuscrites en bas"
   },
   "aviso": "",
   "fontes": [
    "https://www.rijksmuseum.nl/en/collection/RP-T-1914-17-149",
    "https://cdn.rijksmuseum.nl/en/collection/RP-T-1914-17-150",
    "https://informahealthcare.com/doi/abs/10.1080/00359190909519234"
+  ],
+  "recorte": [
+   0.042,
+   0.042,
+   0.912,
+   0.914
   ]
  },
  {
@@ -1483,7 +1495,7 @@
    "fr": "Les couleurs qui voyagèrent en chiffres"
   },
   "legenda": {
-   "pt": "Um galho de banksia com a flor amarela no meio das folhas dentadas, e as partes dela em fila. A planta foi colhida em King George Sound, na Austrália, em dezembro de 1801, na viagem de Matthew Flinders. Bauer fazia o esboço a lápis e marcava cada cor com um número, para pintar depois.",
+   "pt": "Um galho de banksia com flores amarelas no meio das folhas dentadas, e as partes dela em fila. A planta foi colhida em King George Sound, na Austrália, em dezembro de 1801, na viagem de Matthew Flinders. Bauer fazia o esboço a lápis e marcava cada cor com um número, para pintar depois.",
    "en": "A banksia branch with its yellow flower among toothed leaves, and the flower’s parts in a row. The plant was collected at King George Sound, Australia, in December 1801, on Matthew Flinders’s voyage. Bauer sketched in pencil and marked each colour with a number, so that he could paint later.",
    "es": "Una rama de banksia con la flor amarilla entre hojas dentadas, y sus partes en fila. La planta se recogió en King George Sound, Australia, en diciembre de 1801, en el viaje de Matthew Flinders. Bauer hacía el boceto a lápiz y marcaba cada color con un número, para pintarlo después.",
    "fr": "Une branche de banksia, fleur jaune parmi des feuilles dentées, et ses parties alignées. La plante fut récoltée à King George Sound, en Australie, en décembre 1801, lors du voyage de Matthew Flinders. Bauer esquissait au crayon et notait chaque couleur par un numéro, pour peindre plus tard."
@@ -1495,10 +1507,10 @@
    "fr": "Les fleurs fanent et perdent leur couleur en quelques heures. Avec un nuancier et des croquis numérotés, Bauer porta le bon vert et le bon jaune à travers le monde et les recréa plus tard à l’atelier."
   },
   "alt": {
-   "pt": "Galho com folhas verdes dentadas em volta de uma flor amarela, e embaixo uma fila de partes da flor e do fruto",
-   "en": "Branch with toothed green leaves around a yellow flower, and below a row of flower and fruit parts",
-   "es": "Rama con hojas verdes dentadas alrededor de una flor amarilla, y abajo una fila de partes de la flor y el fruto",
-   "fr": "Branche aux feuilles vertes dentées autour d’une fleur jaune, et en bas une rangée de parties de la fleur et du fruit"
+   "pt": "Ramo de folhas verdes dentadas com várias flores amarelas no alto, e embaixo uma fila de partes da flor e do fruto",
+   "en": "Branch of toothed green leaves with several yellow flowers at the top, and below a row of parts of the flower and fruit",
+   "es": "Rama de hojas verdes dentadas con varias flores amarillas arriba, y abajo una fila de partes de la flor y del fruto",
+   "fr": "Rameau de feuilles vertes dentées avec plusieurs fleurs jaunes en haut, et en bas une rangée de parties de la fleur et du fruit"
   },
   "aviso": "",
   "fontes": [
@@ -1567,16 +1579,22 @@
    "fr": "Banks fit graver des centaines de ces plantes sans jamais les publier. Cette feuille sortit de presse plus d’un siècle après la mort du dessinateur, son trait toujours intact."
   },
   "alt": {
-   "pt": "Gravura clara e delicada de uma samambaia de ramos bifurcados e folhas miúdas, com um detalhe do caule ao lado",
-   "en": "Pale, delicate engraving of a fern with forked branches and tiny leaves, with a detail of the stem beside it",
-   "es": "Grabado claro y delicado de un helecho de ramas bifurcadas y hojas diminutas, con un detalle del tallo al lado",
-   "fr": "Gravure pâle et délicate d’une fougère aux rameaux fourchus et feuilles minuscules, avec un détail de la tige à côté"
+   "pt": "Gravura clara e delicada de uma samambaia de ramos bifurcados e folhas miúdas, com dois detalhes ampliados à esquerda",
+   "en": "Pale, delicate engraving of a fern with forking branches and tiny leaflets, with two enlarged details at left",
+   "es": "Grabado claro y delicado de un helecho de ramas bifurcadas y hojas menudas, con dos detalles ampliados a la izquierda",
+   "fr": "Gravure pâle et délicate d’une fougère aux rameaux fourchus et aux folioles minuscules, avec deux détails agrandis à gauche"
   },
   "aviso": "",
   "fontes": [
    "https://collections.tepapa.govt.nz/topic/576",
    "https://collections.tepapa.govt.nz/object/609207",
    "https://nzetc.victoria.ac.nz/tm/scholarly/tei-SamEarl-t1-body1-d1-d4-d4.html"
+  ],
+  "recorte": [
+   0.09,
+   0.14,
+   0.86,
+   0.66
   ]
  },
  {
@@ -1649,6 +1667,12 @@
    "https://lindahall.org/about/news/scientist-of-the-day/etienne-ventenat",
    "https://www.sl.nsw.gov.au/node/213746",
    "https://europeana.eu/sl/exhibitions/napoleon-and-botany/how-plants-travelled-expeditions-and-acclimatisation"
+  ],
+  "recorte": [
+   0,
+   0,
+   0.985,
+   0.985
   ]
  },
  {
@@ -1770,10 +1794,10 @@
    "fr": "Les papillons de l’île des sœurs Scott"
   },
   "legenda": {
-   "pt": "Duas espécies de mariposa, cada uma com a lagarta, a planta que come e o casulo. Harriet Scott tinha 16 anos e a irmã Helena, 14, quando a família se mudou para Ash Island, na foz do rio Hunter. As duas recolhiam insetos, tomavam notas e pintavam cada fase para o livro do pai.",
-   "en": "Two species of moth, each with its caterpillar, the plant it eats and its cocoon. Harriet Scott was 16 and her sister Helena 14 when the family moved to Ash Island, in the Hunter River estuary. The two collected, took notes and painted each stage for their father’s book.",
-   "es": "Dos especies de polilla, cada una con su oruga, la planta que come y el capullo. Harriet Scott tenía 16 años y su hermana Helena, 14, cuando la familia se mudó a Ash Island, en el estuario del río Hunter. Las dos recolectaban, tomaban notas y pintaban cada fase para el libro de su padre.",
-   "fr": "Deux espèces de papillons de nuit, chacune avec sa chenille, la plante qu’elle mange et son cocon. Harriet Scott avait 16 ans et sa sœur Helena 14 quand la famille s’installa à Ash Island, dans l’estuaire du Hunter. Elles collectaient, prenaient des notes et peignaient chaque étape pour le livre de leur père."
+   "pt": "Duas espécies de mariposa, cada uma com a lagarta, a planta que come e a crisálida. Harriet Scott tinha 16 anos e a irmã Helena, 14, quando a família se mudou para Ash Island, na foz do rio Hunter. As duas recolhiam insetos, tomavam notas e pintavam cada fase para o livro do pai.",
+   "en": "Two species of moth, each with its caterpillar, the plant it eats and its chrysalis. Harriet Scott was 16 and her sister Helena 14 when the family moved to Ash Island, in the Hunter River estuary. The two collected, took notes and painted each stage for their father’s book.",
+   "es": "Dos especies de polilla, cada una con su oruga, la planta que come y la crisálida. Harriet Scott tenía 16 años y su hermana Helena, 14, cuando la familia se mudó a Ash Island, en el estuario del río Hunter. Las dos recolectaban, tomaban notas y pintaban cada fase para el libro de su padre.",
+   "fr": "Deux espèces de papillons de nuit, chacune avec sa chenille, la plante qu’elle mange et sa chrysalide. Harriet Scott avait 16 ans et sa sœur Helena 14 quand la famille s’installa à Ash Island, dans l’estuaire du Hunter. Elles collectaient, prenaient des notes et peignaient chaque étape pour le livre de leur père."
   },
   "importa": {
    "pt": "Como Merian no Suriname, elas mostraram a vida inteira do inseto, e não só o bicho espetado no alfinete. O nome das duas saiu no título, coisa rara para mulheres na ciência da época.",
@@ -1782,10 +1806,10 @@
    "fr": "Comme Merian au Suriname, elles montrèrent toute la vie de l’insecte, et pas seulement un spécimen épinglé. Leurs deux noms figurent dans le titre, chose rare pour des femmes dans la science d’alors."
   },
   "alt": {
-   "pt": "Mariposas pretas, brancas e amarelas, uma lagarta peluda em folhas finas, um galho com frutinhos e uma fila de detalhes embaixo",
-   "en": "Black, white and yellow moths, a hairy caterpillar on thin leaves, a branch with small fruit and a row of details below",
-   "es": "Polillas negras, blancas y amarillas, una oruga peluda en hojas finas, una rama con frutitos y una fila de detalles abajo",
-   "fr": "Papillons noirs, blancs et jaunes, une chenille velue sur de fines feuilles, une branche à petits fruits et une rangée de détails en bas"
+   "pt": "Quatro mariposas pretas, brancas e amarelas, uma lagarta peluda em folhas finas, outra verde num galho com frutinhos, e uma fila de detalhes embaixo",
+   "en": "Four black, white and yellow moths, a hairy caterpillar on thin leaves, a green one on a branch with berries, and a row of details below",
+   "es": "Cuatro polillas negras, blancas y amarillas, una oruga peluda en hojas finas, otra verde en una rama con frutitos, y una fila de detalles abajo",
+   "fr": "Quatre papillons de nuit noirs, blancs et jaunes, une chenille poilue sur des feuilles fines, une autre verte sur un rameau à baies, et une rangée de détails en bas"
   },
   "aviso": "",
   "fontes": [
@@ -1853,16 +1877,22 @@
    "fr": "Pour les Maoris, la plume de huia marquait un haut rang. Quand elle orna les chapeaux et que l’oiseau devint pièce de collection, la chasse s’emballa. La dernière observation confirmée date de 1907."
   },
   "alt": {
-   "pt": "Duas aves pretas de barbela laranja num galho, uma de bico curto e outra de bico longo e curvo",
-   "en": "Two black birds with orange wattles on a branch, one with a short bill and the other with a long curved bill",
-   "es": "Dos aves negras de barbillas naranjas en una rama, una de pico corto y otra de pico largo y curvo",
-   "fr": "Deux oiseaux noirs à caroncules orange sur une branche, l’un au bec court, l’autre au long bec courbe"
+   "pt": "Duas aves pretas de barbela laranja e ponta do rabo branca em galhos com frutos, a de cima de bico curto e a de baixo de bico longo e curvo",
+   "en": "Two black birds with orange wattles and white-tipped tails on branches with fruit, the upper one short-billed, the lower one with a long curved bill",
+   "es": "Dos aves negras de barbas anaranjadas y punta de la cola blanca en ramas con frutos, la de arriba de pico corto y la de abajo de pico largo y curvo",
+   "fr": "Deux oiseaux noirs à caroncules orange et bout de queue blanc sur des branches à fruits, celui du haut à bec court, celui du bas à long bec courbe"
   },
   "aviso": "",
   "fontes": [
    "https://collections.tepapa.govt.nz/topic/1339",
    "https://link.springer.com/article/10.1007/s00442-021-05082-8",
    "https://www.sciencelearn.org.nz/resources/3279-huia-the-bird-of-the-century"
+  ],
+  "recorte": [
+   0,
+   0,
+   0.985,
+   1
   ]
  },
  {
@@ -1925,10 +1955,10 @@
    "fr": "La prime dura de 1888 à 1909. La protection vint en juillet 1936, et 59 jours plus tard mourut, au zoo de Hobart, le dernier thylacine connu. On sait aujourd’hui que la faute était exagérée."
   },
   "alt": {
-   "pt": "Animal parecido com um cão, castanho, com listras escuras no lombo e rabo grosso, andando entre capim alto",
-   "en": "Dog-like brown animal with dark stripes across its back and a thick tail, walking among tall grass",
-   "es": "Animal parecido a un perro, pardo, con rayas oscuras en el lomo y cola gruesa, caminando entre hierba alta",
-   "fr": "Animal semblable à un chien, brun, au dos rayé de sombre et à la queue épaisse, marchant dans l’herbe haute"
+   "pt": "Animal parecido com um cão, castanho, de boca entreaberta, com listras escuras no lombo e rabo comprido, andando entre capim e flores altas",
+   "en": "Dog-like brown animal with its mouth half open, dark stripes on its back and a long tail, walking among grass and tall flowers",
+   "es": "Animal parecido a un perro, pardo, con la boca entreabierta, rayas oscuras en el lomo y cola larga, caminando entre hierba y flores altas",
+   "fr": "Animal brun ressemblant à un chien, gueule entrouverte, rayures sombres sur le dos et longue queue, marchant parmi l’herbe et de hautes fleurs"
   },
   "aviso": "",
   "fontes": [
@@ -2069,10 +2099,10 @@
    "fr": "En 1941, il ne restait que 21 grues blanches. Un long effort de protection ramena l’espèce à plusieurs centaines. La planche date d’un temps où nul n’imaginait devoir les compter."
   },
   "alt": {
-   "pt": "Cabeça e pescoço branco de um grou de bico longo e alto da cabeça escuro, diante de um ramo com frutos azul-escuros",
-   "en": "Head and white neck of a crane with a long bill and dark crown, before a branch with dark blue fruit",
-   "es": "Cabeza y cuello blanco de una grulla de pico largo y corona oscura, ante una rama con frutos azul oscuro",
-   "fr": "Tête et cou blanc d’une grue au long bec et à la calotte sombre, devant une branche aux fruits bleu foncé"
+   "pt": "Cabeça e pescoço branco de um grou de bico longo e alto da cabeça castanho, diante de um ramo com frutos redondos quase pretos",
+   "en": "Head and white neck of a crane with a long bill and brown crown, in front of a branch with round, almost black fruits",
+   "es": "Cabeza y cuello blanco de una grulla de pico largo y coronilla parda, ante una rama con frutos redondos casi negros",
+   "fr": "Tête et cou blanc d’une grue au long bec et au sommet de la tête brun, devant une branche aux fruits ronds presque noirs"
   },
   "aviso": "",
   "fontes": [
@@ -2151,6 +2181,12 @@
    "https://www.britishmuseum.org/collection/object/P_1906-0509-1-60",
    "https://digital.lib.ecu.edu/roanokecolonies/view/Fowle",
    "https://www.smithsonianmag.com/travel/sketching-the-earliest-views-of-the-new-world-92306407/"
+  ],
+  "recorte": [
+   0.062,
+   0.112,
+   0.882,
+   0.772
   ]
  },
  {
@@ -2285,10 +2321,10 @@
    "fr": "Le nom d’espèce donné par Spix à ce singe est encore employé, dans un autre genre : Sapajus macrocephalus. Il mourut en 1826, malade du voyage, et ses animaux sont toujours étudiés à Munich."
   },
   "alt": {
-   "pt": "Macaco castanho de cabeça escura sentado num toco com galhos, de rabo comprido curvado, em página clara",
-   "en": "Brown monkey with a dark head sitting on a stump with branches, its long tail curved, on a pale page",
-   "es": "Mono pardo de cabeza oscura sentado en un tocón con ramas, con la cola larga curvada, en una página clara",
-   "fr": "Singe brun à tête sombre assis sur une souche à branches, longue queue courbée, sur une page claire"
+   "pt": "Macaco castanho-dourado de cabeça, braços e pernas escuros, sentado num toco inclinado, de rabo comprido e enrolado na ponta, em página clara",
+   "en": "Golden-brown monkey with dark head, arms and legs, sitting on a leaning stump, its long tail curled at the tip, on a pale page",
+   "es": "Mono pardo dorado de cabeza, brazos y patas oscuros, sentado en un tocón inclinado, de cola larga y enrollada en la punta, en página clara",
+   "fr": "Singe brun doré à tête, bras et jambes sombres, assis sur une souche penchée, longue queue enroulée au bout, sur une page claire"
   },
   "aviso": "",
   "fontes": [
@@ -2376,10 +2412,10 @@
   "h": 2044,
   "pagina": "https://commons.wikimedia.org/wiki/File:Palm_species_-_scenic_lithographs_(3769285464).jpg",
   "autor": {
-   "pt": "Carl Friedrich Philipp von Martius",
-   "en": "Carl Friedrich Philipp von Martius",
-   "es": "Carl Friedrich Philipp von Martius",
-   "fr": "Carl Friedrich Philipp von Martius"
+   "pt": "Carl Friedrich Philipp von Martius, litografia de F. Hohe",
+   "en": "Carl Friedrich Philipp von Martius, lithograph by F. Hohe",
+   "es": "Carl Friedrich Philipp von Martius, litografía de F. Hohe",
+   "fr": "Carl Friedrich Philipp von Martius, lithographie de F. Hohe"
   },
   "foto": "Paul K (reprodução, Flickr)",
   "data": {
@@ -2391,16 +2427,16 @@
   "ano": 1835,
   "seculo": "Século 19",
   "epoca": "s19",
-  "regiao": "americas",
+  "regiao": "asia",
   "tema": "plantas",
   "tecnica": "litografia",
   "artista": "martius",
   "povo": "",
   "lugar": {
-   "pt": "Brasil e outras terras de palmeiras",
-   "en": "Brazil and other lands of palms",
-   "es": "Brasil y otras tierras de palmeras",
-   "fr": "Brésil et autres terres de palmiers"
+   "pt": "Ásia tropical",
+   "en": "Tropical Asia",
+   "es": "Asia tropical",
+   "fr": "Asie tropicale"
   },
   "acervo": {
    "pt": "Livro Historia Naturalis Palmarum",
@@ -2411,16 +2447,16 @@
   "licenca": "CC BY 2.0",
   "link": "",
   "titulo": {
-   "pt": "As palmeiras em casa, na paisagem",
-   "en": "Palms at home in their landscape",
-   "es": "Las palmeras en casa, en su paisaje",
-   "fr": "Les palmiers chez eux, dans leur paysage"
+   "pt": "As palmeiras da Ásia, em casa",
+   "en": "Asia’s palms, at home",
+   "es": "Las palmeras de Asia, en casa",
+   "fr": "Les palmiers d’Asie, chez eux"
   },
   "legenda": {
-   "pt": "Duas paisagens numa folha só, com palmeiras altas, baixas e em grupo. Martius voltou do Brasil em 1820 e passou décadas neste livro, com 240 pranchas. Umas abrem a planta por dentro; outras, como esta, mostram onde ela vive. Quase todos os desenhos das palmeiras do Brasil são dele.",
-   "en": "Two landscapes on one sheet, with palms tall, short and in groups. Martius returned from Brazil in 1820 and spent decades on this book, with its 240 plates. Some open up the plant from within; others, like this one, show where it lives. Most of the drawings of Brazilian palms are his own.",
-   "es": "Dos paisajes en una sola hoja, con palmeras altas, bajas y en grupo. Martius volvió de Brasil en 1820 y pasó décadas en este libro, con 240 láminas. Unas abren la planta por dentro; otras, como esta, muestran dónde vive. Casi todos los dibujos de las palmeras de Brasil son suyos.",
-   "fr": "Deux paysages sur une même feuille, avec des palmiers hauts, bas et en groupes. Martius rentra du Brésil en 1820 et consacra des décennies à ce livre aux 240 planches. Certaines ouvrent la plante ; d’autres, comme celle-ci, montrent où elle vit. La plupart des dessins des palmiers du Brésil sont de lui."
+   "pt": "Duas paisagens numa folha só, com palmeiras da Ásia tropical e os nomes embaixo: Caryota, Borassus, Corypha, Arenga e Nipa. Martius voltou do Brasil em 1820 e passou décadas neste livro de 240 pranchas. Desenhou ele mesmo quase todas as palmeiras brasileiras; a vista de cima, porém, a folha credita a Sir Alex. Johnson.",
+   "en": "Two landscapes on one sheet, with palms of tropical Asia named below: Caryota, Borassus, Corypha, Arenga and Nipa. Martius returned from Brazil in 1820 and spent decades on this book of 240 plates. He drew most of the Brazilian palms himself; the upper view, however, is credited on the sheet to Sir Alex. Johnson.",
+   "es": "Dos paisajes en una sola hoja, con palmeras del Asia tropical y sus nombres abajo: Caryota, Borassus, Corypha, Arenga y Nipa. Martius volvió de Brasil en 1820 y pasó décadas en este libro de 240 láminas. Dibujó él mismo casi todas las palmeras brasileñas; la vista de arriba, en cambio, la hoja la atribuye a Sir Alex. Johnson.",
+   "fr": "Deux paysages sur une même feuille, avec des palmiers d’Asie tropicale nommés en bas : Caryota, Borassus, Corypha, Arenga et Nipa. Martius rentra du Brésil en 1820 et consacra des décennies à ce livre de 240 planches. Il dessina lui-même la plupart des palmiers du Brésil ; la vue du haut est créditée, sur la feuille, à Sir Alex. Johnson."
   },
   "importa": {
    "pt": "Martius fez os primeiros mapas de onde nascem as palmeiras no mundo. Amou tanto essas plantas que foi enterrado em Munique, em 1868, com o caixão coberto de folhas frescas de palmeira.",
@@ -2429,15 +2465,23 @@
    "fr": "Martius fit les premières cartes de la répartition des palmiers dans le monde. Il aimait tant ces plantes qu’à Munich, en 1868, son cercueil fut couvert de feuilles de palmier fraîches."
   },
   "alt": {
-   "pt": "Folha com duas vistas coloridas, uma sobre a outra: grupos de palmeiras à beira da água e num campo aberto",
-   "en": "Sheet with two coloured views, one above the other: groups of palms by the water and in open country",
-   "es": "Hoja con dos vistas en color, una sobre otra: grupos de palmeras junto al agua y en campo abierto",
-   "fr": "Feuille à deux vues en couleurs, l’une au-dessus de l’autre : groupes de palmiers au bord de l’eau et en terrain ouvert"
+   "pt": "Folha com duas vistas coloridas, uma sobre a outra: palmeiras altas à beira de um lago com serras, e palmeiras num morro perto da água",
+   "en": "Sheet with two coloured views, one above the other: tall palms by a lake with hills, and palms on a mound near the water",
+   "es": "Hoja con dos vistas en color, una sobre otra: palmeras altas junto a un lago con sierras, y palmeras en un cerro cerca del agua",
+   "fr": "Feuille à deux vues en couleurs, l’une au-dessus de l’autre : hauts palmiers au bord d’un lac avec des collines, et palmiers sur une butte près de l’eau"
   },
   "aviso": "",
   "fontes": [
    "https://en.wikipedia.org/wiki/Historia_naturalis_palmarum",
-   "https://parnassusbooks.net/book/9783836556231"
+   "https://parnassusbooks.net/book/9783836556231",
+   "https://apps.worldagroforestry.org/treedb2/speciesprofile.php?Spid=82",
+   "https://genebank.ilri.org/gringlobal/taxon/taxonomydetail?id=7425"
+  ],
+  "recorte": [
+   0.022,
+   0.014,
+   0.96,
+   0.965
   ]
  },
  {
@@ -2646,10 +2690,10 @@
    "fr": "Femme, elle n’avait pas sa place parmi les savants, et ses trouvailles parurent souvent sans son nom. Le portrait appartint à son frère et se trouve aujourd’hui au musée qui garde ses fossiles."
   },
   "alt": {
-   "pt": "Mulher de vestido e capa verdes, touca e cesto, em pé numa praia, com um cachorrinho preto e branco deitado ao lado",
-   "en": "Woman in a green dress and cape, bonnet and basket, standing on a beach with a small black and white dog lying beside her",
-   "es": "Mujer con vestido y capa verdes, cofia y cesta, de pie en una playa, con un perrito blanco y negro echado al lado",
-   "fr": "Femme en robe et cape vertes, bonnet et panier, debout sur une plage, un petit chien noir et blanc couché près d’elle"
+   "pt": "Mulher de vestido e capa verdes, chapéu claro, cesto no braço e martelo na mão, em pé numa praia, com um cachorrinho preto e branco deitado ao lado",
+   "en": "Woman in a green dress and cape, pale bonnet, basket on her arm and hammer in hand, standing on a beach with a small black and white dog lying beside her",
+   "es": "Mujer de vestido y capa verdes, sombrero claro, cesta en el brazo y martillo en la mano, de pie en una playa, con un perrito blanco y negro echado al lado",
+   "fr": "Femme en robe et cape vertes, chapeau clair, panier au bras et marteau à la main, debout sur une plage, un petit chien noir et blanc couché près d’elle"
   },
   "aviso": "",
   "fontes": [
@@ -2801,6 +2845,12 @@
    "https://www.geolsoc.org.uk/the-library/online-exhibitions/Mary-Anning-and-the-Geological-Society/later-years-and-friendships/duria-antiquior-1830",
    "https://www.esc.cam.ac.uk/node/416",
    "https://www.lindahall.org/about/news/scientist-of-the-day/henry-thomas-de-la-beche"
+  ],
+  "recorte": [
+   0.037,
+   0.026,
+   0.945,
+   0.835
   ]
  },
  {
@@ -2883,25 +2933,25 @@
   "h": 4488,
   "pagina": "https://commons.wikimedia.org/wiki/File:Megatherium_cuvierii_-_skelet_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ21000125.tif",
   "autor": {
-   "pt": "Desenhista não identificado",
-   "en": "Unidentified artist",
-   "es": "Dibujante no identificado",
-   "fr": "Dessinateur non identifié"
+   "pt": "Eduard d’Alton",
+   "en": "Eduard d’Alton",
+   "es": "Eduard d’Alton",
+   "fr": "Eduard d’Alton"
   },
   "foto": "",
   "data": {
-   "pt": "Século 19, antes de 1880",
-   "en": "19th century, before 1880",
-   "es": "Siglo XIX, antes de 1880",
-   "fr": "XIXe siècle, avant 1880"
+   "pt": "1821",
+   "en": "1821",
+   "es": "1821",
+   "fr": "1821"
   },
-  "ano": 1820,
+  "ano": 1821,
   "seculo": "Século 19",
   "epoca": "s19",
   "regiao": "americas",
   "tema": "animais",
   "tecnica": "gravura",
-  "artista": "anonimo",
+  "artista": "eduard-d-alton",
   "povo": "",
   "lugar": {
    "pt": "Fóssil do rio Luján, Argentina",
@@ -2924,16 +2974,16 @@
    "fr": "Le paresseux géant du fleuve Luján"
   },
   "legenda": {
-   "pt": "O esqueleto do megatério, uma preguiça gigante já extinta, desenhado osso por osso. O animal ficou conhecido em 1787, quando o frade Manuel de Torres achou os ossos no barranco do rio Luján, na Argentina. Em Madri, Juan Bautista Bru montou e desenhou o fóssil, e o francês Cuvier lhe deu o nome.",
-   "en": "The skeleton of the megatherium, an extinct giant sloth, drawn bone by bone. The animal became known in 1787, when the friar Manuel de Torres found the bones in the bank of the Luján River, in Argentina. In Madrid Juan Bautista Bru mounted and drew the fossil, and the Frenchman Cuvier named it.",
-   "es": "El esqueleto del megaterio, un perezoso gigante ya extinto, dibujado hueso por hueso. El animal se conoció en 1787, cuando el fraile Manuel de Torres halló los huesos en la barranca del río Luján, en Argentina. En Madrid, Juan Bautista Bru montó y dibujó el fósil, y el francés Cuvier le dio nombre.",
-   "fr": "Le squelette du mégathérium, paresseux géant disparu, dessiné os par os. L’animal fut connu en 1787, quand le frère Manuel de Torres trouva les ossements dans la berge du fleuve Luján, en Argentine. À Madrid, Juan Bautista Bru monta et dessina le fossile, et le Français Cuvier le nomma."
+   "pt": "O esqueleto do megatério, uma preguiça gigante já extinta, desenhado osso por osso. O frade Manuel de Torres achou os ossos em 1787, no barranco do rio Luján, na Argentina. Em Madri, Juan Bautista Bru montou o animal, e Cuvier lhe deu o nome. Foi lá que d’Alton o desenhou, para um livro de 1821.",
+   "en": "The skeleton of the megatherium, an extinct giant sloth, drawn bone by bone. The friar Manuel de Torres found the bones in 1787, in the bank of the Luján River, in Argentina. In Madrid Juan Bautista Bru mounted the animal, and Cuvier named it. There d’Alton drew it, for a book of 1821.",
+   "es": "El esqueleto del megaterio, un perezoso gigante ya extinto, dibujado hueso por hueso. El fraile Manuel de Torres halló los huesos en 1787, en la barranca del río Luján, en Argentina. En Madrid, Juan Bautista Bru montó el animal, y Cuvier le dio nombre. Allí lo dibujó d’Alton, para un libro de 1821.",
+   "fr": "Le squelette du mégathérium, paresseux géant disparu, dessiné os par os. Le frère Manuel de Torres trouva les ossements en 1787, dans la berge du fleuve Luján, en Argentine. À Madrid, Juan Bautista Bru monta l’animal, et Cuvier le nomma. C’est là que d’Alton le dessina, pour un livre de 1821."
   },
   "importa": {
-   "pt": "Foi o primeiro grande mamífero fóssil remontado de pé num museu. Cuvier trabalhou com as gravuras e nelas reconheceu uma preguiça. Um bom desenho atravessou a fronteira no lugar dos ossos.",
-   "en": "It was the first large fossil mammal rebuilt and mounted in a museum. Cuvier worked from the engravings and recognised a sloth. A good drawing crossed the border in place of the bones.",
-   "es": "Fue el primer gran mamífero fósil reconstruido y montado en un museo. Cuvier trabajó con los grabados y reconoció un perezoso. Un buen dibujo cruzó la frontera en lugar de los huesos.",
-   "fr": "Ce fut le premier grand mammifère fossile reconstitué et monté dans un musée. Cuvier travailla d’après les gravures et y reconnut un paresseux. Un bon dessin passa la frontière à la place des os."
+   "pt": "Foi o primeiro grande mamífero fóssil remontado de pé num museu. Cuvier nunca viu os ossos: reconheceu a preguiça pelas gravuras. D’Alton e o naturalista Pander foram a Madri desenhar de novo, diante do esqueleto.",
+   "en": "It was the first large fossil mammal rebuilt and mounted in a museum. Cuvier never saw the bones: he recognised a sloth from engravings. D’Alton and the naturalist Pander went to Madrid to draw it again, beside the skeleton.",
+   "es": "Fue el primer gran mamífero fósil reconstruido y montado en un museo. Cuvier nunca vio los huesos: reconoció un perezoso por los grabados. D’Alton y el naturalista Pander fueron a Madrid a dibujarlo de nuevo, ante el esqueleto.",
+   "fr": "Ce fut le premier grand mammifère fossile reconstitué et monté dans un musée. Cuvier ne vit jamais les os : il reconnut un paresseux d’après les gravures. D’Alton et le naturaliste Pander allèrent à Madrid le redessiner, devant le squelette."
   },
   "alt": {
    "pt": "Gravura de um esqueleto enorme de quatro patas, de lado, com costelas largas, ossos grossos e garras compridas",
@@ -2945,7 +2995,15 @@
   "fontes": [
    "https://artsandculture.google.com/asset/megatherium-americanum/cQGNvXZCgjxROQ",
    "https://read.uolpress.co.uk/read/new-world-objects-of-knowledge/section/b0ff48f3-48a5-46e4-b008-5cff58c03beb",
-   "https://www.nationalgeographic.com/science/article/the-majestic-megatherium"
+   "https://www.archive.org/download/memoironmegather00owenuoft/memoironmegather00owenuoft_bw.pdf",
+   "https://publicdomainreview.org/collection/comparative-osteology",
+   "https://preview.wellcomecollection.org/works/kvsz8wra"
+  ],
+  "recorte": [
+   0.014,
+   0.014,
+   0.977,
+   0.956
   ]
  },
  {
@@ -3091,7 +3149,9 @@
    "https://publikationen.ub.uni-frankfurt.de/files/58949/dowe_2020_paintings.pdf",
    "https://fundacionazara.org.ar/img/revista-historia-natural/tercera-serie-volumen-13-1-2023/HN_13_1_5-12.pdf",
    "https://artsandculture.google.com/asset/marianne-north-doing-what-she-did-best-painting/RAE6IDJnVk3L5Q"
-  ]
+  ],
+  "fora": true,
+  "motivo": "Sem ficha segura: três buscas não acharam título, data nem número desta pintura na galeria de Kew, e o Commons não abre aqui. Volta se alguém achar a ficha."
  },
  {
   "id": "abeto-ellis-rowan",
@@ -3153,10 +3213,10 @@
    "fr": "Rowan ne s’arrêta pas là. À près de 70 ans, elle alla deux fois en Nouvelle-Guinée et, avec des guides du pays, peignit sur le vif 25 espèces de paradisiers. Voyager pour voir était sa façon de peindre."
   },
   "alt": {
-   "pt": "Galho de conífera com pinhas marrons em pé, em primeiro plano, e montanhas azuladas com mata ao fundo",
-   "en": "Conifer branch with upright brown cones in the foreground and bluish forested mountains behind",
-   "es": "Rama de conífera con piñas marrones erguidas en primer plano y montañas azuladas con bosque al fondo",
-   "fr": "Branche de conifère aux cônes bruns dressés au premier plan, et montagnes boisées bleutées au fond"
+   "pt": "Galho de conífera com pinhas marrons em pé e duas lagartas peludas, em primeiro plano, e uma encosta de pedra com mata e serras azuladas ao fundo",
+   "en": "Conifer branch with upright brown cones and two hairy caterpillars in the foreground, and a rocky wooded slope and bluish mountains behind",
+   "es": "Rama de conífera con piñas marrones erguidas y dos orugas peludas en primer plano, y una ladera rocosa con bosque y sierras azuladas al fondo",
+   "fr": "Branche de conifère aux cônes bruns dressés et deux chenilles poilues au premier plan, avec un versant rocheux boisé et des montagnes bleutées au fond"
   },
   "aviso": "",
   "fontes": [

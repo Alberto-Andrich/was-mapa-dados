@@ -17,7 +17,7 @@ def epoca(a): return 'antiguidade' if a<500 else 'medieval' if a<1400 else 's%d'
 def main():
     ent=[]; av=[]; out=[]
     for p in sorted(glob.glob(os.path.join(D,'partes/p*.py'))): ent+=mod(p).OBRAS
-    md=['# Fontes do lote 8 (mar e água)\n\n"confirma" é o que se leu na página ou no trecho da busca, em 28/12/2026. Nome, tamanho e licença vieram da API do Commons, aberta no navegador da nuvem. As imagens foram vistas em miniatura (uns 290 px de altura), menos a de praos-java-paris, que não abriu.\n']
+    md=['# Fontes do lote 8 (mar e água)\n\n"confirma" é o que se leu na página ou no trecho da busca, em 28/12/2026. Nome, tamanho e licença vieram da API do Commons, aberta no navegador da nuvem. As imagens foram olhadas uma a uma, a 1600 px, em 28/12/2026 (ver IMAGENS.md).\n']
     for o in ent:
         i=o['id']
         for k in ('autor','data','lugar','acervo','t','c','i','a')+(('aviso',) if o.get('aviso') else ()):
@@ -42,6 +42,7 @@ def main():
         pg='https://commons.wikimedia.org/wiki/File:'+urllib.parse.quote(o['arq'].replace(' ','_'),safe="(),!:'")
         x={'id':i,'arquivo':o['arq'],'w':o['w'],'h':o['h'],'pagina':pg,'autor':L4(o['autor']),'foto':o['foto'],'data':L4(o['data']),'ano':o['ano'],'seculo':'Século %d'%((o['ano']-1)//100+1),'epoca':ep,'regiao':o['regiao'],'tema':o['tema'],'tecnica':o['tecnica'],'artista':o['artista'],'povo':o['povo'],'lugar':L4(o['lugar']),'acervo':L4(o['acervo']),'licenca':o['lic'],'link':'','titulo':L4(o['t']),'legenda':L4(o['c']),'importa':L4(o['i']),'alt':L4(o['a']),'aviso':L4(o['aviso']) if o.get('aviso') else '','fontes':o['fontes'],'chave':chave(o['arq'])}
         if r: x['recorte']=r
+        if o.get('fora'): x['fora']=True; x['motivo']=o['motivo']
         out.append(x)
         md.append(f"## {i}\n- Arquivo: {pg}\n- {o['lic']}, {o['w']} x {o['h']}"+(f", foto de {o['foto']}" if o['foto'] else '')+'\n'+'\n'.join(f'- {f}\n  confirma: {c}' for f,c in zip(o['fontes'],o['conf']))+(f"\n- A conferir: {o['conferir']}" if o.get('conferir') else '')+'\n')
     ids=[x['id'] for x in out]; arqs=[norm(x['arquivo']) for x in out]

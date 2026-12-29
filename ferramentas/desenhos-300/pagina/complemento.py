@@ -24,6 +24,7 @@ SESSENTA = {
 'nepenthes-north':('pintura','marianne-north',''),'eclipse-trouvelot':('litografia','etienne-leopold-trouvelot',''),'medusas-haeckel':('litografia','ernst-haeckel',''),
 }
 AJUSTES = {
+'farol-bell-rock-turner':{'artista':'william-turner'},'baleia-goto-hokusai':{'artista':'katsushika-hokusai'},
 # 28/12/2026: mulher com o peito nu e bebê, em ponto pequeno; fora por cautela, até o Alberto decidir
 'cratera-nasmyth':{'fora':False,'chave_propria':'desenho-cratera-nasmyth'},'londres-trem-dore':{'chave_propria':'desenho-londres-trem-dore'},
 'ceramica-cabila':{'fora':True},'matavai-hodges':{'fora':True},'atol-choris':{'fora':True},

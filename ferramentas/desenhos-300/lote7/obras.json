@@ -119,10 +119,10 @@
    "fr": "Une île faite de glace"
   },
   "legenda": {
-   "pt": "Um iceberg pontudo, branco e azul, sobe acima do mar agitado. Os dois navios de Cook, o Resolution e o Adventure, ficam pequenos perto dele. O nome do arquivo digital fala em Forster, naturalista da viagem, mas a ficha dá a pintura a William Hodges, o artista de bordo.",
-   "en": "A pointed iceberg, white and blue, rises above a rough sea. Cook’s two ships, the Resolution and the Adventure, look small beside it. The digital file is named after Forster, the naturalist on the voyage, but its record gives the painting to William Hodges, the artist on board.",
-   "es": "Un iceberg puntiagudo, blanco y azul, se alza sobre el mar agitado. Los dos barcos de Cook, el Resolution y el Adventure, se ven pequeños a su lado. El archivo digital lleva el nombre de Forster, naturalista del viaje, pero la ficha atribuye la pintura a William Hodges, el artista de a bordo.",
-   "fr": "Un iceberg pointu, blanc et bleu, se dresse au-dessus d’une mer agitée. Les deux navires de Cook, le Resolution et l’Adventure, paraissent petits à côté. Le fichier numérique porte le nom de Forster, naturaliste du voyage, mais sa notice donne la peinture à William Hodges, l’artiste du bord."
+   "pt": "Um iceberg alto e recortado, branco e azul, sobe acima do mar agitado. Os dois navios de Cook, o Resolution e o Adventure, ficam pequenos perto dele. O nome do arquivo digital fala em Forster, naturalista da viagem, mas a ficha dá a pintura a William Hodges, o artista de bordo.",
+   "en": "A tall, ragged iceberg, white and blue, rises above a rough sea. Cook’s two ships, the Resolution and the Adventure, look small beside it. The digital file is named after Forster, the naturalist on the voyage, but its record gives the painting to William Hodges, the artist on board.",
+   "es": "Un iceberg alto y recortado, blanco y azul, se alza sobre el mar agitado. Los dos barcos de Cook, el Resolution y el Adventure, se ven pequeños a su lado. El archivo digital lleva el nombre de Forster, naturalista del viaje, pero la ficha atribuye la pintura a William Hodges, el artista de a bordo.",
+   "fr": "Un haut iceberg déchiqueté, blanc et bleu, se dresse au-dessus d’une mer agitée. Les deux navires de Cook, le Resolution et l’Adventure, paraissent petits à côté. Le fichier numérique porte le nom de Forster, naturaliste du voyage, mais sa notice donne la peinture à William Hodges, l’artiste du bord."
   },
   "importa": {
    "pt": "Cook procurava um continente no sul e encontrou “ilhas de gelo”, como se dizia. Para quem ficou na Europa, pinturas assim eram o jeito de entender a altura e a cor de um iceberg.",
@@ -131,10 +131,10 @@
    "fr": "Cook cherchait un continent au sud et trouva des « îles de glace », comme on disait. Pour ceux restés en Europe, de telles peintures permettaient de comprendre la hauteur et la couleur d’un iceberg."
   },
   "alt": {
-   "pt": "Pintura de um iceberg alto e pontudo, azul e branco, com dois navios pequenos em mar agitado e um clarão no céu cinza",
-   "en": "Painting of a tall, pointed blue and white iceberg with two small ships on a rough sea and a glow in the grey sky",
-   "es": "Pintura de un iceberg alto y puntiagudo, azul y blanco, con dos barcos pequeños en un mar agitado y un resplandor en el cielo gris",
-   "fr": "Peinture d’un haut iceberg pointu, bleu et blanc, avec deux petits navires sur une mer agitée et une lueur dans le ciel gris"
+   "pt": "Pintura de um iceberg alto e recortado, azul e branco, outro pontudo à direita e dois navios pequenos em mar agitado, com um clarão no céu escuro",
+   "en": "Painting of a tall, ragged blue and white iceberg, a pointed one at right and two small ships on a rough sea, with a glow in the dark sky",
+   "es": "Pintura de un iceberg alto y recortado, azul y blanco, otro puntiagudo a la derecha y dos barcos pequeños en un mar agitado, con un resplandor en el cielo oscuro",
+   "fr": "Peinture d’un haut iceberg déchiqueté, bleu et blanc, d’un autre pointu à droite et de deux petits navires sur une mer agitée, avec une lueur dans le ciel sombre"
   },
   "aviso": "",
   "fontes": [
@@ -356,6 +356,12 @@
    "https://south-pole.com/p0000081.htm",
    "https://ice.lindahall.org/26_ross.shtml",
    "https://www.watercolourworld.org/artist/john-edward-davis"
+  ],
+  "recorte": [
+   0.047,
+   0.195,
+   0.902,
+   0.57
   ]
  },
  {
@@ -444,10 +450,10 @@
   },
   "foto": "",
   "data": {
-   "pt": "22 de janeiro, entre 1911 e 1913",
-   "en": "22 January, between 1911 and 1913",
-   "es": "22 de enero, entre 1911 y 1913",
-   "fr": "22 janvier, entre 1911 et 1913"
+   "pt": "22 de janeiro de 1912",
+   "en": "22 January 1912",
+   "es": "22 de enero de 1912",
+   "fr": "22 janvier 1912"
   },
   "ano": 1912,
   "seculo": "Século 20",
@@ -478,10 +484,10 @@
    "fr": "Coucher de soleil dans les glaces"
   },
   "legenda": {
-   "pt": "O céu fica amarelo e laranja, e o gelo, lilás. Charles Harrisson, da Tasmânia, anotou no papel pardo o nome da cena e o dia, 22 de janeiro. Aos 43 anos, ele foi biólogo e artista da Base Oeste, chefiada por Frank Wild, na expedição de Douglas Mawson.",
-   "en": "The sky turns yellow and orange, and the ice turns lilac. Charles Harrisson, from Tasmania, wrote the name of the scene and the day, 22 January, on the brown paper. At 43 he was biologist and artist at the Western Base, led by Frank Wild, on Douglas Mawson’s expedition.",
-   "es": "El cielo se vuelve amarillo y naranja, y el hielo, lila. Charles Harrisson, de Tasmania, anotó en el papel pardo el nombre de la escena y el día, 22 de enero. A los 43 años fue biólogo y artista de la Base Oeste, dirigida por Frank Wild, en la expedición de Douglas Mawson.",
-   "fr": "Le ciel devient jaune et orange, et la glace, lilas. Charles Harrisson, de Tasmanie, nota sur le papier brun le nom de la scène et le jour, le 22 janvier. À 43 ans, il fut biologiste et artiste de la base Ouest, dirigée par Frank Wild, dans l’expédition de Douglas Mawson."
+   "pt": "O céu fica amarelo e laranja, e o gelo, lilás. Charles Harrisson, da Tasmânia, anotou no papel pardo o nome da cena e o dia, 22 de janeiro de 1912. Aos 43 anos, ele foi biólogo e artista da Base Oeste, chefiada por Frank Wild, na expedição de Douglas Mawson.",
+   "en": "The sky turns yellow and orange, and the ice turns lilac. Charles Harrisson, from Tasmania, wrote the name of the scene and the day, 22 January 1912, on the brown paper. At 43 he was biologist and artist at the Western Base, led by Frank Wild, on Douglas Mawson’s expedition.",
+   "es": "El cielo se vuelve amarillo y naranja, y el hielo, lila. Charles Harrisson, de Tasmania, anotó en el papel pardo el nombre de la escena y el día, 22 de enero de 1912. A los 43 años fue biólogo y artista de la Base Oeste, dirigida por Frank Wild, en la expedición de Douglas Mawson.",
+   "fr": "Le ciel devient jaune et orange, et la glace, lilas. Charles Harrisson, de Tasmanie, nota sur le papier brun le nom de la scène et le jour, le 22 janvier 1912. À 43 ans, il fut biologiste et artiste de la base Ouest, dirigée par Frank Wild, dans l’expédition de Douglas Mawson."
   },
   "importa": {
    "pt": "As fotos da época eram quase todas em preto e branco. As cores do gelo vieram de quem levou giz e papel. Harrisson desapareceu no mar em 1914, voltando da ilha Macquarie, mas seus cadernos ficaram.",
@@ -550,10 +556,10 @@
    "fr": "La côte blanche du docteur Wilson"
   },
   "legenda": {
-   "pt": "Um promontório coberto de gelo avança sobre o mar gelado; no alto há um marco que parece uma cruz. Edward Wilson, médico e zoólogo, pintou a aquarela no tempo da expedição Discovery, de Robert Scott. Ele costumava trabalhar a partir de esboços feitos no campo. O museu não informa o ponto exato.",
-   "en": "An ice-covered headland juts over the frozen sea; on top stands a marker that looks like a cross. Edward Wilson, a doctor and zoologist, painted this watercolour in the years of Robert Scott’s Discovery expedition. He usually worked from sketches made in the field. The museum does not give the exact spot.",
-   "es": "Un promontorio cubierto de hielo avanza sobre el mar helado; en lo alto hay una señal que parece una cruz. Edward Wilson, médico y zoólogo, pintó la acuarela en los años de la expedición Discovery, de Robert Scott. Solía trabajar a partir de bocetos hechos en el campo. El museo no indica el punto exacto.",
-   "fr": "Un promontoire couvert de glace s’avance sur la mer gelée ; au sommet, un repère ressemble à une croix. Edward Wilson, médecin et zoologiste, peignit cette aquarelle à l’époque de l’expédition Discovery de Robert Scott. Il travaillait d’ordinaire d’après des croquis de terrain. Le musée ne précise pas l’endroit."
+   "pt": "Um promontório coberto de gelo avança sobre o mar gelado; no alto há um mastro fino, preso por cabos. Edward Wilson, médico e zoólogo, pintou a aquarela no tempo da expedição Discovery, de Robert Scott. Ele costumava trabalhar a partir de esboços feitos no campo. O museu não informa o ponto exato.",
+   "en": "An ice-covered headland juts over the frozen sea; on top stands a thin mast held by stays. Edward Wilson, a doctor and zoologist, painted this watercolour in the years of Robert Scott’s Discovery expedition. He usually worked from sketches made in the field. The museum does not give the exact spot.",
+   "es": "Un promontorio cubierto de hielo avanza sobre el mar helado; en lo alto hay un mástil fino, sujeto con cables. Edward Wilson, médico y zoólogo, pintó la acuarela en los años de la expedición Discovery, de Robert Scott. Solía trabajar a partir de bocetos hechos en el campo. El museo no indica el punto exacto.",
+   "fr": "Un promontoire couvert de glace s’avance sur la mer gelée ; au sommet se dresse un mât fin, tenu par des câbles. Edward Wilson, médecin et zoologiste, peignit cette aquarelle à l’époque de l’expédition Discovery de Robert Scott. Il travaillait d’ordinaire d’après des croquis de terrain. Le musée ne précise pas l’endroit."
   },
   "importa": {
    "pt": "Wilson cuidava dos doentes, estudava os bichos e ainda registrava a cor do gelo. Voltou à Antártica com Scott e morreu com ele em 1912, na volta do Polo Sul.",
@@ -562,15 +568,21 @@
    "fr": "Wilson soignait les malades, étudiait les animaux et notait encore la couleur de la glace. Il retourna en Antarctique avec Scott et mourut avec lui en 1912, au retour du pôle Sud."
   },
   "alt": {
-   "pt": "Aquarela em moldura dourada de um promontório de gelo com um marco em forma de cruz no alto, diante do mar gelado",
-   "en": "Gold-framed watercolour of an icy headland with a cross-shaped marker on top, facing the frozen sea",
-   "es": "Acuarela con marco dorado de un promontorio de hielo con una señal en forma de cruz en lo alto, ante el mar helado",
-   "fr": "Aquarelle dans un cadre doré d’un promontoire de glace surmonté d’un repère en forme de croix, face à la mer gelée"
+   "pt": "Aquarela de um promontório de gelo com um mastro fino no alto, diante do mar gelado e de um céu azul-acinzentado",
+   "en": "Watercolour of an icy headland with a thin mast on top, facing the frozen sea under a blue-grey sky",
+   "es": "Acuarela de un promontorio de hielo con un mástil fino en lo alto, ante el mar helado y un cielo gris azulado",
+   "fr": "Aquarelle d’un promontoire de glace surmonté d’un mât fin, face à la mer gelée et à un ciel gris-bleu"
   },
   "aviso": "",
   "fontes": [
    "https://www.canterburymuseum.com/explore/our-stories/from-the-swiss-alps-to-the-south-pole-the-art-and-life-of-edward-wilson",
    "https://rct.uk/collection/exhibitions/the-heart-of-the-great-alone/the-queens-gallery-buckingham-palace/king-edward-viis-land-january-30th-1902-77-degrees-south-latitude"
+  ],
+  "recorte": [
+   0.206,
+   0.255,
+   0.598,
+   0.455
   ]
  },
  {
@@ -648,6 +660,12 @@
    "https://www.rmg.co.uk/collections/objects/rmgc-object-137918",
    "https://nunatsiaq.com/stories/article/taissumani_John_Sakeouse_inuit_traveller/",
    "https://nunatsiaq.com/stories/article/taissumanni_John_Sakeouse_and_the_Polar_Inuit_/"
+  ],
+  "recorte": [
+   0,
+   0,
+   1,
+   0.935
   ]
  },
  {
@@ -710,15 +728,21 @@
    "fr": "Ils atteignirent 82 degrés 45 minutes nord, une marque qui tint près de cinquante ans. L’image montre le prix : un bateau lourd, une glace brisée et des hommes qui tirent à la place des bêtes."
   },
   "alt": {
-   "pt": "Gravura de homens em fila puxando um barco sobre o gelo, entre blocos altos, sob céu escuro",
-   "en": "Engraving of men in a line hauling a boat over the ice between tall blocks under a dark sky",
-   "es": "Grabado de hombres en fila arrastrando un barco sobre el hielo, entre bloques altos, bajo un cielo oscuro",
-   "fr": "Gravure d’hommes en file tirant un bateau sur la glace, entre de hauts blocs, sous un ciel sombre"
+   "pt": "Gravura de homens em fila puxando dois barcos sobre o gelo, entre blocos altos, com três homens e trenós de carga à frente, sob céu escuro",
+   "en": "Engraving of men in lines hauling two boats over the ice between tall blocks, with three men and loaded sledges in front, under a dark sky",
+   "es": "Grabado de hombres en fila arrastrando dos barcos sobre el hielo, entre bloques altos, con tres hombres y trineos de carga delante, bajo un cielo oscuro",
+   "fr": "Gravure d’hommes en file tirant deux bateaux sur la glace, entre de hauts blocs, avec trois hommes et des traîneaux chargés devant, sous un ciel sombre"
   },
   "aviso": "",
   "fontes": [
    "https://www.mainlesson.com/books/synge/discoverybook/polar.html",
    "https://www.cambridge.org/core/product/identifier/9781107280984/type/book"
+  ],
+  "recorte": [
+   0.08,
+   0.044,
+   0.838,
+   0.788
   ]
  },
  {
@@ -769,10 +793,10 @@
    "fr": "L’hiver au fort du lac"
   },
   "legenda": {
-   "pt": "Casas de madeira soltam fumaça numa colina nevada. Dois homens andam com raquetes nos pés, e um trenó de cães passa atrás. George Back desenhou o Forte Franklin, onde a segunda expedição terrestre de John Franklin passou os invernos, no Grande Lago do Urso. Os trenós traziam peixe das redes.",
-   "en": "Wooden houses smoke on a snowy hill. Two men walk on snowshoes and a dog sledge goes by behind. George Back drew Fort Franklin, where John Franklin’s second overland expedition spent its winters, on Great Bear Lake. The sledges brought in fish from the nets.",
-   "es": "Unas casas de madera echan humo en una colina nevada. Dos hombres caminan con raquetas y detrás pasa un trineo de perros. George Back dibujó el Fuerte Franklin, donde la segunda expedición terrestre de John Franklin pasó los inviernos, en el Gran Lago del Oso. Los trineos traían pescado de las redes.",
-   "fr": "Des maisons de bois fument sur une colline enneigée. Deux hommes marchent en raquettes et un traîneau à chiens passe derrière. George Back dessina le fort Franklin, où la deuxième expédition terrestre de John Franklin passa ses hivers, au bord du Grand lac de l’Ours. Les traîneaux rapportaient le poisson des filets."
+   "pt": "Casas de madeira soltam fumaça numa colina nevada. Dois homens caminham na neve, um deles de raquetes nos pés, e um trenó de cães passa atrás. George Back desenhou o Forte Franklin, onde a segunda expedição terrestre de John Franklin passou os invernos, no Grande Lago do Urso. Os trenós traziam peixe das redes.",
+   "en": "Wooden houses smoke on a snowy hill. Two men walk in the snow, one of them on snowshoes, and a dog sledge goes by behind. George Back drew Fort Franklin, where John Franklin’s second overland expedition spent its winters, on Great Bear Lake. The sledges brought in fish from the nets.",
+   "es": "Unas casas de madera echan humo en una colina nevada. Dos hombres caminan por la nieve, uno de ellos con raquetas, y detrás pasa un trineo de perros. George Back dibujó el Fuerte Franklin, donde la segunda expedición terrestre de John Franklin pasó los inviernos, en el Gran Lago del Oso. Los trineos traían pescado de las redes.",
+   "fr": "Des maisons de bois fument sur une colline enneigée. Deux hommes marchent dans la neige, l’un en raquettes, et un traîneau à chiens passe derrière. George Back dessina le fort Franklin, où la deuxième expédition terrestre de John Franklin passa ses hivers, au bord du Grand lac de l’Ours. Les traîneaux rapportaient le poisson des filets."
   },
   "importa": {
    "pt": "A expedição comeu e se guiou graças aos Sahtu Dene, que conheciam o lago e forneceram comida e guias. O lugar hoje se chama Délı̨nę e segue sendo a terra deles.",
@@ -791,6 +815,12 @@
    "https://jcb.lunaimaging.com/luna/servlet/detail/JCB~1~1~4565~7160005:Winter-View-of-Fort-Franklin-",
    "https://pc.gc.ca/apps/DFHD/page_nhs_eng.aspx?id=1820",
    "https://www.nwttimeline.ca/?p=2605"
+  ],
+  "recorte": [
+   0.103,
+   0.2,
+   0.75,
+   0.628
   ]
  },
  {
@@ -853,10 +883,10 @@
    "fr": "Après cette vue paisible, la glace retint le Terror pendant dix mois et le poussa même le long d’une falaise. Le navire survécut, puis se perdit des années plus tard avec l’expédition de Franklin."
   },
   "alt": {
-   "pt": "Aquarela em papel alaranjado de um iceberg parecido com um palácio, com um navio pequeno à direita e um bote à esquerda",
-   "en": "Watercolour on orange paper of a iceberg shaped like a palace, with a small ship on the right and a boat on the left",
-   "es": "Acuarela sobre papel anaranjado de un iceberg con forma de palacio, con un barco pequeño a la derecha y un bote a la izquierda",
-   "fr": "Aquarelle sur papier orangé d’un iceberg en forme de palais, avec un petit navire à droite et un canot à gauche"
+   "pt": "Aquarela em papel alaranjado de um iceberg parecido com um palácio, com um navio pequeno à direita e uma fila de morsas à esquerda",
+   "en": "Watercolour on orange paper of an iceberg shaped like a palace, with a small ship on the right and a line of walruses on the left",
+   "es": "Acuarela sobre papel anaranjado de un iceberg con forma de palacio, con un barco pequeño a la derecha y una fila de morsas a la izquierda",
+   "fr": "Aquarelle sur papier orangé d’un iceberg en forme de palais, avec un petit navire à droite et une file de morses à gauche"
   },
   "aviso": "",
   "fontes": [
@@ -913,10 +943,10 @@
    "fr": "Salik et les gens sur le glacier"
   },
   "legenda": {
-   "pt": "Um grupo se aperta num vão da neve, alguém espia por cima da crista e, ao longe, vai uma figura sozinha. O título do museu cita Salik e pessoas numa geleira. Aron de Kangeq, caçador e catequista kalaallit, ilustrou muitas histórias antigas da Groenlândia. Esta xilogravura foi reimpressa em 1970.",
-   "en": "A group huddles in a hollow in the snow, someone peers over the ridge, and far off goes a lone figure. The museum’s title mentions Salik and people on a glacier. Aron of Kangeq, a Kalaallit hunter and catechist, illustrated many of Greenland’s old stories. This woodcut was reprinted in 1970.",
-   "es": "Un grupo se aprieta en un hueco de la nieve, alguien se asoma sobre la cresta y, a lo lejos, va una figura sola. El título del museo menciona a Salik y a gente en un glaciar. Aron de Kangeq, cazador y catequista kalaallit, ilustró muchas historias antiguas de Groenlandia. Esta xilografía se reimprimió en 1970.",
-   "fr": "Un groupe se serre dans un creux de neige, quelqu’un regarde par-dessus la crête et, au loin, va une silhouette seule. Le titre du musée cite Salik et des gens sur un glacier. Aron de Kangeq, chasseur et catéchiste kalaallit, illustra beaucoup de vieux récits du Groenland. Ce bois gravé fut réimprimé en 1970."
+   "pt": "Um grupo se aperta num vão da neve, outros espiam por cima da crista e, ao longe, vai uma figura sozinha. O título do museu cita Salik e pessoas numa geleira. Aron de Kangeq, caçador e catequista kalaallit, ilustrou muitas histórias antigas da Groenlândia. Esta xilogravura foi reimpressa em 1970.",
+   "en": "A group huddles in a hollow in the snow, others peer over the ridge, and far off goes a lone figure. The museum’s title mentions Salik and people on a glacier. Aron of Kangeq, a Kalaallit hunter and catechist, illustrated many of Greenland’s old stories. This woodcut was reprinted in 1970.",
+   "es": "Un grupo se aprieta en un hueco de la nieve, otros se asoman sobre la cresta y, a lo lejos, va una figura sola. El título del museo menciona a Salik y a gente en un glaciar. Aron de Kangeq, cazador y catequista kalaallit, ilustró muchas historias antiguas de Groenlandia. Esta xilografía se reimprimió en 1970.",
+   "fr": "Un groupe se serre dans un creux de neige, d’autres regardent par-dessus la crête et, au loin, va une silhouette seule. Le titre du musée cite Salik et des gens sur un glacier. Aron de Kangeq, chasseur et catéchiste kalaallit, illustra beaucoup de vieux récits du Groenland. Ce bois gravé fut réimprimé en 1970."
   },
   "importa": {
    "pt": "Para os viajantes europeus, a geleira era obstáculo ou espetáculo. Para Aron, era lugar de gente e de histórias. Doente de tuberculose, ele pôs no papel o que seu povo contava em voz alta.",
@@ -925,10 +955,10 @@
    "fr": "Pour les voyageurs européens, un glacier était un obstacle ou un spectacle. Pour Aron, c’était un lieu de gens et de récits. Atteint de tuberculose, il mit sur le papier ce que son peuple racontait à voix haute."
   },
   "alt": {
-   "pt": "Xilogravura de traço fino com um grupo apertado num vão da neve, uma pessoa espiando sobre a crista, montanhas pontudas e uma figura ao longe",
-   "en": "Fine-line woodcut of a group huddled in a snowy hollow, one person peering over the ridge, pointed mountains and a distant figure",
-   "es": "Xilografía de trazo fino con un grupo apretado en un hueco de la nieve, una persona asomada sobre la cresta, montañas puntiagudas y una figura a lo lejos",
-   "fr": "Gravure sur bois au trait fin d’un groupe serré dans un creux de neige, une personne regardant par-dessus la crête, des montagnes pointues et une silhouette au loin"
+   "pt": "Xilogravura de traço fino com um grupo apertado num vão da neve, duas pessoas espiando sobre a crista, montanhas pontudas e uma figura ao longe",
+   "en": "Fine-line woodcut of a group huddled in a snowy hollow, two people peering over the ridge, pointed mountains and a distant figure",
+   "es": "Xilografía de trazo fino con un grupo apretado en un hueco de la nieve, dos personas asomadas sobre la cresta, montañas puntiagudas y una figura a lo lejos",
+   "fr": "Gravure sur bois au trait fin d’un groupe serré dans un creux de neige, deux personnes regardant par-dessus la crête, des montagnes pointues et une silhouette au loin"
   },
   "aviso": "",
   "fontes": [
@@ -1149,6 +1179,12 @@
    "https://www.musee-orsay.fr/fr/artistes/oeuvres/133786/L",
    "https://www.gw2ru.com/arts/197927-alexander-borisov-first-artist-to-depict-far-north",
    "https://tass.com/economy/1394427"
+  ],
+  "recorte": [
+   0.057,
+   0.087,
+   0.884,
+   0.828
   ]
  },
  {
@@ -1220,6 +1256,12 @@
   "fontes": [
    "https://digitalcollections.nypl.org/items/b4f24720-6cd3-013a-111a-0242ac110003",
    "https://bibliotheques-numeriques.defense.gouv.fr/impression/document/9e551e60-b9be-47ae-9ead-ee26536c4b92"
+  ],
+  "recorte": [
+   0.047,
+   0.006,
+   0.89,
+   0.86
   ]
  },
  {
@@ -1436,6 +1478,12 @@
    "https://pictures.royalsociety.org/image-rs-16976",
    "https://hls-dhs-dss.ch/fr/articles/008790",
    "https://resolve.cambridge.org/core/journals/journal-of-glaciology/article/early-discoverers-xxxv-descent-of-glaciers-some-early-speculations-on-glacier-flow-and-ice-physics/6E5E627180D4C5FC5B15828F0EB0AA66"
+  ],
+  "recorte": [
+   0.028,
+   0.018,
+   0.648,
+   0.965
   ]
  },
  {
@@ -1570,10 +1618,10 @@
    "fr": "Entre 1827 et 1836, l’endroit se déplaça de plus d’un kilomètre. Une cabane devint un instrument de mesure : le glacier bouge. Le livre de 1840 aida à soutenir que la glace avait jadis couvert bien plus de terres."
   },
   "alt": {
-   "pt": "Litografia de uma geleira com uma faixa de pedras no meio, um bloco enorme com uma vara, uma cabana de pedra e picos ao fundo",
-   "en": "Lithograph of a glacier with a band of stones down the middle, a huge boulder with a pole, a stone hut and peaks behind",
-   "es": "Litografía de un glaciar con una franja de piedras en medio, un bloque enorme con una vara, una cabaña de piedra y picos al fondo",
-   "fr": "Lithographie d’un glacier avec une bande de pierres au milieu, un énorme bloc avec une perche, une cabane de pierre et des pics au fond"
+   "pt": "Litografia de uma geleira com uma faixa de pedras no meio, um bloco enorme com uma vara, uma cabana baixa de pedra com gente deitada e picos ao fundo",
+   "en": "Lithograph of a glacier with a band of stones down the middle, a huge boulder with a pole, a low stone hut with people lying inside and peaks behind",
+   "es": "Litografía de un glaciar con una franja de piedras en medio, un bloque enorme con una vara, una cabaña baja de piedra con gente acostada y picos al fondo",
+   "fr": "Lithographie d’un glacier avec une bande de pierres au milieu, un énorme bloc avec une perche, une cabane basse en pierre où des gens sont couchés et des pics au fond"
   },
   "aviso": "",
   "fontes": [
@@ -1642,10 +1690,10 @@
    "fr": "La Galerie nationale de Slovénie l’appelle le premier alpiniste parmi les peintres. Ses vues apprirent à beaucoup de gens à reconnaître le Triglav, aujourd’hui sur les armoiries du pays."
   },
   "alt": {
-   "pt": "Pintura de um pico cinza com neve, com um homem de bastão de costas sobre uma rocha e névoa no vale",
-   "en": "Painting of a grey, snow-streaked peak, with a man with a stick seen from behind on a rock and mist in the valley",
-   "es": "Pintura de un pico gris con nieve, con un hombre con bastón de espaldas sobre una roca y niebla en el valle",
-   "fr": "Peinture d’un pic gris enneigé, avec un homme au bâton vu de dos sur un rocher et de la brume dans la vallée"
+   "pt": "Pintura de um pico cinza com neve, com um homem de bastão de costas sobre uma rocha, outros dois à direita e névoa no vale",
+   "en": "Painting of a grey, snow-streaked peak, with a man with a stick seen from behind on a rock, two others at right and mist in the valley",
+   "es": "Pintura de un pico gris con nieve, con un hombre con bastón de espaldas sobre una roca, otros dos a la derecha y niebla en el valle",
+   "fr": "Peinture d’un pic gris enneigé, avec un homme au bâton vu de dos sur un rocher, deux autres à droite et de la brume dans la vallée"
   },
   "aviso": "",
   "fontes": [
@@ -2080,7 +2128,9 @@
   "aviso": "",
   "fontes": [
    "https://eclecticlight.co/2021/04/08/painting-within-tent-nicholas-roerich-in-the-himalaya/"
-  ]
+  ],
+  "fora": true,
+  "motivo": "A página do Commons não abriu aqui e não vi o motivo do domínio público (só uma cópia que diz “Public domain”). O caso é bom para voltar: o pintor morreu em 1947 e a obra está no catálogo do Roerich Museum, Nova York, 1930, nº 941, com data de 1928 e 1929."
  },
  {
   "id": "ararat-chardin",
@@ -2273,10 +2323,10 @@
    "fr": "Le Kilimandjaro d’un Finlandais"
   },
   "legenda": {
-   "pt": "A montanha azul e rosa aparece longe, atrás de uma planície amarela e de árvores finas. São pinceladas rápidas, de quem pinta antes que a luz mude. O finlandês Akseli Gallen-Kallela tinha chegado à África Oriental em maio de 1909, com a família. O próprio quadro traz o dia: 22 de junho.",
-   "en": "The blue and pink mountain stands far off, behind a yellow plain and thin trees. The brushwork is quick, by someone painting before the light changes. The Finn Akseli Gallen-Kallela had come to East Africa with his family in May 1909. The painting itself carries the day: 22 June.",
-   "es": "La montaña azul y rosa aparece a lo lejos, tras una llanura amarilla y árboles delgados. Son pinceladas rápidas, de quien pinta antes de que cambie la luz. El finlandés Akseli Gallen-Kallela había llegado a África Oriental en mayo de 1909, con su familia. El propio cuadro lleva el día: 22 de junio.",
-   "fr": "La montagne bleue et rose se dresse au loin, derrière une plaine jaune et des arbres grêles. Les touches sont rapides, d’un peintre qui devance la lumière. Le Finlandais Akseli Gallen-Kallela était arrivé en Afrique de l’Est avec sa famille en mai 1909. Le tableau lui-même porte le jour : le 22 juin."
+   "pt": "A montanha azul e rosa aparece longe, atrás de uma planície verde e parda e de árvores finas. São pinceladas rápidas, de quem pinta antes que a luz mude. O finlandês Akseli Gallen-Kallela tinha chegado à África Oriental em maio de 1909, com a família. O próprio quadro traz o dia: 22 de junho.",
+   "en": "The blue and pink mountain stands far off, behind a green and brown plain and thin trees. The brushwork is quick, by someone painting before the light changes. The Finn Akseli Gallen-Kallela had come to East Africa with his family in May 1909. The painting itself carries the day: 22 June.",
+   "es": "La montaña azul y rosa aparece a lo lejos, tras una llanura verde y parda y árboles delgados. Son pinceladas rápidas, de quien pinta antes de que cambie la luz. El finlandés Akseli Gallen-Kallela había llegado a África Oriental en mayo de 1909, con su familia. El propio cuadro lleva el día: 22 de junio.",
+   "fr": "La montagne bleue et rose se dresse au loin, derrière une plaine verte et brune et des arbres grêles. Les touches sont rapides, d’un peintre qui devance la lumière. Le Finlandais Akseli Gallen-Kallela était arrivé en Afrique de l’Est avec sa famille en mai 1909. Le tableau lui-même porte le jour : le 22 juin."
   },
   "importa": {
    "pt": "Era um pintor famoso pelas lendas e pela neve da Finlândia. Mudou de continente com mulher e filhos e precisou aprender outra luz, com cores que ainda não tinha usado em casa.",
@@ -2285,10 +2335,10 @@
    "fr": "C’était un peintre connu pour les légendes et la neige de Finlande. Il changea de continent avec femme et enfants et dut apprendre une autre lumière, avec des couleurs qu’il n’utilisait pas chez lui."
   },
   "alt": {
-   "pt": "Pintura rápida de uma montanha azul e rosada ao longe, com planície verde e amarela, árvores finas e nuvens roxas",
-   "en": "Quick painting of a distant blue and pink mountain, with a green and yellow plain, thin trees and purple clouds",
-   "es": "Pintura rápida de una montaña azul y rosada a lo lejos, con llanura verde y amarilla, árboles delgados y nubes moradas",
-   "fr": "Peinture rapide d’une montagne bleue et rose au loin, avec une plaine verte et jaune, des arbres grêles et des nuages violets"
+   "pt": "Pintura rápida de uma montanha azul e rosada ao longe, com planície verde e parda, árvores finas e nuvens azuis num céu amarelado",
+   "en": "Quick painting of a distant blue and pink mountain, with a green and brown plain, thin trees and blue clouds in a yellowish sky",
+   "es": "Pintura rápida de una montaña azul y rosada a lo lejos, con llanura verde y parda, árboles delgados y nubes azules en un cielo amarillento",
+   "fr": "Peinture rapide d’une montagne bleue et rose au loin, avec une plaine verte et brune, des arbres grêles et des nuages bleus dans un ciel jaunâtre"
   },
   "aviso": "",
   "fontes": [
@@ -2439,6 +2489,12 @@
    "https://ryhiner.ub.unibe.ch/en/world/location/4051",
    "https://collections.leventhalmap.org/search/commonwealth:ht250c39j",
    "https://www.volcanodiscovery.com/pt/fogo.html"
+  ],
+  "recorte": [
+   0.112,
+   0.118,
+   0.59,
+   0.752
   ]
  },
  {
@@ -2775,10 +2831,10 @@
    "fr": "La montagne que Darwin vit du Beagle"
   },
   "legenda": {
-   "pt": "Uma montanha branca e pontuda fecha o canal, e um veleiro se inclina no mar encrespado. Conrad Martens, desenhista do Beagle, tomou a vista em junho de 1834, com a ajuda de um telescópio. Thomas Landseer gravou a prancha para o relato oficial das viagens.",
-   "en": "A sharp white mountain closes the channel, and a sailing ship heels on the choppy sea. Conrad Martens, the draughtsman on the Beagle, took the view in June 1834 with the help of a telescope. Thomas Landseer engraved the plate for the official account of the voyages.",
-   "es": "Una montaña blanca y puntiaguda cierra el canal, y un velero se inclina en el mar picado. Conrad Martens, dibujante del Beagle, tomó la vista en junio de 1834, con ayuda de un telescopio. Thomas Landseer grabó la lámina para el relato oficial de los viajes.",
-   "fr": "Une montagne blanche et pointue ferme le chenal, et un voilier s’incline sur la mer agitée. Conrad Martens, dessinateur du Beagle, prit la vue en juin 1834, à l’aide d’un télescope. Thomas Landseer grava la planche pour le récit officiel des voyages."
+   "pt": "Uma montanha branca e pontuda fecha o canal, e um veleiro passa no mar encrespado. Conrad Martens, desenhista do Beagle, tomou a vista em junho de 1834, com a ajuda de um telescópio. Thomas Landseer gravou a prancha para o relato oficial das viagens.",
+   "en": "A sharp white mountain closes the channel, and a sailing ship passes on the choppy sea. Conrad Martens, the draughtsman on the Beagle, took the view in June 1834 with the help of a telescope. Thomas Landseer engraved the plate for the official account of the voyages.",
+   "es": "Una montaña blanca y puntiaguda cierra el canal, y un velero pasa por el mar picado. Conrad Martens, dibujante del Beagle, tomó la vista en junio de 1834, con ayuda de un telescopio. Thomas Landseer grabó la lámina para el relato oficial de los viajes.",
+   "fr": "Une montagne blanche et pointue ferme le chenal, et un voilier passe sur la mer agitée. Conrad Martens, dessinateur du Beagle, prit la vue en juin 1834, à l’aide d’un télescope. Thomas Landseer grava la planche pour le récit officiel des voyages."
   },
   "importa": {
    "pt": "Darwin achou a vista a mais sublime da Terra do Fogo. O cume só foi alcançado em 1956. Muito antes disso, aquela já era a terra dos kawésqar, dos yagán e dos selk’nam.",
@@ -2787,10 +2843,10 @@
    "fr": "Darwin y vit le spectacle le plus sublime de la Terre de Feu. Le sommet ne fut atteint qu’en 1956. Bien avant, c’était le pays des Kawésqar, des Yagán et des Selk’nam."
   },
   "alt": {
-   "pt": "Gravura escura de uma montanha branca pontuda no fundo de um canal, com um veleiro inclinado em mar encrespado",
-   "en": "Dark engraving of a pointed white mountain at the end of a channel, with a sailing ship heeling on a choppy sea",
-   "es": "Grabado oscuro de una montaña blanca y puntiaguda al fondo de un canal, con un velero inclinado en un mar picado",
-   "fr": "Gravure sombre d’une montagne blanche et pointue au fond d’un chenal, avec un voilier incliné sur une mer agitée"
+   "pt": "Gravura escura de uma montanha branca pontuda acima das nuvens, com uma geleira, um veleiro em mar encrespado e outro ao longe",
+   "en": "Dark engraving of a pointed white mountain above the clouds, with a glacier, a sailing ship on a choppy sea and another far off",
+   "es": "Grabado oscuro de una montaña blanca y puntiaguda sobre las nubes, con un glaciar, un velero en un mar picado y otro a lo lejos",
+   "fr": "Gravure sombre d’une montagne blanche et pointue au-dessus des nuages, avec un glacier, un voilier sur une mer agitée et un autre au loin"
   },
   "aviso": "",
   "fontes": [
@@ -2859,16 +2915,22 @@
    "fr": "Le livre compte 59 vues comme celle-ci, qui présentaient les milieux du Brésil aux botanistes du monde. La montagne entra dans la science : plante, roche et altitude racontées ensemble."
   },
   "alt": {
-   "pt": "Litografia sépia de um pico rochoso ao fundo, com mata densa e uma árvore grande à esquerda",
-   "en": "Sepia lithograph of a rocky peak in the background, with dense forest and a large tree on the left",
-   "es": "Litografía sepia de un pico rocoso al fondo, con bosque denso y un árbol grande a la izquierda",
-   "fr": "Lithographie sépia d’un pic rocheux au fond, avec une forêt dense et un grand arbre à gauche"
+   "pt": "Litografia sépia de um pico rochoso ao fundo, com mata densa, uma casinha no meio e uma árvore grande à esquerda",
+   "en": "Sepia lithograph of a rocky peak in the background, with dense forest, a small house in the middle and a large tree on the left",
+   "es": "Litografía sepia de un pico rocoso al fondo, con bosque denso, una casita en medio y un árbol grande a la izquierda",
+   "fr": "Lithographie sépia d’un pic rocheux au fond, avec une forêt dense, une maisonnette au milieu et un grand arbre à gauche"
   },
   "aviso": "",
   "fontes": [
    "https://www.manioc.org/notice-download/16725",
    "https://artsandculture.google.com/story/RgXRWd_c6ES9Pw",
    "https://artsandculture.google.com/story/UwXRzyB8MztIXg"
+  ],
+  "recorte": [
+   0.158,
+   0.163,
+   0.682,
+   0.647
   ]
  },
  {
@@ -3012,7 +3074,9 @@
    "https://hls-dhs-dss.ch/fr/articles/022661",
    "https://hls-dhs-dss.ch/articles/022661",
    "https://www.swissinfo.ch/eng/making-an-impression_martha-stettler--a-modern-female-artist-from-another-time/44164940"
-  ]
+  ],
+  "fora": true,
+  "motivo": "A página do Commons não abriu e não achei cópia dela: não há prova do domínio público por morte da autora (1945), e a ficha não tem data, lugar nem acervo."
  },
  {
   "id": "vesuvio-com-neve-fabris",
@@ -3062,10 +3126,10 @@
    "fr": "Le jour où le Vésuve devint blanc"
   },
   "legenda": {
-   "pt": "O vulcão está coberto de neve e continua a soltar fumaça. Carroças passam na estrada, perto de uma torre em ruína. Pietro Fabris fez a estampa colorida para Campi Phlegraei, o livro de 1776 em que William Hamilton, diplomata britânico em Nápoles, juntou o que observava nos vulcões do sul da Itália.",
-   "en": "The volcano is covered in snow and still smoking. Carts go by on the road, near a ruined tower. Pietro Fabris made the coloured print for Campi Phlegraei, the 1776 book in which William Hamilton, a British diplomat in Naples, gathered what he observed on the volcanoes of southern Italy.",
-   "es": "El volcán está cubierto de nieve y sigue echando humo. Por el camino pasan carretas, cerca de una torre en ruinas. Pietro Fabris hizo la estampa en color para Campi Phlegraei, el libro de 1776 en el que William Hamilton, diplomático británico en Nápoles, reunió lo que observaba en los volcanes del sur de Italia.",
-   "fr": "Le volcan est couvert de neige et fume toujours. Des charrettes passent sur la route, près d’une tour en ruine. Pietro Fabris fit cette estampe en couleur pour Campi Phlegraei, le livre de 1776 où William Hamilton, diplomate britannique à Naples, réunit ses observations des volcans du sud de l’Italie."
+   "pt": "O vulcão está coberto de neve e continua a soltar fumaça. Uma carruagem passa na estrada, perto de uma torre em ruína. Pietro Fabris fez a estampa colorida para Campi Phlegraei, o livro de 1776 em que William Hamilton, diplomata britânico em Nápoles, juntou o que observava nos vulcões do sul da Itália.",
+   "en": "The volcano is covered in snow and still smoking. A carriage goes by on the road, near a ruined tower. Pietro Fabris made the coloured print for Campi Phlegraei, the 1776 book in which William Hamilton, a British diplomat in Naples, gathered what he observed on the volcanoes of southern Italy.",
+   "es": "El volcán está cubierto de nieve y sigue echando humo. Por el camino pasa un carruaje, cerca de una torre en ruinas. Pietro Fabris hizo la estampa en color para Campi Phlegraei, el libro de 1776 en el que William Hamilton, diplomático británico en Nápoles, reunió lo que observaba en los volcanes del sur de Italia.",
+   "fr": "Le volcan est couvert de neige et fume toujours. Une voiture à cheval passe sur la route, près d’une tour en ruine. Pietro Fabris fit cette estampe en couleur pour Campi Phlegraei, le livre de 1776 où William Hamilton, diplomate britannique à Naples, réunit ses observations des volcans du sud de l’Italie."
   },
   "importa": {
    "pt": "Hamilton queria imagens fiéis para estudar vulcões como ciência, subida após subida, e trabalhou com um artista. Mostrar neve e fumaça na mesma vista também era dado: o fogo não para no inverno.",
@@ -3074,15 +3138,21 @@
    "fr": "Hamilton voulait des images fidèles pour étudier les volcans en science, montée après montée, et travailla avec un artiste. Neige et fumée dans une même vue, c’était aussi une donnée : le feu ne s’arrête pas l’hiver."
   },
   "alt": {
-   "pt": "Gravura colorida do Vesúvio branco de neve soltando fumaça, com uma torre em ruína, carroças numa estrada e uma cidade",
-   "en": "Coloured etching of snow-white Vesuvius giving off smoke, with a ruined tower, carts on a road and a town",
-   "es": "Grabado en color del Vesubio blanco de nieve echando humo, con una torre en ruinas, carretas en un camino y una ciudad",
-   "fr": "Eau-forte en couleur du Vésuve blanc de neige qui fume, avec une tour en ruine, des charrettes sur une route et une ville"
+   "pt": "Gravura colorida do Vesúvio branco de neve soltando fumaça, com uma torre em ruína, uma carruagem na estrada e casas no campo",
+   "en": "Coloured etching of snow-white Vesuvius giving off smoke, with a ruined tower, a carriage on the road and houses in the fields",
+   "es": "Grabado en color del Vesubio blanco de nieve echando humo, con una torre en ruinas, un carruaje en el camino y casas en el campo",
+   "fr": "Eau-forte en couleur du Vésuve blanc de neige qui fume, avec une tour en ruine, une voiture à cheval sur la route et des maisons dans les champs"
   },
   "aviso": "",
   "fontes": [
    "https://publicdomainreview.org/collection/campi-phlegraei/",
    "https://pictures.royalsociety.org/image-rs-17570"
+  ],
+  "recorte": [
+   0.011,
+   0.016,
+   0.978,
+   0.967
   ]
  },
  {
@@ -3145,10 +3215,10 @@
    "fr": "Sarah marchait et dessinait avec son frère dans les monts Catskill, mais l’histoire n’a presque gardé que son nom à lui. Cette copie, signée d’elle, aide à remettre une paysagiste sur la carte."
   },
   "alt": {
-   "pt": "Pintura do Etna nevado com fumaça sob um céu rosado, campos e uma figura de roupa escura junto a um nicho de estrada",
-   "en": "Painting of snowy, smoking Etna under a pink sky, with fields and a figure in dark clothes beside a roadside shrine",
-   "es": "Pintura del Etna nevado con humo bajo un cielo rosado, campos y una figura de ropa oscura junto a una hornacina del camino",
-   "fr": "Peinture de l’Etna enneigé et fumant sous un ciel rose, avec des champs et une silhouette sombre près d’un oratoire"
+   "pt": "Pintura do Etna nevado com fumaça sob um céu rosado, campos, um nicho de estrada com uma mulher ajoelhada e uma figura de roupa escura no caminho",
+   "en": "Painting of snowy, smoking Etna under a pink sky, with fields, a roadside shrine with a kneeling woman and a figure in dark clothes on the path",
+   "es": "Pintura del Etna nevado con humo bajo un cielo rosado, campos, una hornacina de camino con una mujer arrodillada y una figura de ropa oscura en el sendero",
+   "fr": "Peinture de l’Etna enneigé et fumant sous un ciel rose, avec des champs, un oratoire de bord de route avec une femme agenouillée et une silhouette sombre sur le chemin"
   },
   "aviso": "",
   "fontes": [

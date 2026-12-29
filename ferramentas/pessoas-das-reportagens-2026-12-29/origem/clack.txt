@@ -1,0 +1,222 @@
+@meta
+nome=Jennifer Clack
+slug=jennifer-clack
+genero=f
+curto=Clack
+categorias=Ciência, Polos
+ordem=Clack, Jennifer
+paises=gb gl
+pais=gb
+nasc=1947-11-03
+morte=2020-03-26
+sameAs=https://en.wikipedia.org/wiki/Jenny_Clack https://royalsociety.org/people/11235/
+arq1=Acanthostega gunnari - head.JPG
+arq2=Acanthostega model.jpg
+bbox=-55,12,48,77
+pts=-2.24,53.48,Manchester,l;-1.61,54.98,Newcastle,r;0.12,52.2,Cambridge,r;-24.5,73.3,Groenlândia oriental/East Greenland/Groenlandia oriental/Groenland oriental,r;-2.2,55.77,Ballagan,l
+@nacionalidade
+Reino Unido
+United Kingdom
+Reino Unido
+Royaume-Uni
+@resumo
+Paleontóloga inglesa que andava de moto e procurou os primeiros animais com patas. Em 1987, no leste da Groenlândia, sua equipe achou esqueletos de Acanthostega, um bicho com oito dedos em cada mão. Ele mostrou que as patas surgiram na água, antes de alguém andar em terra.
+English palaeontologist and motorcyclist who searched for the first animals with legs. In 1987, in East Greenland, her team found skeletons of Acanthostega, a creature with eight fingers on each hand. It showed that legs arose in the water, before anyone walked on land.
+Paleontóloga inglesa que andaba en moto y buscó los primeros animales con patas. En 1987, en el este de Groenlandia, su equipo halló esqueletos de Acanthostega, un animal con ocho dedos en cada mano. Mostró que las patas surgieron en el agua, antes de que nadie caminara en tierra.
+Paléontologue anglaise et motarde, elle chercha les premiers animaux à pattes. En 1987, dans l'est du Groenland, son équipe trouva des squelettes d'Acanthostega, un animal à huit doigts à chaque main. Il montra que les pattes apparurent dans l'eau, avant que quiconque ne marche sur terre.
+@seo_t
+Jennifer Clack e os primeiros animais com patas | WAS
+Jennifer Clack and the first animals with legs | WAS
+Jennifer Clack y los primeros animales con patas | WAS
+Jennifer Clack et les premiers animaux à pattes | WAS
+@seo_d
+Quem foi Jennifer Clack: a inglesa que foi à Groenlândia em 1987, achou o Acanthostega de oito dedos e mudou a história da saída da água para a terra.
+Who was Jennifer Clack: the Englishwoman who went to Greenland in 1987, found eight-fingered Acanthostega and rewrote the move from water to land.
+Quién fue Jennifer Clack: la inglesa que fue a Groenlandia en 1987, halló el Acanthostega de ocho dedos y cambió la historia del paso del agua a la tierra.
+Qui était Jennifer Clack : l'Anglaise qui alla au Groenland en 1987, trouva l'Acanthostega à huit doigts et changea l'histoire de la sortie de l'eau.
+@headline
+Jennifer Clack, a mulher que contou os dedos do Acanthostega
+Jennifer Clack, the woman who counted the fingers of Acanthostega
+Jennifer Clack, la mujer que contó los dedos del Acanthostega
+Jennifer Clack, la femme qui compta les doigts de l'Acanthostega
+@lead
+Nos livros antigos, um peixe saía da água se arrastando, e as nadadeiras viravam patas de tanto tentar. Jennifer Clack foi conferir. Achou numa gaveta de Cambridge pedras esquecidas da Groenlândia e voltou ao lugar de onde tinham vindo. O bicho que apareceu tinha pernas e dedos, só que vivia na água. A ordem da história estava trocada.
+In the old books a fish dragged itself out of the water, and its fins became legs from so much trying. Jennifer Clack went to check. In a drawer in Cambridge she found forgotten rocks from Greenland, and she went back to where they had come from. The animal that appeared had legs and fingers, but it lived in the water. The order of the story had been the wrong way round.
+En los libros antiguos, un pez salía del agua arrastrándose, y las aletas se volvían patas de tanto intentarlo. Jennifer Clack fue a comprobarlo. Halló en un cajón de Cambridge piedras olvidadas de Groenlandia y volvió al lugar de donde habían venido. El animal que apareció tenía patas y dedos, solo que vivía en el agua. El orden de la historia estaba al revés.
+Dans les vieux livres, un poisson sortait de l'eau en se traînant, et ses nageoires devenaient des pattes à force d'essayer. Jennifer Clack alla vérifier. Dans un tiroir de Cambridge, elle trouva des pierres oubliées du Groenland et retourna là d'où elles venaient. L'animal qui apparut avait des pattes et des doigts, mais il vivait dans l'eau. L'ordre de l'histoire était inversé.
+@foto
+Cabeça fóssil de Acanthostega, achatada, presa na rocha
+Fossil head of Acanthostega, flattened, set in the rock
+Cabeza fósil de Acanthostega, aplanada, incrustada en la roca
+Tête fossile d'Acanthostega, aplatie, prise dans la roche
+Cabeça de Acanthostega gunnari no museu de história natural de Bruxelas. Não achamos retrato de Clack com licença livre. Foto de Ghedoghedo, 2011, CC BY-SA 3.0, via Wikimedia Commons.
+Head of Acanthostega gunnari at the natural history museum in Brussels. We found no freely licensed portrait of Clack. Photo by Ghedoghedo, 2011, CC BY-SA 3.0, via Wikimedia Commons.
+Cabeza de Acanthostega gunnari en el museo de historia natural de Bruselas. No encontramos un retrato de Clack con licencia libre. Foto de Ghedoghedo, 2011, CC BY-SA 3.0, vía Wikimedia Commons.
+Tête d'Acanthostega gunnari au muséum d'histoire naturelle de Bruxelles. Nous n'avons pas trouvé de portrait de Clack sous licence libre. Photo de Ghedoghedo, 2011, CC BY-SA 3.0, via Wikimedia Commons.
+@foto2
+Modelo de Acanthostega em tamanho natural, com corpo de salamandra e cauda larga
+Life-size model of Acanthostega, with a salamander-like body and a broad tail
+Modelo de Acanthostega a tamaño natural, con cuerpo de salamandra y cola ancha
+Modèle d'Acanthostega grandeur nature, au corps de salamandre et à la queue large
+Modelo de Acanthostega no museu de história natural de Stuttgart. Foto de Günter Bechly, 2011, CC BY-SA 3.0, via Wikimedia Commons.
+Model of Acanthostega at the natural history museum in Stuttgart. Photo by Günter Bechly, 2011, CC BY-SA 3.0, via Wikimedia Commons.
+Modelo de Acanthostega en el museo de historia natural de Stuttgart. Foto de Günter Bechly, 2011, CC BY-SA 3.0, vía Wikimedia Commons.
+Modèle d'Acanthostega au muséum d'histoire naturelle de Stuttgart. Photo de Günter Bechly, 2011, CC BY-SA 3.0, via Wikimedia Commons.
+@fatos
+Jennifer Alice Clack, nascida Agnew; para os amigos, Jenny
+Jennifer Alice Clack, born Agnew; Jenny to her friends
+Jennifer Alice Clack, nacida Agnew; para los amigos, Jenny
+Jennifer Alice Clack, née Agnew ; Jenny pour ses amis
+3 de novembro de 1947, em Manchester
+3 November 1947, in Manchester
+3 de noviembre de 1947, en Manchester
+3 novembre 1947, à Manchester
+26 de março de 2020, aos 72 anos
+26 March 2020, aged 72
+26 de marzo de 2020, a los 72 años
+26 mars 2020, à 72 ans
+Paleontóloga e professora da Universidade de Cambridge
+Palaeontologist and professor at the University of Cambridge
+Paleontóloga y profesora de la Universidad de Cambridge
+Paléontologue et professeure à l'université de Cambridge
+Achou na Groenlândia os esqueletos de Acanthostega, em 1987
+Found the skeletons of Acanthostega in Greenland, in 1987
+Halló en Groenlandia los esqueletos de Acanthostega, en 1987
+Trouva au Groenland les squelettes d'Acanthostega, en 1987
+@s gaveta
+Uma moto, um museu e uma gaveta
+A motorcycle, a museum and a drawer
+Una moto, un museo y un cajón
+Une moto, un musée et un tiroir
+Jennifer estudou zoologia em Newcastle e foi trabalhar num museu em Birmingham. Ali conheceu Rob Clack, que também gostava de motos e de fósseis. Casaram-se em 1980. Ela já tinha voltado a estudar, e em 1981 entrou para o museu de zoologia de Cambridge.
+Jennifer studied zoology at Newcastle and went to work in a museum in Birmingham. There she met Rob Clack, who also liked motorcycles and fossils. They married in 1980. She had already gone back to her studies, and in 1981 she joined the zoology museum at Cambridge.
+Jennifer estudió zoología en Newcastle y fue a trabajar a un museo de Birmingham. Allí conoció a Rob Clack, a quien también le gustaban las motos y los fósiles. Se casaron en 1980. Ella ya había vuelto a estudiar, y en 1981 entró en el museo de zoología de Cambridge.
+Jennifer étudia la zoologie à Newcastle et alla travailler dans un musée de Birmingham. Elle y rencontra Rob Clack, qui aimait lui aussi les motos et les fossiles. Ils se marièrent en 1980. Elle avait déjà repris ses études, et en 1981 elle entra au musée de zoologie de Cambridge.
+Em 1986, foi ver uma coleção guardada noutro museu da cidade, o Sedgwick. Eram pedras que uma expedição tinha trazido do leste da Groenlândia anos antes. Juntando os pedaços, viu vários crânios de Acanthostega, um animal de que só se conhecia metade de uma cabeça. Os blocos se encaixavam: os bichos tinham ficado amontoados na mesma rocha.
+In 1986 she went to see a collection kept in another museum in the city, the Sedgwick. It held rocks that an expedition had brought from East Greenland years before. Fitting the pieces together, she saw several skulls of Acanthostega, an animal known only from half a head. The blocks matched: the creatures had been packed together in the same rock.
+En 1986 fue a ver una colección guardada en otro museo de la ciudad, el Sedgwick. Eran piedras que una expedición había traído del este de Groenlandia años antes. Juntando los trozos, vio varios cráneos de Acanthostega, un animal del que solo se conocía media cabeza. Los bloques encajaban: los animales habían quedado amontonados en la misma roca.
+En 1986, elle alla voir une collection conservée dans un autre musée de la ville, le Sedgwick. C'étaient des pierres rapportées de l'est du Groenland par une expédition, des années plus tôt. En assemblant les morceaux, elle vit plusieurs crânes d'Acanthostega, un animal dont on ne connaissait qu'une moitié de tête. Les blocs s'emboîtaient : les bêtes s'étaient entassées dans la même roche.
+@s groenlandia foto stats
+Groenlândia, verão de 1987
+Greenland, summer of 1987
+Groenlandia, verano de 1987
+Groenland, été 1987
+No verão de 1987 ela partiu para a [[Groenlândia|/destinations/northeast-greenland-national-park]] com Rob, o aluno Per Ahlberg e dois colegas de Copenhague. Acharam o lugar das pedras da gaveta e, nele, osso atrás de osso. Nenhuma temporada tinha rendido tanto daquela época.
+In the summer of 1987 she left for [[Greenland|/destinations/northeast-greenland-national-park]] with Rob, her student Per Ahlberg and two colleagues from Copenhagen. They found the place the rocks in the drawer had come from and, in it, bone after bone. No single season had yielded so much from that age.
+En el verano de 1987 partió hacia [[Groenlandia|/destinations/northeast-greenland-national-park]] con Rob, el alumno Per Ahlberg y dos colegas de Copenhague. Hallaron el lugar de las piedras del cajón y, en él, hueso tras hueso. Ninguna temporada había rendido tanto de aquella época.
+À l'été 1987, elle partit pour le [[Groenland|/destinations/northeast-greenland-national-park]] avec Rob, son élève Per Ahlberg et deux collègues de Copenhague. Ils trouvèrent le lieu d'où venaient les pierres du tiroir et, là, os après os. Aucune saison n'avait autant livré de cette époque.
+Um dos esqueletos, quase completo, ganhou o apelido de Boris. Limpar a rocha levou anos. Em 1990, com Michael Coates, ela publicou a surpresa: Acanthostega tinha oito dedos, e o seu vizinho Ichthyostega, sete. Todo mundo achava que cinco era o número de sempre.
+One of the skeletons, almost complete, was nicknamed Boris. Clearing the rock took years. In 1990, with Michael Coates, she published the surprise: Acanthostega had eight digits, and its neighbour Ichthyostega seven. Everyone had thought that five was the number from the start.
+Uno de los esqueletos, casi completo, recibió el apodo de Boris. Limpiar la roca llevó años. En 1990, con Michael Coates, publicó la sorpresa: Acanthostega tenía ocho dedos, y su vecino Ichthyostega, siete. Todos creían que cinco era el número de siempre.
+L'un des squelettes, presque complet, fut surnommé Boris. Dégager la roche prit des années. En 1990, avec Michael Coates, elle publia la surprise : Acanthostega avait huit doigts, et son voisin Ichthyostega, sept. Tout le monde croyait que cinq était le nombre d'origine.
+@s lacuna
+O buraco de 30 milhões de anos
+The 30-million-year gap
+El hueco de 30 millones de años
+Le trou de 30 millions d'années
+As pernas do Acanthostega não aguentariam o peso do corpo em terra. Serviam para remar ou para se mexer entre plantas, na água rasa. As patas vieram primeiro, e a caminhada depois. O [[celacanto|/accidental-discoveries/coelacanth]] é um primo vivo daqueles peixes de nadadeira carnuda.
+The legs of Acanthostega would not have borne its weight on land. They served to paddle or to move among plants in shallow water. Legs came first, and walking later. The [[coelacanth|/accidental-discoveries/coelacanth]] is a living cousin of those fleshy-finned fish.
+Las patas del Acanthostega no aguantarían el peso del cuerpo en tierra. Servían para remar o para moverse entre plantas, en agua poco profunda. Las patas llegaron primero, y la caminata después. El [[celacanto|/accidental-discoveries/coelacanth]] es un primo vivo de aquellos peces de aletas carnosas.
+Les pattes de l'Acanthostega n'auraient pas porté son poids à terre. Elles servaient à pagayer ou à se déplacer entre les plantes, en eau peu profonde. Les pattes vinrent d'abord, et la marche ensuite. Le [[cœlacanthe|/accidental-discoveries/coelacanth]] est un cousin vivant de ces poissons à nageoires charnues.
+Depois disso havia uma falha: quase 30 milhões de anos sem fósseis de animais de quatro patas. Clack desconfiava que ninguém tinha procurado direito. Com uma equipe grande, vasculhou rochas no sul da Escócia e no norte da Inglaterra, e os bichos começaram a aparecer. Estava nesse trabalho quando adoeceu.
+After that came a gap: almost 30 million years without fossils of four-legged animals. Clack suspected that no one had looked properly. With a large team she combed rocks in the south of Scotland and the north of England, and the animals began to appear. She was at that work when she fell ill.
+Después había un vacío: casi 30 millones de años sin fósiles de animales de cuatro patas. Clack sospechaba que nadie había buscado bien. Con un equipo grande rastreó rocas en el sur de Escocia y el norte de Inglaterra, y los animales empezaron a aparecer. Estaba en ese trabajo cuando enfermó.
+Venait ensuite un vide : près de 30 millions d'années sans fossiles d'animaux à quatre pattes. Clack soupçonnait que personne n'avait bien cherché. Avec une grande équipe, elle passa au peigne fin des roches du sud de l'Écosse et du nord de l'Angleterre, et les animaux commencèrent à apparaître. Elle y travaillait encore quand elle tomba malade.
+@stats
+8 | dedos em cada mão tinha o Acanthostega | digits on each hand of Acanthostega | dedos en cada mano tenía el Acanthostega | doigts à chaque main chez l'Acanthostega
+1987 | o ano da primeira expedição à Groenlândia | the year of the first Greenland expedition | el año de la primera expedición a Groenlandia | l'année de la première expédition au Groenland
+5 | pessoas na equipe de 1987 | people in the 1987 team | personas en el equipo de 1987 | personnes dans l'équipe de 1987
+30 milhões/30 million/30 millones/30 millions | de anos quase sem fósseis, que ela quis preencher | years almost without fossils, which she set out to fill | de años casi sin fósiles, que quiso llenar | d'années presque sans fossiles, qu'elle voulut combler
+@confirmado
+A equipe de Clack recolheu em 1987, no leste da Groenlândia, vários esqueletos de Acanthostega.
+In 1987, in East Greenland, Clack's team collected several skeletons of Acanthostega.
+El equipo de Clack recogió en 1987, en el este de Groenlandia, varios esqueletos de Acanthostega.
+L'équipe de Clack recueillit en 1987, dans l'est du Groenland, plusieurs squelettes d'Acanthostega.
+Em 1990, ela e Michael Coates mostraram que ele tinha oito dedos.
+In 1990 she and Michael Coates showed that it had eight digits.
+En 1990, ella y Michael Coates mostraron que tenía ocho dedos.
+En 1990, elle et Michael Coates montrèrent qu'il avait huit doigts.
+Entrou para a Royal Society em 2009.
+She was elected to the Royal Society in 2009.
+Ingresó en la Royal Society en 2009.
+Elle fut élue à la Royal Society en 2009.
+@nao
+Quando os animais de quatro patas passaram a viver em terra. Rastros mais antigos que o Acanthostega, na Polônia e na Irlanda, complicam a conta.
+When four-legged animals came to live on land. Tracks older than Acanthostega, in Poland and Ireland, complicate the reckoning.
+Cuándo los animales de cuatro patas pasaron a vivir en tierra. Rastros más antiguos que el Acanthostega, en Polonia e Irlanda, complican la cuenta.
+Quand les animaux à quatre pattes se mirent à vivre sur terre. Des pistes plus anciennes que l'Acanthostega, en Pologne et en Irlande, compliquent le calcul.
+@espec
+Como exatamente ele usava as patas. Remar entre plantas é a ideia mais citada, a partir da forma dos ossos.
+Exactly how it used its legs. Paddling among plants is the idea most often given, from the shape of the bones.
+Cómo usaba exactamente las patas. Remar entre plantas es la idea más citada, a partir de la forma de los huesos.
+Comment il se servait exactement de ses pattes. Pagayer entre les plantes est l'idée la plus citée, d'après la forme des os.
+@mapa
+No mapa: da Inglaterra ao leste da Groenlândia
+On the map: from England to East Greenland
+En el mapa: de Inglaterra al este de Groenlandia
+Sur la carte : de l'Angleterre à l'est du Groenland
+Os pontos são os lugares de estudo, o museu de Cambridge, a região das expedições de 1987 e 1998 e as rochas da Escócia. As posições são aproximadas.
+The points are the places of study, the Cambridge museum, the area of the expeditions of 1987 and 1998 and the rocks of Scotland. Positions are approximate.
+Los puntos son los lugares de estudio, el museo de Cambridge, la región de las expediciones de 1987 y 1998 y las rocas de Escocia. Las posiciones son aproximadas.
+Les points sont les lieux d'étude, le musée de Cambridge, la région des expéditions de 1987 et de 1998 et les roches d'Écosse. Les positions sont approximatives.
+Mapa do Atlântico Norte com Manchester, Newcastle, Cambridge, a Groenlândia oriental e a formação Ballagan
+Map of the North Atlantic with Manchester, Newcastle, Cambridge, East Greenland and the Ballagan Formation
+Mapa del Atlántico Norte con Manchester, Newcastle, Cambridge, Groenlandia oriental y la formación Ballagan
+Carte de l'Atlantique Nord avec Manchester, Newcastle, Cambridge, le Groenland oriental et la formation de Ballagan
+Os lugares de Jennifer Clack. Pontos aproximados.
+The places of Jennifer Clack. Approximate points.
+Los lugares de Jennifer Clack. Puntos aproximados.
+Les lieux de Jennifer Clack. Points approximatifs.
+@feitos
+Os oito dedos
+The eight fingers
+Los ocho dedos
+Les huit doigts
+Provou que o número cinco, da nossa mão, não estava lá desde o começo.
+She proved that five, the number on our hand, was not there from the beginning.
+Probó que el cinco de nuestra mano no estaba allí desde el comienzo.
+Elle prouva que le cinq de notre main n'était pas là depuis le début.
+Patas na água
+Legs in the water
+Patas en el agua
+Des pattes dans l'eau
+Mostrou que as patas surgiram antes da vida em terra.
+She showed that legs arose before life on land.
+Mostró que las patas surgieron antes de la vida en tierra.
+Elle montra que les pattes précédèrent la vie sur terre.
+A busca na Escócia
+The search in Scotland
+La búsqueda en Escocia
+La quête en Écosse
+Reuniu gente de vários museus para preencher uma falha de quase 30 milhões de anos.
+She brought together people from several museums to fill a gap of almost 30 million years.
+Reunió a gente de varios museos para llenar un vacío de casi 30 millones de años.
+Elle réunit des gens de plusieurs musées pour combler un vide de près de 30 millions d'années.
+@tl
+1947 | Nasce em Manchester. | Born in Manchester. | Nace en Manchester. | Naît à Manchester.
+1970 | Forma-se em zoologia em Newcastle. | Graduates in zoology at Newcastle. | Se gradúa en zoología en Newcastle. | Diplômée de zoologie à Newcastle.
+1981 | Entra para o museu de zoologia de Cambridge. | Joins the Cambridge zoology museum. | Entra en el museo de zoología de Cambridge. | Entre au musée de zoologie de Cambridge.
+1987 | Lidera a primeira expedição à Groenlândia. | Leads the first expedition to Greenland. | Lidera la primera expedición a Groenlandia. | Dirige la première expédition au Groenland.
+1990 | Publica os oito dedos do Acanthostega. | Publishes the eight digits of Acanthostega. | Publica los ocho dedos del Acanthostega. | Publie les huit doigts de l'Acanthostega.
+1998 | Volta à Groenlândia. | Returns to Greenland. | Vuelve a Groenlandia. | Retourne au Groenland.
+2002 | Lança o livro Gaining Ground. | Publishes the book Gaining Ground. | Publica el libro Gaining Ground. | Publie le livre Gaining Ground.
+2009 | É eleita para a Royal Society. | Is elected to the Royal Society. | Es elegida para la Royal Society. | Est élue à la Royal Society.
+2020 | Morre aos 72 anos. | Dies at 72. | Muere a los 72 años. | Meurt à 72 ans.
+@legado
+O livro dela, Gaining Ground, virou referência sobre a saída da água. Os alunos seguiram o trabalho, e um deles, Per Ahlberg, estuda até hoje rastros e ossos daquela época. Em 2008 ela recebeu a medalha Daniel Giraud Elliot, da academia de ciências dos Estados Unidos.
+Her book, Gaining Ground, became a reference on the move out of the water. Her students carried on the work, and one of them, Per Ahlberg, still studies tracks and bones from that time. In 2008 she received the Daniel Giraud Elliot Medal of the US National Academy of Sciences.
+Su libro, Gaining Ground, se convirtió en referencia sobre la salida del agua. Sus alumnos siguieron el trabajo, y uno de ellos, Per Ahlberg, estudia todavía rastros y huesos de aquella época. En 2008 recibió la medalla Daniel Giraud Elliot, de la academia de ciencias de los Estados Unidos.
+Son livre, Gaining Ground, est devenu une référence sur la sortie de l'eau. Ses élèves ont poursuivi le travail, et l'un d'eux, Per Ahlberg, étudie encore les pistes et les os de cette époque. En 2008, elle reçut la médaille Daniel Giraud Elliot, de l'Académie des sciences des États-Unis.
+@porque
+Porque abriu uma gaveta esquecida, foi até o gelo buscar o resto da história e aceitou o que as pedras disseram.
+Because she opened a forgotten drawer, went to the ice to fetch the rest of the story and accepted what the rocks said.
+Porque abrió un cajón olvidado, fue hasta el hielo a buscar el resto de la historia y aceptó lo que dijeron las piedras.
+Parce qu'elle ouvrit un tiroir oublié, alla jusqu'aux glaces chercher la suite de l'histoire et accepta ce que disaient les pierres.
+@botoes
+/destinations/northeast-greenland-national-park | O nordeste da Groenlândia | Northeast Greenland | El nordeste de Groenlandia | Le nord-est du Groenland
+/accidental-discoveries/coelacanth | O celacanto, um primo vivo | The coelacanth, a living cousin | El celacanto, un primo vivo | Le cœlacanthe, un cousin vivant
+@fontes
+Nature, obituário por Per Ahlberg (2020); Departamento de Zoologia da Universidade de Cambridge; Royal Society; The Daily Telegraph, obituário (2020); Scientific American, Getting a Leg Up on Land.
+Nature, obituary by Per Ahlberg (2020); Department of Zoology, University of Cambridge; Royal Society; The Daily Telegraph, obituary (2020); Scientific American, Getting a Leg Up on Land.
+Nature, obituario de Per Ahlberg (2020); Departamento de Zoología de la Universidad de Cambridge; Royal Society; The Daily Telegraph, obituario (2020); Scientific American, Getting a Leg Up on Land.
+Nature, nécrologie par Per Ahlberg (2020) ; département de zoologie de l'université de Cambridge ; Royal Society ; The Daily Telegraph, nécrologie (2020) ; Scientific American, Getting a Leg Up on Land.

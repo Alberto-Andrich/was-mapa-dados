@@ -1,0 +1,122 @@
+# Fotos da reportagem (29/12/2026). Arquivo exato no Wikimedia Commons, autor, licença, tamanho do original e a chave da versão leve em v1/leves-h/.
+# Todas livres; a página de cada arquivo foi conferida em 28 e 29/12/2026. Só os nomes, para a fila: lista-commons.txt
+
+[capa]
+arquivo: International Space Station star trails - JSC2012E039800.jpg
+página: https://commons.wikimedia.org/wiki/File:International_Space_Station_star_trails_-_JSC2012E039800.jpg
+crédito: NASA/Don Pettit, 2012 / Wikimedia Commons, domínio público
+original: 4126 x 2746
+chave: International_Space_Station_star_trails_-_JSC2012E039800-afac85c6
+já no repositório: 1600
+
+[lilienthal]
+arquivo: Otto Lilienthal gliding experiment ppmsca.02546.jpg
+página: https://commons.wikimedia.org/wiki/File:Otto_Lilienthal_gliding_experiment_ppmsca.02546.jpg
+crédito: autor desconhecido, 1894 / Wikimedia Commons, domínio público
+original: 2316 x 1604
+chave: Otto_Lilienthal_gliding_experiment_ppmsca_02546-adc67a8c
+já no repositório: não, gerar
+
+[wright]
+arquivo: First flight2.jpg
+página: https://commons.wikimedia.org/wiki/File:First_flight2.jpg
+crédito: John T. Daniels, 1903 / Wikimedia Commons, domínio público
+original: 6603 x 4280
+chave: First_flight2-a02846d9
+já no repositório: 1600, 800
+
+[goddard]
+arquivo: Goddard and Rocket.jpg
+página: https://commons.wikimedia.org/wiki/File:Goddard_and_Rocket.jpg
+crédito: Esther C. Goddard, 1926 / Wikimedia Commons, domínio público
+original: 2400 x 2946
+chave: Goddard_and_Rocket-b2b76fe6
+já no repositório: não, gerar
+
+[tereshkova]
+arquivo: RIAN archive 612748 Valentina Tereshkova.jpg
+página: https://commons.wikimedia.org/wiki/File:RIAN_archive_612748_Valentina_Tereshkova.jpg
+crédito: Alexander Mokletsov/RIA Novosti, 1969 / Wikimedia Commons, CC BY-SA 3.0
+original: 1014 x 1024
+chave: RIAN_archive_612748_Valentina_Tereshkova-952da322
+já no repositório: não, gerar
+
+[jackson]
+arquivo: Mary Jackson working.jpg
+página: https://commons.wikimedia.org/wiki/File:Mary_Jackson_working.jpg
+crédito: NASA, 1977 / Wikimedia Commons, domínio público
+original: 3000 x 2328
+chave: Mary_Jackson_working-eba42701
+já no repositório: não, gerar
+
+[iss]
+arquivo: The station pictured from the SpaceX Crew Dragon 5.jpg
+página: https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg
+crédito: NASA, 2021 / Wikimedia Commons, domínio público
+original: 7556 x 5020
+chave: The_station_pictured_from_the_SpaceX_Crew_Dragon_5-7e0e73e9
+já no repositório: não, gerar
+
+[alcantara]
+arquivo: Brazilian Air Force Alcântara Launch Center.jpg
+página: https://commons.wikimedia.org/wiki/File:Brazilian_Air_Force_Alc%C3%A2ntara_Launch_Center.jpg
+crédito: Oton Barros/INPE, satélite CBERS-4, 2017 / Wikimedia Commons, CC BY-SA 2.0
+original: 1908 x 1908
+chave: Brazilian_Air_Force_Alc_ntara_Launch_Center-f03d754
+já no repositório: não, gerar
+
+[jemison]
+arquivo: Mae Carol Jemison.jpg
+página: https://commons.wikimedia.org/wiki/File:Mae_Carol_Jemison.jpg
+crédito: NASA, 1992 / Wikimedia Commons, domínio público
+original: 6204 x 7755
+chave: Mae_Carol_Jemison-61940675
+já no repositório: não, gerar
+
+[starship]
+arquivo: Starship Booster Return on Final Approach (54063904149).jpg
+página: https://commons.wikimedia.org/wiki/File:Starship_Booster_Return_on_Final_Approach_(54063904149).jpg
+crédito: Steve Jurvetson, 2024 / Wikimedia Commons, CC BY 2.0
+original: 2648 x 3684
+chave: Starship_Booster_Return_on_Final_Approach__54063904149_-1d4dcf7
+já no repositório: não, gerar
+
+[starlink]
+arquivo: Starlink Satellites Imaged from CTIO.jpg
+página: https://commons.wikimedia.org/wiki/File:Starlink_Satellites_Imaged_from_CTIO.jpg
+crédito: CTIO/NOIRLab/NSF/AURA/DELVE, 2019 / Wikimedia Commons, CC BY 4.0
+original: 7939 x 7185
+chave: Starlink_Satellites_Imaged_from_CTIO-b840d88e
+já no repositório: não, gerar
+
+[palido]
+arquivo: PIA23645-Earth-PaleBlueDot-6Bkm-Voyager1-orig19900214-upd20200212.jpg
+página: https://commons.wikimedia.org/wiki/File:PIA23645-Earth-PaleBlueDot-6Bkm-Voyager1-orig19900214-upd20200212.jpg
+crédito: NASA/JPL-Caltech, 1990 e 2020 / Wikimedia Commons, domínio público
+original: 5230 x 5175
+chave: PIA23645-Earth-PaleBlueDot-6Bkm-Voyager1-orig19900214-upd202-aac1040c
+já no repositório: não, gerar
+
+[marte]
+arquivo: Perseverance selfie, looking at WATSON (PIA24542).jpg
+página: https://commons.wikimedia.org/wiki/File:Perseverance_selfie,_looking_at_WATSON_(PIA24542).jpg
+crédito: NASA/JPL-Caltech/MSSS, 2021 / Wikimedia Commons, domínio público
+original: 12341 x 9076
+chave: Perseverance_selfie__looking_at_WATSON__PIA24542_-7afdd462
+já no repositório: não, gerar
+
+[europa]
+arquivo: PIA19048 realistic color Europa mosaic edited.jpg
+página: https://commons.wikimedia.org/wiki/File:PIA19048_realistic_color_Europa_mosaic_edited.jpg
+crédito: NASA/JPL-Caltech/SETI Institute / Wikimedia Commons, domínio público
+original: 3680 x 2720
+chave: PIA19048_realistic_color_Europa_mosaic_edited-7fb62b3d
+já no repositório: não, gerar
+
+[encelado]
+arquivo: Enceladus geysers June 2009.jpg
+página: https://commons.wikimedia.org/wiki/File:Enceladus_geysers_June_2009.jpg
+crédito: NASA/JPL/SSI, 2009 / Wikimedia Commons, domínio público
+original: 1580 x 977
+chave: Enceladus_geysers_June_2009-1da637d8
+já no repositório: não, gerar

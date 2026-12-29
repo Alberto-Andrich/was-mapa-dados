@@ -1,6 +1,6 @@
 # Fontes do lote 8 (mar e água)
 
-"confirma" é o que se leu na página ou no trecho da busca, em 28/12/2026. Nome, tamanho e licença vieram da API do Commons, aberta no navegador da nuvem. As imagens foram vistas em miniatura (uns 290 px de altura), menos a de praos-java-paris, que não abriu.
+"confirma" é o que se leu na página ou no trecho da busca, em 28/12/2026. Nome, tamanho e licença vieram da API do Commons, aberta no navegador da nuvem. As imagens foram olhadas uma a uma, a 1600 px, em 28/12/2026 (ver IMAGENS.md).
 
 ## corais-ransonnet
 - Arquivo: https://commons.wikimedia.org/wiki/File:Ransonnet.jpg
@@ -15,7 +15,8 @@
 - Domínio público, 1814 x 2480
 - https://commons.wikimedia.org/wiki/File:Untitled_sea_anemones_stalked_jellyfish_-_Philip_Henry_Gosse_-_809_1997_5.jpg
   confirma: ficha do museu copiada na página: giz, uso em aula, cinco anêmonas e uma água-viva de haste, data
-- A conferir: A ficha não diz o nome do museu; o número 809/1997 parece ser do Royal Albert Memorial Museum, de Exeter. Confirmar antes de escrever no acervo. O 1865 do campo ano é só o meio do período.
+- https://artsandculture.google.com/asset/untitled-sea-anemones-stalked-jellyfish-philip-henry-gosse-1810-1888/zwER5KjE6VCMxQ
+  confirma: o museu de Exeter, as datas, o giz e as cinco anêmonas
 
 ## frota-taiti-hodges
 - Arquivo: https://commons.wikimedia.org/wiki/File:Review_of_the_War_Galleys_at_Tahiti_('The_Fleet_of_Otaheite_assembled_at_Oparee')_RMG_BHC2395.tiff
@@ -44,11 +45,12 @@
 
 ## corredeira-hopkins
 - Arquivo: https://commons.wikimedia.org/wiki/File:%E2%80%9CShooting_the_Rapids%E2%80%9D_by_Frances_Anne_Hopkins_%C2%AB_Descente_des_rapides_%C2%BB_par_Frances_Anne_Hopkins_(41994620490).jpg
-- CC BY 2.0, 3000 x 1807
+- CC BY 2.0, 3000 x 1807, foto de Library and Archives Canada
 - https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/heirloom_series/volume5/292-295.htm
   confirma: a canoa de 36 pés, os 16 voyageurs, os quatro passageiros, o casal Hopkins e 1879
 - https://blog.ontarioparks.ca/?p=37545
   confirma: o acervo e a presença dela no quadro
+- A conferir: O nome da conta do Flickr não foi lido na página do Commons, que não abre nesta sessão; o crédito vai para a instituição que guarda a tela e tem a reprodução C-002774.
 
 ## partida-moncao-almeida-junior
 - Arquivo: https://commons.wikimedia.org/wiki/File:J%C3%BAnior,_Jos%C3%A9_Ferraz_de_Almeida_-_Partida_da_Mon%C3%A7%C3%A3o.jpg
@@ -77,14 +79,14 @@
   confirma: os seis painéis ovais para o Passeio Público
 - https://artsandculture.google.com/story/YwVh7E_wpmtCIA
   confirma: a atribuição e o Museu Histórico Nacional
-- A conferir: A foto tem fundo azul-escuro em volta do oval; dá para usar inteira.
+- A conferir: Um jato vermelho e duas baleias mortas, minúsculos e pintados de modo simples. O texto diz o que é. Se o dono preferir sem nenhum sangue, tirar.
 
 ## carta-zheng-he-mao-yuanyi
 - Arquivo: https://commons.wikimedia.org/wiki/File:Wu_bei_zhi_LOC_2004633695-20.jpg
 - Domínio público, 6392 x 6145
 - https://commons.wikimedia.org/wiki/File:Wu_bei_zhi_LOC_2004633695-20.jpg
   confirma: ficha da Biblioteca do Congresso copiada na página: rota de Zheng He, volume 240, prefácio de 1621, impressão Qing
-- A conferir: Falta dizer que trecho da rota estas duas páginas mostram.
+- A conferir: O nome 忽魯謨斯 (Ormuz) foi lido na própria imagem, dentro da ilha.
 
 ## bote-salva-vidas-ancher
 - Arquivo: https://commons.wikimedia.org/wiki/File:Redningsb%C3%A5den_k%C3%B8res_gennem_klitterne_(high_resolution).jpg
@@ -135,7 +137,6 @@
   confirma: as balsas com vela e guaras, antes dos europeus, e a boa navegação
 - https://azer.com/aiweb/categories/magazine/ai144_folder/144_articles/144_guara_254.html
   confirma: o desenho de Juan e Ulloa de 1748 com as guaras
-- A conferir: O texto da moldura não foi lido.
 
 ## juncos-siao-paris
 - Arquivo: https://commons.wikimedia.org/wiki/File:Junks_of_Siam_at_Anchor_and_Under_Sail_1841_Francois-Edmond_Paris.png
@@ -158,7 +159,7 @@
   confirma: os dois tipos de prahu paduwang, pontas comuns e pontas bífidas, o autor e 1841
 - https://commons.wikimedia.org/wiki/File:Junks_of_Siam_at_Anchor_and_Under_Sail_1841_Francois-Edmond_Paris.png
   confirma: o livro de Pâris
-- A conferir: IMAGEM NÃO VISTA (a miniatura não abriu). Alt e legenda vieram da descrição da página: conferir.
+- A conferir: Imagem agora vista em tamanho grande. As duas pontas de casco são da descrição do Commons e mal se distinguem na estampa: o texto fala do tipo de barco, não do que se vê.
 
 ## dugongo-brambila
 - Arquivo: https://commons.wikimedia.org/wiki/File:Dugong_dugon_-_Fernando_Brambila_-_Expedici%C3%B3n_Malaspina.jpg
@@ -176,7 +177,7 @@
   confirma: Folger, primo de Franklin, e os baleeiros na borda da corrente
 - https://founders.archives.gov/documents/Franklin/01-15-02-0138
   confirma: os conselhos dos baleeiros que os capitães do correio não ouviam
-- A conferir: Que os capitães ignoraram o conselho e a carta está em core.ac.uk/download/222887701.pdf.
+- A conferir: Recorte obrigatório: no mapa inteiro, o letreiro da África traz uma mulher de peito nu, pequena. O recorte tira e aproxima a corrente.
 
 ## baleia-goto-hokusai
 - Arquivo: https://commons.wikimedia.org/wiki/File:Whaling_off_the_Coast_of_the_Goto_Islands.jpg
@@ -208,7 +209,7 @@
   confirma: referência por mais de cem anos e os nomes na folha de rosto
 - https://www.lindahall.org/experience/digital-exhibitions/women-s-work/historical-illustrators/
   confirma: as 1062 pranchas
-- A conferir: A frase ad exemplar Rembr. v. ryn foi lida na miniatura. Conversa com concha-rembrandt, que já está na página: boa dupla.
+- A conferir: A frase foi lida em tamanho grande na imagem: ad exemplar Rambr. V. ryn.
 
 ## mapa-agnese-magalhaes
 - Arquivo: https://commons.wikimedia.org/wiki/File:1544_Battista_Agnese_Worldmap.jpg
@@ -267,7 +268,7 @@
   confirma: Albernaz, cosmógrafo do reino, chamado o Velho
 - https://wikipedia.com/wiki/Joao_Teixeira_Albernaz_I
   confirma: a família de cartógrafos
-- A conferir: A página não diz em que biblioteca está o atlas (pode ser a Torre do Tombo, em Lisboa). Os nomes do mapa não foram lidos um a um.
+- A conferir: O acervo foi lido no carimbo da folha: Torre do Tombo.
 
 ## nagasaki-tilesius
 - Arquivo: https://commons.wikimedia.org/wiki/File:Ansicht_der_Stadt_Nangasaky.jpg
@@ -314,7 +315,7 @@
 - Domínio público, 1454 x 1834
 - https://commons.wikimedia.org/wiki/File:Arab_ship_or_Indian_ocean_ship_from_13th_century_Maqamat_al-Hariri,_reproduced_in_1883_French_edition_of_Ajayib_al-Hind.jpg
   confirma: o pintor, 1237, o manuscrito Árabe 5847, folha 138v, e a reprodução de 1883
-- A conferir: É a cópia de 1883, não a foto do manuscrito; se aparecer o original com 1600 px, trocar.
+- A conferir: É a cópia de 1883, não a foto do manuscrito; se aparecer o original com 1600 px, trocar. Um marinheiro ao pé do mastro foi desenhado sem roupa visível, em perfil e sem nenhum detalhe do corpo: ficou, mas o dono decide.
 
 ## farol-dente-cachalote
 - Arquivo: https://commons.wikimedia.org/wiki/File:Scrimshaw,_maker_unknown,_United_States,_1825-1835,_sperm_whale_tooth_and_pigment_-_Brooklyn_Museum_-_DSC09575.JPG
@@ -341,22 +342,28 @@
 - CC BY-SA 2.0, 4288 x 2848, foto de Dennis G. Jarvis
 - https://commons.wikimedia.org/wiki/File:Italy-0506_(5149068643).jpg
   confirma: o farol, os dois navios, o golfinho, a praça e as referências ao comércio
-- A conferir: A data exata não está na página: o 200 do campo ano é aproximado e precisa de fonte. O recorte tira as colunas e outro mosaico, com uma nereida, que aparece atrás. Medido na miniatura.
+- https://www.ostia-antica.org/piazzale/p-contents-oldmos-clarke.htm
+  confirma: a data: Becatti põe a maior parte dos mosaicos da praça entre 190 e 200
+- https://ostia-antica.org/piazzale/p-contents-ships.htm
+  confirma: a loja 49 da praça: nereida, farol, dois navios e golfinho, a mesma combinação da foto
+- A conferir: A data é a que os estudos dão para a maior parte dos mosaicos da praça, não a desta peça medida sozinha. O recorte tira as colunas e a nereida do outro mosaico.
 
 ## laboratorio-challenger
 - Arquivo: https://commons.wikimedia.org/wiki/File:The_cruise_of_Her_Majesty's_ship_%22Challenger%22_-_voyages_over_many_seas,_scenes_in_many_lands_(1877)_(14596848289).jpg
-- Sem restrições conhecidas (livro de 1877), 1924 x 1496
+- Domínio público, 1924 x 1496
 - https://press-files.anu.edu.au/downloads/press/n5464/html/ch04.xhtml?page=10
   confirma: as datas da viagem e o laboratório de química descrito por Spry
 - https://www.rmg.co.uk/collections/research-guides/research-guide-challenger-expedition-1872-1876
   confirma: a primeira exploração do mar profundo em escala mundial
 - https://commons.wikimedia.org/wiki/File:The_cruise_of_Her_Majesty's_ship_"Challenger"_-_voyages_over_many_seas,_scenes_in_many_lands_(1877)_(14596848289).jpg
   confirma: a imagem e o livro de 1877
-- A conferir: O título da gravura não foi lido: por isso o texto diz parece ser. Confirmar no livro se é o laboratório de química ou o de zoologia.
+- https://19thcenturyscience.org/HMSC/HMSC-Reports/1878-Spry/PDFpages/j0023.pdf
+  confirma: a lista de ilustrações do livro: laboratório de química
+- A conferir: O título veio da lista de ilustrações do livro de Spry, edição de 1878: Chemical laboratory on board the Challenger, página 6 (19thcenturyscience.org).
 
 ## instrumentos-challenger
 - Arquivo: https://commons.wikimedia.org/wiki/File:The_cruise_of_Her_Majesty's_ship_%22Challenger%22_-_voyages_over_many_seas,_scenes_in_many_lands_(1877)_(14596809850).jpg
-- Sem restrições conhecidas (livro de 1877), 1828 x 2216
+- Domínio público, 1828 x 2216
 - https://commons.wikimedia.org/wiki/File:The_cruise_of_Her_Majesty's_ship_"Challenger"_-_voyages_over_many_seas,_scenes_in_many_lands_(1877)_(14596809850).jpg
   confirma: a prancha e o livro de 1877
 - https://you.stonybrook.edu/marinebio/?p=732

@@ -14,7 +14,7 @@ norm=lambda a:html.unescape(urllib.parse.unquote(html.unescape(a))).replace('_',
 ent=[]
 for p in sorted(glob.glob(os.path.join(D,'partes/p*.py'))): ent+=runpy.run_path(p)['OBRAS']
 av=[]; out=[]
-md=['# Fontes do lote 7: gelo e altura\n\nNome, tamanho, autor e licença lidos na API do Wikimedia Commons em 28/12/2026. "Confirma" é o que o trecho lido da página diz. As 44 imagens foram vistas em tamanho médio (cerca de 420 a 600 px de altura) no Commons.\n']
+md=['# Fontes do lote 7: gelo e altura\n\nNome, tamanho, autor e licença lidos na API do Wikimedia Commons em 28/12/2026. "Confirma" é o que o trecho lido da página diz. As 44 imagens foram olhadas uma a uma em 28/12/2026 (ver IMAGENS.md).\n']
 if len(ent)!=N: av.append(f'{len(ent)} obras, esperava {N}')
 for o in ent:
     i=o['id']
@@ -41,7 +41,9 @@ for o in ent:
     L4=lambda v:dict(zip(LG,v))
     pg='https://commons.wikimedia.org/wiki/File:'+urllib.parse.quote(o['arq'].replace(' ','_'),safe="(),!:'")
     out.append({'id':i,'arquivo':o['arq'],'w':o['w'],'h':o['h'],'pagina':pg,'autor':L4(o['autor']),'foto':o['foto'],'data':L4(o['data']),'ano':o['ano'],'seculo':o['sec'],'epoca':o['epoca'],'regiao':o['regiao'],'tema':o['tema'],'tecnica':o['tecnica'],'artista':o['artista'],'povo':o['povo'],'lugar':L4(o['lugar']),'acervo':L4(o['acervo']),'licenca':o['lic'],'link':'','titulo':L4(o['t']),'legenda':L4(o['c']),'importa':L4(o['i']),'alt':L4(o['a']),'aviso':L4(o['aviso']) if o.get('aviso') else '','fontes':o['fontes']})
-    md.append(f"## {i}\n- Arquivo: {pg}\n- {o['lic']}, {o['w']} x {o['h']}"+(f", foto de {o['foto']}" if o['foto'] else '')+'\n'+'\n'.join(f'- {f}\n  confirma: {c}' for f,c in zip(o['fontes'],o['conf']))+(f"\n- Conferir: {o['conferir']}" if o.get('conferir') else '')+'\n')
+    for k in ('recorte','fora','motivo'):
+        if o.get(k): out[-1][k]=o[k]
+    md.append(f"## {i}\n- Arquivo: {pg}\n- {o['lic']}, {o['w']} x {o['h']}"+(f", foto de {o['foto']}" if o['foto'] else '')+'\n'+'\n'.join(f'- {f}\n  confirma: {c}' for f,c in zip(o['fontes'],o['conf']))+(f"\n- Conferir: {o['conferir']}" if o.get('conferir') else '')+(f"\n- FORA: {o['motivo']}" if o.get('fora') else '')+'\n')
 for nome,vals in (('id',[x['id'] for x in out]),('arquivo',[norm(x['arquivo']) for x in out])):
     av+= [f'{nome} repetido {k}' for k,v in Counter(vals).items() if v>1]
 av+=[f'mais de 4 obras de {k}' for k,v in Counter(x['artista'] for x in out if x['artista']!='anonimo').items() if v>4]

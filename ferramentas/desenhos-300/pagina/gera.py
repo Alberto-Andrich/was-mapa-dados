@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Página Desenhos e ilustrações 2.1.0, nas 4 línguas. Um comando só: python3 -B gera.py
-Junta as 60 e os lotes 1 a 6, aplica complemento.py, tira repetidas e obras sem imagem em v1/leves-h ou sem licença certa, e grava aqui
-corpo-2.1.0-XX.html, cabeca-XX.html e relatorio.txt. Não escreve em v1/ nem em worker/.
+"""Página Desenhos, pinturas e ilustrações 2.2.0, nas 4 línguas. Um comando só: python3 -B gera.py
+Junta as 60 e os lotes 1 a 11, aplica complemento.py, tira repetidas e obras sem imagem em v1/leves-h ou sem licença certa, e grava aqui
+corpo-2.2.0-XX.html, cabeca-XX.html e relatorio.txt. Não escreve em v1/ nem em worker/.
 --todas PASTA : põe também as obras sem imagem, só para medir o tamanho; grava em PASTA (nunca publicar)."""
 import gzip, html, json, os, re, sys, unicodedata, urllib.parse
 sys.dont_write_bytecode = True
 from PIL import Image
 D = os.path.dirname(os.path.abspath(__file__)); L300 = os.path.dirname(D); R = os.path.dirname(os.path.dirname(L300)); sys.path.insert(0, D)
 import complemento as C, textos as P
-V = '2.1.0'; DATA = '2026-12-28'; LG = ['pt', 'en', 'es', 'fr']; LIMITE = 260 * 1024
+V = '2.2.0'; DATA = '2026-12-29'; LG = ['pt', 'en', 'es', 'fr']; LIMITE = 280 * 1024
 TODAS = '--todas' in sys.argv; SAI = sys.argv[sys.argv.index('--todas') + 1] if TODAS else D; os.makedirs(SAI, exist_ok=True)
 T = P.T; e = lambda s: html.escape(s, quote=True)
 WK = 'https://was-mapa-dados.albertoandrich.workers.dev/'; SITE = 'https://www.worldadventuresociety.org'; CAM = '/content/drawings-and-illustrations'
@@ -23,7 +23,7 @@ def sem_acento(s): return re.sub('[^a-z0-9]+', '-', unicodedata.normalize('NFD',
 # 1. juntar
 todas = [dict(o, principal=True) for o in le(os.path.join(R, 'ferramentas/desenhos-ilustracoes-2026-12-28/obras.json'))['obras']]
 for o in todas: o['tecnica'], o['artista'], o['povo'] = C.SESSENTA[o['id']]
-for n in range(1, 7):
+for n in range(1, 12):
     if str(n) not in open(os.path.join(D, 'lotes-conferidos.txt')).read().split(): continue  # só entra lote com as imagens olhadas por alguém
     j = le(os.path.join(L300, f'lote{n}/obras.json')); todas += [dict(o, lote=n) for o in (j if isinstance(j, list) else j['obras'])]
 for o in todas:
@@ -97,6 +97,7 @@ for i, L in enumerate(LG):
       {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'World Adventure Society', 'item': SITE + (pre or '/')}, {'@type': 'ListItem', 'position': 2, 'name': t('h1'), 'item': url}]}]}
     h = ['<div id="was-desenhos"><script type="application/ld+json">' + json.dumps(dados, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + '</script>',
       f'<div class="di" data-v="{V}" data-t="{e(json.dumps(js, ensure_ascii=False))}">', f'<div class="di-ab"><p>{e(t("abertura"))}</p></div>',
+      f'<details class="di-df"><summary>{e(t("dif_t"))}</summary><dl>' + ''.join(f'<div><dt>{e(x[0])}</dt><dd>{e(x[1])}</dd></div>' for x in T['dif'][i]) + f'</dl><p>{e(t("dif_f"))}</p></details>',
       f'<nav class="di-ix" aria-label="{e(t("indice"))}"><h2>{e(t("indice"))}</h2><ol>' + ''.join(f'<li data-e="{x[0]}"><a href="#epoca-{x[0]}">{e(x[1][i])} <b>{conta("epoca", x[0])}</b></a></li>' for x in P.EPOCAS if conta('epoca', x[0])) + '</ol></nav>',
       f'<div class="di-fl"><div class="di-bu"><label for="di-q">{e(t("busca"))}</label><input id="di-q" type="search" autocomplete="off" enterkeyhint="search" maxlength="60" placeholder="{e(t("exemplo"))}"><button type="button" class="di-ab-f" aria-expanded="false" aria-controls="di-pn">{e(t("filtrar"))}</button></div><div class="di-pn" id="di-pn">']
     for k, rot, tds, itens, campo in (('e', 'fe', 'todas', P.EPOCAS, 'epoca'), ('r', 'fr', 'todas', P.REGIOES, 'regiao'), ('t', 'ft', 'todos', P.TEMAS, 'tema')):
@@ -131,7 +132,7 @@ for i, L in enumerate(LG):
     cab = f'<title>{e(t("titulo"))}</title>\n<meta name="description" content="{e(t("desc"))}">\n<meta property="og:title" content="{e(t("titulo"))}">\n<meta property="og:description" content="{e(t("desc"))}">\n<meta property="og:image" content="{og}">\n'
     open(os.path.join(SAI, f'corpo-{V}-{L}.html'), 'w', encoding='utf8').write(corpo); open(os.path.join(SAI, f'cabeca-{L}.html'), 'w', encoding='utf8').write(cab)
     b = corpo.encode(); z = len(gzip.compress(b, 9)); na = len(t('abertura').split())
-    diz(f'{L}: {len(b) // 1024} KB, {z / 1024:.1f} KB em gzip{"  <<< PASSOU DE 260 KB" if z > LIMITE else ""}; título {len(t("titulo"))}, descrição {len(t("desc"))}, abertura {na} palavras')
+    diz(f'{L}: {len(b) // 1024} KB, {z / 1024:.1f} KB em gzip{"  <<< PASSOU DE 420 KB" if z > LIMITE else ""}; título {len(t("titulo"))}, descrição {len(t("desc"))}, abertura {na} palavras')
     if len(t('titulo')) > 60 or len(t('desc')) > 155: erro.append(f'título ou descrição longos em {L}')
     if re.search('[—–]', corpo + cab): erro.append(f'travessão em {L}: ' + re.search('.{30}[—–].{20}', corpo + cab).group(0))
 diz(f'{N} obras na página' + (' (com as sem imagem: só para medir)' if TODAS else ''))

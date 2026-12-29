@@ -1,6 +1,6 @@
 # Fontes do lote 11
 
-"confirma" é o que o trecho lido da página diz, por busca na internet em 28/12/2026. Nome do arquivo, tamanho e licença foram lidos na API do Commons, no navegador da nuvem, no mesmo dia. As imagens foram vistas em prova reduzida (ver IMAGENS.md).
+"confirma" é o que o trecho lido da página diz, por busca na internet em 28/12/2026. Nome do arquivo, tamanho e licença foram lidos na API do Commons, no navegador da nuvem, no mesmo dia. As imagens foram olhadas uma a uma, a 1600 px, em 28/12/2026 (ver IMAGENS.md).
 
 ## passarola-gusmao
 - Arquivo: https://commons.wikimedia.org/wiki/File:The_flying_ship_LCCN2004665410.jpg
@@ -28,7 +28,7 @@
   confirma: o retratado, o autor, 1914, óleo sobre tela e o domínio público
 - https://www.museunacional.cat/en/print/colleccio/portrait-brasilian-aviator-alberto-santos-dumont/francois-flameng/011136-000
   confirma: a doação do artista em 1917
-- A conferir: a prova de imagem saiu cortada no alto: o rosto não foi visto; abrir a grande antes de publicar
+- A conferir: Imagem inteira agora vista: o rosto aparece todo. O 14 BIS foi lido na lona. Fatos reconferidos no museu em 28/12.
 
 ## poente-do-balao-tissandier
 - Arquivo: https://commons.wikimedia.org/wiki/File:Travels_in_the_Air_-_A_Sunset_,_as_seen_from_the_Balloon.jpg
@@ -45,7 +45,7 @@
   confirma: o livro, a data e os autores
 - https://flashbak.com/travels-in-the-air-1871-472920/
   confirma: quem foi Glaisher, meteorologista e balonista
-- A conferir: a legenda foi lida numa prova pequena (parece: Rain fell pattering on the balloon); conferir na grande
+- A conferir: A legenda foi lida em tamanho grande: Rain fell pattering on the balloon.
 
 ## submarino-fulton
 - Arquivo: https://commons.wikimedia.org/wiki/File:Fulton's_submarine_design.jpg
@@ -84,7 +84,7 @@
   confirma: os seis instrumentos de 1673, o modelo de Tycho e a decoração chinesa
 - https://asd.gsfc.nasa.gov/blueshift/?p=1287
   confirma: o observatório de 1442
-- A conferir: a data desta versão inglesa não aparece na página lida; 1740 é só para ordenar
+- A conferir: O gravador foi lido na folha: W H Toms sculpt. A data desta versão inglesa não aparece; 1740 é só para ordenar.
 
 ## observatorio-de-delhi
 - Arquivo: https://commons.wikimedia.org/wiki/File:Oriental_Scenery_Part_5_Fig_19.jpg
@@ -131,7 +131,9 @@
   confirma: o aprendizado com o pai e a falta de ensino de ciência para mulheres
 - https://www.lpod.org/wiki/June_4,_2012
   confirma: o crédito tardio
-- A conferir: data e acervo desta folha não estão no que foi lido; abrir a página do Commons
+- https://geo.phys.spbu.ru/~ned/Maria.html
+  confirma: o desenho no livro de amizade de Scheuchzer
+- A conferir: A data e a assinatura foram lidas na folha: A. C. 1695 die 16 Augusti. O livro de amizade está em geo.phys.spbu.ru/~ned/Maria.html. O número de desenhos varia nas fontes (250 ou 350): o texto diz centenas. A biblioteca que guarda o livro não foi achada.
 
 ## cometa-de-1577
 - Arquivo: https://commons.wikimedia.org/wiki/File:Great_comet_1577.jpg
@@ -179,7 +181,7 @@
   confirma: o mapa, a data de 1660 e Copérnico sentado
 - https://publicdomainreview.org/collections/the-celestial-atlas-of-andreas-cellarius-1660
   confirma: o atlas, os três sistemas e a vida de Cellarius em Hoorn
-- A conferir: ver no Commons a edição do exemplar; ver na imagem grande se há anjinhos nus, que fizeram sair a Lua de Hevelius no lote 3
+- A conferir: Vista em tamanho grande: não há anjinhos nesta prancha. As figuras do zodíaco são minúsculas. Ver no Commons a edição do exemplar.
 
 ## zodiaco-de-murad
 - Arquivo: https://commons.wikimedia.org/wiki/File:Celestial_map,_signs_of_the_Zodiac_and_lunar_mansions..JPG
@@ -206,7 +208,7 @@
   confirma: as gravuras à venda dois dias depois, baratas e anônimas, e a crença do bagre
 - https://www.ndl.go.jp/en/imagebank/theme/namazue
   confirma: o que são as gravuras de bagre e a data do terremoto
-- A conferir: mostra Ebisu, figura religiosa popular, em cena cômica da própria época, e um peixe sendo limpo: ver se convém
+- A conferir: Vista em tamanho grande: cena cômica, sem sangue; Ebisu, figura popular, corta o peixe.
 
 ## fogos-de-kircher
 - Arquivo: https://commons.wikimedia.org/wiki/File:Kircherearthfires.jpg
@@ -217,6 +219,7 @@
   confirma: a gravura e a edição de 1665
 - https://publicdomainreview.org/2012/11/01/athanasius-underground/
   confirma: a descida de Kircher ao Vesúvio
+- A conferir: Recorte obrigatório: no alto, dois anjinhos nus seguram o título. O recorte tira os dois e o título e guarda o texto do pé, que a legenda cita.
 
 ## atlantida-de-kircher
 - Arquivo: https://commons.wikimedia.org/wiki/File:%22Situs_Insulae_Atlantidis,_a_mari_olim_obsorptae_ex_mente_AEgyptiorum_et_Platonis_discriptio.%22_(22240802091).jpg
@@ -263,7 +266,7 @@
   confirma: a primeira cena pré-histórica, a venda em favor de Mary Anning e o original em Cardiff
 - https://www.geolsoc.org.uk/the-library/online-exhibitions/Mary-Anning-and-the-Geological-Society/later-years-and-friendships/duria-antiquior-1830
   confirma: os bichos encontrados por Mary Anning e as lutas da cena
-- A conferir: confirmar no Commons se o arquivo é a aquarela ou uma cópia impressa e colorida
+- A conferir: Vista em tamanho grande: tem o traço e as manchas de uma aquarela, não de impresso.
 
 ## caverna-de-stephen-bishop
 - Arquivo: https://commons.wikimedia.org/wiki/File:Stephen_Bishop_1842_Map_of_Mammoth_Cave,_Kentucky_-_Hi-Res.jpg
@@ -350,7 +353,7 @@
   confirma: os ilustradores, 1870 e o lugar destas gravuras entre as primeiras de viagem espacial
 - https://www.metmuseum.org/art/collection/search/789152
   confirma: Bayard, Neuville, o gravador Hildibrand e a edição de 1872
-- A conferir: qual dos dois ilustradores fez esta gravura; que a cena se passa dentro da nave é leitura da imagem
+- A conferir: A assinatura Émile Bayard foi lida na gravura, embaixo à esquerda. Que a cena se passa na nave é leitura da imagem.
 
 ## mapa-da-ilha-do-tesouro
 - Arquivo: https://commons.wikimedia.org/wiki/File:Treasure_Island_map.jpg
@@ -361,7 +364,7 @@
   confirma: a primeira edição e o X do tesouro
 - https://fulltable.com/VTS/t/tisland/menu.htm
   confirma: a lembrança do enteado, Lloyd Osbourne
-- A conferir: de que edição foi tirada esta imagem: ver no Commons
+- A conferir: O recorte tira o enfeite do alto, com duas sereias de peito nu; corta um pedacinho da anotação à mão. De que edição foi tirada esta imagem: ver no Commons.
 
 ## piratas-de-wyeth
 - Arquivo: https://commons.wikimedia.org/wiki/File:Treasure_Island-Scribner's-1911.jpg

@@ -1,6 +1,6 @@
 # Fontes do lote 7: gelo e altura
 
-Nome, tamanho, autor e licença lidos na API do Wikimedia Commons em 28/12/2026. "Confirma" é o que o trecho lido da página diz. As 44 imagens foram vistas em tamanho médio (cerca de 420 a 600 px de altura) no Commons.
+Nome, tamanho, autor e licença lidos na API do Wikimedia Commons em 28/12/2026. "Confirma" é o que o trecho lido da página diz. As 44 imagens foram olhadas uma a uma em 28/12/2026 (ver IMAGENS.md).
 
 ## gelo-para-beber-hodges
 - Arquivo: https://commons.wikimedia.org/wiki/File:The_Resolution_and_Adventure_taking_in_ice_for_water,_4_Jan,_1773,_William_Hodges.jpg
@@ -50,7 +50,7 @@ Nome, tamanho, autor e licença lidos na API do Wikimedia Commons em 28/12/2026.
   confirma: a barreira, hoje Plataforma de Gelo Ross
 - https://www.watercolourworld.org/artist/john-edward-davis
   confirma: título e data da vista por Davis
-- Conferir: folha com margens e vincos; recorte sugerido [0.05,0.20,0.90,0.56]
+- Conferir: Folha dobrável com vincos; o recorte tira as margens e o título. Fica estreita e larga: usar a imagem de 1600.
 
 ## aurora-expedicao-mawson
 - Arquivo: https://commons.wikimedia.org/wiki/File:Aurora_Polaris_drawing_-_Australasian_Antarctic_Expedition_(1911-1914).jpg
@@ -71,7 +71,7 @@ Nome, tamanho, autor e licença lidos na API do Wikimedia Commons em 28/12/2026.
   confirma: tasmaniano, 43 anos, biólogo e artista
 - https://www.antarctica.gov.au/about-antarctica/history/people/charles-harrisson/
   confirma: Base Oeste com Frank Wild e desaparecimento no Endeavour em 1914
-- Conferir: o ano escrito no papel parece 1913, mas não se lê bem; o Commons dá 1911 a 1913
+- Conferir: Data lida no papel: “An Antarctic Sunset, In the ‘Pack’, Jan. 22nd 1912”. O Commons dá 1911 a 1913.
 
 ## costa-antartica-wilson
 - Arquivo: https://commons.wikimedia.org/wiki/File:Watercolour_(AM_1972.107-1).jpg
@@ -80,7 +80,7 @@ Nome, tamanho, autor e licença lidos na API do Wikimedia Commons em 28/12/2026.
   confirma: médico, zoólogo e artista; morte com Scott em 1912
 - https://rct.uk/collection/exhibitions/the-heart-of-the-great-alone/the-queens-gallery-buckingham-palace/king-edward-viis-land-january-30th-1902-77-degrees-south-latitude
   confirma: pintava a partir de esboços de campo na expedição Discovery
-- Conferir: título, período e autoria vêm da ficha do Museu de Auckland no Commons; foto com moldura, recorte sugerido [0.20,0.24,0.63,0.48]
+- Conferir: Título, período e autoria vêm da ficha do Museu de Auckland no Commons. O recorte tira a moldura dourada. No alto há um mastro com cabos, e não uma cruz.
 
 ## encontro-1818-sakeouse
 - Arquivo: https://commons.wikimedia.org/wiki/File:First_Communication_with_the_Natives_of_Prince_Regents_Bay,_as_Drawn_by_Iohn_Sackheouse,_and_Presented_to_Capt_Ross,_Augt_10_1818._Isabella_and_Alexandra_RMG_PW8028.tiff
@@ -91,7 +91,7 @@ Nome, tamanho, autor e licença lidos na API do Wikimedia Commons em 28/12/2026.
   confirma: vida de Sakeouse: Disko, Escócia em 1816, Nasmyth, morte em 1819
 - https://nunatsiaq.com/stories/article/taissumanni_John_Sakeouse_and_the_Polar_Inuit_/
   confirma: o encontro de 1818 e o papel de intérprete
-- Conferir: a escala de cor embaixo pede recorte de 0.90 da altura
+- Conferir: O recorte tira a escala de cinza. O papel tem dois furos de queimadura, um deles com letras da página de trás.
 
 ## barcos-no-gelo-parry
 - Arquivo: https://commons.wikimedia.org/wiki/File:Travelling_among_Hummocks_of_Ice_(28022645602).jpg
@@ -137,7 +137,7 @@ Nome, tamanho, autor e licença lidos na API do Wikimedia Commons em 28/12/2026.
   confirma: primeiro artista sámi comprado pelo Museu Nacional
 - https://nordnorge.com/en/artikkel/john-savio-is-a-pioneer-within-sapmi-art
   confirma: vida e obra de Savio
-- Conferir: o arquivo é digitalização de um cartão-postal da gravura, e a ficha não cita o museu; data não provada: se for depois de 1930, foge da regra de publicação; o autor morreu em 1938
+- Conferir: Licença conferida numa cópia da página do Commons (wiki.riteme.site): domínio público, autor morto em 1938, PD-Art. O arquivo é digitalização de um cartão-postal; a ficha não cita o museu nem a data.
 
 ## lofoten-boberg
 - Arquivo: https://commons.wikimedia.org/wiki/File:Anna_Boberg_-_Silent_evening_-_Scene_from_Lofoten_-_Google_Art_Project.jpg
@@ -158,7 +158,7 @@ Nome, tamanho, autor e licença lidos na API do Wikimedia Commons em 28/12/2026.
   confirma: formação, nenets e o iate preso no gelo
 - https://tass.com/economy/1394427
   confirma: viagens de Borisov ao Ártico
-- Conferir: moldura preta na foto; recorte sugerido [0.06,0.08,0.88,0.83]
+- Conferir: O recorte tira a moldura preta da foto.
 
 ## geleira-de-agulhas-recherche
 - Arquivo: https://commons.wikimedia.org/wiki/File:Voyages_de_la_Commission_scientifique_du_Nord,_en_Scandinavie,_en_Laponie,_au_Spitzberg_et_aux_Fer%C3%B6e_-_no-nb_digibok_2009040611002-153.jpg
@@ -167,7 +167,7 @@ Nome, tamanho, autor e licença lidos na API do Wikimedia Commons em 28/12/2026.
   confirma: a obra, seus volumes e datas
 - https://bibliotheques-numeriques.defense.gouv.fr/impression/document/9e551e60-b9be-47ae-9ead-ee26536c4b92
   confirma: a comissão, a corveta La Recherche e os desenhistas
-- Conferir: título, desenhista e litógrafo foram lidos na própria folha: “Glacier à aiguilles, vue prise à la base de la montagne de l’Observatoire, à Bell-Sound”
+- Conferir: Título, desenhista e litógrafo lidos na própria folha, que diz também “Spitzberg”. O recorte tira as margens.
 
 ## cabo-norte-balke
 - Arquivo: https://commons.wikimedia.org/wiki/File:Nordkapp_(North_Cape)_by_Peder_Balke,_1845,_oil_on_canvas.JPG
@@ -198,7 +198,7 @@ Nome, tamanho, autor e licença lidos na API do Wikimedia Commons em 28/12/2026.
   confirma: vida de Scheuchzer, médico em Zurique e viajante dos Alpes
 - https://resolve.cambridge.org/core/journals/journal-of-glaciology/article/early-discoverers-xxxv-descent-of-glaciers-some-early-speculations-on-glacier-flow-and-ice-physics/6E5E627180D4C5FC5B15828F0EB0AA66
   confirma: a ideia da água congelada nas fendas
-- Conferir: a ficha da biblioteca no Commons dá o artista como anônimo e Johann Melchior Füssli como gravador, no livro Natur-Geschichte des Schweitzerlandes, 1706 a 1708; escala de cor à direita; recorte sugerido de 0.69 da largura
+- Conferir: A ficha da biblioteca no Commons dá o artista como anônimo e Johann Melchior Füssli como gravador, no livro Natur-Geschichte des Schweitzerlandes, 1706 a 1708. O recorte tira a escala de cor.
 
 ## desenhista-no-chapeau-linck
 - Arquivo: https://commons.wikimedia.org/wiki/File:Jean-Antoine_Linck_Glacier_c1799.jpg
@@ -284,7 +284,8 @@ Nome, tamanho, autor e licença lidos na API do Wikimedia Commons em 28/12/2026.
 - Domínio público, 5032 x 2500
 - https://eclecticlight.co/2021/04/08/painting-within-tent-nicholas-roerich-in-the-himalaya/
   confirma: a pintura, técnica, data aproximada, rota, detenção no Tibete e cinco mortes
-- Conferir: só uma fonte; venda na MacDougall's (12/11/2017, lote 86) vem da ficha do Commons; publicação antes de 1930 não provada
+- Conferir: Venda na MacDougall's em 29/11/2017, lote 86, com a citação do catálogo de 1930 (veryimportantlot.com, lote 12149, e gallery.facets.ru, 5659).
+- FORA: A página do Commons não abriu aqui e não vi o motivo do domínio público (só uma cópia que diz “Public domain”). O caso é bom para voltar: o pintor morreu em 1947 e a obra está no catálogo do Roerich Museum, Nova York, 1930, nº 941, com data de 1928 e 1929.
 
 ## ararat-chardin
 - Arquivo: https://commons.wikimedia.org/wiki/File:Chardin_Ararat_1686.jpg
@@ -336,7 +337,7 @@ Nome, tamanho, autor e licença lidos na API do Wikimedia Commons em 28/12/2026.
   confirma: a coleção de viagens de Leipzig
 - https://www.volcanodiscovery.com/pt/fogo.html
   confirma: altura, erupções até 2014 e povoamento
-- Conferir: a foto mostra a lombada do livro; recorte sugerido [0.12,0.14,0.55,0.74]
+- Conferir: Nomes lidos na folha: “Cochin filius del.” e “J. Punt sculp.”. O recorte tira a lombada do livro e o fundo preto.
 
 ## taranaki-richmond
 - Arquivo: https://commons.wikimedia.org/wiki/File:D._K._Richmond_-_Mount_Egmont_-_Google_Art_Project.jpg
@@ -395,7 +396,7 @@ Nome, tamanho, autor e licença lidos na API do Wikimedia Commons em 28/12/2026.
   confirma: Spix e Martius no Brasil, 1817 a 1820
 - https://artsandculture.google.com/story/UwXRzyB8MztIXg
   confirma: 59 litografias de ambientes na Flora Brasiliensis
-- Conferir: margens largas; recorte sugerido [0.15,0.14,0.70,0.66]
+- Conferir: O recorte tira as margens largas e o título impresso.
 
 ## itacolomi-aurelio-figueiredo
 - Arquivo: https://commons.wikimedia.org/wiki/File:Aur%C3%A9lio_de_Figueiredo_-_Pico_do_Itacolomi,_Ouro_Preto.jpg
@@ -415,6 +416,7 @@ Nome, tamanho, autor e licença lidos na API do Wikimedia Commons em 28/12/2026.
 - https://www.swissinfo.ch/eng/making-an-impression_martha-stettler--a-modern-female-artist-from-another-time/44164940
   confirma: a frase atribuída a Hodler
 - Conferir: o Dicionário Histórico da Suíça a chama de primeira mulher na Bienal de Veneza; não usei porque é afirmação forte com uma fonte só. Sem data, lugar nem acervo na ficha do Commons; 1910 é só para ordenar; publicação antes de 1930 não provada (a autora morreu em 1945)
+- FORA: A página do Commons não abriu e não achei cópia dela: não há prova do domínio público por morte da autora (1945), e a ficha não tem data, lugar nem acervo.
 
 ## vesuvio-com-neve-fabris
 - Arquivo: https://commons.wikimedia.org/wiki/File:Mount_Vesuvius_in_winter,_covered_with_snow._Coloured_etchin_Wellcome_V0025254.jpg

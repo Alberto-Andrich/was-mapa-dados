@@ -1,0 +1,226 @@
+@meta
+nome=Jules Janssen
+slug=jules-janssen
+genero=m
+curto=Janssen
+categorias=Ciência, Montanhas
+ordem=Janssen, Jules
+paises=fr pe in jp dz
+pais=fr
+nasc=1824-02-22
+morte=1907-12-23
+sameAs=https://en.wikipedia.org/wiki/Pierre_Janssen https://www.universalis.fr/encyclopedie/pierre-jules-cesar-janssen/
+arq1=Jules Janssen 2.jpg
+arq2=Total Solar Eclipse Observed from India in 1868 - DPLA - af7b9696f192fd020cfe5701dcb4a436.jpg
+bbox=-85,145,-20,60
+pts=2.24,48.8,Meudon,l;6.86,45.83,Mont Blanc,r;-0.64,35.7,Orã/Oran/Orán/Oran,l;80.45,16.3,Guntur,r;77.17,31.1,Simla,r;129.87,32.75,Nagasaki,l;-77.0,-12.0,Peru/Peru/Perú/Pérou,r
+@nacionalidade
+França
+France
+Francia
+France
+@resumo
+Astrônomo francês que mancava desde criança e viajou o mundo atrás do Sol. Viu na Índia, em 1868, a luz que levaria ao hélio, fugiu de balão de Paris cercada para não perder um eclipse e fez construir um observatório no topo do Mont Blanc.
+French astronomer who had been lame since childhood and travelled the world after the Sun. In India in 1868 he saw the light that would lead to helium, he escaped besieged Paris by balloon so as not to miss an eclipse, and he had an observatory built on the summit of Mont Blanc.
+Astrónomo francés que cojeaba desde niño y viajó por el mundo detrás del Sol. Vio en la India, en 1868, la luz que llevaría al helio, huyó en globo de París sitiada para no perderse un eclipse e hizo construir un observatorio en la cima del Mont Blanc.
+Astronome français, boiteux depuis l'enfance, qui parcourut le monde à la poursuite du Soleil. Il vit en Inde, en 1868, la lumière qui mènerait à l'hélium, quitta en ballon Paris assiégé pour ne pas manquer une éclipse et fit bâtir un observatoire au sommet du mont Blanc.
+@seo_t
+Jules Janssen, o hélio e o Mont Blanc | WAS
+Jules Janssen, helium and Mont Blanc | WAS
+Jules Janssen, el helio y el Mont Blanc | WAS
+Jules Janssen, l'hélium et le mont Blanc | WAS
+@seo_d
+Quem foi Jules Janssen: o eclipse de 1868 na Índia, a fuga de balão em 1870, a passagem de Vênus no Japão e o observatório no topo do Mont Blanc.
+Who was Jules Janssen: the 1868 eclipse in India, the balloon escape of 1870, the transit of Venus in Japan and the observatory atop Mont Blanc.
+Quién fue Jules Janssen: el eclipse de 1868 en la India, la huida en globo de 1870, el tránsito de Venus en Japón y el observatorio del Mont Blanc.
+Qui était Jules Janssen : l'éclipse de 1868 en Inde, la fuite en ballon de 1870, le passage de Vénus au Japon et l'observatoire du mont Blanc.
+@headline
+Jules Janssen, o astrônomo que corria atrás do Sol
+Jules Janssen, the astronomer who chased the Sun
+Jules Janssen, el astrónomo que corría tras el Sol
+Jules Janssen, l'astronome qui courait après le Soleil
+@lead
+Um acidente na infância deixou Jules Janssen manco para sempre. Ele não foi à escola quando menino, trabalhou num banco e só terminou os estudos adulto. Depois não parou mais. Foi ao Peru, à Índia, à Argélia e ao Japão, quase sempre atrás de alguns minutos de sombra. Aos 66 anos, puxado num trenó, chegou ao topo do Mont Blanc para olhar o Sol através de menos ar.
+An accident in childhood left Jules Janssen lame for life. He did not go to school as a boy, worked in a bank and finished his studies only as an adult. After that he never stopped. He went to Peru, India, Algeria and Japan, almost always for a few minutes of shadow. At 66, pulled on a sledge, he reached the top of Mont Blanc to look at the Sun through less air.
+Un accidente en la infancia dejó a Jules Janssen cojo para siempre. No fue a la escuela de niño, trabajó en un banco y solo terminó los estudios de adulto. Después ya no paró. Fue a Perú, a la India, a Argelia y a Japón, casi siempre en busca de unos minutos de sombra. A los 66 años, tirado en un trineo, llegó a la cima del Mont Blanc para mirar el Sol a través de menos aire.
+Un accident d'enfance laissa Jules Janssen boiteux pour la vie. Il n'alla pas à l'école, travailla dans une banque et ne termina ses études qu'adulte. Ensuite, il ne s'arrêta plus. Il alla au Pérou, en Inde, en Algérie et au Japon, presque toujours pour quelques minutes d'ombre. À 66 ans, tiré sur un traîneau, il atteignit le sommet du mont Blanc pour regarder le Soleil à travers moins d'air.
+@foto
+Retrato antigo de Jules Janssen já idoso
+Old portrait of Jules Janssen in old age
+Retrato antiguo de Jules Janssen ya mayor
+Portrait ancien de Jules Janssen âgé
+Jules Janssen antes de 1907. Culver Pictures, autor desconhecido, domínio público, via Wikimedia Commons.
+Jules Janssen before 1907. Culver Pictures, author unknown, public domain, via Wikimedia Commons.
+Jules Janssen antes de 1907. Culver Pictures, autor desconocido, dominio público, vía Wikimedia Commons.
+Jules Janssen avant 1907. Culver Pictures, auteur inconnu, domaine public, via Wikimedia Commons.
+@foto2
+Página de livro antigo com duas imagens do eclipse de 1868: o disco preto da Lua com pontos de luz na borda
+Page of an old book with two images of the 1868 eclipse: the black disc of the Moon with points of light at its edge
+Página de un libro antiguo con dos imágenes del eclipse de 1868: el disco negro de la Luna con puntos de luz en el borde
+Page d'un livre ancien avec deux images de l'éclipse de 1868 : le disque noir de la Lune, avec des points de lumière au bord
+O começo e o fim do eclipse de 1868 em Guntur, vistos pelo inglês James Tennant, no livro de Heinrich Schellen, 1872. Domínio público, via Wikimedia Commons.
+The beginning and end of the 1868 eclipse at Guntur, recorded by the Englishman James Tennant, in Heinrich Schellen's book, 1872. Public domain, via Wikimedia Commons.
+El comienzo y el final del eclipse de 1868 en Guntur, registrados por el inglés James Tennant, en el libro de Heinrich Schellen, 1872. Dominio público, vía Wikimedia Commons.
+Le début et la fin de l'éclipse de 1868 à Guntur, enregistrés par l'Anglais James Tennant, dans le livre de Heinrich Schellen, 1872. Domaine public, via Wikimedia Commons.
+@fatos
+Pierre Jules César Janssen
+Pierre Jules César Janssen
+Pierre Jules César Janssen
+Pierre Jules César Janssen
+22 de fevereiro de 1824, em Paris
+22 February 1824, in Paris
+22 de febrero de 1824, en París
+22 février 1824, à Paris
+23 de dezembro de 1907, em Meudon
+23 December 1907, in Meudon
+23 de diciembre de 1907, en Meudon
+23 décembre 1907, à Meudon
+Astrônomo
+Astronomer
+Astrónomo
+Astronome
+Mostrou como estudar as labaredas do Sol sem esperar um eclipse
+Showed how to study the flames of the Sun without waiting for an eclipse
+Mostró cómo estudiar las llamaradas del Sol sin esperar un eclipse
+Montra comment étudier les flammes du Soleil sans attendre une éclipse
+@s guntur foto
+Guntur, 18 de agosto de 1868
+Guntur, 18 August 1868
+Guntur, 18 de agosto de 1868
+Guntur, 18 août 1868
+A primeira viagem quase o matou. Em 1857, no Peru, para estudar o campo magnético da Terra, pegou uma disenteria grave e teve de voltar. Onze anos depois estava na Índia, com um aparelho que abre a luz em cores, no telhado da casa de um comerciante de Guntur.
+His first journey almost killed him. In 1857 in Peru, where he had gone to study the Earth's magnetic field, he caught severe dysentery and had to return. Eleven years later he was in India, with an instrument that spreads light into colours, on the roof of a merchant's house in Guntur.
+El primer viaje casi lo mató. En 1857, en Perú, adonde fue a estudiar el campo magnético de la Tierra, contrajo una disentería grave y tuvo que volver. Once años después estaba en la India, con un aparato que abre la luz en colores, en el tejado de la casa de un comerciante de Guntur.
+Le premier voyage faillit le tuer. En 1857, au Pérou, où il était allé étudier le champ magnétique de la Terre, il fut atteint d'une grave dysenterie et dut rentrer. Onze ans plus tard, il était en Inde, avec un instrument qui étale la lumière en couleurs, sur le toit de la maison d'un marchand de Guntur.
+Quando a Lua cobriu o Sol, as labaredas da borda mostraram linhas muito brilhantes. Uma era amarela. Janssen pensou que, sendo tão fortes, daria para vê-las sem eclipse. Na manhã seguinte tentou, e deu certo. Em outubro, em Londres, Norman Lockyer chegou sozinho ao mesmo método. A Academia de Paris dividiu o mérito entre os dois. A linha amarela era do hélio, nome dado por Lockyer, e o gás só foi achado na Terra em 1895.
+When the Moon covered the Sun, the flames at its edge showed very bright lines. One was yellow. Janssen thought that lines so strong could be seen without an eclipse. The next morning he tried, and it worked. In October, in London, Norman Lockyer reached the same method on his own. The Paris Academy shared the credit between the two. The yellow line belonged to helium, a name given by Lockyer, and the gas was found on Earth only in 1895.
+Cuando la Luna cubrió el Sol, las llamaradas del borde mostraron líneas muy brillantes. Una era amarilla. Janssen pensó que, siendo tan fuertes, se podrían ver sin eclipse. A la mañana siguiente lo intentó, y funcionó. En octubre, en Londres, Norman Lockyer llegó por su cuenta al mismo método. La Academia de París repartió el mérito entre los dos. La línea amarilla era del helio, nombre que le dio Lockyer, y el gas solo se halló en la Tierra en 1895.
+Quand la Lune couvrit le Soleil, les flammes du bord montrèrent des raies très brillantes. L'une était jaune. Janssen se dit que des raies si fortes devaient se voir sans éclipse. Le lendemain matin, il essaya, et cela marcha. En octobre, à Londres, Norman Lockyer arriva seul à la même méthode. L'Académie de Paris partagea le mérite entre eux. La raie jaune était celle de l'hélium, nom donné par Lockyer, et le gaz ne fut trouvé sur Terre qu'en 1895.
+@s balao stats
+2 de dezembro de 1870: por cima do cerco
+2 December 1870: over the siege
+2 de diciembre de 1870: por encima del cerco
+2 décembre 1870 : par-dessus le siège
+Em 1870, o exército prussiano cercava Paris, e um eclipse passaria pela Argélia no dia 22 de dezembro. Os prussianos ofereceram a Janssen passagem livre. Ele preferiu não aceitar o favor. Às seis da manhã do dia 2, subiu no balão Volta com um ajudante e os instrumentos.
+In 1870 the Prussian army was besieging Paris, and an eclipse would cross Algeria on 22 December. The Prussians offered Janssen free passage. He chose not to accept the favour. At six in the morning on the 2nd he went up in the balloon Volta with one companion and his instruments.
+En 1870, el ejército prusiano cercaba París, y un eclipse pasaría por Argelia el 22 de diciembre. Los prusianos ofrecieron a Janssen paso libre. Él prefirió no aceptar el favor. A las seis de la mañana del día 2 subió en el globo Volta con un ayudante y los instrumentos.
+En 1870, l'armée prussienne assiégeait Paris, et une éclipse devait passer sur l'Algérie le 22 décembre. Les Prussiens offrirent à Janssen le libre passage. Il préféra ne pas accepter cette faveur. À six heures du matin, le 2, il s'éleva dans le ballon Volta avec un compagnon et ses instruments.
+Os soldados atiraram, sem acertar. O vento o levou por uns 360 quilômetros em cinco horas, e o balão desceu num campo, já perto do Atlântico. Camponeses deram aos dois um almoço de frango. Janssen seguiu até Orã. No dia do eclipse, o céu ficou coberto de nuvens.
+The soldiers fired and missed. The wind carried him some 360 kilometres in five hours, and the balloon came down in a field, already near the Atlantic. Farmers gave the two men a lunch of roast chicken. Janssen went on to Oran. On the day of the eclipse the sky was covered with clouds.
+Los soldados dispararon, sin acertar. El viento lo llevó unos 360 kilómetros en cinco horas, y el globo bajó en un campo, ya cerca del Atlántico. Unos campesinos dieron a los dos un almuerzo de pollo. Janssen siguió hasta Orán. El día del eclipse, el cielo se cubrió de nubes.
+Les soldats tirèrent, sans l'atteindre. Le vent l'emporta sur quelque 360 kilomètres en cinq heures, et le ballon se posa dans un champ, déjà près de l'Atlantique. Des paysans offrirent aux deux hommes un déjeuner de poulet. Janssen poursuivit jusqu'à Oran. Le jour de l'éclipse, le ciel se couvrit de nuages.
+@s montblanc
+Um observatório em cima da neve
+An observatory on top of the snow
+Un observatorio encima de la nieve
+Un observatoire posé sur la neige
+Em 1874, em Nagasaki, no Japão, fotografou a passagem de Vênus diante do Sol com um aparelho que ele mesmo inventou, o revólver fotográfico. Dois anos depois instalou-se em Meudon, perto de Paris, num observatório feito para estudar o Sol.
+In 1874, at Nagasaki in Japan, he photographed the passage of Venus in front of the Sun with a device of his own invention, the photographic revolver. Two years later he settled at Meudon, near Paris, in an observatory made to study the Sun.
+En 1874, en Nagasaki, Japón, fotografió el paso de Venus por delante del Sol con un aparato inventado por él mismo, el revólver fotográfico. Dos años después se instaló en Meudon, cerca de París, en un observatorio hecho para estudiar el Sol.
+En 1874, à Nagasaki, au Japon, il photographia le passage de Vénus devant le Soleil avec un appareil de son invention, le revolver photographique. Deux ans plus tard, il s'installa à Meudon, près de Paris, dans un observatoire fait pour étudier le Soleil.
+Queria saber se o oxigênio que via na luz do Sol era de lá ou do nosso ar. A resposta estava no alto. Em 1888 foi carregado até os Grands Mulets, a 3.050 metros, numa cadeira presa a uma escada. Em agosto de 1890, doze guias puxaram o trenó dele até o topo do [[Mont Blanc|/destinations/mont-blanc-chamonix]]. Lá em cima, o sinal era mais fraco: o oxigênio era da Terra.
+He wanted to know whether the oxygen he saw in sunlight came from the Sun or from our air. The answer lay higher up. In 1888 he was carried to the Grands Mulets, at 3,050 metres, in a chair fixed to a ladder. In August 1890 twelve guides pulled his sledge to the top of [[Mont Blanc|/destinations/mont-blanc-chamonix]]. Up there the signal was weaker: the oxygen belonged to the Earth.
+Quería saber si el oxígeno que veía en la luz del Sol era de allí o de nuestro aire. La respuesta estaba en lo alto. En 1888 lo cargaron hasta los Grands Mulets, a 3.050 metros, en una silla sujeta a una escalera. En agosto de 1890, doce guías tiraron de su trineo hasta la cima del [[Mont Blanc|/destinations/mont-blanc-chamonix]]. Allá arriba, la señal era más débil: el oxígeno era de la Tierra.
+Il voulait savoir si l'oxygène visible dans la lumière du Soleil venait de l'astre ou de notre air. La réponse était en altitude. En 1888, on le porta jusqu'aux Grands Mulets, à 3 050 mètres, sur une chaise fixée à une échelle. En août 1890, douze guides tirèrent son traîneau jusqu'au sommet du [[mont Blanc|/destinations/mont-blanc-chamonix]]. Là-haut, le signal était plus faible : l'oxygène était celui de la Terre.
+Resolveu então pôr um observatório no cume. Gustave Eiffel procurou rocha embaixo da neve, não achou e desistiu. Janssen mandou fazer uma casa de madeira, que carregadores levaram em cerca de 800 viagens. Ficou pronta em 1893, apoiada no gelo. O gelo se mexeu, a casa afundou, e em 1909 foi desmontada.
+He then decided to put an observatory on the summit. Gustave Eiffel looked for rock under the snow, found none and withdrew. Janssen ordered a wooden house, which porters carried up in some 800 loads. It was ready in 1893, resting on the ice. The ice moved, the house sank, and in 1909 it was taken down.
+Decidió entonces poner un observatorio en la cumbre. Gustave Eiffel buscó roca debajo de la nieve, no la halló y desistió. Janssen encargó una casa de madera, que los porteadores subieron en unos 800 viajes. Estuvo lista en 1893, apoyada en el hielo. El hielo se movió, la casa se hundió, y en 1909 la desmontaron.
+Il décida alors d'installer un observatoire au sommet. Gustave Eiffel chercha de la roche sous la neige, n'en trouva pas et renonça. Janssen fit faire une maison de bois, que des porteurs montèrent en quelque 800 charges. Elle fut prête en 1893, posée sur la glace. La glace bougea, la maison s'enfonça, et en 1909 on la démonta.
+@stats
+1868 | o ano do eclipse de Guntur | the year of the Guntur eclipse | el año del eclipse de Guntur | l'année de l'éclipse de Guntur
+5 horas/5 hours/5 horas/5 heures | de voo no balão Volta | of flight in the balloon Volta | de vuelo en el globo Volta | de vol dans le ballon Volta
+12 | guias puxaram o trenó em 1890 | guides pulled the sledge in 1890 | guías tiraron del trineo en 1890 | guides tirèrent le traîneau en 1890
+800 | cargas, mais ou menos, para levar o observatório ao cume | loads or so to carry the observatory to the summit | cargas, más o menos, para subir el observatorio | charges environ pour monter l'observatoire
+@confirmado
+Janssen observou o eclipse de 18 de agosto de 1868 em Guntur e viu as labaredas do Sol sem eclipse no dia seguinte.
+Janssen observed the eclipse of 18 August 1868 at Guntur and saw the Sun's flames without an eclipse the next day.
+Janssen observó el eclipse del 18 de agosto de 1868 en Guntur y vio las llamaradas del Sol sin eclipse al día siguiente.
+Janssen observa l'éclipse du 18 août 1868 à Guntur et vit le lendemain les flammes du Soleil sans éclipse.
+Saiu de Paris de balão em 2 de dezembro de 1870.
+He left Paris by balloon on 2 December 1870.
+Salió de París en globo el 2 de diciembre de 1870.
+Il quitta Paris en ballon le 2 décembre 1870.
+O observatório do Mont Blanc ficou pronto em 1893 e foi desmontado em 1909.
+The Mont Blanc observatory was ready in 1893 and taken down in 1909.
+El observatorio del Mont Blanc estuvo listo en 1893 y se desmontó en 1909.
+L'observatoire du mont Blanc fut prêt en 1893 et démonté en 1909.
+@nao
+Que ele tenha percebido, em 1868, que a linha amarela era de um elemento novo. Quem defendeu isso foi Lockyer.
+That he realised in 1868 that the yellow line came from a new element. It was Lockyer who argued that.
+Que se diera cuenta, en 1868, de que la línea amarilla era de un elemento nuevo. Quien lo defendió fue Lockyer.
+Qu'il ait compris, en 1868, que la raie jaune venait d'un élément nouveau. C'est Lockyer qui le soutint.
+@espec
+O que teria visto em Orã com o céu limpo.
+What he would have seen at Oran under a clear sky.
+Qué habría visto en Orán con el cielo despejado.
+Ce qu'il aurait vu à Oran par ciel clair.
+@mapa
+No mapa: atrás da sombra
+On the map: after the shadow
+En el mapa: detrás de la sombra
+Sur la carte : à la poursuite de l'ombre
+Os pontos são os lugares das observações, do Peru ao Japão. As posições são aproximadas.
+The points are the places of his observations, from Peru to Japan. Positions are approximate.
+Los puntos son los lugares de las observaciones, de Perú a Japón. Las posiciones son aproximadas.
+Les points sont les lieux de ses observations, du Pérou au Japon. Les positions sont approximatives.
+Mapa com o Peru, Orã, Meudon, o Mont Blanc, Guntur, Simla e Nagasaki
+Map with Peru, Oran, Meudon, Mont Blanc, Guntur, Simla and Nagasaki
+Mapa con Perú, Orán, Meudon, el Mont Blanc, Guntur, Simla y Nagasaki
+Carte avec le Pérou, Oran, Meudon, le mont Blanc, Guntur, Simla et Nagasaki
+Os lugares de Jules Janssen. Pontos aproximados.
+The places of Jules Janssen. Approximate points.
+Los lugares de Jules Janssen. Puntos aproximados.
+Les lieux de Jules Janssen. Points approximatifs.
+@feitos
+O Sol sem eclipse
+The Sun without an eclipse
+El Sol sin eclipse
+Le Soleil sans éclipse
+Abriu um jeito de estudar a borda do Sol em qualquer dia claro.
+He opened a way to study the edge of the Sun on any clear day.
+Abrió una manera de estudiar el borde del Sol cualquier día despejado.
+Il ouvrit une façon d'étudier le bord du Soleil par n'importe quel jour clair.
+O revólver fotográfico
+The photographic revolver
+El revólver fotográfico
+Le revolver photographique
+Fez fotos em sequência em 1874, um passo no caminho do cinema.
+He took photographs in sequence in 1874, a step on the road to cinema.
+Hizo fotos en secuencia en 1874, un paso en el camino del cine.
+Il prit des photos en série en 1874, un pas sur le chemin du cinéma.
+Ciência na altitude
+Science at altitude
+Ciencia en la altura
+La science en altitude
+Mostrou que valia a pena subir para olhar o céu, como hoje fazem os telescópios nos Andes e no Havaí.
+He showed that it was worth climbing to look at the sky, as telescopes do today in the Andes and Hawaii.
+Mostró que valía la pena subir para mirar el cielo, como hacen hoy los telescopios en los Andes y en Hawái.
+Il montra qu'il valait la peine de monter pour regarder le ciel, comme le font aujourd'hui les télescopes des Andes et d'Hawaï.
+@tl
+1824 | Nasce em Paris. | Born in Paris. | Nace en París. | Naît à Paris.
+1857 | Vai ao Peru e adoece. | Goes to Peru and falls ill. | Va a Perú y enferma. | Va au Pérou et tombe malade.
+1868 | Observa o eclipse em Guntur. | Observes the eclipse at Guntur. | Observa el eclipse en Guntur. | Observe l'éclipse à Guntur.
+1870 | Sai de Paris de balão. | Leaves Paris by balloon. | Sale de París en globo. | Quitte Paris en ballon.
+1874 | Fotografa a passagem de Vênus em Nagasaki. | Photographs the transit of Venus at Nagasaki. | Fotografía el tránsito de Venus en Nagasaki. | Photographie le passage de Vénus à Nagasaki.
+1876 | Instala-se em Meudon. | Settles at Meudon. | Se instala en Meudon. | S'installe à Meudon.
+1890 | Chega ao topo do Mont Blanc. | Reaches the top of Mont Blanc. | Llega a la cima del Mont Blanc. | Atteint le sommet du mont Blanc.
+1893 | Fica pronto o observatório do cume. | The summit observatory is ready. | Queda listo el observatorio de la cumbre. | L'observatoire du sommet est prêt.
+1907 | Morre em Meudon. | Dies at Meudon. | Muere en Meudon. | Meurt à Meudon.
+@legado
+O observatório de Meudon existe até hoje. A torrinha do observatório do Mont Blanc está no museu de Chamonix. E em Meudon há uma estátua dele, com o balão gravado na base.
+The Meudon observatory still exists. The little tower of the Mont Blanc observatory is in the museum at Chamonix. And at Meudon there is a statue of him, with the balloon carved on its base.
+El observatorio de Meudon existe todavía. La torrecita del observatorio del Mont Blanc está en el museo de Chamonix. Y en Meudon hay una estatua suya, con el globo grabado en la base.
+L'observatoire de Meudon existe toujours. La petite tour de l'observatoire du mont Blanc est au musée de Chamonix. Et à Meudon se dresse sa statue, avec le ballon gravé sur le socle.
+@porque
+Porque nem a perna, nem a guerra, nem as nuvens o fizeram ficar em casa.
+Because neither his leg, nor the war, nor the clouds made him stay at home.
+Porque ni la pierna, ni la guerra, ni las nubes lo hicieron quedarse en casa.
+Parce que ni sa jambe, ni la guerre, ni les nuages ne le firent rester chez lui.
+@botoes
+/destinations/mont-blanc-chamonix | Veja o guia do Mont Blanc | See the guide to Mont Blanc | Mira la guía del Mont Blanc | Voir le guide du mont Blanc
+/explorers/auguste-piccard | Auguste Piccard e a estratosfera | Auguste Piccard and the stratosphere | Auguste Piccard y la estratosfera | Auguste Piccard et la stratosphère
+@fontes
+Science History Institute, sobre Janssen e o hélio; Observatório de Paris, estudo de Jean-Marie Malherbe sobre Meudon e o Mont Blanc; Encyclopedia.com, verbete de Janssen; Encyclopædia Universalis; Universidade do Norte do Texas, James Marshall, sobre o hélio.
+Science History Institute, on Janssen and helium; Paris Observatory, study by Jean-Marie Malherbe on Meudon and Mont Blanc; Encyclopedia.com, entry on Janssen; Encyclopædia Universalis; University of North Texas, James Marshall, on helium.
+Science History Institute, sobre Janssen y el helio; Observatorio de París, estudio de Jean-Marie Malherbe sobre Meudon y el Mont Blanc; Encyclopedia.com, entrada de Janssen; Encyclopædia Universalis; Universidad del Norte de Texas, James Marshall, sobre el helio.
+Science History Institute, sur Janssen et l'hélium ; Observatoire de Paris, étude de Jean-Marie Malherbe sur Meudon et le mont Blanc ; Encyclopedia.com, notice sur Janssen ; Encyclopædia Universalis ; université du Nord du Texas, James Marshall, sur l'hélium.
