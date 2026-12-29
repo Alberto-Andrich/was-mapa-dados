@@ -4,7 +4,7 @@ Conferidos em 24/12/2026 contra `v1/busca/indice.json` (246 perfis e as outras p
 
 ## A. Os 30 de `dossies/plano-acervo/exploradores.md` e os 7 reservas
 Ordem de escrita: primeiro mulheres, povos indígenas, africanos e asiáticos com fonte forte.
-Já há: Ada Blackjack (/mishaps/ada-blackjack-wrangel e livro), Manjirō (/mishaps/manjiro-castaway), Zhang Qian (/historic-expeditions/zhang-qian-western-regions), Sobral (livro "Dos años entre los hielos"), Annie Londonderry (/mishaps/annie-londonderry-bicycle), Louise Boyd (livro).
+Já há: Ada Blackjack (/mishaps/ada-blackjack-wrangel e livro), Manjirō (/mishaps/manjiro-castaway), Zhang Qian (/historic-expeditions/zhang-qian-western-regions), Sobral (livro "Dos años entre los hielos"), Annie Londonderry (/mishaps/annie-londonderry-bicycle), Louise Boyd (ATENÇÃO: o livro fortunate-isles-boyd é de outra Boyd).
 
 ## B. Mais 25 nomes propostos
 Datas de memória, a provar na pesquisa. M = mulher.
