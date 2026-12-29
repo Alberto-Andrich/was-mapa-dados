@@ -119,7 +119,7 @@ Faltava largar a água de vez. Conseguiram os animais cujo ovo guarda a própria
 
 Há uns 250 milhões de anos, uma grande extinção esvaziou mares e continentes. Esse assunto terá reportagem própria. No espaço que sobrou, os répteis se multiplicaram, e apareceram os dinossauros, pequenos e raros no começo.
 
-Alguns dos mais antigos do mundo estão no centro do Rio Grande do Sul. Em 1936, Llewellyn Ivor Price, nascido em Santa Maria, e Theodore White [recolheram ali](#price) os ossos do *Staurikosaurus*, primeiro dinossauro brasileiro descrito pela ciência. Hoje a área vizinha é o [Geoparque Quarta Colônia](#geo), com nove municípios. Os fósseis surgem em barrancos, açudes e lavouras, e [a ajuda dos moradores](#agri) conta muito. Os Buriol, que plantam soja e arroz em São João do Polêsine, têm um dinossauro com o nome da família, o *Buriolestes*. Em maio de 2024, a chuva que arrasou o estado descobriu [outro esqueleto, quase inteiro](#cheia).
+Alguns dos mais antigos do mundo estão no centro do Rio Grande do Sul. Em 1936 ou 1937, Llewellyn Ivor Price, nascido em Santa Maria, e Theodore White [recolheram ali](#price) os ossos do *Staurikosaurus*, primeiro dinossauro brasileiro descrito pela ciência. Hoje a área vizinha é o [Geoparque Quarta Colônia](#geo), com nove municípios. Os fósseis surgem em barrancos, açudes e lavouras, e [a ajuda dos moradores](#agri) conta muito. Os Buriol, que plantam soja e arroz em São João do Polêsine, têm um dinossauro com o nome da família, o *Buriolestes*. Em maio de 2024, a chuva que arrasou o estado descobriu [outro esqueleto, quase inteiro](#cheia).
 
 
 Quão antigos? Os cristais das rochas de Santa Maria dão, no máximo, [233 milhões de anos](#langer). As de Ischigualasto, na Argentina, saíram 1,5 milhão de anos mais novas, e Max Langer, da USP, chama isso de empate técnico. Na Tanzânia, ossos de uns 243 milhões podem ser de um dinossauro ou de um primo: faltam pedaços para decidir. Naquele tempo [os continentes estavam juntos](/duel-of-ideas/wegener-geologists-continental-drift), e dava para ir a pé do Rio Grande do Sul à África.
@@ -161,7 +161,7 @@ Agora volte ao Alvin, no escuro. As bactérias daquela água quente e você desc
 
 [TEMPO]
 1909 | Charles Walcott encontra o Folhelho de Burgess, no Canadá.
-1936 | Price e White recolhem o *Staurikosaurus* em Santa Maria.
+1936 ou 1937 | Price e White recolhem o *Staurikosaurus* em Santa Maria.
 1946 | Reg Sprigg vê os fósseis das colinas de Ediacara.
 1953 | Stanley Miller obtém aminoácidos com faíscas.
 1956 | Estromatólitos vivos são reconhecidos na baía Shark. Tina Negus vê a *Charnia*.

@@ -119,7 +119,7 @@ There remained the final break with water. It was made by animals whose egg carr
 
 Some 250 million years ago, a great extinction emptied seas and continents. That subject will have a story of its own. In the space left behind, reptiles multiplied and dinosaurs appeared, small and scarce at first.
 
-Some of the oldest in the world are in the centre of Rio Grande do Sul, Brazil’s southernmost state. In 1936, Llewellyn Ivor Price, born in Santa Maria, and Theodore White [collected there](#price) the bones of *Staurikosaurus*, the first Brazilian dinosaur described by science. Today the neighbouring area is the [Quarta Colônia Geopark](#geo), with nine municipalities. Fossils turn up in road cuts, ponds and fields, and [help from local people](#agri) counts for a lot. The Buriol family, who grow soya and rice in São João do Polêsine, have a dinosaur that carries their name, *Buriolestes*. In May 2024, the rains that devastated the state uncovered [another skeleton, almost complete](#cheia).
+Some of the oldest in the world are in the centre of Rio Grande do Sul, Brazil’s southernmost state. In 1936 or 1937, Llewellyn Ivor Price, born in Santa Maria, and Theodore White [collected there](#price) the bones of *Staurikosaurus*, the first Brazilian dinosaur described by science. Today the neighbouring area is the [Quarta Colônia Geopark](#geo), with nine municipalities. Fossils turn up in road cuts, ponds and fields, and [help from local people](#agri) counts for a lot. The Buriol family, who grow soya and rice in São João do Polêsine, have a dinosaur that carries their name, *Buriolestes*. In May 2024, the rains that devastated the state uncovered [another skeleton, almost complete](#cheia).
 
 
 How old are they? Crystals in the Santa Maria rocks give, at most, [233 million years](#langer). Those of Ischigualasto, in Argentina, came out 1.5 million years younger, and Max Langer, of the University of São Paulo, calls that a technical draw. In Tanzania, bones some 243 million years old may belong to a dinosaur or to a cousin: too many pieces are missing to decide. In those days [the continents were joined](/duel-of-ideas/wegener-geologists-continental-drift), and you could have walked from southern Brazil to Africa.
@@ -161,7 +161,7 @@ Now go back to Alvin, in the dark. The bacteria in that hot water and you descen
 
 [TEMPO]
 1909 | Charles Walcott finds the Burgess Shale in Canada.
-1936 | Price and White collect *Staurikosaurus* in Santa Maria, Brazil.
+1936 or 1937 | Price and White collect *Staurikosaurus* in Santa Maria, Brazil.
 1946 | Reg Sprigg sees the fossils of the Ediacara Hills.
 1953 | Stanley Miller makes amino acids with sparks.
 1956 | Living stromatolites are recognised in Shark Bay. Tina Negus sees *Charnia*.

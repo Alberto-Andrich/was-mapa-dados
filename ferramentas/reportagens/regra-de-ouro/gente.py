@@ -45,7 +45,7 @@ GENTE={
 'jennifer-clack':dict(n='Jennifer Clack',d='1947–2020',i='JC'),
 'llewellyn-ivor-price':dict(n='Llewellyn Ivor Price',d='1905–1980',i='LP'),
 'kamoya-kimeu':dict(n='Kamoya Kimeu',d=_('1938–2022'),i='KK'),
-'mary-leakey':dict(n='Mary Leakey',d='1913–1996',f=H+'_left_to_right__Mary_Douglas_Nicol_Leakey__1913-1996__and_he-2259d28d-1600.webp',r=(.5,.02,.9),c='Smithsonian Institution Archives'),
+'mary-leakey':dict(n='Mary Leakey',d='1913–1996',i='ML'),
 'barnum-brown':dict(n='Barnum Brown',d='1873–1963',i='BB'),
 'yeda-pessoa-de-castro':dict(n='Yeda Pessoa de Castro',d=q('nascida em 1936','born 1936','nacida en 1936','née en 1936'),i='YC'),
 'william-lambton':dict(n='William Lambton',d=_('1756–1823'),f=H+'William_Lambton-e2c28d45-1600.webp',r=(.47,.05,.58),c='pd'),

@@ -119,7 +119,7 @@ Faltaba dejar el agua del todo. Lo lograron los animales cuyo huevo guarda su pr
 
 Hace unos 250 millones de años, una gran extinción vació mares y continentes. Ese asunto tendrá su propio reportaje. En el espacio que quedó, los reptiles se multiplicaron y aparecieron los dinosaurios, pequeños y escasos al principio.
 
-Algunos de los más antiguos del mundo están en el centro de Rio Grande do Sul, el estado más austral de Brasil. En 1936, Llewellyn Ivor Price, nacido en Santa Maria, y Theodore White [recogieron allí](#price) los huesos del *Staurikosaurus*, el primer dinosaurio brasileño descrito por la ciencia. Hoy la zona vecina es el [Geoparque Quarta Colônia](#geo), con nueve municipios. Los fósiles asoman en taludes, estanques y campos de cultivo, y [la ayuda de los vecinos](#agri) cuenta mucho. Los Buriol, que siembran soja y arroz en São João do Polêsine, tienen un dinosaurio con el nombre de la familia, el *Buriolestes*. En mayo de 2024, las lluvias que arrasaron el estado descubrieron [otro esqueleto, casi entero](#cheia).
+Algunos de los más antiguos del mundo están en el centro de Rio Grande do Sul, el estado más austral de Brasil. En 1936 o 1937, Llewellyn Ivor Price, nacido en Santa Maria, y Theodore White [recogieron allí](#price) los huesos del *Staurikosaurus*, el primer dinosaurio brasileño descrito por la ciencia. Hoy la zona vecina es el [Geoparque Quarta Colônia](#geo), con nueve municipios. Los fósiles asoman en taludes, estanques y campos de cultivo, y [la ayuda de los vecinos](#agri) cuenta mucho. Los Buriol, que siembran soja y arroz en São João do Polêsine, tienen un dinosaurio con el nombre de la familia, el *Buriolestes*. En mayo de 2024, las lluvias que arrasaron el estado descubrieron [otro esqueleto, casi entero](#cheia).
 
 
 ¿Cuán antiguos son? Los cristales de las rocas de Santa Maria dan, como máximo, [233 millones de años](#langer). Las de Ischigualasto, en Argentina, salieron 1,5 millones de años más jóvenes, y Max Langer, de la Universidad de São Paulo, lo llama empate técnico. En Tanzania, unos huesos de unos 243 millones pueden ser de un dinosaurio o de un primo: faltan piezas para decidir. En aquel tiempo [los continentes estaban juntos](/duel-of-ideas/wegener-geologists-continental-drift), y se podía ir a pie del sur de Brasil a África.
@@ -161,7 +161,7 @@ Ahora vuelva al Alvin, en la oscuridad. Las bacterias de aquella agua caliente y
 
 [TEMPO]
 1909 | Charles Walcott encuentra el esquisto de Burgess, en Canadá.
-1936 | Price y White recogen el *Staurikosaurus* en Santa Maria, Brasil.
+1936 o 1937 | Price y White recogen el *Staurikosaurus* en Santa Maria, Brasil.
 1946 | Reg Sprigg ve los fósiles de las colinas de Ediacara.
 1953 | Stanley Miller obtiene aminoácidos con chispas.
 1956 | Se reconocen estromatolitos vivos en la bahía Shark. Tina Negus ve la *Charnia*.

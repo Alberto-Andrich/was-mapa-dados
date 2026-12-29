@@ -161,6 +161,28 @@
    "fr": "Vola seule de Rio de Janeiro à l’Alaska et retour, en 1951"
   }
  },
+ "adela-breton": {
+  "nasc_ano": 1849,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1923,
+   "aprox": false,
+   "lugar": null,
+   "pais": {
+    "pt": "Barbados",
+    "en": "Barbados",
+    "es": "Barbados",
+    "fr": "Barbade"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Copiou em cores os murais de Chichén Itzá e de Teotihuacán",
+   "en": "Copied in colour the murals of Chichén Itzá and Teotihuacan",
+   "es": "Copió en color los murales de Chichén Itzá y de Teotihuacán",
+   "fr": "Copia en couleurs les peintures murales de Chichén Itzá et de Teotihuacán"
+  }
+ },
  "adrien-de-gerlache": {
   "nasc_ano": 1866,
   "nasc_aprox": false,
@@ -915,6 +937,33 @@
    "fr": "La dernière tentative vers le sommet de l’Everest, avec George Mallory (1924)"
   }
  },
+ "ang-rita-sherpa": {
+  "nasc_ano": 1948,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2020,
+   "aprox": false,
+   "lugar": {
+    "pt": "Katmandu",
+    "en": "Kathmandu",
+    "es": "Katmandú",
+    "fr": "Katmandou"
+   },
+   "pais": {
+    "pt": "Nepal",
+    "en": "Nepal",
+    "es": "Nepal",
+    "fr": "Népal"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Subiu o Everest no inverno sem oxigênio engarrafado, em 1987",
+   "en": "Climbed Everest in winter without bottled oxygen, in 1987",
+   "es": "Subió el Everest en invierno sin oxígeno embotellado, en 1987",
+   "fr": "Gravit l’Everest en hiver sans oxygène en bouteille, en 1987"
+  }
+ },
  "ang-tharkay": {
   "nasc_ano": 1907,
   "nasc_aprox": true,
@@ -1217,6 +1266,33 @@
    "en": "The scientific expedition through the Brazilian interior, 1821 to 1829",
    "es": "La expedición científica por el interior de Brasil, de 1821 a 1829",
    "fr": "L’expédition scientifique à l’intérieur du Brésil, de 1821 à 1829"
+  }
+ },
+ "barnum-brown": {
+  "nasc_ano": 1873,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1963,
+   "aprox": false,
+   "lugar": {
+    "pt": "Nova York",
+    "en": "New York",
+    "es": "Nueva York",
+    "fr": "New York"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Escavou em 1902 os ossos que deram nome ao Tyrannosaurus rex",
+   "en": "Dug up in 1902 the bones that gave Tyrannosaurus rex its name",
+   "es": "Excavó en 1902 los huesos que dieron nombre al Tyrannosaurus rex",
+   "fr": "Fouilla en 1902 les os qui donnèrent son nom au Tyrannosaurus rex"
   }
  },
  "bartolomeu-de-gusmao": {
@@ -1620,6 +1696,33 @@
    "en": "Sailed around the world on the Beagle, from 1831 to 1836, and published On the Origin of Species, in 1859",
    "es": "Dio la vuelta al mundo en el Beagle, de 1831 a 1836, y publicó El origen de las especies, en 1859",
    "fr": "Fit le tour du monde sur le Beagle, de 1831 à 1836, et publia L’Origine des espèces, en 1859"
+  }
+ },
+ "charles-doolittle-walcott": {
+  "nasc_ano": 1850,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1927,
+   "aprox": false,
+   "lugar": {
+    "pt": "Washington",
+    "en": "Washington",
+    "es": "Washington",
+    "fr": "Washington"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Achou os fósseis de Burgess, no Canadá, em 1909",
+   "en": "Found the Burgess Shale fossils, in Canada, in 1909",
+   "es": "Halló los fósiles de Burgess, en Canadá, en 1909",
+   "fr": "Trouva les fossiles de Burgess, au Canada, en 1909"
   }
  },
  "charles-francis-hall": {
@@ -2316,6 +2419,33 @@
    "fr": "Ouvrit aux Américains la voie du détroit de Smith vers le nord"
   }
  },
+ "elizabeth-gould": {
+  "nasc_ano": 1804,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1841,
+   "aprox": false,
+   "lugar": {
+    "pt": "Inglaterra",
+    "en": "England",
+    "es": "Inglaterra",
+    "fr": "Angleterre"
+   },
+   "pais": {
+    "pt": "Reino Unido",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fr": "Royaume-Uni"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Desenhou os tentilhões do livro do Beagle e mais de 600 pranchas de aves",
+   "en": "Drew the finches of the Beagle book and more than 600 bird plates",
+   "es": "Dibujó los pinzones del libro del Beagle y más de 600 láminas de aves",
+   "fr": "Dessina les pinsons du livre du Beagle et plus de 600 planches d’oiseaux"
+  }
+ },
  "ella-maillart": {
   "nasc_ano": 1903,
   "nasc_aprox": false,
@@ -2915,6 +3045,33 @@
    "en": "Crossing Patagonia on horseback in 1879 and writing the first account of the towers of Paine",
    "es": "Cruzar la Patagonia a caballo en 1879 y escribir el primer relato de las torres del Paine",
    "fr": "Traverser la Patagonie à cheval en 1879 et écrire le premier récit des tours du Paine"
+  }
+ },
+ "frances-anne-hopkins": {
+  "nasc_ano": 1838,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1919,
+   "aprox": false,
+   "lugar": {
+    "pt": "Londres",
+    "en": "London",
+    "es": "Londres",
+    "fr": "Londres"
+   },
+   "pais": {
+    "pt": "Reino Unido",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fr": "Royaume-Uni"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Pintou de dentro da canoa os remadores do comércio de peles do Canadá",
+   "en": "Painted from inside the canoe the paddlers of Canada’s fur trade",
+   "es": "Pintó desde la canoa a los remeros del comercio de pieles de Canadá",
+   "fr": "Peignit depuis le canoë les pagayeurs de la traite des fourrures au Canada"
   }
  },
  "francis-beaufort": {
@@ -3530,6 +3687,33 @@
    "fr": "Parcourut avec Andrés Niño la côte pacifique du Costa Rica et du Nicaragua, en 1522 et 1523"
   }
  },
+ "govindoo": {
+  "nasc_ano": {
+   "pt": "desconhecida",
+   "en": "unknown",
+   "es": "desconocida",
+   "fr": "inconnue"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "desconhecida",
+    "en": "unknown",
+    "es": "desconocida",
+    "fr": "inconnue"
+   },
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Desenhou plantas do sul da Índia para Robert Wight, de cerca de 1845 a 1853",
+   "en": "Drew the plants of southern India for Robert Wight, from about 1845 to 1853",
+   "es": "Dibujó plantas del sur de la India para Robert Wight, de cerca de 1845 a 1853",
+   "fr": "Dessina les plantes du sud de l’Inde pour Robert Wight, de 1845 environ à 1853"
+  }
+ },
  "hans-hendrik": {
   "nasc_ano": 1834,
   "nasc_aprox": true,
@@ -3702,6 +3886,33 @@
    "en": "Mapped Costa Rica and catalogued its flora; founded scientific institutions in two countries",
    "es": "Cartografió Costa Rica y catalogó su flora; fundó instituciones científicas en dos países",
    "fr": "Il cartographia le Costa Rica et inventoria sa flore ; il fonda des institutions scientifiques dans deux pays"
+  }
+ },
+ "henrique-morize": {
+  "nasc_ano": 1860,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1930,
+   "aprox": false,
+   "lugar": {
+    "pt": "Rio de Janeiro",
+    "en": "Rio de Janeiro",
+    "es": "Río de Janeiro",
+    "fr": "Rio de Janeiro"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Chefiou a comissão brasileira no eclipse de Sobral, em 1919",
+   "en": "Led the Brazilian commission at the Sobral eclipse, in 1919",
+   "es": "Dirigió la comisión brasileña en el eclipse de Sobral, en 1919",
+   "fr": "Dirigea la commission brésilienne lors de l’éclipse de Sobral, en 1919"
   }
  },
  "henry-hudson": {
@@ -4648,6 +4859,23 @@
    "fr": "Première femme connue à faire le tour du monde (1766–v. 1775)"
   }
  },
+ "jennifer-clack": {
+  "nasc_ano": 1947,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2020,
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Achou na Groenlândia, em 1987, os esqueletos do Acanthostega, que tinha oito dedos",
+   "en": "Found in Greenland, in 1987, the skeletons of Acanthostega, which had eight fingers",
+   "es": "Halló en Groenlandia, en 1987, los esqueletos del Acanthostega, que tenía ocho dedos",
+   "fr": "Trouva au Groenland, en 1987, les squelettes de l’Acanthostega, qui avait huit doigts"
+  }
+ },
  "jerzy-kukuczka": {
   "nasc_ano": 1948,
   "nasc_aprox": false,
@@ -4886,6 +5114,55 @@
    "fr": "Découvrir en 1854 le détroit de Rae, dernier maillon du passage du Nord-Ouest, et le sort de l’expédition Franklin"
   }
  },
+ "john-sakeouse": {
+  "nasc_ano": 1797,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1819,
+   "aprox": false,
+   "lugar": {
+    "pt": "Edimburgo ou Leith",
+    "en": "Edinburgh or Leith",
+    "es": "Edimburgo o Leith",
+    "fr": "Édimbourg ou Leith"
+   },
+   "pais": {
+    "pt": "Reino Unido",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fr": "Royaume-Uni"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Abriu e desenhou o encontro da expedição de John Ross com os inughuit, em 1818",
+   "en": "Opened and drew the meeting of John Ross’s expedition with the Inughuit, in 1818",
+   "es": "Abrió y dibujó el encuentro de la expedición de John Ross con los inughuit, en 1818",
+   "fr": "Ouvrit et dessina la rencontre de l’expédition de John Ross avec les Inughuit, en 1818"
+  }
+ },
+ "jose-joaquim-freire": {
+  "nasc_ano": 1760,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "1844 ou 1847",
+    "en": "1844 or 1847",
+    "es": "1844 o 1847",
+    "fr": "1844 ou 1847"
+   },
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Desenhou a Amazônia na Viagem Filosófica, de 1783 a 1792",
+   "en": "Drew the Amazon on the Philosophical Journey, from 1783 to 1792",
+   "es": "Dibujó la Amazonia en el Viaje Filosófico, de 1783 a 1792",
+   "fr": "Dessina l’Amazonie lors du Voyage philosophique, de 1783 à 1792"
+  }
+ },
  "jose-maria-sobral": {
   "nasc_ano": 1880,
   "nasc_aprox": false,
@@ -5092,6 +5369,33 @@
    "fr": "La découverte de la Terre Adélie, en Antarctique, en 1840"
   }
  },
+ "jules-janssen": {
+  "nasc_ano": 1824,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1907,
+   "aprox": false,
+   "lugar": {
+    "pt": "Meudon",
+    "en": "Meudon",
+    "es": "Meudon",
+    "fr": "Meudon"
+   },
+   "pais": {
+    "pt": "França",
+    "en": "France",
+    "es": "Francia",
+    "fr": "France"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Mostrou, em 1868, como estudar as labaredas do Sol sem esperar um eclipse",
+   "en": "Showed, in 1868, how to study the Sun’s flames without waiting for an eclipse",
+   "es": "Mostró, en 1868, cómo estudiar las llamaradas del Sol sin esperar un eclipse",
+   "fr": "Montra, en 1868, comment étudier les flammes du Soleil sans attendre une éclipse"
+  }
+ },
  "julio-c-tello": {
   "nasc_ano": 1880,
   "nasc_aprox": false,
@@ -5200,6 +5504,33 @@
    "fr": "Première femme d’origine indienne dans l’espace, en 1997"
   }
  },
+ "kamoya-kimeu": {
+  "nasc_ano": 1938,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 2022,
+   "aprox": false,
+   "lugar": {
+    "pt": "Nairóbi",
+    "en": "Nairobi",
+    "es": "Nairobi",
+    "fr": "Nairobi"
+   },
+   "pais": {
+    "pt": "Quênia",
+    "en": "Kenya",
+    "es": "Kenia",
+    "fr": "Kenya"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Achou o primeiro pedaço do menino de Turkana, em 1984",
+   "en": "Found the first piece of the Turkana Boy, in 1984",
+   "es": "Halló el primer trozo del niño de Turkana, en 1984",
+   "fr": "Trouva le premier morceau du garçon du Turkana, en 1984"
+  }
+ },
  "karl-weyprecht": {
   "nasc_ano": 1838,
   "nasc_aprox": false,
@@ -5227,6 +5558,18 @@
    "fr": "Commanda le Tegetthoff dans les glaces et imagina la première Année polaire internationale"
   }
  },
+ "kathryn-sullivan": {
+  "nasc_ano": 1951,
+  "nasc_aprox": false,
+  "morte": null,
+  "vivo": true,
+  "feito": {
+   "pt": "Primeira pessoa a ir ao espaço e ao ponto mais fundo do mar",
+   "en": "First person to go to space and to the deepest point of the sea",
+   "es": "Primera persona en ir al espacio y al punto más profundo del mar",
+   "fr": "Première personne à aller dans l’espace et au point le plus profond de la mer"
+  }
+ },
  "katia-krafft": {
   "nasc_ano": 1942,
   "nasc_aprox": false,
@@ -5252,6 +5595,23 @@
    "en": "Analysed gases at the crater and documented more than 150 eruptions",
    "es": "Analizó gases en el cráter y documentó más de 150 erupciones",
    "fr": "Analysa les gaz au cratère et documenta plus de 150 éruptions"
+  }
+ },
+ "kawahara-keiga": {
+  "nasc_ano": 1786,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1860,
+   "aprox": true,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Fez mais de mil desenhos da história natural e da vida do Japão para Siebold",
+   "en": "Made more than a thousand drawings of Japan’s natural history and daily life for Siebold",
+   "es": "Hizo más de mil dibujos de la historia natural y la vida de Japón para Siebold",
+   "fr": "Fit plus de mille dessins de l’histoire naturelle et de la vie du Japon pour Siebold"
   }
  },
  "keish-skookum-jim": {
@@ -5410,6 +5770,33 @@
    "fr": "Première traversée aérienne de l’Antarctique, avec le pilote Herbert Hollick-Kenyon, en 1935"
   }
  },
+ "llewellyn-ivor-price": {
+  "nasc_ano": 1905,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1980,
+   "aprox": false,
+   "lugar": {
+    "pt": "Rio de Janeiro",
+    "en": "Rio de Janeiro",
+    "es": "Río de Janeiro",
+    "fr": "Rio de Janeiro"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Recolheu o Staurikosaurus e reuniu uma grande coleção de dinossauros do Brasil",
+   "en": "Collected Staurikosaurus and gathered a great collection of Brazilian dinosaurs",
+   "es": "Recogió el Staurikosaurus y reunió una gran colección de dinosaurios de Brasil",
+   "fr": "Recueillit le Staurikosaurus et réunit une grande collection de dinosaures du Brésil"
+  }
+ },
  "louis-agassiz": {
   "nasc_ano": 1807,
   "nasc_aprox": false,
@@ -5516,6 +5903,33 @@
    "en": "Led the mapping of Greenland’s northeast coast",
    "es": "Dirigió la cartografía de la costa noreste de Groenlandia",
    "fr": "Il dirigea la cartographie de la côte nord-est du Groenland"
+  }
+ },
+ "luigi-balugani": {
+  "nasc_ano": 1737,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1771,
+   "aprox": true,
+   "lugar": {
+    "pt": "Gondar",
+    "en": "Gondar",
+    "es": "Gondar",
+    "fr": "Gondar"
+   },
+   "pais": {
+    "pt": "Etiópia",
+    "en": "Ethiopia",
+    "es": "Etiopía",
+    "fr": "Éthiopie"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Desenhou a Etiópia e foi à nascente do Nilo Azul, em 1770",
+   "en": "Drew Ethiopia and went to the source of the Blue Nile, in 1770",
+   "es": "Dibujó Etiopía y fue a la fuente del Nilo Azul, en 1770",
+   "fr": "Dessina l’Éthiopie et alla à la source du Nil Bleu, en 1770"
   }
  },
  "luis-pardo": {
@@ -5930,6 +6344,33 @@
    "en": "Went up the Ogooué River, crossed Fang country on foot and climbed Mount Cameroon, in 1895",
    "es": "Remontó el río Ogooué, cruzó a pie la tierra de los fang y escaló el monte Camerún, en 1895",
    "fr": "Remonta l’Ogooué, traversa à pied le pays des Fang et gravit le mont Cameroun, en 1895"
+  }
+ },
+ "mary-leakey": {
+  "nasc_ano": 1913,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1996,
+   "aprox": false,
+   "lugar": {
+    "pt": "Nairóbi",
+    "en": "Nairobi",
+    "es": "Nairobi",
+    "fr": "Nairobi"
+   },
+   "pais": {
+    "pt": "Quênia",
+    "en": "Kenya",
+    "es": "Kenia",
+    "fr": "Kenya"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Dirigiu as escavações de Olduvai e o estudo das pegadas de Laetoli",
+   "en": "Directed the Olduvai excavations and the study of the Laetoli footprints",
+   "es": "Dirigió las excavaciones de Olduvai y el estudio de las huellas de Laetoli",
+   "fr": "Dirigea les fouilles d’Olduvai et l’étude des empreintes de Laetoli"
   }
  },
  "matonabbee": {
@@ -7692,6 +8133,33 @@
    "fr": "Contourner par mer l’extrémité orientale de l’Asie, en 1648"
   }
  },
+ "shaikh-zain-ud-din": {
+  "nasc_ano": {
+   "pt": "desconhecida",
+   "en": "unknown",
+   "es": "desconocida",
+   "fr": "inconnue"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "desconhecida",
+    "en": "unknown",
+    "es": "desconocida",
+    "fr": "inconnue"
+   },
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Principal artista do álbum Impey, 326 pinturas de história natural feitas em Calcutá",
+   "en": "Leading artist of the Impey Album, 326 natural history paintings made in Calcutta",
+   "es": "Principal artista del álbum Impey, 326 pinturas de historia natural hechas en Calcuta",
+   "fr": "Principal artiste de l’album Impey, 326 peintures d’histoire naturelle faites à Calcutta"
+  }
+ },
  "shoqan-walikhanov": {
   "nasc_ano": 1835,
   "nasc_aprox": false,
@@ -7825,6 +8293,28 @@
    "en": "Found the ruins of Loulan and mapped the Transhimalaya",
    "es": "Halló las ruinas de Loulan y cartografió el Transhimalaya",
    "fr": "Découvrit les ruines de Loulan et cartographia le Transhimalaya"
+  }
+ },
+ "sydney-parkinson": {
+  "nasc_ano": 1745,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1771,
+   "aprox": false,
+   "lugar": {
+    "pt": "No oceano Índico, a bordo do Endeavour",
+    "en": "In the Indian Ocean, aboard the Endeavour",
+    "es": "En el océano Índico, a bordo del Endeavour",
+    "fr": "Dans l’océan Indien, à bord de l’Endeavour"
+   },
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Desenhou plantas, gente e praias do Pacífico na primeira viagem de Cook",
+   "en": "Drew the plants, people and shores of the Pacific on Cook’s first voyage",
+   "es": "Dibujó plantas, gente y playas del Pacífico en el primer viaje de Cook",
+   "fr": "Dessina plantes, gens et rivages du Pacifique lors du premier voyage de Cook"
   }
  },
  "sydney-possuelo": {
@@ -8616,6 +9106,33 @@
    "fr": "Dirigea avec Meriwether Lewis l’expédition de 1804–1806 jusqu’au Pacifique"
   }
  },
+ "william-lambton": {
+  "nasc_ano": 1756,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1823,
+   "aprox": false,
+   "lugar": {
+    "pt": "Hinganghat",
+    "en": "Hinganghat",
+    "es": "Hinganghat",
+    "fr": "Hinganghat"
+   },
+   "pais": {
+    "pt": "Índia",
+    "en": "India",
+    "es": "India",
+    "fr": "Inde"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Começou em 1802 a grande triangulação da Índia",
+   "en": "Began in 1802 the great triangulation of India",
+   "es": "Empezó en 1802 la gran triangulación de la India",
+   "fr": "Commença en 1802 la grande triangulation de l’Inde"
+  }
+ },
  "william-more-gabb": {
   "nasc_ano": 1839,
   "nasc_aprox": false,
@@ -8732,6 +9249,18 @@
    "en": "The journey from China to India and back, 629–645",
    "es": "El viaje de ida y vuelta de China a la India, de 629 a 645",
    "fr": "Le voyage aller-retour de la Chine à l’Inde, de 629 à 645"
+  }
+ },
+ "yeda-pessoa-de-castro": {
+  "nasc_ano": 1936,
+  "nasc_aprox": false,
+  "morte": null,
+  "vivo": true,
+  "feito": {
+   "pt": "Mostrou o peso das línguas bantas no português do Brasil",
+   "en": "Showed the weight of the Bantu languages in Brazilian Portuguese",
+   "es": "Mostró el peso de las lenguas bantúes en el portugués de Brasil",
+   "fr": "Montra le poids des langues bantoues dans le portugais du Brésil"
   }
  },
  "ynes-mexia": {

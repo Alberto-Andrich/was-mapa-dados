@@ -119,7 +119,7 @@ Restait à quitter l’eau pour de bon. Ceux qui l’ont fait sont les animaux d
 
 Il y a quelque 250 millions d’années, une grande extinction a vidé mers et continents. Ce sujet aura son propre reportage. Dans la place laissée libre, les reptiles se sont multipliés et les dinosaures sont apparus, petits et rares au début.
 
-Certains des plus anciens du monde se trouvent au centre du Rio Grande do Sul, l’État le plus méridional du Brésil. En 1936, Llewellyn Ivor Price, né à Santa Maria, et Theodore White [y ont recueilli](#price) les os du *Staurikosaurus*, premier dinosaure brésilien décrit par la science. La région voisine est aujourd’hui le [géoparc Quarta Colônia](#geo), avec neuf communes. Les fossiles affleurent dans les talus, les étangs et les champs, et [l’aide des habitants](#agri) compte beaucoup. Les Buriol, qui cultivent du soja et du riz à São João do Polêsine, ont un dinosaure à leur nom, le *Buriolestes*. En mai 2024, les pluies qui ont ravagé l’État ont mis au jour [un autre squelette, presque entier](#cheia).
+Certains des plus anciens du monde se trouvent au centre du Rio Grande do Sul, l’État le plus méridional du Brésil. En 1936 ou 1937, Llewellyn Ivor Price, né à Santa Maria, et Theodore White [y ont recueilli](#price) les os du *Staurikosaurus*, premier dinosaure brésilien décrit par la science. La région voisine est aujourd’hui le [géoparc Quarta Colônia](#geo), avec neuf communes. Les fossiles affleurent dans les talus, les étangs et les champs, et [l’aide des habitants](#agri) compte beaucoup. Les Buriol, qui cultivent du soja et du riz à São João do Polêsine, ont un dinosaure à leur nom, le *Buriolestes*. En mai 2024, les pluies qui ont ravagé l’État ont mis au jour [un autre squelette, presque entier](#cheia).
 
 
 De quel âge ? Les cristaux des roches de Santa Maria donnent, au maximum, [233 millions d’années](#langer). Celles d’Ischigualasto, en Argentine, sont ressorties plus jeunes de 1,5 million d’années, et Max Langer, de l’université de São Paulo, parle d’égalité technique. En Tanzanie, des os d’environ 243 millions d’années sont peut-être ceux d’un dinosaure, ou d’un cousin : il manque des morceaux pour trancher. À cette époque [les continents étaient réunis](/duel-of-ideas/wegener-geologists-continental-drift), et l’on pouvait aller à pied du sud du Brésil à l’Afrique.
@@ -161,7 +161,7 @@ Revenez maintenant à l’Alvin, dans le noir. Les bactéries de cette eau chaud
 
 [TEMPO]
 1909 | Charles Walcott trouve les schistes de Burgess, au Canada.
-1936 | Price et White recueillent le *Staurikosaurus* à Santa Maria, au Brésil.
+1936 ou 1937 | Price et White recueillent le *Staurikosaurus* à Santa Maria, au Brésil.
 1946 | Reg Sprigg voit les fossiles des collines d’Ediacara.
 1953 | Stanley Miller obtient des acides aminés avec des étincelles.
 1956 | Des stromatolites vivants sont reconnus dans la baie Shark. Tina Negus voit *Charnia*.

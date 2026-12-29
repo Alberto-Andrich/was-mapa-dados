@@ -1119,3 +1119,28 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 28/12 · Grandes exploradores · J Harlen Bretz · /explorers/j-harlen-bretz · perfil novo, 4 línguas, lido por segunda pessoa; já em: guias, mini-mapa v153, categorias (cat-9), mapa dos exploradores, linha do tempo, Neste dia, ligador
 - 28/12 · Aventureiros WAS · Silvio Martins · /aventureiros-e-exploradores/silvio-martins · perfil refeito, 4 línguas (Conta 2)
 - 28/12 · Duelo de ideias · entrada e 6 duelos (haeckel-maclay, wallace-hampden, agassiz-hartt-muller, newton-cassini, wegener, muir-pinchot) · /duel-of-ideas · 4 línguas; já em: menu 3.70, busca, RSS, Tribunal; falta: ligação de volta nos perfis e guias, faixa na home (com 9)
+- 29/12 · Grandes exploradores · Henrique Morize · /explorers/henrique-morize · perfil novo, 4 línguas; já em: mini-mapa v154, categorias (cat-10), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 29/12 · Grandes exploradores · Llewellyn Ivor Price · /explorers/llewellyn-ivor-price · perfil novo, 4 línguas; já em: mini-mapa v154, categorias (cat-10), mapa dos exploradores, ligador
+- 29/12 · Grandes exploradores · Charles Doolittle Walcott · /explorers/charles-doolittle-walcott · perfil novo, 4 línguas; já em: mini-mapa v154, guias, categorias (cat-10), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 29/12 · Grandes exploradores · Barnum Brown · /explorers/barnum-brown · perfil novo, 4 línguas; já em: mini-mapa v154, categorias (cat-10), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 29/12 · Grandes exploradores · Jules Janssen · /explorers/jules-janssen · perfil novo, 4 línguas; já em: mini-mapa v154, guias, categorias (cat-10), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 29/12 · Grandes exploradores · Jennifer Clack · /explorers/jennifer-clack · perfil novo, 4 línguas; já em: mini-mapa v154, guias, categorias (cat-10), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 29/12 · Grandes exploradores · Kathryn Sullivan · /explorers/kathryn-sullivan · perfil novo, 4 línguas; já em: mini-mapa v154, categorias (cat-10), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 29/12 · Grandes exploradores · William Lambton · /explorers/william-lambton · perfil novo, 4 línguas; já em: mini-mapa v154, categorias (cat-10), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 29/12 · Grandes exploradores · Ang Rita Sherpa · /explorers/ang-rita-sherpa · perfil novo, 4 línguas; já em: mini-mapa v154, guias, categorias (cat-10), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 29/12 · Grandes exploradores · Yeda Pessoa de Castro · /explorers/yeda-pessoa-de-castro · perfil novo, 4 línguas; já em: mini-mapa v154, guias, categorias (cat-10), mapa dos exploradores, ligador
+- 29/12 · Grandes exploradores · Kamoya Kimeu · /explorers/kamoya-kimeu · perfil novo, 4 línguas; já em: mini-mapa v154, guias, categorias (cat-10), mapa dos exploradores, ligador
+- 29/12 · Grandes exploradores · Mary Leakey · /explorers/mary-leakey · perfil novo, 4 línguas; já em: mini-mapa v154, guias, categorias (cat-10), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 29/12 · Heróis Invisíveis · Sydney Parkinson · /explorers/sydney-parkinson · perfil novo, 4 línguas; já em: herois.json, guias, categorias (cat-10), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 29/12 · Heróis Invisíveis · Luigi Balugani · /explorers/luigi-balugani · perfil novo, 4 línguas; já em: herois.json, categorias (cat-10), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 29/12 · Heróis Invisíveis · Shaikh Zain ud-Din · /explorers/shaikh-zain-ud-din · perfil novo, 4 línguas; já em: herois.json, categorias (cat-10), mapa dos exploradores, ligador
+- 29/12 · Heróis Invisíveis · Govindoo · /explorers/govindoo · perfil novo, 4 línguas; já em: herois.json, categorias (cat-10), mapa dos exploradores, ligador
+- 29/12 · Heróis Invisíveis · Kawahara Keiga · /explorers/kawahara-keiga · perfil novo, 4 línguas; já em: herois.json, guias, categorias (cat-10), mapa dos exploradores, ligador
+- 29/12 · Heróis Invisíveis · John Sakeouse · /explorers/john-sakeouse · perfil novo, 4 línguas; já em: herois.json, guias, categorias (cat-10), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 29/12 · Heróis Invisíveis · José Joaquim Freire · /explorers/jose-joaquim-freire · perfil novo, 4 línguas; já em: herois.json, guias, categorias (cat-10), mapa dos exploradores, ligador
+- 29/12 · Heróis Invisíveis · Elizabeth Gould · /explorers/elizabeth-gould · perfil novo, 4 línguas; já em: herois.json, categorias (cat-10), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 29/12 · Heróis Invisíveis · Adela Breton · /explorers/adela-breton · perfil novo, 4 línguas; já em: herois.json, guias, categorias (cat-10), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 29/12 · Heróis Invisíveis · Frances Anne Hopkins · /explorers/frances-anne-hopkins · perfil novo, 4 línguas; já em: herois.json, categorias (cat-10), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 29/12 · Duelo de ideias · 49 duelos novos, total de 100 · /duel-of-ideas · 4 línguas; já em: série e busca
+- 29/12 · Aventureiros WAS · Celso Cavallini · /aventureiros-e-exploradores/celso-cavallini · perfil refeito, 4 línguas (Conta 2 F)
+- 29/12 · Mapa da aventura · camada Grandes reportagens, 17 reportagens e 117 lugares · /world/adventure-map

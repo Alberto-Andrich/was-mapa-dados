@@ -1,6 +1,6 @@
 {
- "v": "1.0.0",
- "gerado": "2026-12-13",
+ "v": "1.1.0",
+ "gerado": "2026-12-29",
  "grupos": [
   {
    "id": "cart",
@@ -54,6 +54,15 @@
     "Guides, interpreters and native navigators",
     "Guías, intérpretes y navegantes nativos",
     "Guides, interprètes et navigateurs autochtones"
+   ]
+  },
+  {
+   "id": "arti",
+   "nome": [
+    "Artistas e desenhistas das viagens",
+    "Artists of the voyages",
+    "Artistas y dibujantes de los viajes",
+    "Artistes et dessinateurs des voyages"
    ]
   }
  ],
@@ -462,6 +471,196 @@
    ],
    "anos": "c. 1432–c. 1500",
    "pub": true
+  },
+  {
+   "g": "arti",
+   "slug": "sydney-parkinson",
+   "nome": [
+    "Sydney Parkinson",
+    "Sydney Parkinson",
+    "Sydney Parkinson",
+    "Sydney Parkinson"
+   ],
+   "anos": "c. 1745–1771",
+   "pub": true,
+   "img": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/P__de_Te_Puta_o_te_Paretauhinu_sobre_o_arco_natural_de_Mercu-f2ee8103-1600.webp",
+   "resumo": [
+    "O jovem escocês que desenhou plantas, bichos, gente e praias na primeira viagem de Cook. Morreu no mar, e o livro oficial usou os seus desenhos sem dizer o seu nome.",
+    "The young Scot who drew plants, animals, people and shores on Cook’s first voyage. He died at sea, and the official book used his drawings without naming him.",
+    "El joven escocés que dibujó plantas, animales, gente y playas en el primer viaje de Cook. Murió en el mar, y el libro oficial usó sus dibujos sin decir su nombre.",
+    "Le jeune Écossais qui dessina plantes, bêtes, gens et rivages pendant le premier voyage de Cook. Il mourut en mer, et le livre officiel utilisa ses dessins sans le nommer."
+   ]
+  },
+  {
+   "g": "arti",
+   "slug": "luigi-balugani",
+   "nome": [
+    "Luigi Balugani",
+    "Luigi Balugani",
+    "Luigi Balugani",
+    "Luigi Balugani"
+   ],
+   "anos": "1737–1771",
+   "pub": true,
+   "img": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Luigi_Balugani_-_Caracal_caracal__desert_lynx__-_B1977_14_84-9f0c0a44-1600.webp",
+   "resumo": [
+    "O arquiteto de Bolonha que desenhou bichos e plantas da Etiópia e foi com James Bruce até a nascente do Nilo Azul. No livro, Bruce escreveu que ele já tinha morrido.",
+    "The architect from Bologna who drew the animals and plants of Ethiopia and went with James Bruce to the source of the Blue Nile. In his book, Bruce wrote that he was already dead.",
+    "El arquitecto de Bolonia que dibujó animales y plantas de Etiopía y fue con James Bruce hasta la fuente del Nilo Azul. En su libro, Bruce escribió que ya había muerto.",
+    "L’architecte de Bologne qui dessina les animaux et les plantes d’Éthiopie et alla avec James Bruce jusqu’à la source du Nil Bleu. Dans son livre, Bruce écrivit qu’il était déjà mort."
+   ]
+  },
+  {
+   "g": "arti",
+   "slug": "shaikh-zain-ud-din",
+   "nome": [
+    "Shaikh Zain ud-Din",
+    "Shaikh Zain ud-Din",
+    "Shaikh Zain ud-Din",
+    "Shaikh Zain ud-Din"
+   ],
+   "anos": "1777–1782",
+   "pub": true,
+   "img": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/desenho-estorninho-zain-ud-din-1600.webp",
+   "resumo": [
+    "O pintor de Patna que retratou aves e bichos vivos em Calcutá, com a finura da pintura mogol. Por muito tempo, o trabalho levou só o nome da família inglesa que pagava.",
+    "The painter from Patna who portrayed living birds and animals in Calcutta with the finesse of Mughal art. For a long time the work bore only the name of the English family who paid for it.",
+    "El pintor de Patna que retrató aves y animales vivos en Calcuta con la finura de la pintura mogola. Durante mucho tiempo, la obra llevó solo el nombre de la familia inglesa que pagaba.",
+    "Le peintre de Patna qui fit le portrait d’oiseaux et d’animaux vivants à Calcutta avec la finesse de l’art moghol. Longtemps, l’œuvre ne porta que le nom de la famille anglaise qui payait."
+   ]
+  },
+  {
+   "g": "arti",
+   "slug": "govindoo",
+   "nome": [
+    "Govindoo",
+    "Govindoo",
+    "Govindoo",
+    "Govindoo"
+   ],
+   "anos": "c. 1845–1855",
+   "pub": true,
+   "img": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Lobelia_trigona_Rungiah-ddf58d70-1600.webp",
+   "resumo": [
+    "O desenhista de língua telugo que pôs no papel as plantas do sul da Índia para o botânico Robert Wight. Uma orquídea recebeu o nome dele, e quase nada mais se sabe da sua vida.",
+    "The Telugu-speaking artist who put the plants of southern India on paper for the botanist Robert Wight. An orchid was named after him, and almost nothing else is known of his life.",
+    "El dibujante de lengua telugu que llevó al papel las plantas del sur de la India para el botánico Robert Wight. Una orquídea recibió su nombre, y casi nada más se sabe de su vida.",
+    "Le dessinateur de langue télougou qui mit sur le papier les plantes du sud de l’Inde pour le botaniste Robert Wight. Une orchidée porta son nom, et l’on ne sait presque rien d’autre de sa vie."
+   ]
+  },
+  {
+   "g": "arti",
+   "slug": "kawahara-keiga",
+   "nome": [
+    "Kawahara Keiga",
+    "Kawahara Keiga",
+    "Kawahara Keiga",
+    "Kawahara Keiga"
+   ],
+   "anos": "1786–c. 1860",
+   "pub": true,
+   "img": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Kawahara_Nagasaki-21271c96-1600.webp",
+   "resumo": [
+    "O pintor de Nagasaki que desenhou plantas, peixes e gente do Japão para o médico Siebold. Foi preso uma vez e expulso da cidade outra, por pintar o que não podia.",
+    "The Nagasaki painter who drew Japan’s plants, fish and people for the physician Siebold. He was jailed once and later banished from the city for painting what he should not.",
+    "El pintor de Nagasaki que dibujó plantas, peces y gente de Japón para el médico Siebold. Fue preso una vez y otra vez expulsado de la ciudad, por pintar lo que no debía.",
+    "Le peintre de Nagasaki qui dessina plantes, poissons et gens du Japon pour le médecin Siebold. Il fut emprisonné une fois, puis banni de la ville, pour avoir peint ce qu’il ne fallait pas."
+   ]
+  },
+  {
+   "g": "arti",
+   "slug": "john-sakeouse",
+   "nome": [
+    "John Sakeouse",
+    "John Sakeouse",
+    "John Sakeouse",
+    "John Sakeouse"
+   ],
+   "anos": "1797–1819",
+   "pub": true,
+   "img": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/john-sakeouse-encontro-cartao-1600.webp",
+   "resumo": [
+    "O jovem inuíte da Groenlândia que foi para a Escócia num baleeiro, aprendeu a desenhar e, em 1818, abriu a conversa entre a expedição de John Ross e os inughuit.",
+    "The young Inuk from Greenland who reached Scotland on a whaler, learned to draw and, in 1818, opened the talks between John Ross’s expedition and the Inughuit.",
+    "El joven inuit de Groenlandia que llegó a Escocia en un ballenero, aprendió a dibujar y, en 1818, abrió la conversación entre la expedición de John Ross y los inughuit.",
+    "Le jeune Inuit du Groenland arrivé en Écosse sur un baleinier, qui apprit à dessiner et ouvrit, en 1818, le dialogue entre l’expédition de John Ross et les Inughuit."
+   ]
+  },
+  {
+   "g": "arti",
+   "slug": "jose-joaquim-freire",
+   "nome": [
+    "José Joaquim Freire",
+    "José Joaquim Freire",
+    "José Joaquim Freire",
+    "José Joaquim Freire"
+   ],
+   "anos": "1760–1844/47",
+   "pub": true,
+   "img": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Camet___PA_-8760ef46-1600.webp",
+   "resumo": [
+    "O desenhista português que passou nove anos nos rios da Amazônia e de Mato Grosso com Alexandre Rodrigues Ferreira. Os desenhos ficaram guardados, e o nome dele também.",
+    "The Portuguese draughtsman who spent nine years on the rivers of the Amazon and Mato Grosso with Alexandre Rodrigues Ferreira. The drawings were put away, and so was his name.",
+    "El dibujante portugués que pasó nueve años en los ríos de la Amazonia y de Mato Grosso con Alexandre Rodrigues Ferreira. Los dibujos quedaron guardados, y su nombre también.",
+    "Le dessinateur portugais qui passa neuf ans sur les fleuves d’Amazonie et du Mato Grosso avec Alexandre Rodrigues Ferreira. Les dessins furent rangés, et son nom avec eux."
+   ]
+  },
+  {
+   "g": "arti",
+   "slug": "elizabeth-gould",
+   "nome": [
+    "Elizabeth Gould",
+    "Elizabeth Gould",
+    "Elizabeth Gould",
+    "Elizabeth Gould"
+   ],
+   "anos": "1804–1841",
+   "pub": true,
+   "img": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/elizabeth-gould-tentilhao-cartao-1600.webp",
+   "resumo": [
+    "A artista inglesa que desenhou na pedra os tentilhões de Darwin e foi até a Austrália atrás das aves. Os livros saíram com o nome do marido, John Gould.",
+    "The English artist who drew Darwin’s finches on stone and travelled to Australia in search of birds. The books came out under the name of her husband, John Gould.",
+    "La artista inglesa que dibujó en piedra los pinzones de Darwin y fue hasta Australia en busca de aves. Los libros salieron con el nombre de su marido, John Gould.",
+    "L’artiste anglaise qui dessina sur pierre les pinsons de Darwin et partit jusqu’en Australie à la recherche des oiseaux. Les livres parurent sous le nom de son mari, John Gould."
+   ]
+  },
+  {
+   "g": "arti",
+   "slug": "adela-breton",
+   "nome": [
+    "Adela Breton",
+    "Adela Breton",
+    "Adela Breton",
+    "Adela Breton"
+   ],
+   "anos": "1849–1923",
+   "pub": true,
+   "img": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Breton_Maya_Mural_Chichen_Itza-bd8ddc01-1600.webp",
+   "resumo": [
+    "A inglesa que, aos 50 anos, foi copiar em aquarela os murais maias de Chichén Itzá. As paredes se apagaram, e as cores hoje estão nas folhas dela.",
+    "The Englishwoman who, at 50, set out to copy the Maya murals of Chichén Itzá in watercolour. The walls have faded, and the colours now live on her sheets.",
+    "La inglesa que, a los 50 años, fue a copiar en acuarela los murales mayas de Chichén Itzá. Las paredes se borraron, y los colores están hoy en sus hojas.",
+    "L’Anglaise qui, à 50 ans, partit copier à l’aquarelle les peintures mayas de Chichén Itzá. Les murs se sont effacés, et les couleurs vivent aujourd’hui sur ses feuilles."
+   ]
+  },
+  {
+   "g": "arti",
+   "slug": "frances-anne-hopkins",
+   "nome": [
+    "Frances Anne Hopkins",
+    "Frances Anne Hopkins",
+    "Frances Anne Hopkins",
+    "Frances Anne Hopkins"
+   ],
+   "anos": "1838–1919",
+   "pub": true,
+   "img": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Canoes_in_a_Fog__Lake_Superior-6da4a2ae-1600.webp",
+   "resumo": [
+    "A inglesa que viajou de canoa pelos Grandes Lagos com os remadores do comércio de peles e os pintou de dentro do barco, quando aquele modo de vida chegava ao fim.",
+    "The Englishwoman who canoed the Great Lakes with the paddlers of the fur trade and painted them from inside the boat, just as that way of life was ending.",
+    "La inglesa que viajó en canoa por los Grandes Lagos con los remeros del comercio de pieles y los pintó desde dentro del bote, cuando aquel modo de vida llegaba a su fin.",
+    "L’Anglaise qui parcourut les Grands Lacs en canot avec les pagayeurs de la traite des fourrures et les peignit de l’intérieur, au moment où ce mode de vie s’éteignait."
+   ]
   }
  ]
 }
