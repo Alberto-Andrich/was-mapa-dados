@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T22:56:33Z",
+ "atualizado": "2026-12-29T07:39:54Z",
  "sem_texto_revisado": [
   {
    "p": "af",
@@ -75,6 +75,10 @@
    "p": "cu",
    "nome": "Cuba",
    "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cub.html"
+    },
     {
      "n": "UK FCDO",
      "u": "https://www.gov.uk/foreign-travel-advice/cuba"
@@ -348,8 +352,12 @@
   {
    "p": "cu",
    "nome": "Cuba",
-   "porque": "fonte mudou em 2026-12-28",
+   "porque": "motivo novo: crime",
    "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cub.html"
+    },
     {
      "n": "UK FCDO",
      "u": "https://www.gov.uk/foreign-travel-advice/cuba"
