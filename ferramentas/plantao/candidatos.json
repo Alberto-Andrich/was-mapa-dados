@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-29T21:28+00:00",
+ "gerado": "2026-12-29T21:55+00:00",
  "status": {
   "sd-sci": "ok 32 de 60",
   "sd-env": "ok 24 de 60",
@@ -16,10 +16,22 @@
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 2 de 15",
   "explorersweb": "ok 18 de 63",
-  "gripped": "ok 10 de 10",
+  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "563251f0e3",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "NASA Awards Program Analysis, Support Services Contract",
+   "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+   "data": "2026-12-29T21:05:59+00:00",
+   "desc": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, […]",
+   "img": ""
+  },
   {
    "id": "6d406494d1",
    "feed": "mongabay",
@@ -694,14 +706,14 @@
   },
   {
    "id": "acfaf643d0",
-   "feed": "nasa-news",
-   "fonte": "NASA",
+   "feed": "nasa-apod",
+   "fonte": "NASA APOD",
    "cat": "espaco",
    "lic": "pd",
-   "titulo": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+   "titulo": "Starry Night by Jean-François Millet",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
    "data": "2026-12-26T05:05:00+00:00",
-   "desc": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
+   "desc": "Explanation: An atmospheric nocturnal landscape from around 1850 , this oil painting is the work of French artist Jean-François Millet . It features a dramatic and astronomical dark night sky with shooting stars , also known as meteors, along with bright star Sirius in the constellation Canis Major on the left. Stars of the belt and sword of Orion shine at the right above a landscape with a path through the faintly l",
    "img": ""
   },
   {
