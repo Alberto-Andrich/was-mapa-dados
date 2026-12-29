@@ -942,3 +942,5 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 28/12, 20h47: mensagem ao Marcos Palhares só em 29/12 (hoje é aniversário dele).
 - 28/12, 20h48: perfil do Celso Cavallini: ele vai trazer o material do ChatGPT; depois, prompt para a Conta 2.
 - 28/12, 20h59: **Silvio Martins respondeu.** Aplicado: alpinista da estação em 1986, de novo na estação em 2006; refúgio batizado por amigos do Clube Alpino Brasileiro, em homenagem; só o ano de nascimento; fotos do acervo pessoal dele. A confirmar: anos da presidência do CAP (ele escreveu 1988 a 2000; o perfil diz dois anos; pode ser 1998 a 2000). A chegar em 29/12: mais fotos e o resumo da construção do refúgio.
+- 28/12, 22h30: NO AR (oficial, atrás da contagem): Duelo de ideias com 51 duelos de página inteira (1.1.0), como ele pediu às 20h22. Segurado: Vercoutter x Diop, até um leitor africano ler. Prontas em rascunho, à espera de especialista: origem do universo, origem da vida, grandes extinções, línguas em contato.
+- 28/12, 21h06: material do Celso Cavallini recebido; prompt "Conta 2 F" entregue às 22h50 (pasta ferramentas/conta2-c/celso/, RETORNO-17).
