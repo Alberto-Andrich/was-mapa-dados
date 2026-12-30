@@ -1,0 +1,39 @@
+diff --git a/ferramentas/busca/gerar_indice.py b/ferramentas/busca/gerar_indice.py
+index 5f8d0f9e3..ab6d5f654 100644
+--- a/ferramentas/busca/gerar_indice.py
++++ b/ferramentas/busca/gerar_indice.py
+@@ -23,7 +23,7 @@ def reler(p):
+     import zlib
+     return zlib.crc32(p.encode()) % 56 == int(time.time() // 10800) % 56
+ OUT = args[0] if args else 'indice.json'
+-EXCL = re.compile(r'^/(world/(from-the-first-elements-to-the-stars|the-origin-of-life|the-great-extinctions|languages-in-contact|physics-and-mathematics-of-travel|the-exploration-of-space|hanging-over-aconcagua)|checkout|order-confirmation|paypal-checkout|search|folha-de-fotos-uso-interno|membros|membership|planos-de-associacao|dados-lugares|product|world/itineraries|historias/um-amigo-na-fronteira|staff|parceiros-institucionais|aventureiros-e-exploradores/(karina-oliani|maximo-kausch|max-fercondini|alcides-falanghe-e-tatiana-zanardi|allan-piccinin|alvanir-jornada-oliveira|carolina-schrappe|fernando-barros|gustavo-ziller|liz-parkinson|madhusudan-deepak-patidar)|autores/(allan-piccinin|alvanir-jornada-oliveira|fernando-barros|tatiana-zanardi)|explorers/(igor-bely|beto-pandiani|oleg-and-sophie-belly))(/|$)')  # 25/12/2026: escondidas por decisão do Alberto (ferramentas/decisoes-2026-12-25/LEIA.md)
++EXCL = re.compile(r'^/(world/(from-the-first-elements-to-the-stars|the-origin-of-life|the-great-extinctions|languages-in-contact|physics-and-mathematics-of-travel|the-exploration-of-space)|checkout|order-confirmation|paypal-checkout|search|folha-de-fotos-uso-interno|membros|membership|planos-de-associacao|dados-lugares|product|world/itineraries|historias/um-amigo-na-fronteira|staff|parceiros-institucionais|aventureiros-e-exploradores/(karina-oliani|maximo-kausch|max-fercondini|alcides-falanghe-e-tatiana-zanardi|allan-piccinin|alvanir-jornada-oliveira|carolina-schrappe|fernando-barros|gustavo-ziller|liz-parkinson|madhusudan-deepak-patidar)|autores/(allan-piccinin|alvanir-jornada-oliveira|fernando-barros|tatiana-zanardi)|explorers/(igor-bely|beto-pandiani|oleg-and-sophie-belly))(/|$)')  # 25/12/2026: escondidas por decisão do Alberto (ferramentas/decisoes-2026-12-25/LEIA.md)
+ 
+ ERRO = 'ERRO'  # falha de rede/limite (≠ página que não existe)
+ def get(url, tries=6):
+diff --git a/worker/corpos.js b/worker/corpos.js
+index edd5a3396..5607443bb 100644
+--- a/worker/corpos.js
++++ b/worker/corpos.js
+@@ -1,7 +1,7 @@
+ // 27/12/2026: a reportagem inteira sai no código da página no domínio oficial (bom para busca e para quem lê sem script).
+ // O texto continua só no Worker. Sem isto a página funciona igual: o fim-do-mundo-1.0.3.js põe o mesmo corpo no navegador.
+ // Página nova servida assim: mais uma linha em CORPOS. Desfazer: tirar a linha.
+-const CORPOS = { '/world/where-is-the-end-of-the-world': ['was-fim-do-mundo', '/v1/reportagens/fim-do-mundo/corpo-1.0.3-'], '/content/drawings-and-illustrations': ['was-desenhos', '/v1/acervo/desenhos/corpo-2.2.0-'], '/world/explorers-today': ['was-exploradores-hoje', '/v1/exploradores/hoje/corpo-1.0.0-'], '/content/film-library': ['was-filmes', '/v1/filmes/catalogo/corpo-1.1.1-'], '/world/buried-in-antarctic-ice': ['was-relatos', '/v1/series/relatos/buried-in-antarctic-ice-1.0.3-'], '/world/hanging-over-aconcagua': ['was-relatos', '/v1/series/relatos/hanging-over-aconcagua-1.0.3-'], '/world/masters': ['was-mestres', '/v1/mestres/corpo-1.2.1-'], '/world/from-the-first-elements-to-the-stars': ['was-primeiros-elementos', '/v1/reportagens/primeiros-elementos/corpo-1.1.1-'], '/world/the-origin-of-life': ['was-origem-da-vida', '/v1/reportagens/origem-da-vida/corpo-1.1.1-'], '/world/the-great-extinctions': ['was-grandes-extincoes', '/v1/reportagens/grandes-extincoes/corpo-1.1.1-'], '/world/languages-in-contact': ['was-linguas-em-contato', '/v1/reportagens/linguas-em-contato/corpo-1.1.1-'], '/world/physics-and-mathematics-of-travel': ['was-fisica-da-viagem', '/v1/reportagens/fisica-da-viagem/corpo-1.1.1-'], '/world/the-exploration-of-space': ['was-exploracao-espacial', '/v1/reportagens/exploracao-espacial/corpo-1.0.0-'] };
++const CORPOS = { '/world/where-is-the-end-of-the-world': ['was-fim-do-mundo', '/v1/reportagens/fim-do-mundo/corpo-1.0.3-'], '/content/drawings-and-illustrations': ['was-desenhos', '/v1/acervo/desenhos/corpo-2.2.0-'], '/world/explorers-today': ['was-exploradores-hoje', '/v1/exploradores/hoje/corpo-1.0.0-'], '/content/film-library': ['was-filmes', '/v1/filmes/catalogo/corpo-1.1.1-'], '/world/buried-in-antarctic-ice': ['was-relatos', '/v1/series/relatos/buried-in-antarctic-ice-1.0.3-'], '/world/hanging-over-aconcagua': ['was-relatos', '/v1/series/relatos/hanging-over-aconcagua-1.0.4-'], '/world/masters': ['was-mestres', '/v1/mestres/corpo-1.2.1-'], '/world/from-the-first-elements-to-the-stars': ['was-primeiros-elementos', '/v1/reportagens/primeiros-elementos/corpo-1.1.1-'], '/world/the-origin-of-life': ['was-origem-da-vida', '/v1/reportagens/origem-da-vida/corpo-1.1.1-'], '/world/the-great-extinctions': ['was-grandes-extincoes', '/v1/reportagens/grandes-extincoes/corpo-1.1.1-'], '/world/languages-in-contact': ['was-linguas-em-contato', '/v1/reportagens/linguas-em-contato/corpo-1.1.1-'], '/world/physics-and-mathematics-of-travel': ['was-fisica-da-viagem', '/v1/reportagens/fisica-da-viagem/corpo-1.1.1-'], '/world/the-exploration-of-space': ['was-exploracao-espacial', '/v1/reportagens/exploracao-espacial/corpo-1.0.0-'] };
+ // Série inteira: /<pasta> é a entrada e /<pasta>/<história> é o arquivo de mesmo nome. História nova: só subir os 4 arquivos. Guia: ferramentas/series/encontros/aprovados.
+ const SERIES = { encounters: ['was-encontros', '/v1/series/encontros/', '1.3.0'], 'duel-of-ideas': ['was-duelos', '/v1/series/duelos/', '1.2.0'], 'useful-links': ['was-links-uteis', '/v1/links-uteis/', '1.0.0'] };
+ // Bloco "No Duelo de ideias" no fim das páginas do Tribunal: [id, começo do arquivo, versão, depois de quê na entrada, depois de quê no caso]. O texto do caso continua no CMS. Desfazer: tirar a linha. Guia: ferramentas/series/duelos/estrutura.
+diff --git a/worker/porteiro.js b/worker/porteiro.js
+index 777657d84..5500ab935 100644
+--- a/worker/porteiro.js
++++ b/worker/porteiro.js
+@@ -339,7 +339,7 @@ const semApoio = p => { const m = p.match(APOIO); return m ? vai((m[1] || '') +
+ // 25/12/2026, pedido do Alberto: reportagem Huni Kuin fora do ar até ser refeita; quem chega nela vai para Expedições. Desfazer: ferramentas/huni-kuin-fora/CORTAR.md
+ const FORA = /^(\/(?:en|es|fr))?\/(?:world|mundo-was)\/huni-kuin\/?$/;
+ // 29/12/2026, pedido do Alberto (28/12, 23h31): estas reportagens ficam só no espelho até o especialista ler; no site oficial, quem chega vai para as Grandes reportagens. Liberar: tirar o endereço da lista (vazia: /^\b$/).
+-const EM_LEITURA = /^(\/(?:en|es|fr))?\/(?:world|mundo-was)\/(?:from-the-first-elements-to-the-stars|the-origin-of-life|the-great-extinctions|languages-in-contact|physics-and-mathematics-of-travel|the-exploration-of-space|hanging-over-aconcagua)\/?$/;
++const EM_LEITURA = /^(\/(?:en|es|fr))?\/(?:world|mundo-was)\/(?:from-the-first-elements-to-the-stars|the-origin-of-life|the-great-extinctions|languages-in-contact|physics-and-mathematics-of-travel|the-exploration-of-space)\/?$/;
+ const semFora = p => { const e = p.match(EM_LEITURA); if (e) return vai((e[1] || '') + '/world/adventure-territories', 302, { 'cache-control': 'no-store' }); const m = p.match(FORA); return m ? vai((m[1] || '') + '/world/expeditions', 302, { 'cache-control': 'no-store' }) : null; };
+ 
+ // 25/12/2026, pedido do Alberto: os 29 textos do blog antigo ficam fora do site por enquanto; quem chega vai para a página inicial. Desfazer: backup-webflow/textos-gerais-fora-2026-12-25/LEIA.md
