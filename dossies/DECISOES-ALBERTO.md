@@ -1079,3 +1079,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 30/12, 20h28: Baffin aprovada publicada no OFICIAL (2 vezes, 100 s entre elas), atrás da contagem. À espera dele: 4 ajustes de corte (galhada 50% 100%, remo 50% 0%, placas 50% 80%, fiorde 50% 80%), no dicionário FOCO de montar2.py.
 - 30/12, 20h42: BAFFIN, cortes pedidos por ele: barco azul inteiro (placas 80%), pés e um pouco de chão (fiorde 85%), topo dos remos (remo 0%), mar parado 15% para cima (espelho 86%), chifres inteiros com a lua (galhada 100%).
 - 30/12, 20h42: AUTORIZADA, para depois das 21h, a lista das páginas que abrem com texto, para ele revisar.
+- 30/12, 20h49: Baffin com os cinco cortes novos publicada no espelho e no OFICIAL, atrás da contagem.
