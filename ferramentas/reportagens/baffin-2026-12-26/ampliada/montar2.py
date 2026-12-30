@@ -39,10 +39,24 @@ F = {  # chave: (alt, legenda)
 assert set(F) == set(MED)
 I = {'modos': info.modos, 'mapa': lambda l: m.mapa(l) + info.etapas(l), 'chao': info2.chao, 'dia': info.dia49, 'bichos': info2.bichos, 'comida': info.comida, 'peso': info2.peso, 'luz': info.claridade, 'gelo': info2.gelo, 'linha': info2.linha}
 PONTO = [m.LEI[-1]]
+FOCO = {}  # ajuste do corte 17:9 por chave de foto, "horizontal vertical". Ex.: {'urso': '50% 30%'}. O que não está aqui fica no centro.
+FOCO_PADRAO = '50% 50%'; assert set(FOCO) <= set(F)
+# Fotos na coluna central do site (1440 px; as margens negativas desfazem os 30 px de respiro da .dw-wrap; no celular, a coluna). O corte é só do CSS.
+CSSF = '''<style>.dw-wrap>figure.dw-fig.baf-foto{max-width:none!important;width:auto!important;margin:0 -30px 30px!important}
+.dw-wrap>figure.dw-fig.baf-foto img.dw-img{display:block;width:100%!important;max-width:none!important;height:auto!important;max-height:none!important;aspect-ratio:17/9!important;object-fit:cover!important}
+.dw-wrap>figure.dw-fig.baf-foto figcaption{padding:0 30px;text-align:center}
+#baf-topo{position:relative;z-index:1;background:#000}#baf-topo .dw-fig.baf-foto{margin-bottom:0!important;padding-bottom:24px}#baf-topo figcaption,#baf-topo figcaption *{color:#aab2bb!important}
+html[data-tema="claro"] #baf-topo{background:#efece5}html[data-tema="claro"] #baf-topo figcaption,html[data-tema="claro"] #baf-topo figcaption *{color:#4a5361!important}
+#baf-topo+header.pg-avex-section{margin-top:-52px}@media(max-width:991px){#baf-topo+header.pg-avex-section{margin-top:-20px}}
+@media(max-width:767px){.dw-wrap>figure.dw-fig.baf-foto{margin-left:0!important;margin-right:0!important}.dw-wrap>figure.dw-fig.baf-foto figcaption{padding:0}#baf-topo+header.pg-avex-section{margin-top:0}}</style>'''
+# A capa abre a página: sobe para antes do cabeçalho do modelo (o h1 vem do campo name). Roda na leitura do HTML, antes dos outros scripts. Sem script, ou se o modelo mudar, a capa fica abaixo do título.
+# A conta com y só garante que a foto comece onde o cabeçalho começava, logo abaixo do menu.
+ABRE = '''<script>(function(){try{var f=document.querySelector('#inicio figure.rd-abertura'),h=document.querySelector('header.pg-avex-section');if(!f||!h||document.getElementById('baf-topo'))return;var y=h.getBoundingClientRect().top,t=document.createElement('div'),w=document.createElement('div');t.id='baf-topo';t.className='wnb-topo';w.className='dw-wrap';t.appendChild(w);h.parentNode.insertBefore(t,h);w.appendChild(f);var d=y-t.getBoundingClientRect().top;if(d>1){t.style.marginTop=d+'px'}}catch(e){}})()</script>'''
 def fig(k, l):
     alt, leg = F[k]; capa = k == 'capa'; w, h = MED[k]; b = f'{BASE}{k}-1'
-    im = f'<img src="{b}-1600.webp" srcset="{b}-800.webp 800w, {b}-1600.webp 1600w" sizes="(max-width:820px) 100vw, 820px" width="{w}" height="{h}" alt="{E(alt[l])}" class="dw-img" ' + ('fetchpriority="high" style="height:auto;object-position:50% 60%">' if capa else 'style="height:auto" loading="lazy" decoding="async">')
-    return f'<figure class="dw-fig{" rd-abertura" if capa else ""}" style="max-width:820px;margin-left:auto;margin-right:auto">{im}<figcaption class="dw-cap">{E(leg[l], quote=False)} {FOTO[l]}{CRED[l]}.</figcaption></figure>'
+    lg = [800, 1600] + ([2400] if os.path.exists(f'{m.R}/v1/reportagens/baffin/{k}-1-2400.webp') else [])
+    im = f'<img src="{b}-1600.webp" srcset="{", ".join(f"{b}-{x}.webp {x}w" for x in lg)}" sizes="(max-width:767px) calc(100vw - 40px), (max-width:1440px) 100vw, 1440px" width="{w}" height="{h}" alt="{E(alt[l])}" class="dw-img" style="object-position:{FOCO.get(k, FOCO_PADRAO)}" ' + ('fetchpriority="high">' if capa else 'loading="lazy" decoding="async">')
+    return f'<figure class="dw-fig baf-foto{" rd-abertura" if capa else ""}">{im}<figcaption class="dw-cap">{E(leg[l], quote=False)} {FOTO[l]}{CRED[l]}.</figcaption></figure>' + (ABRE if capa else '')
 def le(l):
     s = open(f'{H}/TEXTO-{l.upper()}.md', encoding='utf8').read()
     d = {'titulo': re.search(r'^# (.+)$', s, re.M)[1].strip()}; topo, resto = s.split('<!-- corpo:início -->'); corpo, fim = resto.split('<!-- corpo:fim -->')
@@ -62,7 +76,7 @@ def bloco(p, l):
     if p.startswith('- '): return '<ul class="ds-list">' + ''.join(f'<li class="ds-li">{inl(x[2:], l)}</li>' for x in p.split('\n')) + '</ul>'
     return f'<p class="dw-p">{inl(p, l)}</p>'
 def corpo(d, l):
-    o = [f'<div data-rt-embed-type="true"><style>.ds-head-icon{{content:url("{W}icones-cabecalho/explorar-polos-1.svg")}}</style>{info.CSS}{info2.CSS}<section id="inicio" class="dw-section"><div class="dw-wrap"><nav aria-label="{TRI[l]}"><p class="dw-small"><a href="{pre(l)}/news-now" class="dw-link">{PL[l]}</a> <span aria-hidden="true">›</span> {NOME[l]}</p></nav>', fig('capa', l),
+    o = [f'<div data-rt-embed-type="true"><style>.ds-head-icon{{content:url("{W}icones-cabecalho/explorar-polos-1.svg")}}</style>{info.CSS}{info2.CSS}{CSSF}<section id="inicio" class="dw-section"><div class="dw-wrap"><nav aria-label="{TRI[l]}"><p class="dw-small"><a href="{pre(l)}/news-now" class="dw-link">{PL[l]}</a> <span aria-hidden="true">›</span> {NOME[l]}</p></nav>', fig('capa', l),
          f'<div class="dw-kicker">{NOME[l]} · {ASS[l]}</div><p class="dw-lead">{inl(d["linha"], l)}</p><p class="dw-small">{DATA[l]} · {IA[l]} · {REV[l].format(ALB(l))}</p>'] + [bloco(p, l) for p in d['abre']]
     for i, (t, ps) in enumerate(d['secs'], 1): o += [f'<div id="s{i}" style="margin-top:44px"><h2 class="dw-h2">{inl(t, l)}</h2></div>'] + [bloco(p, l) for p in ps]
     o.append(f'</div></section><section id="creditos" class="ds-sec-alt"><div class="dw-wrap"><div class="ds-note" style="max-width:820px;margin-left:auto;margin-right:auto;box-sizing:border-box"><strong>{inl(d["risco"][0], l)}.</strong> ' + '<br><br>'.join(inl(p, l) for p in d['risco'][1]) + f'</div><h2 class="dw-h2">{LEIA[l]}</h2><ul class="ds-list">' + ''.join(f'<li class="ds-li"><a href="{pre(l)}{u}" class="dw-link">{t[l]}</a></li>' for u, t in PONTO) + f'</ul><div class="dw-btns"><a href="{pre(l)}/news-now" class="dw-btn">{VOLTA[l]}</a></div>')
