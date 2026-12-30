@@ -1,7 +1,7 @@
 # Bastão: qual conta publica agora
 Só UMA conta mexe no Webflow, em `v1/`, em `worker/` e publica. É a que está nesta linha:
 
-**COM O BASTÃO: Conta 1 (chat WAS Inicial 82), desde 29/12/2026, 09h46.**
+**COM O BASTÃO: Conta 2 (chat WAS Inicial 83), por ordem do Alberto em 30/12/2026, 0h24. A Conta 1 parou.**
 **Limpeza do histórico já feita? SIM, em 29/12/2026, às 8h41. Toda cópia do repositório anterior a esse horário tem de ser APAGADA e CLONADA de novo. Nunca `git pull` nem `--force` nela.**
 
 ## Regras
@@ -12,4 +12,5 @@ Só UMA conta mexe no Webflow, em `v1/`, em `worker/` e publica. É a que está 
 5. Se a limpeza do histórico estiver "SIM", a cópia antiga do repositório não serve: apagar e clonar de novo. Nunca `git pull` nela, nunca `--force`.
 
 ## Estado (quem está com o bastão mantém em dia)
-Ver `dossies/DOSSIE-2026-12-29-0200.md`, parte 3.
+Ver `dossies/DOSSIE-2026-12-30-0030.md`, parte 3. Nada ficou no meio: nenhuma fila rodando, nenhuma publicação pela metade.
+A Conta 1 só volta a mexer se o Alberto pedir lá; antes, a Conta 2 termina o que estiver fazendo e troca a linha acima.

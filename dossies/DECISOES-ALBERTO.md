@@ -1050,3 +1050,6 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - Aconcágua: ele ainda não leu; continua só no espelho. Uyuni, Marrakech e Flávio Leão: 30/12.
 - 29/12, 18h32: no oficial: Hunza e 65 trocas de fauna (fila conta2h-29), filmes 1.1.1, Home com o atlas 1.0.44. Espera o Alberto: "Lisboa, Outras Formas de Vida" (tirar?) e os 20 minutos de Porto Jofre ("segundo as notícias"?).
 - 29/12, 23h05: lote 1 da Conta 2 I (RETORNO-20) no oficial: C (e-mails da Brevo trocados), A (24 links dos guias de fauna) e B (endereço em Contato e Onde estamos, `v1/site/endereco-1.0.0.js`). Falta: D (K'gari, 30/12, depois de reabrir os alertas); Porto Jofre 20 minutos só com o sim dele. Visto de passagem: em `/fr/contact/send-a-message` o botão e as dicas do formulário saem em português (o script da página não tem francês).
+
+## 30/12/2026, 0h24
+- **A Conta 2 assume TUDO a partir de agora, inclusive publicar** (chat WAS Inicial 83). A Conta 1 está com 87% dos tokens e só faz o que for essencial e inevitável no lançamento. Substitui a divisão de 29/12, 18h16. Dossiê: `DOSSIE-2026-12-30-0030.md`.
