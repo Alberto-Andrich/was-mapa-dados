@@ -1,0 +1,97 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "itens": [
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "hunza-valley",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-30T12:30:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "O PMD prevê mais neve em Gilgit-Baltistan em 2 e 3 de janeiro de 2027, e a estrada pode fechar de novo.",
+     "depois": "Em 30 de dezembro, o jornal The Nation contava que um grande deslizamento tinha bloqueado a Karakoram Highway para todo tipo de veículo, sem dizer o ponto exato, que trechos reabertos tinham fechado de novo e que as autoridades pediam a moradores e turistas para evitar viagens desnecessárias. Segundo o mesmo jornal, vários pontos reabriram depois, em parte e para veículos pequenos, mas muitos caminhões continuavam parados. O PMD prevê mais neve e chuva em Gilgit-Baltistan de 2 a 4 de janeiro de 2027, e a estrada pode fechar outra vez."
+    },
+    {
+     "antes": "neve e estradas em Hunza, em 29 de dezembro.",
+     "depois": "neve e estradas em Hunza, em 30 de dezembro."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.nation.com.pk/22-Dec-2026/",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.nation.com.pk/30-Dec-2026/snow-disrupts-life-threatening-travel-northern-regions\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Nation: Karakoram Highway bloqueada e reaberta em parte (30/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://weather.gov.pk/nwfc/weekly-outlook\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Serviço de meteorologia do Paquistão (PMD): previsão da semana (29/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.nation.com.pk/22-Dec-2026/"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "hunza-valley",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-30T12:30:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "The PMD forecasts more snow in Gilgit-Baltistan on 2 and 3 January 2027, and the road may close again.",
+     "depois": "On 30 December, the newspaper The Nation reported that a major landslide had blocked the Karakoram Highway to all traffic, without giving the exact spot, that some reopened stretches had closed again, and that the authorities were asking residents and tourists to avoid unnecessary travel. The same newspaper said several points had since reopened, partially and for small vehicles, but many trucks were still stranded. The PMD forecasts more snow and rain in Gilgit-Baltistan from 2 to 4 January 2027, and the road may close once more."
+    },
+    {
+     "antes": "snow and roads in Hunza, on 29 December.",
+     "depois": "snow and roads in Hunza, on 30 December."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.nation.com.pk/22-Dec-2026/",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.nation.com.pk/30-Dec-2026/snow-disrupts-life-threatening-travel-northern-regions\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Nation: Karakoram Highway blocked and partly reopened (30/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://weather.gov.pk/nwfc/weekly-outlook\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Pakistan Meteorological Department (PMD): weekly outlook (29/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.nation.com.pk/22-Dec-2026/"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "hunza-valley",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-30T12:30:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "El PMD prevé más nieve en Gilgit-Baltistan el 2 y el 3 de enero de 2027, y la carretera puede volver a cerrarse.",
+     "depois": "El 30 de diciembre, el diario The Nation contaba que un gran desprendimiento había bloqueado la Karakoram Highway para todo tipo de vehículos, sin precisar el punto exacto, que algunos tramos reabiertos se habían vuelto a cerrar y que las autoridades pedían a residentes y turistas que evitaran los viajes innecesarios. Según el mismo diario, varios puntos se reabrieron después, de forma parcial y para vehículos pequeños, pero muchos camiones seguían parados. El PMD prevé más nieve y lluvia en Gilgit-Baltistan del 2 al 4 de enero de 2027, y la carretera puede cerrarse otra vez."
+    },
+    {
+     "antes": "nieve y carreteras en Hunza, el 29 de diciembre.",
+     "depois": "nieve y carreteras en Hunza, el 30 de diciembre."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.nation.com.pk/22-Dec-2026/",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.nation.com.pk/30-Dec-2026/snow-disrupts-life-threatening-travel-northern-regions\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Nation: la Karakoram Highway, bloqueada y reabierta en parte (30/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://weather.gov.pk/nwfc/weekly-outlook\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Servicio meteorológico de Pakistán (PMD): previsión semanal (29/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.nation.com.pk/22-Dec-2026/"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "hunza-valley",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-30T12:30:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Le PMD prévoit encore de la neige au Gilgit-Baltistan les 2 et 3 janvier 2027, et la route peut de nouveau être coupée.",
+     "depois": "Le 30 décembre, le journal The Nation rapportait qu’un important glissement de terrain avait bloqué la Karakoram Highway pour tous les véhicules, sans préciser l’endroit exact, que des tronçons rouverts avaient de nouveau été coupés et que les autorités demandaient aux habitants et aux touristes d’éviter les déplacements inutiles. Selon le même journal, plusieurs points ont ensuite rouvert, partiellement et pour les petits véhicules, mais de nombreux camions restaient bloqués. Le PMD prévoit encore de la neige et de la pluie au Gilgit-Baltistan du 2 au 4 janvier 2027, et la route peut être coupée une nouvelle fois."
+    },
+    {
+     "antes": "neige et routes dans le Hunza, le 29 décembre.",
+     "depois": "neige et routes dans le Hunza, le 30 décembre."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.nation.com.pk/22-Dec-2026/",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.nation.com.pk/30-Dec-2026/snow-disrupts-life-threatening-travel-northern-regions\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Nation : la Karakoram Highway bloquée puis rouverte en partie (30/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://weather.gov.pk/nwfc/weekly-outlook\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Service météo du Pakistan (PMD) : prévisions de la semaine (29/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.nation.com.pk/22-Dec-2026/"
+    }
+   ]
+  }
+ ]
+}
