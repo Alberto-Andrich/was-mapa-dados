@@ -1,207 +1,101 @@
 {
- "atualizado": "2026-12-29T21:53+00:00",
+ "atualizado": "2026-12-30T12:05+00:00",
  "notas": [
   {
-   "id": "77e0f30c5b",
-   "cat": "terra",
-   "fonte": "Mongabay",
-   "link": "https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear/",
-   "lic": "cc-by-nd",
-   "lang_fonte": "en",
-   "data": "2026-12-29T14:27:34+00:00",
+   "id": "ha-2026-12-30-2000",
+   "cat": "historia",
+   "auto": 1,
+   "fonte": "WAS · Linha do tempo",
+   "link": "/#lt-n734",
+   "int": "lt",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-30T03:06:00+00:00",
    "t": {
     "pt": {
-     "titulo": "Lei europeia contra o desmatamento começa a valer nesta quarta, 30 de dezembro",
+     "titulo": "Há 26 anos: A sonda Cassini passa por Júpiter a caminho de Saturno e faz as imagens mais detalhadas do planeta até então",
      "resumo": [
-      "Depois de dois adiamentos, o Regulamento da União Europeia contra o Desmatamento (EUDR) passa a valer para médias e grandes empresas em 30 de dezembro; as pequenas têm até 30 de junho de 2027.",
-      "Gado, cacau, café, dendê, borracha, soja e madeira, e produtos feitos com eles, só entram no mercado europeu se for possível rastrear o lote até terras sem desmatamento depois de 2020. A lei substitui o antigo regulamento europeu da madeira."
+      "30 de dezembro de 2000. A sonda Cassini passa por Júpiter a caminho de Saturno e faz as imagens mais detalhadas do planeta até então.",
+      "Este fato está na Linha do tempo da aventura e das descobertas, da WAS."
      ],
-     "alt": "Área de floresta tropical desmatada"
+     "alt": "Há 26 anos: A sonda Cassini passa por Júpiter a caminho de Saturno e faz as imagens mais detalhadas do planeta até então"
     },
     "en": {
-     "titulo": "EU anti-deforestation law takes effect on Wednesday, December 30",
+     "titulo": "26 years ago: The Cassini probe flies past Jupiter on its way to Saturn, taking the most detailed images of the planet up to then",
      "resumo": [
-      "After two delays, the EU Deforestation Regulation (EUDR) applies to medium and large companies from December 30; small companies have until June 30, 2027.",
-      "Cattle, cocoa, coffee, oil palm, rubber, soy and wood, and products made from them, may enter the EU market only if they can be traced to plots free of deforestation after 2020. The law replaces the old EU Timber Regulation."
+      "30 December 2000. The Cassini probe flies past Jupiter on its way to Saturn, taking the most detailed images of the planet up to then.",
+      "This event is on the Timeline of adventure and discovery, by WAS."
      ],
-     "alt": "Cleared patch of tropical forest"
+     "alt": "26 years ago: The Cassini probe flies past Jupiter on its way to Saturn, taking the most detailed images of the planet up to then"
     },
     "es": {
-     "titulo": "La ley europea contra la deforestación entra en vigor este miércoles 30 de diciembre",
+     "titulo": "Hace 26 años: La sonda Cassini pasa junto a Júpiter rumbo a Saturno y toma las imágenes más detalladas del planeta hasta entonces",
      "resumo": [
-      "Tras dos aplazamientos, el Reglamento de la Unión Europea contra la Deforestación (EUDR) se aplica a medianas y grandes empresas desde el 30 de diciembre; las pequeñas tienen plazo hasta el 30 de junio de 2027.",
-      "Ganado, cacao, café, palma aceitera, caucho, soja y madera, y los productos hechos con ellos, solo podrán entrar en el mercado europeo si se rastrean hasta parcelas sin deforestación posterior a 2020. La ley sustituye al antiguo reglamento europeo de la madera."
+      "30 de diciembre de 2000. La sonda Cassini pasa junto a Júpiter rumbo a Saturno y toma las imágenes más detalladas del planeta hasta entonces.",
+      "Este hecho está en la Línea del tiempo de la aventura y los descubrimientos, de la WAS."
      ],
-     "alt": "Zona de selva tropical deforestada"
+     "alt": "Hace 26 años: La sonda Cassini pasa junto a Júpiter rumbo a Saturno y toma las imágenes más detalladas del planeta hasta entonces"
     },
     "fr": {
-     "titulo": "La loi européenne contre la déforestation entre en vigueur ce mercredi 30 décembre",
+     "titulo": "Il y a 26 ans : La sonde Cassini survole Jupiter en route vers Saturne et prend les images les plus détaillées de la planète jusque-là",
      "resumo": [
-      "Après deux reports, le règlement de l’Union européenne sur la déforestation (RDUE) s’applique aux moyennes et grandes entreprises à partir du 30 décembre ; les petites ont jusqu’au 30 juin 2027.",
-      "Bovins, cacao, café, huile de palme, caoutchouc, soja et bois, ainsi que leurs produits dérivés, n’entreront sur le marché européen que s’ils sont traçables jusqu’à des parcelles sans déforestation après 2020. Le texte remplace l’ancien règlement européen sur le bois."
+      "30 décembre 2000. La sonde Cassini survole Jupiter en route vers Saturne et prend les images les plus détaillées de la planète jusque-là.",
+      "Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS."
      ],
-     "alt": "Parcelle de forêt tropicale défrichée"
+     "alt": "Il y a 26 ans : La sonde Cassini survole Jupiter en route vers Saturne et prend les images les plus détaillées de la planète jusque-là"
     }
    },
-   "img": "77e0f30c5b",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/SOBREVVO_EM_RONDONIA_DIA_07-08-2020_%28FOTO_BRUNO_KELLY%29_%2862%29_%2850224604772%29.jpg/1920px-SOBREVVO_EM_RONDONIA_DIA_07-08-2020_%28FOTO_BRUNO_KELLY%29_%2862%29_%2850224604772%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "Amazônia Real from Manaus AM, Brasil, Wikimedia Commons, CC BY 2.0",
+   "img": "ha-2026-12-30-2000",
+   "img_credito": "NASA/JPL · Public domain · Wikimedia Commons",
    "foco": 50
   },
   {
-   "id": "3035d8a744",
-   "cat": "espaco",
-   "fonte": "NASA",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-   "lic": "pd",
-   "lang_fonte": "en",
-   "data": "2026-12-29T05:05:00+00:00",
+   "id": "ha-2026-12-30-1902",
+   "cat": "historia",
+   "auto": 1,
+   "fonte": "WAS · Linha do tempo",
+   "link": "/#lt-n733",
+   "int": "lt",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-30T03:05:00+00:00",
    "t": {
     "pt": {
-     "titulo": "Webb mostra os anéis de Urano e nove de suas luas em infravermelho",
+     "titulo": "Há 124 anos: A expedição Discovery, de Scott, com Shackleton e Edward Wilson, chega a 82°17'S, novo recorde de aproximação do Polo Sul",
      "resumo": [
-      "A Foto Astronômica do Dia da NASA de 29 de dezembro traz Urano visto pelo telescópio espacial James Webb em luz infravermelha, com os anéis quase de pé em volta do planeta.",
-      "Ao redor dos anéis aparecem nove das 29 luas conhecidas de Urano, que em sua maioria têm nomes de personagens de Shakespeare e de Alexander Pope."
+      "30 de dezembro de 1902. A expedição Discovery, de Scott, com Shackleton e Edward Wilson, chega a 82°17'S, novo recorde de aproximação do Polo Sul.",
+      "Este fato está na Linha do tempo da aventura e das descobertas, da WAS."
      ],
-     "alt": "Urano e seus anéis vistos pelo telescópio James Webb"
+     "alt": "Há 124 anos: A expedição Discovery, de Scott, com Shackleton e Edward Wilson, chega a 82°17'S, novo recorde de aproximação do Polo Sul"
     },
     "en": {
-     "titulo": "Webb shows Uranus’s rings and nine of its moons in infrared",
+     "titulo": "124 years ago: Scott's Discovery Expedition, with Shackleton and Edward Wilson, reaches a new Farthest South of 82°17′S",
      "resumo": [
-      "NASA’s Astronomy Picture of the Day for December 29 shows Uranus seen by the James Webb Space Telescope in infrared light, its rings standing almost upright around the planet.",
-      "Nine of Uranus’s 29 known moons appear around the rings; most of them are named after characters from Shakespeare and Alexander Pope."
+      "30 December 1902. Scott's Discovery Expedition, with Shackleton and Edward Wilson, reaches a new Farthest South of 82°17′S.",
+      "This event is on the Timeline of adventure and discovery, by WAS."
      ],
-     "alt": "Uranus and its rings seen by the James Webb telescope"
+     "alt": "124 years ago: Scott's Discovery Expedition, with Shackleton and Edward Wilson, reaches a new Farthest South of 82°17′S"
     },
     "es": {
-     "titulo": "Webb muestra los anillos de Urano y nueve de sus lunas en infrarrojo",
+     "titulo": "Hace 124 años: La expedición Discovery, de Scott, con Shackleton y Edward Wilson, llega a 82°17'S, nuevo récord de acercamiento al Polo Sur",
      "resumo": [
-      "La Foto Astronómica del Día de la NASA del 29 de diciembre muestra Urano visto por el telescopio espacial James Webb en luz infrarroja, con los anillos casi verticales alrededor del planeta.",
-      "Alrededor de los anillos aparecen nueve de las 29 lunas conocidas de Urano, que en su mayoría llevan nombres de personajes de Shakespeare y de Alexander Pope."
+      "30 de diciembre de 1902. La expedición Discovery, de Scott, con Shackleton y Edward Wilson, llega a 82°17'S, nuevo récord de acercamiento al Polo Sur.",
+      "Este hecho está en la Línea del tiempo de la aventura y los descubrimientos, de la WAS."
      ],
-     "alt": "Urano y sus anillos vistos por el telescopio James Webb"
+     "alt": "Hace 124 años: La expedición Discovery, de Scott, con Shackleton y Edward Wilson, llega a 82°17'S, nuevo récord de acercamiento al Polo Sur"
     },
     "fr": {
-     "titulo": "Webb montre les anneaux d’Uranus et neuf de ses lunes en infrarouge",
+     "titulo": "Il y a 124 ans : L’expédition Discovery, de Scott, avec Shackleton et Edward Wilson, atteint 82°17' S, nouveau record d’approche du pôle Sud",
      "resumo": [
-      "L’image astronomique du jour de la NASA du 29 décembre montre Uranus vue par le télescope spatial James Webb en lumière infrarouge, ses anneaux presque dressés autour de la planète.",
-      "Neuf des 29 lunes connues d’Uranus apparaissent autour des anneaux ; la plupart portent des noms de personnages de Shakespeare et d’Alexander Pope."
+      "30 décembre 1902. L’expédition Discovery, de Scott, avec Shackleton et Edward Wilson, atteint 82°17' S, nouveau record d’approche du pôle Sud.",
+      "Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS."
      ],
-     "alt": "Uranus et ses anneaux vus par le télescope James Webb"
+     "alt": "Il y a 124 ans : L’expédition Discovery, de Scott, avec Shackleton et Edward Wilson, atteint 82°17' S, nouveau record d’approche du pôle Sud"
     }
    },
-   "img": "3035d8a744",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Uranus_-_NASA-ESA_JWST_Space_Telescope_%2853513759239%29.png/1920px-Uranus_-_NASA-ESA_JWST_Space_Telescope_%2853513759239%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "Andrea Luck, Wikimedia Commons, CC BY 2.0",
-   "galeria": [
-    {
-     "img": "3035d8a744-2",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Uranus_%28NIRCam_Compass_Image%29_%282023-117-01GWQDSFM5JFT8D8D2GHCBEY23%29.png/1920px-Uranus_%28NIRCam_Compass_Image%29_%282023-117-01GWQDSFM5JFT8D8D2GHCBEY23%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "SCIENCE: NASA, ESA, CSA, STScI IMAGE PROCESSING: Joseph DePasquale (STScI), Wikimedia Commons, Public domain",
-     "ilustr": true,
-     "arquivo": "File:Uranus (NIRCam Compass Image) (2023-117-01GWQDSFM5JFT8D8D2GHCBEY23).png"
-    },
-    {
-     "img": "3035d8a744-3",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Uranus_-_NASA-ESA_JWST_Space_Telescope_%2854879990600%29.jpg/1920px-Uranus_-_NASA-ESA_JWST_Space_Telescope_%2854879990600%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "Andrea Luck, Wikimedia Commons, Public domain",
-     "ilustr": true,
-     "arquivo": "File:Uranus - NASA-ESA JWST Space Telescope (54879990600).jpg"
-    }
-   ]
-  },
-  {
-   "id": "74ff34d002",
-   "cat": "aventura",
-   "fonte": "Gripped",
-   "link": "https://gripped.com/news/15-year-old-bayes-wilder-climbs-5-15a-in-utah/",
-   "lic": "com",
-   "lang_fonte": "en",
-   "data": "2026-12-28T19:07:08+00:00",
-   "t": {
-    "pt": {
-     "titulo": "Bayes Wilder, de 15 anos, encadena um 5.15a na Hurricave, em Utah",
-     "resumo": [
-      "O jovem escalador americano Bayes Wilder fez “Death of Villains”, 5.15a (9a+), na caverna Hurricave, em Utah: é a via mais difícil da carreira dele.",
-      "A via, equipada por Joe Kinder, teve a primeira ascensão de Kai Lightner em fevereiro de 2024 e a segunda de Tyler Thompson. Wilder encadenou o primeiro 5.14a aos 10 anos, no Wild Iris, em Wyoming."
-     ],
-     "alt": "Escalada esportiva em teto de caverna"
-    },
-    "en": {
-     "titulo": "15-year-old Bayes Wilder sends 5.15a at the Hurricave, Utah",
-     "resumo": [
-      "Young American climber Bayes Wilder has climbed “Death of Villains”, 5.15a (9a+), at the Hurricave in Utah, the hardest route of his career.",
-      "Bolted by Joe Kinder, the route was first climbed by Kai Lightner in February 2024 and repeated by Tyler Thompson. Wilder sent his first 5.14a at age 10, at Wild Iris, Wyoming."
-     ],
-     "alt": "Sport climbing on a cave roof"
-    },
-    "es": {
-     "titulo": "Bayes Wilder, de 15 años, encadena un 5.15a en la Hurricave, en Utah",
-     "resumo": [
-      "El joven escalador estadounidense Bayes Wilder hizo “Death of Villains”, 5.15a (9a+), en la cueva Hurricave, en Utah: es la vía más difícil de su carrera.",
-      "Equipada por Joe Kinder, la vía tuvo su primera ascensión a cargo de Kai Lightner en febrero de 2024 y la segunda de Tyler Thompson. Wilder encadenó su primer 5.14a a los 10 años, en Wild Iris, Wyoming."
-     ],
-     "alt": "Escalada deportiva en el techo de una cueva"
-    },
-    "fr": {
-     "titulo": "Bayes Wilder, 15 ans, enchaîne un 5.15a à la Hurricave, dans l’Utah",
-     "resumo": [
-      "Le jeune grimpeur américain Bayes Wilder a réussi « Death of Villains », 5.15a (9a+), dans la grotte Hurricave, dans l’Utah : la voie la plus dure de sa carrière.",
-      "Équipée par Joe Kinder, la voie a été gravie pour la première fois par Kai Lightner en février 2024, puis répétée par Tyler Thompson. Wilder avait enchaîné son premier 5.14a à 10 ans, à Wild Iris, dans le Wyoming."
-     ],
-     "alt": "Escalade sportive dans un toit de grotte"
-    }
-   }
-  },
-  {
-   "id": "7dc4f16a01",
-   "cat": "oceanos",
-   "fonte": "DIVE Magazine",
-   "link": "https://divemagazine.com/scuba-diving-travel/turtle-city-bonaire-east-coast",
-   "lic": "com",
-   "lang_fonte": "en",
-   "data": "2026-12-29T10:00:00+00:00",
-   "t": {
-    "pt": {
-     "titulo": "Na costa leste de Bonaire, cerca de 350 tartarugas-verdes comem nos prados de Lac Bay",
-     "resumo": [
-      "Na lagoa de Lac Bay, cercada de mangue na costa leste de Bonaire, no Caribe, vivem em média cerca de 350 tartarugas-verdes, número que cresceu entre 2003 e 2018, segundo 16 anos de monitoramento.",
-      "Os prados de capim-marinho da lagoa são o principal lugar de alimentação da espécie na ilha, e trechos ficam fechados a barcos para restauração. As tartarugas são protegidas em Bonaire desde os anos 1990; as que desovam ali, rastreadas por satélite, viajaram de 197 a 3.135 km até áreas de alimentação em 10 países."
-     ],
-     "alt": "Tartaruga-verde nadando sobre capim-marinho"
-    },
-    "en": {
-     "titulo": "On Bonaire’s east coast, about 350 green turtles graze the meadows of Lac Bay",
-     "resumo": [
-      "The mangrove-lined Lac Bay lagoon on Bonaire’s east coast, in the Caribbean, holds on average about 350 green turtles, a number that grew between 2003 and 2018 according to 16 years of monitoring.",
-      "Its seagrass meadows are the species’ main feeding ground on the island, and parts are closed to boats for restoration. Turtles have been protected on Bonaire since the 1990s; satellite-tracked nesters travelled 197 to 3,135 km to feeding grounds in 10 countries."
-     ],
-     "alt": "Green turtle swimming over seagrass"
-    },
-    "es": {
-     "titulo": "En la costa este de Bonaire, unas 350 tortugas verdes pastan en las praderas de Lac Bay",
-     "resumo": [
-      "En la laguna de Lac Bay, rodeada de manglar en la costa este de Bonaire, en el Caribe, viven de media unas 350 tortugas verdes, una cifra que creció entre 2003 y 2018 según 16 años de seguimiento.",
-      "Sus praderas de pastos marinos son el principal lugar de alimentación de la especie en la isla, y algunos tramos se cierran a los barcos para restaurarlas. Las tortugas están protegidas en Bonaire desde los años 1990; las que anidan allí, seguidas por satélite, viajaron de 197 a 3135 km hasta zonas de alimentación en 10 países."
-     ],
-     "alt": "Tortuga verde nadando sobre pastos marinos"
-    },
-    "fr": {
-     "titulo": "Sur la côte est de Bonaire, quelque 350 tortues vertes broutent les herbiers de Lac Bay",
-     "resumo": [
-      "La lagune de Lac Bay, bordée de mangroves sur la côte est de Bonaire, dans les Caraïbes, abrite en moyenne environ 350 tortues vertes, un nombre en hausse entre 2003 et 2018 d’après 16 ans de suivi.",
-      "Ses herbiers sont le principal lieu d’alimentation de l’espèce sur l’île, et certaines zones sont fermées aux bateaux pour leur restauration. Les tortues sont protégées à Bonaire depuis les années 1990 ; suivies par satellite, celles qui y pondent ont parcouru de 197 à 3 135 km jusqu’à des aires d’alimentation dans 10 pays."
-     ],
-     "alt": "Tortue verte nageant au-dessus d’un herbier"
-    }
-   },
-   "img": "7dc4f16a01",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Friendly_Green_Sea_Turtle_%2848940725538%29.jpg/1920px-Friendly_Green_Sea_Turtle_%2848940725538%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "LASZLO ILYES from Cleveland, Ohio, USA, Wikimedia Commons, CC BY 2.0",
-   "foco": 50
+   "img": "ha-2026-12-30-1902",
+   "img_credito": "Maull & Fox · Public domain · Wikimedia Commons",
+   "foco": 0
   },
   {
    "id": "61a932a5bb",
@@ -275,6 +169,63 @@
    "foco": 4
   },
   {
+   "id": "a56700b119",
+   "cat": "aventura",
+   "fonte": "ExplorersWeb",
+   "link": "https://explorersweb.com/gear-failure-causes-new-delay-for-kobusch/",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-29T16:37:48+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Atualização do Everest: alças rasgadas da mochila atrasam de novo Jost Kobusch",
+     "resumo": [
+      "A tentativa do alemão Jost Kobusch de subir o Everest sozinho no inverno, pela aresta oeste, sofreu novo atraso: as alças da mochila rasgaram e ele teve de descer para consertá-las.",
+      "Depois do reparo, Kobusch voltou a subir nesta terça-feira, 29 de dezembro."
+     ],
+     "alt": "Aresta oeste do Everest"
+    },
+    "en": {
+     "titulo": "Everest update: torn backpack straps delay Jost Kobusch again",
+     "resumo": [
+      "German climber Jost Kobusch’s solo winter attempt on Everest’s West Ridge has hit another delay: his backpack straps tore and he had to retreat to fix them.",
+      "After the repair, Kobusch set off again on Tuesday, 29 December."
+     ],
+     "alt": "West Ridge of Everest"
+    },
+    "es": {
+     "titulo": "Actualización del Everest: las correas rotas de la mochila vuelven a retrasar a Jost Kobusch",
+     "resumo": [
+      "El intento del alemán Jost Kobusch de subir el Everest en solitario y en invierno por la arista oeste sufrió un nuevo retraso: se le rompieron las correas de la mochila y tuvo que bajar para arreglarlas.",
+      "Tras la reparación, Kobusch volvió a subir este martes 29 de diciembre."
+     ],
+     "alt": "Arista oeste del Everest"
+    },
+    "fr": {
+     "titulo": "Point sur l’Everest : des bretelles de sac déchirées retardent encore Jost Kobusch",
+     "resumo": [
+      "La tentative en solo et en hiver de l’Allemand Jost Kobusch sur l’arête ouest de l’Everest a subi un nouveau retard : les bretelles de son sac se sont déchirées et il a dû redescendre pour les réparer.",
+      "Après la réparation, Kobusch est reparti ce mardi 29 décembre."
+     ],
+     "alt": "Arête ouest de l’Everest"
+    }
+   },
+   "img": "a56700b119",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0",
+   "galeria": [
+    {
+     "img": "a56700b119-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg/1920px-ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center, Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:ISS056-E-201412 - View of Himalayas - Mount Everest (East side) - Changtse Peak - Pumori - West Lingtren - West Rongbuk Glacier (cropped).jpg"
+    }
+   ],
+   "foco": 35
+  },
+  {
    "id": "cc6381be69",
    "cat": "ciencia",
    "fonte": "ScienceDaily",
@@ -346,6 +297,52 @@
    "foco": 50
   },
   {
+   "id": "7f944f5ff2",
+   "cat": "espaco",
+   "fonte": "NASA",
+   "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "lic": "pd",
+   "lang_fonte": "en",
+   "data": "2026-12-29T15:23:02+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Chandra, XMM-Newton e Webb juntam raios X e infravermelho numa imagem de Orion A",
+     "resumo": [
+      "Orion A é uma nuvem gigante de gás e poeira onde nascem estrelas. A nova imagem combina raios X dos observatórios Chandra, da NASA, e XMM-Newton, da ESA, com o infravermelho do telescópio James Webb.",
+      "Os raios X, em rosa e roxo, mostram estrelas jovens que lançam rajadas de radiação e ventos fortes na nuvem. O Webb revela o gás, com formas que lembram pingentes de gelo, que é a matéria-prima de estrelas futuras."
+     ],
+     "alt": "Nuvem de gás e poeira de Orion A em dourado, laranja, azul e verde, com estrelas jovens em rosa"
+    },
+    "en": {
+     "titulo": "Chandra, XMM-Newton and Webb combine X-rays and infrared in a view of Orion A",
+     "resumo": [
+      "Orion A is a giant cloud of gas and dust where stars are born. The new image combines X-rays from NASA’s Chandra and ESA’s XMM-Newton observatories with infrared light from the James Webb Space Telescope.",
+      "The X-rays, in pink and purple, reveal young stars blasting the cloud with bursts of radiation and strong winds. Webb shows the gas, with icicle-like shapes, that is the raw material for future stars."
+     ],
+     "alt": "Orion A gas and dust cloud in gold, orange, blue and green, with young stars in pink"
+    },
+    "es": {
+     "titulo": "Chandra, XMM-Newton y Webb combinan rayos X e infrarrojo en una imagen de Orión A",
+     "resumo": [
+      "Orión A es una nube gigante de gas y polvo donde nacen estrellas. La nueva imagen combina rayos X de los observatorios Chandra, de la NASA, y XMM-Newton, de la ESA, con el infrarrojo del telescopio James Webb.",
+      "Los rayos X, en rosa y morado, muestran estrellas jóvenes que lanzan ráfagas de radiación y vientos fuertes sobre la nube. El Webb revela el gas, con formas que recuerdan carámbanos, que es la materia prima de futuras estrellas."
+     ],
+     "alt": "Nube de gas y polvo de Orión A en dorado, naranja, azul y verde, con estrellas jóvenes en rosa"
+    },
+    "fr": {
+     "titulo": "Chandra, XMM-Newton et Webb réunissent rayons X et infrarouge dans une vue d’Orion A",
+     "resumo": [
+      "Orion A est un nuage géant de gaz et de poussière où naissent des étoiles. La nouvelle image combine les rayons X des observatoires Chandra, de la NASA, et XMM-Newton, de l’ESA, avec l’infrarouge du télescope James Webb.",
+      "Les rayons X, en rose et violet, montrent de jeunes étoiles qui projettent des bouffées de rayonnement et des vents puissants dans le nuage. Webb dévoile le gaz, aux formes de stalactites de glace, qui est la matière première des futures étoiles."
+     ],
+     "alt": "Nuage de gaz et de poussière d’Orion A en or, orange, bleu et vert, avec de jeunes étoiles en rose"
+    }
+   },
+   "img": "7f944f5ff2",
+   "img_src": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg",
+   "img_credito": "NASA/CXC/SAO; ESA/XMM-Newton; ESA/Webb/NASA/CSA/T. Megeath, M. Zamani"
+  },
+  {
    "id": "c4bed470bb",
    "cat": "ciencia",
    "fonte": "ScienceDaily",
@@ -407,6 +404,54 @@
      "arquivo": "File:Velociraptor MPC-D 100 982.jpg"
     }
    ]
+  },
+  {
+   "id": "77e0f30c5b",
+   "cat": "terra",
+   "fonte": "Mongabay",
+   "link": "https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear/",
+   "lic": "cc-by-nd",
+   "lang_fonte": "en",
+   "data": "2026-12-29T14:27:34+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Lei europeia contra o desmatamento começa a valer nesta quarta, 30 de dezembro",
+     "resumo": [
+      "Depois de dois adiamentos, o Regulamento da União Europeia contra o Desmatamento (EUDR) passa a valer para médias e grandes empresas em 30 de dezembro; as pequenas têm até 30 de junho de 2027.",
+      "Gado, cacau, café, dendê, borracha, soja e madeira, e produtos feitos com eles, só entram no mercado europeu se for possível rastrear o lote até terras sem desmatamento depois de 2020. A lei substitui o antigo regulamento europeu da madeira."
+     ],
+     "alt": "Área de floresta tropical desmatada"
+    },
+    "en": {
+     "titulo": "EU anti-deforestation law takes effect on Wednesday, December 30",
+     "resumo": [
+      "After two delays, the EU Deforestation Regulation (EUDR) applies to medium and large companies from December 30; small companies have until June 30, 2027.",
+      "Cattle, cocoa, coffee, oil palm, rubber, soy and wood, and products made from them, may enter the EU market only if they can be traced to plots free of deforestation after 2020. The law replaces the old EU Timber Regulation."
+     ],
+     "alt": "Cleared patch of tropical forest"
+    },
+    "es": {
+     "titulo": "La ley europea contra la deforestación entra en vigor este miércoles 30 de diciembre",
+     "resumo": [
+      "Tras dos aplazamientos, el Reglamento de la Unión Europea contra la Deforestación (EUDR) se aplica a medianas y grandes empresas desde el 30 de diciembre; las pequeñas tienen plazo hasta el 30 de junio de 2027.",
+      "Ganado, cacao, café, palma aceitera, caucho, soja y madera, y los productos hechos con ellos, solo podrán entrar en el mercado europeo si se rastrean hasta parcelas sin deforestación posterior a 2020. La ley sustituye al antiguo reglamento europeo de la madera."
+     ],
+     "alt": "Zona de selva tropical deforestada"
+    },
+    "fr": {
+     "titulo": "La loi européenne contre la déforestation entre en vigueur ce mercredi 30 décembre",
+     "resumo": [
+      "Après deux reports, le règlement de l’Union européenne sur la déforestation (RDUE) s’applique aux moyennes et grandes entreprises à partir du 30 décembre ; les petites ont jusqu’au 30 juin 2027.",
+      "Bovins, cacao, café, huile de palme, caoutchouc, soja et bois, ainsi que leurs produits dérivés, n’entreront sur le marché européen que s’ils sont traçables jusqu’à des parcelles sans déforestation après 2020. Le texte remplace l’ancien règlement européen sur le bois."
+     ],
+     "alt": "Parcelle de forêt tropicale défrichée"
+    }
+   },
+   "img": "77e0f30c5b",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/SOBREVVO_EM_RONDONIA_DIA_07-08-2020_%28FOTO_BRUNO_KELLY%29_%2862%29_%2850224604772%29.jpg/1920px-SOBREVVO_EM_RONDONIA_DIA_07-08-2020_%28FOTO_BRUNO_KELLY%29_%2862%29_%2850224604772%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Amazônia Real from Manaus AM, Brasil, Wikimedia Commons, CC BY 2.0",
+   "foco": 50
   },
   {
    "id": "2f36694fd8",
@@ -473,107 +518,52 @@
    "foco": 35
   },
   {
-   "id": "7f944f5ff2",
-   "cat": "espaco",
-   "fonte": "NASA",
-   "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-   "lic": "pd",
-   "lang_fonte": "en",
-   "data": "2026-12-29T15:23:02+00:00",
-   "t": {
-    "pt": {
-     "titulo": "Chandra, XMM-Newton e Webb juntam raios X e infravermelho numa imagem de Orion A",
-     "resumo": [
-      "Orion A é uma nuvem gigante de gás e poeira onde nascem estrelas. A nova imagem combina raios X dos observatórios Chandra, da NASA, e XMM-Newton, da ESA, com o infravermelho do telescópio James Webb.",
-      "Os raios X, em rosa e roxo, mostram estrelas jovens que lançam rajadas de radiação e ventos fortes na nuvem. O Webb revela o gás, com formas que lembram pingentes de gelo, que é a matéria-prima de estrelas futuras."
-     ],
-     "alt": "Nuvem de gás e poeira de Orion A em dourado, laranja, azul e verde, com estrelas jovens em rosa"
-    },
-    "en": {
-     "titulo": "Chandra, XMM-Newton and Webb combine X-rays and infrared in a view of Orion A",
-     "resumo": [
-      "Orion A is a giant cloud of gas and dust where stars are born. The new image combines X-rays from NASA’s Chandra and ESA’s XMM-Newton observatories with infrared light from the James Webb Space Telescope.",
-      "The X-rays, in pink and purple, reveal young stars blasting the cloud with bursts of radiation and strong winds. Webb shows the gas, with icicle-like shapes, that is the raw material for future stars."
-     ],
-     "alt": "Orion A gas and dust cloud in gold, orange, blue and green, with young stars in pink"
-    },
-    "es": {
-     "titulo": "Chandra, XMM-Newton y Webb combinan rayos X e infrarrojo en una imagen de Orión A",
-     "resumo": [
-      "Orión A es una nube gigante de gas y polvo donde nacen estrellas. La nueva imagen combina rayos X de los observatorios Chandra, de la NASA, y XMM-Newton, de la ESA, con el infrarrojo del telescopio James Webb.",
-      "Los rayos X, en rosa y morado, muestran estrellas jóvenes que lanzan ráfagas de radiación y vientos fuertes sobre la nube. El Webb revela el gas, con formas que recuerdan carámbanos, que es la materia prima de futuras estrellas."
-     ],
-     "alt": "Nube de gas y polvo de Orión A en dorado, naranja, azul y verde, con estrellas jóvenes en rosa"
-    },
-    "fr": {
-     "titulo": "Chandra, XMM-Newton et Webb réunissent rayons X et infrarouge dans une vue d’Orion A",
-     "resumo": [
-      "Orion A est un nuage géant de gaz et de poussière où naissent des étoiles. La nouvelle image combine les rayons X des observatoires Chandra, de la NASA, et XMM-Newton, de l’ESA, avec l’infrarouge du télescope James Webb.",
-      "Les rayons X, en rose et violet, montrent de jeunes étoiles qui projettent des bouffées de rayonnement et des vents puissants dans le nuage. Webb dévoile le gaz, aux formes de stalactites de glace, qui est la matière première des futures étoiles."
-     ],
-     "alt": "Nuage de gaz et de poussière d’Orion A en or, orange, bleu et vert, avec de jeunes étoiles en rose"
-    }
-   },
-   "img": "7f944f5ff2",
-   "img_src": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg",
-   "img_credito": "NASA/CXC/SAO; ESA/XMM-Newton; ESA/Webb/NASA/CSA/T. Megeath, M. Zamani"
-  },
-  {
-   "id": "a56700b119",
-   "cat": "aventura",
-   "fonte": "ExplorersWeb",
-   "link": "https://explorersweb.com/gear-failure-causes-new-delay-for-kobusch/",
+   "id": "7dc4f16a01",
+   "cat": "oceanos",
+   "fonte": "DIVE Magazine",
+   "link": "https://divemagazine.com/scuba-diving-travel/turtle-city-bonaire-east-coast",
    "lic": "com",
    "lang_fonte": "en",
-   "data": "2026-12-29T16:37:48+00:00",
+   "data": "2026-12-29T10:00:00+00:00",
    "t": {
     "pt": {
-     "titulo": "Atualização do Everest: alças rasgadas da mochila atrasam de novo Jost Kobusch",
+     "titulo": "Na costa leste de Bonaire, cerca de 350 tartarugas-verdes comem nos prados de Lac Bay",
      "resumo": [
-      "A tentativa do alemão Jost Kobusch de subir o Everest sozinho no inverno, pela aresta oeste, sofreu novo atraso: as alças da mochila rasgaram e ele teve de descer para consertá-las.",
-      "Depois do reparo, Kobusch voltou a subir nesta terça-feira, 29 de dezembro."
+      "Na lagoa de Lac Bay, cercada de mangue na costa leste de Bonaire, no Caribe, vivem em média cerca de 350 tartarugas-verdes, número que cresceu entre 2003 e 2018, segundo 16 anos de monitoramento.",
+      "Os prados de capim-marinho da lagoa são o principal lugar de alimentação da espécie na ilha, e trechos ficam fechados a barcos para restauração. As tartarugas são protegidas em Bonaire desde os anos 1990; as que desovam ali, rastreadas por satélite, viajaram de 197 a 3.135 km até áreas de alimentação em 10 países."
      ],
-     "alt": "Aresta oeste do Everest"
+     "alt": "Tartaruga-verde nadando sobre capim-marinho"
     },
     "en": {
-     "titulo": "Everest update: torn backpack straps delay Jost Kobusch again",
+     "titulo": "On Bonaire’s east coast, about 350 green turtles graze the meadows of Lac Bay",
      "resumo": [
-      "German climber Jost Kobusch’s solo winter attempt on Everest’s West Ridge has hit another delay: his backpack straps tore and he had to retreat to fix them.",
-      "After the repair, Kobusch set off again on Tuesday, 29 December."
+      "The mangrove-lined Lac Bay lagoon on Bonaire’s east coast, in the Caribbean, holds on average about 350 green turtles, a number that grew between 2003 and 2018 according to 16 years of monitoring.",
+      "Its seagrass meadows are the species’ main feeding ground on the island, and parts are closed to boats for restoration. Turtles have been protected on Bonaire since the 1990s; satellite-tracked nesters travelled 197 to 3,135 km to feeding grounds in 10 countries."
      ],
-     "alt": "West Ridge of Everest"
+     "alt": "Green turtle swimming over seagrass"
     },
     "es": {
-     "titulo": "Actualización del Everest: las correas rotas de la mochila vuelven a retrasar a Jost Kobusch",
+     "titulo": "En la costa este de Bonaire, unas 350 tortugas verdes pastan en las praderas de Lac Bay",
      "resumo": [
-      "El intento del alemán Jost Kobusch de subir el Everest en solitario y en invierno por la arista oeste sufrió un nuevo retraso: se le rompieron las correas de la mochila y tuvo que bajar para arreglarlas.",
-      "Tras la reparación, Kobusch volvió a subir este martes 29 de diciembre."
+      "En la laguna de Lac Bay, rodeada de manglar en la costa este de Bonaire, en el Caribe, viven de media unas 350 tortugas verdes, una cifra que creció entre 2003 y 2018 según 16 años de seguimiento.",
+      "Sus praderas de pastos marinos son el principal lugar de alimentación de la especie en la isla, y algunos tramos se cierran a los barcos para restaurarlas. Las tortugas están protegidas en Bonaire desde los años 1990; las que anidan allí, seguidas por satélite, viajaron de 197 a 3135 km hasta zonas de alimentación en 10 países."
      ],
-     "alt": "Arista oeste del Everest"
+     "alt": "Tortuga verde nadando sobre pastos marinos"
     },
     "fr": {
-     "titulo": "Point sur l’Everest : des bretelles de sac déchirées retardent encore Jost Kobusch",
+     "titulo": "Sur la côte est de Bonaire, quelque 350 tortues vertes broutent les herbiers de Lac Bay",
      "resumo": [
-      "La tentative en solo et en hiver de l’Allemand Jost Kobusch sur l’arête ouest de l’Everest a subi un nouveau retard : les bretelles de son sac se sont déchirées et il a dû redescendre pour les réparer.",
-      "Après la réparation, Kobusch est reparti ce mardi 29 décembre."
+      "La lagune de Lac Bay, bordée de mangroves sur la côte est de Bonaire, dans les Caraïbes, abrite en moyenne environ 350 tortues vertes, un nombre en hausse entre 2003 et 2018 d’après 16 ans de suivi.",
+      "Ses herbiers sont le principal lieu d’alimentation de l’espèce sur l’île, et certaines zones sont fermées aux bateaux pour leur restauration. Les tortues sont protégées à Bonaire depuis les années 1990 ; suivies par satellite, celles qui y pondent ont parcouru de 197 à 3 135 km jusqu’à des aires d’alimentation dans 10 pays."
      ],
-     "alt": "Arête ouest de l’Everest"
+     "alt": "Tortue verte nageant au-dessus d’un herbier"
     }
    },
-   "img": "a56700b119",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img": "7dc4f16a01",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Friendly_Green_Sea_Turtle_%2848940725538%29.jpg/1920px-Friendly_Green_Sea_Turtle_%2848940725538%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0",
-   "galeria": [
-    {
-     "img": "a56700b119-2",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg/1920px-ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center, Wikimedia Commons, Public domain",
-     "ilustr": true,
-     "arquivo": "File:ISS056-E-201412 - View of Himalayas - Mount Everest (East side) - Changtse Peak - Pumori - West Lingtren - West Rongbuk Glacier (cropped).jpg"
-    }
-   ],
-   "foco": 35
+   "img_credito": "LASZLO ILYES from Cleveland, Ohio, USA, Wikimedia Commons, CC BY 2.0",
+   "foco": 50
   },
   {
    "id": "d2b4c222e4",
@@ -642,6 +632,69 @@
      "credito": "Dbmonde, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
      "arquivo": "File:Uelen beach.jpg"
+    }
+   ]
+  },
+  {
+   "id": "3035d8a744",
+   "cat": "espaco",
+   "fonte": "NASA",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+   "lic": "pd",
+   "lang_fonte": "en",
+   "data": "2026-12-29T05:05:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Webb mostra os anéis de Urano e nove de suas luas em infravermelho",
+     "resumo": [
+      "A Foto Astronômica do Dia da NASA de 29 de dezembro traz Urano visto pelo telescópio espacial James Webb em luz infravermelha, com os anéis quase de pé em volta do planeta.",
+      "Ao redor dos anéis aparecem nove das 29 luas conhecidas de Urano, que em sua maioria têm nomes de personagens de Shakespeare e de Alexander Pope."
+     ],
+     "alt": "Urano e seus anéis vistos pelo telescópio James Webb"
+    },
+    "en": {
+     "titulo": "Webb shows Uranus’s rings and nine of its moons in infrared",
+     "resumo": [
+      "NASA’s Astronomy Picture of the Day for December 29 shows Uranus seen by the James Webb Space Telescope in infrared light, its rings standing almost upright around the planet.",
+      "Nine of Uranus’s 29 known moons appear around the rings; most of them are named after characters from Shakespeare and Alexander Pope."
+     ],
+     "alt": "Uranus and its rings seen by the James Webb telescope"
+    },
+    "es": {
+     "titulo": "Webb muestra los anillos de Urano y nueve de sus lunas en infrarrojo",
+     "resumo": [
+      "La Foto Astronómica del Día de la NASA del 29 de diciembre muestra Urano visto por el telescopio espacial James Webb en luz infrarroja, con los anillos casi verticales alrededor del planeta.",
+      "Alrededor de los anillos aparecen nueve de las 29 lunas conocidas de Urano, que en su mayoría llevan nombres de personajes de Shakespeare y de Alexander Pope."
+     ],
+     "alt": "Urano y sus anillos vistos por el telescopio James Webb"
+    },
+    "fr": {
+     "titulo": "Webb montre les anneaux d’Uranus et neuf de ses lunes en infrarouge",
+     "resumo": [
+      "L’image astronomique du jour de la NASA du 29 décembre montre Uranus vue par le télescope spatial James Webb en lumière infrarouge, ses anneaux presque dressés autour de la planète.",
+      "Neuf des 29 lunes connues d’Uranus apparaissent autour des anneaux ; la plupart portent des noms de personnages de Shakespeare et d’Alexander Pope."
+     ],
+     "alt": "Uranus et ses anneaux vus par le télescope James Webb"
+    }
+   },
+   "img": "3035d8a744",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Uranus_-_NASA-ESA_JWST_Space_Telescope_%2853513759239%29.png/1920px-Uranus_-_NASA-ESA_JWST_Space_Telescope_%2853513759239%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Andrea Luck, Wikimedia Commons, CC BY 2.0",
+   "galeria": [
+    {
+     "img": "3035d8a744-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Uranus_%28NIRCam_Compass_Image%29_%282023-117-01GWQDSFM5JFT8D8D2GHCBEY23%29.png/1920px-Uranus_%28NIRCam_Compass_Image%29_%282023-117-01GWQDSFM5JFT8D8D2GHCBEY23%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "SCIENCE: NASA, ESA, CSA, STScI IMAGE PROCESSING: Joseph DePasquale (STScI), Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:Uranus (NIRCam Compass Image) (2023-117-01GWQDSFM5JFT8D8D2GHCBEY23).png"
+    },
+    {
+     "img": "3035d8a744-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Uranus_-_NASA-ESA_JWST_Space_Telescope_%2854879990600%29.jpg/1920px-Uranus_-_NASA-ESA_JWST_Space_Telescope_%2854879990600%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Andrea Luck, Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:Uranus - NASA-ESA JWST Space Telescope (54879990600).jpg"
     }
    ]
   },
@@ -811,6 +864,49 @@
    "img": "ha-2026-12-29-1987",
    "img_credito": "Roscosmos · CC BY-SA 4.0 · Wikimedia Commons",
    "foco": 6
+  },
+  {
+   "id": "74ff34d002",
+   "cat": "aventura",
+   "fonte": "Gripped",
+   "link": "https://gripped.com/news/15-year-old-bayes-wilder-climbs-5-15a-in-utah/",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-28T19:07:08+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Bayes Wilder, de 15 anos, encadena um 5.15a na Hurricave, em Utah",
+     "resumo": [
+      "O jovem escalador americano Bayes Wilder fez “Death of Villains”, 5.15a (9a+), na caverna Hurricave, em Utah: é a via mais difícil da carreira dele.",
+      "A via, equipada por Joe Kinder, teve a primeira ascensão de Kai Lightner em fevereiro de 2024 e a segunda de Tyler Thompson. Wilder encadenou o primeiro 5.14a aos 10 anos, no Wild Iris, em Wyoming."
+     ],
+     "alt": "Escalada esportiva em teto de caverna"
+    },
+    "en": {
+     "titulo": "15-year-old Bayes Wilder sends 5.15a at the Hurricave, Utah",
+     "resumo": [
+      "Young American climber Bayes Wilder has climbed “Death of Villains”, 5.15a (9a+), at the Hurricave in Utah, the hardest route of his career.",
+      "Bolted by Joe Kinder, the route was first climbed by Kai Lightner in February 2024 and repeated by Tyler Thompson. Wilder sent his first 5.14a at age 10, at Wild Iris, Wyoming."
+     ],
+     "alt": "Sport climbing on a cave roof"
+    },
+    "es": {
+     "titulo": "Bayes Wilder, de 15 años, encadena un 5.15a en la Hurricave, en Utah",
+     "resumo": [
+      "El joven escalador estadounidense Bayes Wilder hizo “Death of Villains”, 5.15a (9a+), en la cueva Hurricave, en Utah: es la vía más difícil de su carrera.",
+      "Equipada por Joe Kinder, la vía tuvo su primera ascensión a cargo de Kai Lightner en febrero de 2024 y la segunda de Tyler Thompson. Wilder encadenó su primer 5.14a a los 10 años, en Wild Iris, Wyoming."
+     ],
+     "alt": "Escalada deportiva en el techo de una cueva"
+    },
+    "fr": {
+     "titulo": "Bayes Wilder, 15 ans, enchaîne un 5.15a à la Hurricave, dans l’Utah",
+     "resumo": [
+      "Le jeune grimpeur américain Bayes Wilder a réussi « Death of Villains », 5.15a (9a+), dans la grotte Hurricave, dans l’Utah : la voie la plus dure de sa carrière.",
+      "Équipée par Joe Kinder, la voie a été gravie pour la première fois par Kai Lightner en février 2024, puis répétée par Tyler Thompson. Wilder avait enchaîné son premier 5.14a à 10 ans, à Wild Iris, dans le Wyoming."
+     ],
+     "alt": "Escalade sportive dans un toit de grotte"
+    }
+   }
   },
   {
    "id": "02d5d4f36d",

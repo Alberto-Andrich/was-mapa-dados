@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-30T02:53+00:00",
+ "gerado": "2026-12-30T12:05+00:00",
  "status": {
-  "sd-sci": "ok 32 de 60",
-  "sd-env": "ok 24 de 60",
+  "sd-sci": "ok 31 de 60",
+  "sd-env": "ok 23 de 60",
   "conv": "ok 2 de 25",
-  "mongabay": "ok 21 de 32",
+  "mongabay": "ok 22 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 20 de 30",
+  "deeperblue": "ok 19 de 30",
   "divemag": "ok 9 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 10 de 10",
@@ -15,11 +15,143 @@
   "nasa-iotd": "ok 5 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 2 de 15",
-  "explorersweb": "ok 18 de 63",
+  "explorersweb": "ok 19 de 63",
   "gripped": "ok 10 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "e94c6b1b5c",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Endangered Malayan tapirs fall through the cracks in Indonesia’s conservation planning",
+   "link": "https://news.mongabay.com/2026/12/endangered-malayan-tapirs-fall-through-the-cracks-in-indonesias-conservation-planning/",
+   "data": "2026-12-30T08:43:35+00:00",
+   "desc": "JAKARTA — The killing this year of an endangered Malayan tapir in southern Sumatra highlighted the threats facing one of South-east Asia’s lesser-known mammals — and the fact that Indonesia still doesn’t have an active conservation action plan for this “forgotten” species. “The tapir is a protected and endangered animal, but it’s been forgotten,” said […]",
+   "img": ""
+  },
+  {
+   "id": "c395edcbc9",
+   "feed": "explorersweb",
+   "fonte": "ExplorersWeb",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Top 10 Expeditions of 2026: #1 -- Sosbun Brakk",
+   "link": "https://explorersweb.com/top-10-expeditions-of-2026-1-sosbun-brakk/",
+   "data": "2026-12-30T08:00:04+00:00",
+   "desc": "The climbers made such an impressive ascent of 6,414m Sosbun Brakk that we wonder whether, as in 2025, they will receive a Piolet d'Or for their effort.",
+   "img": ""
+  },
+  {
+   "id": "1bd96ae243",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Why ‘storm’ is Japan’s kanji of the year",
+   "link": "https://news.mongabay.com/short-article/2026/12/why-storm-is-japans-kanji-of-the-year/",
+   "data": "2026-12-30T06:10:55+00:00",
+   "desc": "A combination of warmer ocean temperatures and a super El Niño made for a typhoon season characterized by some monster storms. Thirty-two typhoons wreaked havoc across Asia, causing more than $10 billion in damage and leaving more than 340 dead.",
+   "img": ""
+  },
+  {
+   "id": "b42d877e3a",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Millions of skate eggs reveal remarkable deep-sea nurseries off Canada",
+   "link": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
+   "data": "2026-12-30T06:10:50+00:00",
+   "desc": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and how a collaborative project is uncovering the secrets of the deep. VICTORIA, Canada — Cherisse Du Preez, a marine biologist with Fisheries and Oceans Canada, […]",
+   "img": ""
+  },
+  {
+   "id": "dec64bda7d",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Unique, ancient reef off Canada’s coast threatened by fishing, climate change",
+   "link": "https://news.mongabay.com/2026/12/ancient-reef-off-canadas-coast-threatened-by-fishing-climate-change/",
+   "data": "2026-12-30T06:10:41+00:00",
+   "desc": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about deep-sea nurseries holding millions of skate eggs and how a collaborative project is uncovering the secrets of the deep. When glass sponge reefs were discovered off the coast of British Columbia in 1986 it was […]",
+   "img": ""
+  },
+  {
+   "id": "637958e989",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Off Canada’s Pacific coast, scientists and Indigenous nations uncover the secrets of the deep",
+   "link": "https://news.mongabay.com/2026/12/off-canadas-pacific-coast-scientists-and-indigenous-nations-uncover-the-secrets-of-the-deep/",
+   "data": "2026-12-30T06:10:31+00:00",
+   "desc": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and deep-sea nurseries holding millions of skate eggs. VICTORIA, Canada — You never know what you’ll find when you drop a remotely operated vehicle a couple […]",
+   "img": ""
+  },
+  {
+   "id": "fd8844233a",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Funai warned Brazil authorities of risk over a year before invasion of Ituna/Itatá Indigenous land",
+   "link": "https://news.mongabay.com/2026/12/funai-warned-brazil-authorities-of-risk-over-a-year-before-invasion-of-ituna-itata-indigenous-land/",
+   "data": "2026-12-30T06:00:07+00:00",
+   "desc": "Brazil’s Indigenous affairs agency (Funai) repeatedly warned federal authorities of the risk of reinvasion of the Ituna/Itatá Indigenous Territory in the Amazon more than a year before hundreds of people stormed the land in August 2026, according to official documents obtained by Mongabay through a Freedom of Information request. In correspondence dating to April 2025, […]",
+   "img": ""
+  },
+  {
+   "id": "6a56aff7a8",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Ocean conservation made progress in 2026 but 30 by 30 target remains off track, experts say",
+   "link": "https://news.mongabay.com/short-article/2026/12/ocean-conservation-made-progress-in-2026-but-30-by-30-target-remains-off-track-experts-say/",
+   "data": "2026-12-30T05:32:17+00:00",
+   "desc": "Just three years remain to meet the 30 by 30 global commitment to conserve 30% of the planet’s land and oceans by 2030. The world reached a significant milestone in 2026 for ocean conservation, but remains far off track to reach the critical biodiversity target. By the end of 2025, 9.9% of the world’s oceans […]",
+   "img": ""
+  },
+  {
+   "id": "434efb255f",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+   "data": "2026-12-30T05:05:00+00:00",
+   "desc": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the […]",
+   "img": ""
+  },
+  {
+   "id": "f50d4f962d",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "Counting Down to 2027: Two",
+   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+   "data": "2026-12-30T05:00:00+00:00",
+   "desc": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+   "img": ""
+  },
+  {
+   "id": "bdb4015a0b",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "EU antideforestation law goes into effect — finally",
+   "link": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally/",
+   "data": "2026-12-30T04:12:21+00:00",
+   "desc": "The European Union’s antideforestation law went into effect for large and medium-sized companies on Dec. 30. The law was delayed for two consecutive years and has been watered down from its original version, including a delay for small companies until June 2027. However, experts say the law’s positive effects can already be seen. The European […]",
+   "img": ""
+  },
   {
    "id": "b4abf8d037",
    "feed": "gripped",
@@ -458,7 +590,7 @@
    "fonte": "Mongabay",
    "cat": "terra",
    "lic": "cc-by-nd",
-   "titulo": "Adidas, Zara and other major fashion brands linked to Indonesian deforestation through popular textile fabric",
+   "titulo": "H&M, Zara and other major fashion brands linked to Indonesian deforestation through popular textile fabric",
    "link": "https://news.mongabay.com/2026/12/adidas-zara-and-other-major-fashion-brands-linked-to-indonesian-deforestation-through-popular-textile-fabric/",
    "data": "2026-12-28T13:30:36+00:00",
    "desc": "Environmental groups have criticized Royal Golden Eagle (RGE) Pte. Ltd., one of the world’s largest manufacturers of the popular plant-based textile viscose rayon, after one of its subsidiaries was found working with suppliers who deforested parts of Indonesia. A Mongabay review of import records, company websites and corporate sustainability documents shows major brands including Old […]",
@@ -475,42 +607,6 @@
    "data": "2026-12-28T12:30:00+00:00",
    "desc": "Six Nimbus SAR satellites have joined the IRIDE constellation. The satellites were launched on Vega-C from Europe’s Spaceport in French Guiana.",
    "img": "https://media.esa.int/global/public/common/image/2026/12/403258/image-thumb__403258__fit_large/six-iride-satellites-lift-off-on-vega-c.95bab323.webp"
-  },
-  {
-   "id": "42145b34e8",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Bolivia’s lithium gamble faces fresh questions over technology and community consent",
-   "link": "https://news.mongabay.com/2026/12/bolivias-lithium-gamble-faces-fresh-questions-over-technology-and-community-consent/",
-   "data": "2026-12-28T11:37:31+00:00",
-   "desc": "UYUNI, Bolivia — At daybreak, a blinding sun reflects off Bolivia’s Salar de Uyuni, throwing the sparse life of this vast, empty basin into sharp relief against the salt crust’s pale polygons. At sunset, the blinding white landscape turns pastel pink and orange. Such extraterrestrial beauty once made the world’s largest salt flat a sacred […]",
-   "img": ""
-  },
-  {
-   "id": "6051d2bab8",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Bug splats show large-scale insect decline in the UK",
-   "link": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
-   "data": "2026-12-28T11:16:37+00:00",
-   "desc": "For the sixth year in a row, an unusual survey method shows a decline in flying insects across the United Kingdom. Every year, thousands of citizen scientists drive around the U.K. and then stop and count the number of splats on their vehicle plates. Known as Bugs Matter, the survey, headed by NGOs Buglife and […]",
-   "img": ""
-  },
-  {
-   "id": "712b6d539a",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Conservation storytelling: lessons from the field",
-   "link": "https://news.mongabay.com/short-article/2026/12/conservation-storytelling-lessons-from-the-field/",
-   "data": "2026-12-28T10:20:19+00:00",
-   "desc": "What does it take to tell conservation stories from the field? For the past two years, reporter Izzy Sasada has been reporting for Mongabay, documenting the people, places and challenges shaping conservation across Southeast Asia. Her work has taken her across Malaysia, Singapore and Borneo. Over mangrove swamps, into deep jungle, and across rivers and […]",
-   "img": ""
   },
   {
    "id": "f2d77d275d",
@@ -549,18 +645,6 @@
    "img": ""
   },
   {
-   "id": "464911864b",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Tracking pregnant hammerheads reveals migration routes — and gaps in ocean protection",
-   "link": "https://news.mongabay.com/2026/12/tracking-pregnant-hammerheads-reveals-migration-routes-and-gaps-in-ocean-protection/",
-   "data": "2026-12-28T07:46:41+00:00",
-   "desc": "Scalloped hammerhead sharks are one of the ocean’s most recognizable inhabitants, yet exactly where these flat-faced creatures roam has remained mostly a mystery. But a new study has mapped the migration routes of dozens of likely pregnant scalloped hammerhead sharks (Sphyrna lewini) in the eastern tropical Pacific Ocean, from protected areas in the region’s outer […]",
-   "img": ""
-  },
-  {
    "id": "1445880b7e",
    "feed": "nasa-news",
    "fonte": "NASA",
@@ -570,18 +654,6 @@
    "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
    "data": "2026-12-28T05:05:00+00:00",
    "desc": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
-   "img": ""
-  },
-  {
-   "id": "0ef8fb451a",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Counting Down to 2027: Four",
-   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-   "data": "2026-12-28T05:01:00+00:00",
-   "desc": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
    "img": ""
   },
   {
@@ -658,14 +730,14 @@
   },
   {
    "id": "961650fe6a",
-   "feed": "nasa-news",
-   "fonte": "NASA",
+   "feed": "nasa-apod",
+   "fonte": "NASA APOD",
    "cat": "espaco",
    "lic": "pd",
-   "titulo": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+   "titulo": "Geminid Meteors over the Mangyu Waterfall",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
    "data": "2026-12-27T05:05:00+00:00",
-   "desc": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
+   "desc": "Explanation: Meteors have been flowing out from the constellation Gemini . This was expected, as mid-December is the time of the yearly Geminid Meteor Shower . Pictured here, over a hundred meteors were caught in successively added exposures taken over the night of December 14 and 15 before the Mangyu Waterfall in Yunnan Province , China . The constellation of Orion is visible on the lower left, while the faint band ",
    "img": ""
   },
   {
@@ -789,18 +861,6 @@
    "img": ""
   },
   {
-   "id": "ff13da812d",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
-   "link": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
-   "data": "2026-12-25T14:50:45+00:00",
-   "desc": "The state government of New South Wales in Australia has announced it will end logging in its public native hardwood forests by July 2030, and shift its timber production to softwood plantations. This transition is aimed at capping years of financial losses and mounting international scrutiny of Australia’s supply chains. In a statement released Dec. […]",
-   "img": ""
-  },
-  {
    "id": "61e809c51f",
    "feed": "gripped",
    "fonte": "Gripped",
@@ -813,18 +873,6 @@
    "img": ""
   },
   {
-   "id": "57cbe2cf6d",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Congo’s endangered gorillas get a ray of hope",
-   "link": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
-   "data": "2026-12-25T09:22:07+00:00",
-   "desc": "Lulingu was just 18 months old when she was taken from her family and sold into the illegal wildlife trade. After being rescued and rehabilitated, she was finally released into a small population of Grauer’s gorillas in Virunga National Park in Democratic Republic of Congo. Now successfully integrated into the group, Lulingu has given birth […]",
-   "img": ""
-  },
-  {
    "id": "65b5bea336",
    "feed": "explorersweb",
    "fonte": "ExplorersWeb",
@@ -834,18 +882,6 @@
    "link": "https://explorersweb.com/top-10-expeditions-of-2026-6-new-japanese-route-on-koz-sar/",
    "data": "2026-12-25T08:00:26+00:00",
    "desc": "In two weeks on the mountain, over 39 exposed pitches, the three-man team dealt with falls, injuries, loose rocks, and a deluge of running water.",
-   "img": ""
-  },
-  {
-   "id": "eef6f19add",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "‘Strange laughter’: Zanzibar’s small, furry elephant cousin could fall silent",
-   "link": "https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent/",
-   "data": "2026-12-25T07:04:29+00:00",
-   "desc": "Zoologist Hanna Rosti spends a lot of evenings listening to eastern tree hyrax calls. What she’s heard recently on Unguja, the main island in the Zanzibar archipelago, Tanzania, is worrying. Rosti is one of a number of scientists convinced that Zanzibar’s tree hyraxes, furry marmot-sized mammals related to elephants, are a distinct species from similar […]",
    "img": ""
   },
   {
@@ -1674,42 +1710,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm",
    "data": "2026-12-19T13:30:03+00:00",
    "desc": "Scientists have discovered that powerful volcanic eruptions likely triggered Earth's mysterious centuries-long cold periods by setting off a cascading series of climate disruptions. The findings reveal how a single eruption could potentially alter ocean currents, expand glaciers, and keep parts of the planet cold for generations.",
-   "img": ""
-  },
-  {
-   "id": "5f1627b64b",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "Wild Fish Can Tell Individual Divers Apart",
-   "link": "https://www.deeperblue.com/wild-fish-can-tell-individual-divers-apart/",
-   "data": "2026-12-19T06:00:00+00:00",
-   "desc": "A new study has found that wild seabream can tell individual scuba divers apart, even when both divers are wearing identical gear.",
-   "img": ""
-  },
-  {
-   "id": "74ab0f7bf7",
-   "feed": "nasa-apod",
-   "fonte": "NASA APOD",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Pinhole Panorama Solargraph",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-   "data": "2026-12-19T05:05:00+00:00",
-   "desc": "Explanation: The annual drift of the Sun's daily arc through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame. A metal can divided into four sections, each section consisting of a pinhole projecting an image on photographic paper, was u",
-   "img": ""
-  },
-  {
-   "id": "a04ae13b83",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Honeybee semen contains a secret weapon against a deadly parasite",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
-   "data": "2026-12-19T04:11:40+00:00",
-   "desc": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.",
    "img": ""
   },
   {
