@@ -2,6 +2,7 @@
 Só UMA conta mexe no Webflow, em `v1/`, em `worker/` e publica. É a que está nesta linha:
 
 **COM O BASTÃO: Conta 2 (chat WAS Inicial 83), por ordem do Alberto em 30/12/2026, 0h24. A Conta 1 parou.**
+**A Conta 2 (WAS Inicial 83) ASSUMIU em 30/12/2026, 00h47, de Brasília: cópia nova clonada, histórico conferido, nenhum "CMS gravar" rodando.**
 **Limpeza do histórico já feita? SIM, em 29/12/2026, às 8h41. Toda cópia do repositório anterior a esse horário tem de ser APAGADA e CLONADA de novo. Nunca `git pull` nem `--force` nela.**
 
 ## Regras

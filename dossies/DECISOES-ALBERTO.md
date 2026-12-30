@@ -1053,3 +1053,5 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 
 ## 30/12/2026, 0h24
 - **A Conta 2 assume TUDO a partir de agora, inclusive publicar** (chat WAS Inicial 83). A Conta 1 está com 87% dos tokens e só faz o que for essencial e inevitável no lançamento. Substitui a divisão de 29/12, 18h16. Dossiê: `DOSSIE-2026-12-30-0030.md`.
+- 30/12/2026, 00h47 (mensagem de abertura do WAS Inicial 83): "A CONTA 1 PAROU, PODE ASSUMIR". Autorizados: push neste repositório, até 2 assistentes em segundo plano, abrir links para pesquisar e conferir, e criar já na Conta 2 as duas tarefas agendadas de 31/12 (14h e 21h02), que só leem e avisam. As outras (Plantão, lembrete, Radar, limite de 100 itens) só depois que ele pausar as da Conta 1.
+- Site que recusa a leitura: não contornar, usar outra fonte.
