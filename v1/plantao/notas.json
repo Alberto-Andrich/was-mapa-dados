@@ -46,7 +46,8 @@
    "img": "77e0f30c5b",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/SOBREVVO_EM_RONDONIA_DIA_07-08-2020_%28FOTO_BRUNO_KELLY%29_%2862%29_%2850224604772%29.jpg/1920px-SOBREVVO_EM_RONDONIA_DIA_07-08-2020_%28FOTO_BRUNO_KELLY%29_%2862%29_%2850224604772%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Amazônia Real from Manaus AM, Brasil, Wikimedia Commons, CC BY 2.0"
+   "img_credito": "Amazônia Real from Manaus AM, Brasil, Wikimedia Commons, CC BY 2.0",
+   "foco": 50
   },
   {
    "id": "3035d8a744",
@@ -199,7 +200,8 @@
    "img": "7dc4f16a01",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Friendly_Green_Sea_Turtle_%2848940725538%29.jpg/1920px-Friendly_Green_Sea_Turtle_%2848940725538%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "LASZLO ILYES from Cleveland, Ohio, USA, Wikimedia Commons, CC BY 2.0"
+   "img_credito": "LASZLO ILYES from Cleveland, Ohio, USA, Wikimedia Commons, CC BY 2.0",
+   "foco": 50
   },
   {
    "id": "61a932a5bb",
@@ -269,7 +271,8 @@
      "ilustr": true,
      "arquivo": "File:Paraná River, Rosario (1).jpg"
     }
-   ]
+   ],
+   "foco": 4
   },
   {
    "id": "cc6381be69",

@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-29T21:55+00:00",
+ "gerado": "2026-12-30T02:53+00:00",
  "status": {
   "sd-sci": "ok 32 de 60",
   "sd-env": "ok 24 de 60",
@@ -16,10 +16,46 @@
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 2 de 15",
   "explorersweb": "ok 18 de 63",
-  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
+  "gripped": "ok 10 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "b4abf8d037",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Turkish Delights: Sport Climbing in Antalya",
+   "link": "https://gripped.com/profiles/turkish-delights-sport-climbing-in-antalya/",
+   "data": "2026-12-30T01:40:20+00:00",
+   "desc": "Here's everything you need to know about sport climbing in Antalya, Turkey, including Geyikbayırı and Çitdibi The post Turkish Delights: Sport Climbing in Antalya appeared first on Gripped Magazine .",
+   "img": ""
+  },
+  {
+   "id": "46b3f6ab00",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Mine expansion threatens to drown out marine soundscape for whales in Canadian Arctic, WWF warns",
+   "link": "https://news.mongabay.com/2026/12/mine-expansion-threatens-to-drown-out-marine-soundscape-for-whales-in-canadian-arctic-wwf-warns/",
+   "data": "2026-12-30T01:01:23+00:00",
+   "desc": "For now, ice, whale song, and the curious clicks and buzzes of narwhals dominate the underwater soundscape of Foxe Basin and Hudson Strait, south of Baffin Island in the Canadian territory of Nunavut. But that could change if a mine expansion goes ahead, said Sam Davin, senior specialist in marine conservation and shipping at WWF-Canada, […]",
+   "img": ""
+  },
+  {
+   "id": "31d1028681",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+   "data": "2026-12-29T23:18:10+00:00",
+   "desc": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
+   "img": ""
+  },
   {
    "id": "563251f0e3",
    "feed": "nasa-news",
@@ -513,6 +549,18 @@
    "img": ""
   },
   {
+   "id": "464911864b",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Tracking pregnant hammerheads reveals migration routes — and gaps in ocean protection",
+   "link": "https://news.mongabay.com/2026/12/tracking-pregnant-hammerheads-reveals-migration-routes-and-gaps-in-ocean-protection/",
+   "data": "2026-12-28T07:46:41+00:00",
+   "desc": "Scalloped hammerhead sharks are one of the ocean’s most recognizable inhabitants, yet exactly where these flat-faced creatures roam has remained mostly a mystery. But a new study has mapped the migration routes of dozens of likely pregnant scalloped hammerhead sharks (Sphyrna lewini) in the eastern tropical Pacific Ocean, from protected areas in the region’s outer […]",
+   "img": ""
+  },
+  {
    "id": "1445880b7e",
    "feed": "nasa-news",
    "fonte": "NASA",
@@ -801,18 +849,6 @@
    "img": ""
   },
   {
-   "id": "17028cbe25",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
-   "link": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
-   "data": "2026-12-25T07:00:39+00:00",
-   "desc": "SAN JUAN and BAYAMÓN, Puerto Rico — On July 3, 2025, a manatee surfaced in the fishing harbor of Le Moule, on the eastern coast of France’s Caribbean department of Guadeloupe. She was the first free-ranging manatee confirmed in Guadeloupe’s waters in about 100 years. She came with a history. She still wore a tracking […]",
-   "img": ""
-  },
-  {
    "id": "c10c022357",
    "feed": "nasa-apod",
    "fonte": "NASA APOD",
@@ -822,18 +858,6 @@
    "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
    "data": "2026-12-25T05:05:00+00:00",
    "desc": "Explanation: How does an angel get its wings ? In this case, it all starts with a star. The featured image shows a star forming region called Sharpless 2-106 ( S106 ), observed in visible light by NASA ’s Hubble Space Telescope and the Subaru Telescope in Hawaii (shown in red, brown, and blue). The purple dots are X-ray sources observed with NASA's Chandra X-ray Observatory . At the center there is a massive, hot sta",
-   "img": ""
-  },
-  {
-   "id": "7908311827",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
-   "link": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/",
-   "data": "2026-12-25T04:37:44+00:00",
-   "desc": "On Sept. 11, 2023, five Inuit hunters from Kugluktuk, a community in Nunavut in Canada’s north where some 1,300 people live, knocked on the doors of the local wildlife conservation office in panic. Their primary food source, the barren-ground caribou, seemed to be in danger. In the two weeks prior, they had hunted nine caribou […]",
    "img": ""
   },
   {
@@ -978,18 +1002,6 @@
    "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
    "data": "2026-12-24T05:05:00+00:00",
    "desc": "Explanation: Many lights on the Christmas Tree Star Cluster shine in X-rays . The featured image shows in false color - green, in this case - interstellar gas and dust of the star forming region NGC 2264 , in the constellation of Monoceros , the Unicorn . The colorful ornaments on the tree are young stars with ages from about one to five million years that were observed with NASA 's Chandra X-ray Observatory . (For a",
-   "img": ""
-  },
-  {
-   "id": "28e248d08d",
-   "feed": "gripped",
-   "fonte": "Gripped",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Canadian Chic Scott Worked with Clint Eastwood on The Eiger Sanction",
-   "link": "https://gripped.com/news/canadian-chic-scott-worked-with-clint-eastwood-on-the-eiger-sanction/",
-   "data": "2026-12-24T02:35:55+00:00",
-   "desc": "Order of Canada recipient, Chic Scott, worked behind the scenes with the safety crew and climbing doubles The post Canadian Chic Scott Worked with Clint Eastwood on The Eiger Sanction appeared first on Gripped Magazine .",
    "img": ""
   },
   {
@@ -1698,18 +1710,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
    "data": "2026-12-19T04:11:40+00:00",
    "desc": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.",
-   "img": ""
-  },
-  {
-   "id": "f6aa6395ef",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "How powerful forces near Japan helped rip Baja California away from Mexico",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
-   "data": "2026-12-19T02:35:19+00:00",
-   "desc": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation of the Gulf of California by 30 to 80 million years.",
    "img": ""
   },
   {
