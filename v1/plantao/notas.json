@@ -70,7 +70,8 @@
      "ilustr": true,
      "arquivo": "File:Anse aux Meadows, Newfoundland. (26493076757).jpg"
     }
-   ]
+   ],
+   "foco": 35
   },
   {
    "id": "31d1028681",
@@ -140,7 +141,8 @@
      "ilustr": true,
      "arquivo": "File:Complex Ophiocordyceps unilateralis (Zombie Ant Fungus).jpg"
     }
-   ]
+   ],
+   "foco": 50
   },
   {
    "id": "87446d46a3",
@@ -210,7 +212,8 @@
      "ilustr": true,
      "arquivo": "File:Terminal Salineiro no Rio Grande do Norte.jpg"
     }
-   ]
+   ],
+   "foco": 50
   },
   {
    "id": "46b3f6ab00",
@@ -350,7 +353,8 @@
      "ilustr": true,
      "arquivo": "File:Schleierwasserfall im Herbst I.jpg"
     }
-   ]
+   ],
+   "foco": 35
   },
   {
    "id": "ha-2026-12-30-2000",
