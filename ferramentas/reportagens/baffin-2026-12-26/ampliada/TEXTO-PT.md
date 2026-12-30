@@ -10,13 +10,15 @@ Nas últimas manhãs, o dia começava pelos pés. Antes de andar, Caleb McDaniel
 
 Eles tinham saído dali em 28 de maio. Agora era outubro, e a luz do dia encolhia depressa.
 
-<!-- FOTO: caminhada na neve sobre campo de pedras, nos últimos 160 km até Iqaluit -->
+<!-- F:pedras -->
 
 ## Uma ilha do tamanho da Espanha
 
 Baffin, ou Qikiqtaaluk em inuktitut, tem cerca de 507 mil km², área parecida com a da Espanha, e pouco mais de 13 mil habitantes. Mais da metade mora em Iqaluit. Os [inuítes](/world/inuit) viajam pela ilha de moto de neve, de quadriciclo, de barco, com cães e a pé, por caminhos que muitas famílias usam há gerações.
 
 Os dois escolheram as pernas, os esquis e o packraft, um bote inflável que cabe na mochila. Quando a terra acaba, ele vira barco. Quando a água acaba, volta a ser bagagem. A troca toma uns vinte minutos. Cerca de 20% do percurso foi de esqui; o resto se dividiu, meio a meio, entre caminhar e remar.
+
+<!-- I:modos -->
 
 É bom dizer o que a viagem não foi: uma circum-navegação completa. A rota corta penínsulas e deixa trechos de costa de fora. McDaniels contou ao site ExplorersWeb que esse nunca foi o plano. O desenho nasceu da vontade de passar por lugares bonitos, escolhidos em imagens de satélite.
 
@@ -30,7 +32,7 @@ Penfold é de Deer Isle, uma ilha do Maine, e aprendeu cedo a remar no mar. Em a
 
 A dupla se testou em 2024, com três meses e 1.200 km pelo sudoeste da Groenlândia. Para Baffin, passou meses entre mapas, imagens de satélite e conversas com quem conhecia a ilha.
 
-<!-- FOTO: os dois juntos, de rosto visível -->
+<!-- I:mapa -->
 
 ## De Iqaluit a Pangnirtung: esquiar de noite
 
@@ -42,7 +44,7 @@ Cada um puxava um trenó de plástico fino, do tipo que os esquiadores chamam de
 
 Houve um erro que custou caro. Partes de um remo escorregaram do trenó, e foi preciso voltar 16 km para buscá-las. Numa cachoeira congelada, a carga desceu devagar, parede abaixo. Nos rios gelados, apareceram caribus, raposas e uma doninha.
 
-<!-- FOTO: trenó carregado na neve da península de Hall, com os esquis amarrados por cima -->
+<!-- F:esquis -->
 
 Foram cerca de 320 km sobre esquis. Os 80 finais, no estreito de Cumberland, pediram os botes: o gelo do mar não deixava esquiar. A água estava cheia de blocos, com céu azul e uma multidão de aves marinhas. Sobrava tanta comida que os últimos jantares viraram banquete.
 
@@ -50,9 +52,7 @@ Na entrada do fiorde de Pangnirtung, os dois esvaziavam os packrafts na beira do
 
 É dessa região [Taqulittuq](/explorers/taqulittuq), a intérprete inuk que no século 19 viajou com o americano [Charles Francis Hall](/explorers/charles-francis-hall). Na primeira viagem de trenó dos três, com o marido dela, Ipiirvik, [quem sabia viver no gelo não era o explorador](/encounters/taqulittuq-ipiirvik-hall-baffin-1861).
 
-<!-- FOTO: packraft entre blocos de gelo no estreito de Cumberland -->
-
-<!-- INFO: a viagem etapa por etapa, com datas, dias, km publicados e o modo de cada trecho -->
+<!-- I:chao -->
 
 ## De Pangnirtung a Qikiqtarjuaq: a terra que nunca derrete
 
@@ -60,7 +60,8 @@ A segunda etapa foi a mais curta: 211 km em oito dias. Boa parte dela passa pelo
 
 O caminho natural entre as montanhas é o passo Akshayuk. Os dois cruzaram ali o Círculo Polar Ártico e subiram o rio Weasel, entre cachoeiras e morenas, os montes de pedra que as geleiras empurram. Passaram embaixo do pico Thor, com uma parede de cerca de 1.200 metros que costuma ser citada como a maior do mundo na vertical. Os inuítes têm nomes próprios para ele: Qaisualuk, "rocha enorme", e Kigutinnguaq, "parecido com um dente". Mais adiante, depois de dois lagos ainda congelados, foi o topo plano do monte Asgard que ganhou a preferência da dupla.
 
-<!-- FOTO: caminhante de mochila, com o pico Thor ao fundo, no passo Akshayuk -->
+<!-- F:thor -->
+<!-- F:asgard -->
 
 Com mochila leve e trilha batida, foi quase um passeio. Acabou nos vaus gelados do rio Owl e, de vez, no mar. O fiorde do outro lado tinha uns 80 km de gelo se desfazendo: placas firmes, depois poças, depois buracos. De traje seco e colete, a dupla pulava de uma placa a outra e enchia os botes quando o vão era largo. Caiu na água algumas vezes. Num fim de dia, chegou à margem remando em cima de blocos de gelo.
 
@@ -70,27 +71,32 @@ No solstício, dormiram 22 horas seguidas. Lá fora chovia e ventava. Quando abr
 
 **Qikiqtarjuaq**, "ilha grande", tem menos de 600 moradores e fica numa ilha ao lado de Baffin. Ali a dupla conheceu pesquisadores que testavam um jeito de engrossar o gelo do mar, bombeando água salgada para cima dele. Horas depois, os dois estavam num laboratório de luz verde, ajudando a processar amostras de gelo derretido em troca do jantar. A ideia também é testada em [Cambridge Bay](/world/cambridge-bay), a oeste, num projeto com a Universidade de Cambridge. Ainda é experiência, não solução.
 
-<!-- FOTO: travessia de placas de gelo no fiorde, de traje seco -->
+<!-- F:placas -->
+<!-- F:queda -->
 
 ## De Qikiqtarjuaq a Clyde River: dias de 33 horas
 
 Antes de sair, uma visita ao lixão. Com quilômetros de gelo liso pela frente, a dupla catou chapas de metal e montou dois trenós. No primeiro dia, funcionaram muito bem, com mais de 36 kg cada. No fim do segundo, estavam rachados, sem conserto. O que restou foi para a pilha de sucata de uma cabana, e a carga, para as costas. Logo adiante vinha um labirinto de cristas e buracos onde trenó nenhum passaria.
 
-<!-- FOTO: trenó de chapa do lixão sobre o gelo, com o sol baixo -->
+<!-- F:trenos -->
 
 No papel, era o trecho mais complicado, porque o gelo podia estar quebrado demais para andar e inteiro demais para remar. Foi melhor do que o esperado. Quase sempre havia água aberta ou placa firme, e os dois chegaram vários dias antes do previsto.
 
+<!-- F:calma -->
+
 O sol que não se punha embaralhou o relógio. Em dia nublado, era difícil saber se era meio-dia ou meia-noite. Os "dias" passaram a ter, em média, 33 horas: em 18 dias de calendário, couberam 13 de marcha. O mais longo teve quase 49 horas, com 25 em movimento e 24 dormindo enquanto o vento soprava contra.
+
+<!-- I:dia -->
 
 No oitavo dia, perto do cabo Hooper, três manchas brancas cresceram ao longe. Depois de tanta pedra confundida com urso, dessa vez eram mesmo: uma fêmea e dois filhotes. O vento levou até ela o cheiro das pessoas, e a mãe tirou os filhotes dali. Vieram também as primeiras morsas, uma coruja-das-neves, focas sem conta e, no meio da neblina, uma baleia-da-groenlândia. Em ilhotas isoladas no mar, cobertas de capim e musgo, moravam lebres.
 
 O tempo mudava sem pedir licença. Num dia, sob chuva gelada e neblina, em cima de uma placa que se desfazia, os dois sentiram a hipotermia rondar. Poucos dias depois, fez sol e nenhum vento, e resolveram nadar. Durou menos que um susto.
 
+<!-- F:cristas -->
+
 Já em terra, na beira de um fiorde, a dupla passou por mais de uma dúzia de ruínas de casas de pedra, algumas com a entrada ainda coberta por lajes. Não sabemos de quando são. Casas de inverno com base de pedra e corredor de entrada eram comuns entre os antepassados diretos dos inuítes de hoje, que os arqueólogos chamam de povo Thule. Alguém já morou ali, onde eles só estavam de passagem. Em Nunavut, mexer num sítio desses sem licença é proibido por lei.
 
 **Clyde River** é Kangiqtugaapik, "pequena enseada bonita". Faltavam mais de dois terços da volta.
-
-<!-- FOTO: ruínas de pedra na encosta do fiorde (usar só se a dupla e a comunidade acharem apropriado) -->
 
 ## De Clyde River a Pond Inlet: o remo que o rio levou
 
@@ -98,19 +104,23 @@ Os 547 km seguintes, em 22 dias, foram os dos fiordes. As paredes caem direto na
 
 No fiorde Gibbs, a dupla parou de remar e ficou à deriva. Em volta, passavam centenas de narvais, em fila, com as presas furando a superfície. Vinham respirar bem ao lado dos botes. Foram os animais que chegaram perto. Quem navega não deve fazer o contrário: no Canadá, a regra geral para embarcações é ficar a pelo menos 100 metros de baleias. Para morsas na água, também 100; no gelo, 200; em terra, 300, de junho a outubro. Dias depois, uma morsa quase saiu inteira do mar atrás de uma ave.
 
-<!-- FOTO: narvais no fiorde, com as presas à vista -->
+<!-- F:fiorde -->
 
 Mais ou menos na metade da etapa, a sorte virou num rio. Houve corredeira, gente na água e um remo de carbono que foi embora: o de Penfold. Os dois procuraram no rio e no fiorde. Nada.
 
 Baffin não tem árvores, mas o mar traz madeira da Sibéria, e os antigos inuítes já faziam remos de caiaque com ela. Os dois juntaram o que acharam na praia e passaram horas esculpindo. O remo de improviso ficou mais pesado e mais lento, mas aguentou mais de 160 km, até a troca, em Pond Inlet.
 
-<!-- FOTO: o remo de madeira, pronto ou sendo esculpido -->
+<!-- F:remo -->
 
 Também inventaram uma embarcação: os dois botes unidos por varas compridas. Demorava para montar, mas em água calma andava rápido. O vento mandava em tudo, até na comida. A favor, dobrava o avanço. Contra, parava a viagem, e a panela encolhia junto. Num dia ruim, desistiram de uma travessia longa e acamparam 3 km atrás de onde tinham começado.
 
+<!-- F:dupla -->
+
 A 16 km da vila, ao dobrar uma ponta, viram um urso-polar gordo, de pé nas pedras, ao sol.
 
-<!-- INFO: os encontros com animais, etapa por etapa -->
+<!-- F:urso -->
+
+<!-- I:bichos -->
 
 **Pond Inlet** é Mittimatalik, "onde Mittima está enterrado". Ali saiu uma decisão: cortar Arctic Bay. O remo pesado e um incômodo no tendão de Aquiles de Penfold tinham atrasado a marcha. Faltavam cinco semanas para o equinócio, e o caminho passou a ser direto para o sudoeste.
 
@@ -118,34 +128,34 @@ A 16 km da vila, ao dobrar uma ponta, viram um urso-polar gordo, de pé nas pedr
 
 Foram 480 km em 16 dias. As montanhas ficaram para trás e veio a tundra, baixa e barulhenta: grous, gansos-das-neves, caribus que não apareciam havia semanas. Tinha tanto mirtilo que, em certas horas, a marcha seguia de joelhos.
 
-<!-- FOTO: caminhada pela tundra a sudoeste de Pond Inlet -->
-
 No meio do nada, uma cidade de caminhões. A mina de ferro de Mary River funciona dia e noite, o ano inteiro, com mais de 800 pessoas. Fica em terra de propriedade inuíte, e o acordo de uso prevê comida, combustível e transporte para quem caça ou viaja por ali. Alguns trabalhadores deram à dupla uma montanha de comida, bem-vinda, porque o cardápio andava repetitivo.
 
 A mina também divide opiniões. A área era lugar de encontro e de caça ao caribu, segundo a Associação Inuíte Qikiqtani. Caçadores de Pond Inlet e Arctic Bay chegaram a bloquear a pista e a estrada em protesto contra a expansão, com medo de que mais navios afastassem os narvais. A empresa dizia que os animais se adaptariam. Em 2022, o órgão que avalia impactos em Nunavut foi contra o projeto.
 
 De volta ao mar, veio o estreito de Fury e Hecla. Num atalho de 150 metros por terra, os dois pisaram por um instante no continente americano. Mais algumas travessias, e estavam em **Igloolik**, ou Iglulik, "ali há uma casa", numa ilhota fora de Baffin. A primeira alegria foi uma máquina de lavar roupa. A anterior tinha sido onze semanas antes.
 
+<!-- F:espelho -->
+
 ## De Igloolik a Iqaluit: quarenta dias sem vila
 
 De Igloolik até Iqaluit não há onde reabastecer. São 1.130 km pelas contas da ExplorersWeb, 1.172 km pelas do diário da dupla. Eles partiram com 82 kg de comida para sete semanas: 15 kg de aveia, mais de 12 kg de granola, 7 kg de cranberry seco, 5 kg de chocolate.
 
-<!-- INFO: o peso nas costas e nos trenós, da terceira etapa à última -->
+<!-- I:comida -->
+<!-- I:peso -->
 
 Era peso demais para as costas, mas não para os botes. Nos primeiros 640 km, desceram a bacia de Foxe entre recifes, corredeiras de maré e morsas. A bacia é rasa, com 90 metros no ponto mais fundo, e em alguns cantos a maré sobe e desce até 9 metros. As corredeiras surgiam onde ninguém espera, a quilômetros da costa, em volta de recifes.
 
 Com vento a favor, os bastões de caminhada viravam mastros, e os panos de uma barraca velha, velas. Passaram dos 8 km/h. Um macho de morsa dormia na água, de cara para baixo, bufando de vez em quando. O vento levou os botes para longe sem que ele acordasse.
 
-<!-- FOTO: packrafts com as velas de pano de barraca -->
-
 Num dia de vendaval, presos em terra, os dois foram conhecer a estação de radar de Longstaff Bluff. Ela nasceu na linha DEW, a corrente de radares que Estados Unidos e Canadá ergueram nos anos 1950 para avisar de bombardeiros soviéticos. A obra deu empregos aos inuítes, quase sempre curtos, mudou o modo de vida de muitas famílias e deixou uma poluição que custou caro limpar. Nos anos 1990, o posto passou para a rede de radares que substituiu a linha. No meio da visita, uma voz saiu dos alto-falantes e mandou que os dois se identificassem. Foi um pulo.
+
+<!-- F:galhada -->
 
 Dezoito dias depois da partida, as mochilas foram para as costas, com três semanas de comida e roupa de inverno. Foi a carga mais pesada da viagem; a ExplorersWeb fala em mochilas de 41 a 50 kg, sem dizer em que trecho. Dois grandes lagos pouparam metade da caminhada final. Um deles é o Nettilling, o maior lago do mundo dentro de uma ilha, onde vivem focas. Uma nadou meia hora em volta dos botes, inspecionando tudo.
 
 Pouco depois, o respingo dos remos começou a congelar. Do cordame do bote de Penfold pendiam pingentes de gelo de quase 8 cm. A noite tinha voltado, e com ela a aurora.
 
-<!-- FOTO: aurora sobre a barraca, em praia de pedra -->
-<!-- FOTO: botes e luvas cobertos de gelo no lago Nettilling -->
+<!-- I:luz -->
 
 ## O vizinho que dormia
 
@@ -161,9 +171,11 @@ A viagem dependia de um calendário que ninguém controla. No oeste do estreito 
 
 Os boletins do serviço de gelo do Canadá e dos Estados Unidos ajudam a entender. O de 30 de junho previa, para o sudoeste da baía de Baffin, 80% ou mais do mar coberto no começo de julho. Em Pond Inlet, na segunda metade do mês, o gelo derreteu cerca de uma semana antes do normal: quando os dois chegaram, em agosto, a previsão era de mar livre, só com blocos à deriva. Na bacia de Foxe, o boletim de 14 de agosto registrou derretimento de uma a duas semanas mais rápido no norte e no oeste. A porta para o último trecho estava aberta.
 
-<!-- INFO: a água e o gelo em 2026, por região e quinzena, com a posição da dupla -->
+<!-- I:gelo -->
 
 Ela se fecharia logo. Em Iqaluit, a média de setembro é de 2,9 °C. A de outubro cai para 3,2 °C negativos, com 21 cm de neve no mês. Esse foi o prêmio e o preço da rota: um verão inteiro aproveitado até o último dia, e um pouco além.
+
+<!-- F:caribu -->
 
 ## O que eles foram medir
 
@@ -192,7 +204,7 @@ A WAS também tem laço com Baffin. Foi em Arctic Bay, no norte da ilha, que ter
 | **Comida na última partida** | 82 kg |
 | **"Dia" mais longo** | quase 49 horas: 25 em movimento, 24 dormindo |
 
-<!-- INFO: linha do tempo dos 145 dias, em marcha e nas vilas -->
+<!-- I:linha -->
 
 **Por que você pode ler outros números.** O Bowdoin College fala em 2.300 milhas (3.700 km), a distância prevista antes da partida. Várias reportagens deram 2.300 km, provável troca de milhas por quilômetros: as etapas previstas somavam 3.690 km. Ficamos com 3.262 km, o total publicado pela dupla no fim. E Arctic Bay, que aparece num relato de setembro, ficou fora: no diário, os dois contam que cortaram a vila por falta de tempo, e a ExplorersWeb confirma isso na lista das dez maiores.
 
@@ -208,7 +220,7 @@ O último acampamento, a uns 12 km da cidade, foi no mesmo ponto do primeiro. É
 
 Em 19 de outubro, Penfold mandou um e-mail à universidade: "Entramos em Iqaluit a pé hoje de manhã". Era a mesma cidade de onde tinham saído, quase cinco meses antes. A ExplorersWeb pôs a viagem entre as dez maiores expedições de 2026. Eles, antes de qualquer lista, atacaram as prateleiras do supermercado.
 
-<!-- FOTO: a chegada a Iqaluit, em 19 de outubro -->
+<!-- F:fim -->
 
 ## Gente e lugares desta história
 
