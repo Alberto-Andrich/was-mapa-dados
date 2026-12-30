@@ -1064,3 +1064,6 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 30/12, 10h53: crédito da foto da conversa em Horcones (relato do Aconcágua): "Tuna Mayer / WAS", dito por ele.
 - 30/12, 10h54: em 31/12, nos momentos antes e durante a abertura, ele vai trabalhar com a CONTA 1, e está economizando tokens lá para ter pelo menos uns 10%. Até lá, tudo se faz na Conta 2. MUDA o plano B de 30/12, 8h29, em que a Conta 1 só entrava se a Conta 2 parasse. A hora da passagem do bastão ainda não foi combinada.
 - 30/12, 10h55: o relato do Aconcágua sai primeiro SÓ NO ESPELHO, com a foto nova, para ele revisar no olho. O porteiro não muda agora; a mudança que libera no oficial está em `ferramentas/relatos/aconcagua/liberar-no-oficial.patch`, à espera do ensaio.
+- 30/12, 10h58: autorizado o ensaio da abertura como robô do GitHub (`.github/workflows/ensaio-abertura.yml`, só testa) e a conferência pelo navegador na nuvem. Com 0 falhas, publicar no espelho e no oficial: relato do Aconcágua, Hunza, K'gari e contato em francês. "A gente só não pode derrubar o porteiro."
+- 30/12, 11h01: Conta 2 com 59% dos tokens gastos; zera hoje, 30/12, às 21h. Fazer hoje tudo o que der até lá.
+- 30/12, 11h03: REGRA PERMANENTE (reforça a dos assistentes): o que ele pede vai para assistente em segundo plano, e a conversa principal fica sempre livre para responder na hora.

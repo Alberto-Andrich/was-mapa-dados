@@ -1,0 +1,41 @@
+# Ensaio da abertura (30/12/2026, autorizado pelo Alberto às 10h58). SÓ TESTA: não grava, não publica, não abre o portal.
+# Roda o Worker inteiro no simulador (miniflare), com relógio falso. À mão: aba Actions > "Ensaio da abertura" > Run workflow.
+# "remendo": arquivo .patch do repositório, aplicado só na cópia do robô, para ensaiar uma mudança ANTES de ela entrar no main.
+# Desfazer: apagar este arquivo.
+name: Ensaio da abertura
+on:
+  workflow_dispatch:
+    inputs:
+      remendo:
+        description: 'Caminho de um .patch do repositório (vazio = Worker de hoje)'
+        required: false
+        default: ''
+permissions:
+  contents: read
+concurrency: ensaio-abertura
+jobs:
+  ensaio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Remendo só na cópia
+        if: inputs.remendo != ''
+        env:
+          REMENDO: ${{ inputs.remendo }}
+        run: |
+          case "$REMENDO" in ferramentas/*.patch) ;; *) echo "remendo recusado"; exit 1;; esac
+          git apply --check "$REMENDO" && git apply "$REMENDO" && git diff --stat
+      - name: Simulador
+        run: mkdir -p /tmp/mf && cd /tmp/mf && npm init -y >/dev/null && npm i --no-audit --no-fund miniflare@4 && cp "$GITHUB_WORKSPACE/ferramentas/ensaio-abertura-2026-12-27/corpos-t.mjs" /tmp/mf/t.mjs
+      - name: Ensaio
+        run: |
+          ruim=0
+          for t in 1_virada 4_escondidas_e_desvios 5_remendos; do
+            MF=/tmp/mf WORKER=$PWD/worker node ferramentas/ensaio-abertura-2026-12-27/$t.mjs > /tmp/$t.txt 2>&1; c=$?
+            echo "== $t (saída $c)"; grep -iE 'falh|FALTA|erro|✗' /tmp/$t.txt | head -30 || true; tail -2 /tmp/$t.txt
+            [ $c = 0 ] || ruim=1; tail -1 /tmp/$t.txt | grep -qE '(^|[^0-9])0 falhas?' || ruim=1
+          done
+          exit $ruim
