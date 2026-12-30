@@ -1,25 +1,157 @@
 {
- "gerado": "2026-12-30T13:50+00:00",
+ "gerado": "2026-12-30T19:48+00:00",
  "status": {
-  "sd-sci": "ok 31 de 60",
+  "sd-sci": "ok 30 de 60",
   "sd-env": "ok 22 de 60",
   "conv": "ok 2 de 25",
   "mongabay": "ok 22 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 19 de 30",
-  "divemag": "ok 9 de 10",
+  "deeperblue": "ok 18 de 30",
+  "divemag": "ok 10 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 10 de 10",
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
-  "nasa-iotd": "ok 5 de 60",
+  "nasa-iotd": "ok 6 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 2 de 15",
-  "explorersweb": "ok 18 de 63",
+  "explorersweb": "ok 19 de 63",
   "gripped": "ok 10 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "495b3cf369",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+   "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "data": "2026-12-30T19:21:39+00:00",
+   "desc": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting […]",
+   "img": ""
+  },
+  {
+   "id": "ad163a8ce7",
+   "feed": "explorersweb",
+   "fonte": "ExplorersWeb",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Rakaposhi Climbers About to Begin; Broad Peak Update",
+   "link": "https://explorersweb.com/rakaposhi-climbers-about-to-begin-broad-peak-update/",
+   "data": "2026-12-30T19:21:29+00:00",
+   "desc": "A two-man team and a soloist are trudging through deep snow to Broad Peak, while a Pakistani-Swiss duo will soon set off for 7,788m Rakaposhi.",
+   "img": ""
+  },
+  {
+   "id": "8b187759e9",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+   "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+   "data": "2026-12-30T19:07:59+00:00",
+   "desc": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® […]",
+   "img": ""
+  },
+  {
+   "id": "0030d0c9cb",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Cacti, the plants built for drought, can’t cope with climate extremes",
+   "link": "https://news.mongabay.com/2026/12/cacti-the-plants-built-for-drought-are-running-out-of-ways-to-cope-with-climate-extremes/",
+   "data": "2026-12-30T17:56:23+00:00",
+   "desc": "Across the U.S. Southwest, cacti that have evolved to survive the desert are dying. Drought has already caused large-scale die-offs of chollas, prickly pears, and even the iconic saguaros in the state of Arizona, according to Brian Enquist, a plant ecology professor at the University of Arizona. The deaths rarely come all at once. One […]",
+   "img": ""
+  },
+  {
+   "id": "20517c993e",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Brittany Goris on Hard Trad Climbs and Dreaming Big",
+   "link": "https://gripped.com/profiles/brittany-goris-on-hard-trad-climbs-and-dreaming-big/",
+   "data": "2026-12-30T17:10:15+00:00",
+   "desc": "American climber Brittany Goris recently climbed Greenspit 5.14a trad in Italy. We caught up with her to talk about pushing limits, chasing hard cracks and more The post Brittany Goris on Hard Trad Climbs and Dreaming Big appeared first on Gripped Magazine .",
+   "img": ""
+  },
+  {
+   "id": "dba347fa5e",
+   "feed": "nasa-iotd",
+   "fonte": "NASA Image of the Day",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "Snowy Chicago",
+   "link": "https://www.nasa.gov/image-detail/iss075e0327335/",
+   "data": "2026-12-30T16:36:00+00:00",
+   "desc": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this photograph taken from the International Space Station as it orbited 259 miles above Earth.",
+   "img": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg"
+  },
+  {
+   "id": "a1e43c3423",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "Snowy Chicago",
+   "link": "https://www.nasa.gov/image-article/snowy-chicago/",
+   "data": "2026-12-30T16:33:12+00:00",
+   "desc": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. […]",
+   "img": ""
+  },
+  {
+   "id": "ca3ad27f19",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Life on Mars could be hiding just millimeters beneath the surface",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+   "data": "2026-12-30T15:49:22+00:00",
+   "desc": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
+   "img": ""
+  },
+  {
+   "id": "10fcf36b1d",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Laura Rogora Climbs Another 5.15 and Sends New 5.14d",
+   "link": "https://gripped.com/news/laura-rogora-climbs-another-5-15-and-sends-new-5-14d/",
+   "data": "2026-12-30T15:24:07+00:00",
+   "desc": "Plus here are Laura Rogora's 32 hardest rock climbs of the year The post Laura Rogora Climbs Another 5.15 and Sends New 5.14d appeared first on Gripped Magazine .",
+   "img": ""
+  },
+  {
+   "id": "ec52f4209f",
+   "feed": "divemag",
+   "fonte": "DIVE Magazine",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "Swiss dive instructor acquitted after fatal 2018 Lake Thun training dive",
+   "link": "https://divemagazine.com/scuba-diving-news/swiss-dive-instructor-acquitted-lake-thun-fatal-training-dive",
+   "data": "2026-12-30T14:16:27+00:00",
+   "desc": "Switzerland’s Federal Supreme Court has acquitted a scuba diving instructor of negligent homicide following the death of a fellow instructor […] The post Swiss dive instructor acquitted after fatal 2018 Lake Thun training dive appeared first on DIVE Magazine .",
+   "img": ""
+  },
+  {
+   "id": "a82d9704fa",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+   "data": "2026-12-30T13:40:21+00:00",
+   "desc": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
+   "img": ""
+  },
   {
    "id": "e94c6b1b5c",
    "feed": "mongabay",
@@ -62,7 +194,7 @@
    "fonte": "Mongabay",
    "cat": "terra",
    "lic": "cc-by-nd",
-   "titulo": "Millions of skate eggs reveal remarkable deep-sea nurseries off Canada",
+   "titulo": "Millions of skate eggs reveal remarkable deep-sea nurseries off western Canada",
    "link": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
    "data": "2026-12-30T06:10:50+00:00",
    "desc": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and how a collaborative project is uncovering the secrets of the deep. VICTORIA, Canada — Cherisse Du Preez, a marine biologist with Fisheries and Oceans Canada, […]",
@@ -537,30 +669,6 @@
    "img": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg"
   },
   {
-   "id": "1f716324e2",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-   "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-   "data": "2026-12-28T15:25:51+00:00",
-   "desc": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
-   "img": ""
-  },
-  {
-   "id": "bece170f3a",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Webb Telescope Brings Hidden Stars to Light",
-   "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-   "data": "2026-12-28T15:13:01+00:00",
-   "desc": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
-   "img": ""
-  },
-  {
    "id": "6cd406074f",
    "feed": "gripped",
    "fonte": "Gripped",
@@ -582,18 +690,6 @@
    "link": "https://news.mongabay.com/short-article/2026/12/women-farmers-in-india-revive-threatened-himalayan-medicinal-plants/",
    "data": "2026-12-28T13:51:10+00:00",
    "desc": "In the Indian Himalayas, some women farmers are cultivating rare and threatened medicinal herbs to restore high-elevation species that are declining in the wild, reports contributor Swati Thapa for Mongabay. In the northern state of Uttarakhand, herbs like kutki (Picrorhiza kurroa) grow in alpine meadows (bugyals) at elevations of 2,000 meters (about 6,600 feet) or […]",
-   "img": ""
-  },
-  {
-   "id": "8365dbce00",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "H&M, Zara and other major fashion brands linked to Indonesian deforestation through popular textile fabric",
-   "link": "https://news.mongabay.com/2026/12/adidas-zara-and-other-major-fashion-brands-linked-to-indonesian-deforestation-through-popular-textile-fabric/",
-   "data": "2026-12-28T13:30:36+00:00",
-   "desc": "Environmental groups have criticized Royal Golden Eagle (RGE) Pte. Ltd., one of the world’s largest manufacturers of the popular plant-based textile viscose rayon, after one of its subsidiaries was found working with suppliers who deforested parts of Indonesia. A Mongabay review of import records, company websites and corporate sustainability documents shows major brands including Old […]",
    "img": ""
   },
   {
@@ -646,14 +742,14 @@
   },
   {
    "id": "1445880b7e",
-   "feed": "nasa-news",
-   "fonte": "NASA",
+   "feed": "nasa-apod",
+   "fonte": "NASA APOD",
    "cat": "espaco",
    "lic": "pd",
-   "titulo": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+   "titulo": "Moon Corona, Halo, and Arcs over Manitoba",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
    "data": "2026-12-28T05:05:00+00:00",
-   "desc": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
+   "desc": "Explanation: Yes, but could you get to work on time if the Moon looked like this? As the photographer was preparing to drive to work, refraction , reflection , and even diffraction of moonlight from millions of falling ice crystals turned the familiar icon of our Moon into a menagerie of other-worldly halos and arcs . The featured scene was captured with three combined exposures in 2020 on a cold winter morning in Ma",
    "img": ""
   },
   {
@@ -909,18 +1005,6 @@
    "img": ""
   },
   {
-   "id": "cb59972da2",
-   "feed": "gripped",
-   "fonte": "Gripped",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "15 Tips for Bouldering in the Cold",
-   "link": "https://gripped.com/profiles/15-tips-for-bouldering-in-the-cold/",
-   "data": "2026-12-24T20:10:37+00:00",
-   "desc": "When the opportunity strikes, get outside and take advantage of that perfect cold weather friction with these tips The post 15 Tips for Bouldering in the Cold appeared first on Gripped Magazine .",
-   "img": ""
-  },
-  {
    "id": "6123bb61a7",
    "feed": "sd-sci",
    "fonte": "ScienceDaily",
@@ -930,18 +1014,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
    "data": "2026-12-24T17:40:53+00:00",
    "desc": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepare for a potentially devastating disaster.",
-   "img": ""
-  },
-  {
-   "id": "7f1a53a75d",
-   "feed": "gripped",
-   "fonte": "Gripped",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Seb Bouin Makes First Ascent of Kairos 5.15c in China",
-   "link": "https://gripped.com/news/seb-bouin-makes-first-ascent-of-kairos-5-15c-in-china/",
-   "data": "2026-12-24T17:26:51+00:00",
-   "desc": "Seb Bouin closes out 2026 by climbing what is now the hardest rock climb in Asia The post Seb Bouin Makes First Ascent of Kairos 5.15c in China appeared first on Gripped Magazine .",
    "img": ""
   },
   {
@@ -1110,18 +1182,6 @@
    "link": "https://explorersweb.com/jost-kobusch-stops-short-of-camp-1-on-everest-west-ridge/",
    "data": "2026-12-23T14:56:27+00:00",
    "desc": "Jost Kobusch finally started up Everest today, bound for Camp 1 at 5,700m -- but his tracker locates him slightly lower than planned.",
-   "img": ""
-  },
-  {
-   "id": "978de1371f",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
-   "data": "2026-12-23T12:41:56+00:00",
-   "desc": "The James Webb Space Telescope has uncovered the most distant Little Red Dot ever discovered, dating back to just 400 to 500 million years after the Big Bang. These mysterious cosmic objects may represent an early stage in the formation of supermassive black holes. The discovery offers a rare glimpse into the infant universe and could help explain how enormous black holes grew so astonishingly quickly.",
    "img": ""
   },
   {
@@ -1638,54 +1698,6 @@
    "link": "https://www.deeperblue.com/gmso-wins-noaa-fisheries-research-contract-its-first-federal-prime-award/",
    "data": "2026-12-20T02:00:00+00:00",
    "desc": "Greenwater Marine Sciences Offshore (GMSO) has been awarded its first prime NOAA Fisheries research contract.",
-   "img": ""
-  },
-  {
-   "id": "01b5c1c2d9",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "World’s Largest Tropical Marine Forest Mapped",
-   "link": "https://www.deeperblue.com/worlds-largest-tropical-marine-forest-mapped/",
-   "data": "2026-12-19T18:00:00+00:00",
-   "desc": "Brazilian scientists have mapped what they describe as the world's largest known tropical marine forest, covering at least 14,500 square km (5,598 square miles) of seabed.",
-   "img": ""
-  },
-  {
-   "id": "ec039b7c27",
-   "feed": "sd-env",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Rising seas are quietly swallowing thousands of acres of American farmland",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261213035457.htm",
-   "data": "2026-12-19T15:04:49+00:00",
-   "desc": "Ghost forests have become striking symbols of rising seas, but coastal farmland may be disappearing even faster. Researchers discovered that saltwater intrusion is transforming farmland into marshland at nearly twice the rate observed in forests, with approximately 25,000 acres of agricultural land lost across the Chesapeake and Delaware Bay watersheds between 1984 and 2022.",
-   "img": ""
-  },
-  {
-   "id": "ada98ff0ad",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "South Pole Telescope reveals the clearest map yet of the invisible universe",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
-   "data": "2026-12-19T14:39:40+00:00",
-   "desc": "Using ancient light from the Big Bang, scientists have created their most sensitive map yet of how matter is distributed across the universe. The remarkable achievement could unlock secrets about dark matter, mysterious particles, and the earliest moments of cosmic history.",
-   "img": ""
-  },
-  {
-   "id": "ce62a9e9af",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Mars may still be capable of supporting life today, scientists say",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm",
-   "data": "2026-12-19T13:56:59+00:00",
-   "desc": "Mars repeatedly experienced conditions capable of supporting life over billions of years, alternating between warm, wet environments and cold, dry landscapes. Scientists are now exploring whether hidden pockets of habitability could persist today, raising intriguing possibilities for the discovery of Martian life.",
    "img": ""
   },
   {
