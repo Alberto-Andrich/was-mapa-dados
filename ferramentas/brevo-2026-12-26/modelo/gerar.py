@@ -7,6 +7,7 @@ SITE = 'https://www.worldadventuresociety.org'
 IMG = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/home/mapa-capa-v2-og-1200.jpg'
 MAPA, GUIAS, FOTO = '/world/adventure-map', '/guias-de-destino', '/world/one-photo-one-story'
 ENDERECO = 'Rua Professor Estevão Pinto, 680 / 201-C, Serra, Belo Horizonte, MG, 30220-060, Brasil'
+PAIS = {'pt': 'Brasil', 'en': 'Brazil', 'es': 'Brasil', 'fr': 'Brésil'}   # 29/12: antes, rodar o gerador punha Brasil no inglês e no francês
 
 T = {
  'pt': dict(lang='pt-BR', base='', assunto='O novo portal da WAS está no ar',
@@ -17,7 +18,7 @@ T = {
   h2='O que você encontra',
   n=['destinos de aventura', 'grandes exploradores', 'rotas e caminhos no mapa'],
   p2='E também reportagens, notícias, livros, galerias de fotos e filmes.',
-  p3='Conteúdo próprio em 4 idiomas: português, inglês, espanhol e francês.',
+  p3='Conteúdo próprio em 4 idiomas: inglês, português, espanhol e francês.',
   botao='Entrar no portal', h3='Três caminhos para começar',
   a=[('Mapa da aventura', 'Um mapa-múndi vivo para girar, aproximar e descobrir.'),
      ('Guias de destino', 'Parques, montanhas, mares e caminhos pelo mundo.'),
@@ -29,19 +30,19 @@ T = {
  'en': dict(lang='en', base='/en', assunto='The new WAS website is live',
   previa='The Adventure Map, 500+ destinations and 300+ great explorers, in 4 languages.',
   ver='View in browser', h1='The new WAS website is live',
-  p1='You asked us to let you know, and the day has come: the new World Adventure Society website is open. It is our gift to round off 10 years of activity.',
+  p1='You asked us to let you know, and the day has come: the new World Adventure Society website is open. It is our gift to mark 10 years of activity.',
   alt='World map with the symbols of the Adventure Map', cred='Image: Adventure Map, World Adventure Society.',
   h2='What you will find',
   n=['adventure destinations', 'great explorers', 'routes and trails on the map'],
   p2='Plus feature stories, news, books, photo galleries and films.',
-  p3='Original content in 4 languages: Portuguese, English, Spanish and French.',
+  p3='Original content in 4 languages: English, Portuguese, Spanish and French.',
   botao='Visit the website', h3='Three ways to start',
   a=[('The Adventure Map', 'A living world map to spin, zoom and discover.'),
      ('Destination guides', 'Parks, mountains, seas and trails around the world.'),
      ('One photo, one story', 'Photos by adventurers and the story behind each one.')],
   seg='Before you set off, check conditions with local authorities and guides. Along the way, respect nature and the people who live there.',
   fim='Happy adventures,',
-  porque='You are receiving this e-mail because you signed up on the WAS website for the launch notice and the newsletters.',
+  porque='You are receiving this e-mail because you signed up on the WAS website to receive the launch announcement and our newsletters.',
   sair='Unsubscribe'),
  'es': dict(lang='es', base='/es', assunto='El nuevo portal de la WAS ya está en línea',
   previa='Mapa de la aventura, 500+ destinos y 300+ grandes exploradores, en 4 idiomas.',
@@ -51,7 +52,7 @@ T = {
   h2='Lo que vas a encontrar',
   n=['destinos de aventura', 'grandes exploradores', 'rutas y caminos en el mapa'],
   p2='Y también reportajes, noticias, libros, galerías de fotos y películas.',
-  p3='Contenido propio en 4 idiomas: portugués, inglés, español y francés.',
+  p3='Contenido propio en 4 idiomas: inglés, portugués, español y francés.',
   botao='Entrar en el portal', h3='Tres caminos para empezar',
   a=[('Mapa de la aventura', 'Un mapamundi vivo para girar, acercar y descubrir.'),
      ('Guías de destino', 'Parques, montañas, mares y caminos de todo el mundo.'),
@@ -66,11 +67,11 @@ T = {
   p1='Vous nous aviez demandé de vous prévenir, et le jour est arrivé\u00a0: le nouveau portail de la World Adventure Society est ouvert. C’est notre cadeau pour clore 10 ans d’activité.',
   alt='Carte du monde avec les symboles de la carte de l’aventure', cred='Image\u00a0: Carte de l’aventure, World Adventure Society.',
   h2='Ce que vous y trouverez',
-  n=['destinations d’aventure', 'grands explorateurs', 'routes et chemins sur la carte'],
+  n=['destinations d’aventure', 'grands explorateurs', 'itinéraires et sentiers sur la carte'],
   p2='Et aussi des reportages, des actualités, des livres, des galeries de photos et des films.',
-  p3='Contenu original en 4 langues\u00a0: portugais, anglais, espagnol et français.',
+  p3='Contenu original en 4 langues\u00a0: anglais, portugais, espagnol et français.',
   botao='Découvrir le portail', h3='Trois pistes pour commencer',
-  a=[('La carte de l’aventure', 'Une carte du monde vivante à tourner, à agrandir et à explorer.'),
+  a=[('La carte de l’aventure', 'Une carte du monde vivante à faire tourner, à agrandir et à explorer.'),
      ('Guides de destination', 'Parcs, montagnes, mers et sentiers du monde entier.'),
      ('Une photo, une histoire', 'Des photos d’aventuriers et l’histoire de chacune.')],
   seg='Avant de partir, vérifiez les conditions auprès des autorités et des guides locaux. En chemin, respectez la nature et ceux qui y vivent.',
@@ -172,6 +173,6 @@ def txt(t):
 
 if __name__ == '__main__':
     for g, t in T.items():
-        open(f'{AQUI}/abertura-{g}.html', 'w', encoding='utf-8').write(html(t))
-        open(f'{AQUI}/abertura-{g}.txt', 'w', encoding='utf-8').write(txt(t))
+        open(f'{AQUI}/abertura-{g}.html', 'w', encoding='utf-8').write(html(t).replace(ENDERECO, ENDERECO[:-6] + PAIS[g]))
+        open(f'{AQUI}/abertura-{g}.txt', 'w', encoding='utf-8').write(txt(t).replace(ENDERECO, ENDERECO[:-6] + PAIS[g]))
         print(g, len(t['assunto']), len(t['previa']), t['assunto'], '|', t['previa'])

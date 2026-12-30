@@ -1,6 +1,6 @@
 THE NEW WAS WEBSITE IS LIVE
 
-You asked us to let you know, and the day has come: the new World Adventure Society website is open. It is our gift to round off 10 years of activity.
+You asked us to let you know, and the day has come: the new World Adventure Society website is open. It is our gift to mark 10 years of activity.
 
 WHAT YOU WILL FIND
 - 500+ adventure destinations
@@ -8,7 +8,7 @@ WHAT YOU WILL FIND
 - 300+ routes and trails on the map
 
 Plus feature stories, news, books, photo galleries and films.
-Original content in 4 languages: Portuguese, English, Spanish and French.
+Original content in 4 languages: English, Portuguese, Spanish and French.
 
 Visit the website:
 https://www.worldadventuresociety.org/en
@@ -33,7 +33,7 @@ Happy adventures,
 World Adventure Society
 
 ---
-You are receiving this e-mail because you signed up on the WAS website for the launch notice and the newsletters.
+You are receiving this e-mail because you signed up on the WAS website to receive the launch announcement and our newsletters.
 
 Unsubscribe:
 {{ unsubscribe }}

@@ -1,3 +1,5 @@
+> **Para montar e enviar, siga `ferramentas/conta2-c/passada-i/BREVO-PASSO-A-PASSO.md`. Este arquivo é só referência.**
+
 # E-mail da abertura do portal: como colar, testar e enviar
 
 Escrito em 26/12/2026. Nada foi enviado. Os nomes dos botões estão em inglês, como na ajuda da Brevo; na sua tela podem aparecer em português.
