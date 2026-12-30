@@ -1,0 +1,13 @@
+<script id="was-form-i18n">/* WAS formulario Fale com a WAS 1.1 (30/12/2026): placeholders, botao e dicas nos 4 idiomas */
+(function(){var p=location.pathname,L=/^\/en(\/|$)/.test(p)?'en':/^\/es(\/|$)/.test(p)?'es':/^\/fr(\/|$)/.test(p)?'fr':'pt';
+var T={pt:{Nome:'Seu nome completo',Email:'voce@exemplo.com',Cel:'Com DDI e DDD, ex.: +55 11 91234-5678',Msg:'Conte para a gente como podemos ajudar.',btn:'Enviar mensagem',wait:'Enviando...'},
+en:{Nome:'Your full name',Email:'you@example.com',Cel:'With country and area code, e.g. +1 212 555 0123',Msg:'Tell us how we can help.',btn:'Send message',wait:'Sending...'},
+es:{Nome:'Tu nombre completo',Email:'tu@ejemplo.com',Cel:'Con código de país y de área, ej.: +34 612 345 678',Msg:'Cuéntanos cómo podemos ayudarte.',btn:'Enviar mensaje',wait:'Enviando...'},
+fr:{Nome:'Votre nom complet',Email:'vous@exemple.com',Cel:'Avec l’indicatif du pays, ex. : +33 6 12 34 56 78',Msg:'Dites-nous comment nous pouvons vous aider.',btn:'Envoyer le message',wait:'Envoi...'}}[L];
+var f=document.getElementById('wf-form-Contato-do-Site');if(!f)return;
+function s(n,v,a){var e=f.querySelector('[name="'+n+'"]');if(e){e.placeholder=v;if(a)e.setAttribute('autocomplete',a);}}
+s('Nome',T.Nome,'name');s('E-mail',T.Email,'email');s('Celular',T.Cel,'tel');s('Mensagem',T.Msg);
+var c=f.querySelector('[name="Celular"]');if(c){c.removeAttribute('required');c.setAttribute('inputmode','tel');c.setAttribute('aria-describedby','fx-cel-dica');}
+var b=f.querySelector('input[type=submit]');if(b){b.value=T.btn;b.setAttribute('data-wait',T.wait);}
+})();</script>
+<script src="https://was-mapa-dados.albertoandrich.workers.dev/v1/site/endereco-1.0.0.js" defer></script>

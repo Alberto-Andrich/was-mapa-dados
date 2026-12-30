@@ -15,3 +15,5 @@ Só UMA conta mexe no Webflow, em `v1/`, em `worker/` e publica. É a que está 
 ## Estado (quem está com o bastão mantém em dia)
 Ver `dossies/DOSSIE-2026-12-30-0030.md`, parte 3. Nada ficou no meio: nenhuma fila rodando, nenhuma publicação pela metade.
 A Conta 1 só volta a mexer se o Alberto pedir lá; antes, a Conta 2 termina o que estiver fazendo e troca a linha acima.
+**30/12, 9h24 (Conta 2):** gravado no Webflow e AINDA NÃO PUBLICADO: Hunza (`seguranca-30-12.json`), K'gari (`kgari-2026-12-30.json` e `conta2i-kgari-campos.json`) e o francês do formulário de Contato (cópia de antes em `backup-webflow/contato-rodape-2026-12-30/`). Falta: publicar espelho, conferir pelo Chrome, oficial 2 vezes. Espera a ligação com o computador do Alberto.
+Ensaio da abertura: não rodou nesta conta, porque o miniflare não está instalado e a rede daqui não permite instalar. Nada mudou em `worker/` desde o último, 29/12, 23h10.
