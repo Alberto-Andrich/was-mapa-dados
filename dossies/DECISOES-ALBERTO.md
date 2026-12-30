@@ -1077,3 +1077,5 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 30/12, 20h15: BAFFIN APROVADA por ele: texto e fotos. Mapa com a rota visto por ele no computador e no celular. Ícone polar: mantém. Crédito das fotos: fica "Caleb McDaniels e Henry Penfold" até a dupla confirmar; ele manda a página para os dois revisarem. Pode ir ao oficial.
 - 30/12, 20h15: outras páginas que devem abrir com imagem: concorda com a ordem (Baffin, depois a lista), que pode mudar no percurso; ele vai rever o site e dizer quais, além de Serviços. Conta 2 com 61% dos tokens gastos.
 - 30/12, 20h28: Baffin aprovada publicada no OFICIAL (2 vezes, 100 s entre elas), atrás da contagem. À espera dele: 4 ajustes de corte (galhada 50% 100%, remo 50% 0%, placas 50% 80%, fiorde 50% 80%), no dicionário FOCO de montar2.py.
+- 30/12, 20h42: BAFFIN, cortes pedidos por ele: barco azul inteiro (placas 80%), pés e um pouco de chão (fiorde 85%), topo dos remos (remo 0%), mar parado 15% para cima (espelho 86%), chifres inteiros com a lua (galhada 100%).
+- 30/12, 20h42: AUTORIZADA, para depois das 21h, a lista das páginas que abrem com texto, para ele revisar.

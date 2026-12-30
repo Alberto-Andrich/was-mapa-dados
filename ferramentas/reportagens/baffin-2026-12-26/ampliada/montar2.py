@@ -39,7 +39,7 @@ F = {  # chave: (alt, legenda)
 assert set(F) == set(MED)
 I = {'modos': info.modos, 'mapa': lambda l: m.mapa(l) + info.etapas(l), 'chao': info2.chao, 'dia': info.dia49, 'bichos': info2.bichos, 'comida': info.comida, 'peso': info2.peso, 'luz': info.claridade, 'gelo': info2.gelo, 'linha': info2.linha}
 PONTO = [m.LEI[-1]]
-FOCO = {}  # ajuste do corte 17:9 por chave de foto, "horizontal vertical". Ex.: {'urso': '50% 30%'}. O que não está aqui fica no centro.
+FOCO = {'placas': '50% 80%', 'fiorde': '50% 85%', 'remo': '50% 0%', 'espelho': '50% 86%', 'galhada': '50% 100%'}  # pedidos do Alberto, 30/12, 20h42 · ajuste do corte 17:9 por chave de foto, "horizontal vertical". Ex.: {'urso': '50% 30%'}. O que não está aqui fica no centro.
 FOCO_PADRAO = '50% 50%'; assert set(FOCO) <= set(F)
 # Fotos na coluna central do site (1440 px; as margens negativas desfazem os 30 px de respiro da .dw-wrap; no celular, a coluna). O corte é só do CSS.
 CSSF = '''<style>.dw-wrap>figure.dw-fig.baf-foto{max-width:none!important;width:auto!important;margin:0 -30px 30px!important}
