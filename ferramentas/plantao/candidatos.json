@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-30T19:48+00:00",
+ "gerado": "2026-12-30T21:07+00:00",
  "status": {
   "sd-sci": "ok 30 de 60",
   "sd-env": "ok 22 de 60",
@@ -20,6 +20,30 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "b8d2785689",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "What birds teach us about Colombia’s dry forest recovery after fire",
+   "link": "https://news.mongabay.com/2026/12/what-birds-teach-us-about-colombias-dry-forest-recovery-after-fire/",
+   "data": "2026-12-30T20:46:45+00:00",
+   "desc": "In the tropical dry forest of Honda, department of Tolima, central Colombia, bird songs echo along the trail. If they are not around, vegetation remains silent. Thick-trunked trees shelter mammals such as margays and deer in some areas; in others, fires have left behind hollow, charred trunks and few signs of wildlife. Between Aug. 19 […]",
+   "img": ""
+  },
+  {
+   "id": "d136d3510a",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "2026 NASA Engineering & Safety Center Honor Awards",
+   "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+   "data": "2026-12-30T20:20:27+00:00",
+   "desc": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In recogn",
+   "img": ""
+  },
   {
    "id": "495b3cf369",
    "feed": "nasa-news",
@@ -609,18 +633,6 @@
    "img": ""
   },
   {
-   "id": "7a31939b71",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-   "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-   "data": "2026-12-28T20:58:44+00:00",
-   "desc": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations […]",
-   "img": ""
-  },
-  {
    "id": "74ff34d002",
    "feed": "gripped",
    "fonte": "Gripped",
@@ -678,18 +690,6 @@
    "link": "https://gripped.com/profiles/cubas-hidden-rock-climbing-paradise/",
    "data": "2026-12-28T15:00:27+00:00",
    "desc": "The following story appeared in Gripped magazine in April 2025 The post Cuba’s Hidden Rock Climbing Paradise appeared first on Gripped Magazine .",
-   "img": ""
-  },
-  {
-   "id": "dcf6298e6f",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Women farmers in India revive threatened Himalayan medicinal plants",
-   "link": "https://news.mongabay.com/short-article/2026/12/women-farmers-in-india-revive-threatened-himalayan-medicinal-plants/",
-   "data": "2026-12-28T13:51:10+00:00",
-   "desc": "In the Indian Himalayas, some women farmers are cultivating rare and threatened medicinal herbs to restore high-elevation species that are declining in the wild, reports contributor Swati Thapa for Mongabay. In the northern state of Uttarakhand, herbs like kutki (Picrorhiza kurroa) grow in alpine meadows (bugyals) at elevations of 2,000 meters (about 6,600 feet) or […]",
    "img": ""
   },
   {
