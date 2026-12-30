@@ -1067,3 +1067,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 30/12, 10h58: autorizado o ensaio da abertura como robô do GitHub (`.github/workflows/ensaio-abertura.yml`, só testa) e a conferência pelo navegador na nuvem. Com 0 falhas, publicar no espelho e no oficial: relato do Aconcágua, Hunza, K'gari e contato em francês. "A gente só não pode derrubar o porteiro."
 - 30/12, 11h01: Conta 2 com 59% dos tokens gastos; zera hoje, 30/12, às 21h. Fazer hoje tudo o que der até lá.
 - 30/12, 11h03: REGRA PERMANENTE (reforça a dos assistentes): o que ele pede vai para assistente em segundo plano, e a conversa principal fica sempre livre para responder na hora.
+- 30/12, 11h08: ensaio da abertura no GitHub com a mudança do Aconcágua: 2539, 5285 e 55 certos, 0 falhas (execução 52765866476). Aplicativo do Mac fica na Conta 1; na Conta 2 os arquivos vêm por anexo e a conferência é pelo navegador na nuvem.
