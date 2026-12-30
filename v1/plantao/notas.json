@@ -1,6 +1,222 @@
 {
- "atualizado": "2026-12-30T12:05+00:00",
+ "atualizado": "2026-12-30T12:20+00:00",
  "notas": [
+  {
+   "id": "h-ingstad-1899",
+   "cat": "historia",
+   "fonte": "WAS · Neste dia",
+   "link": "/on-this-day#12-30-1899",
+   "int": "nd",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-30T11:45:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Há 127 anos nascia Helge Ingstad, o norueguês que achou os vikings na América",
+     "resumo": [
+      "O explorador Helge Ingstad nasceu em 30 de dezembro de 1899 em Meråker, na Noruega.",
+      "Em 1960, guiado pelas sagas nórdicas e por um morador local, ele encontrou com a esposa, a arqueóloga Anne Stine Ingstad, as ruínas de um povoado viking em L’Anse aux Meadows, na Terra Nova, no Canadá: a prova de que os vikings chegaram à América cerca de 500 anos antes de Colombo. Este fato está em Neste dia na aventura, da WAS."
+     ],
+     "alt": "Reconstrução das casas vikings em L’Anse aux Meadows, na Terra Nova"
+    },
+    "en": {
+     "titulo": "127 years ago: birth of Helge Ingstad, the Norwegian who found the Vikings in America",
+     "resumo": [
+      "Explorer Helge Ingstad was born on 30 December 1899 in Meråker, Norway.",
+      "In 1960, guided by the Norse sagas and by a local resident, he and his wife, archaeologist Anne Stine Ingstad, found the ruins of a Viking settlement at L’Anse aux Meadows, in Newfoundland, Canada: proof that the Vikings reached America about 500 years before Columbus. This event is in On this day in adventure, by WAS."
+     ],
+     "alt": "Reconstructed Viking houses at L’Anse aux Meadows, Newfoundland"
+    },
+    "es": {
+     "titulo": "Hace 127 años nacía Helge Ingstad, el noruego que encontró a los vikingos en América",
+     "resumo": [
+      "El explorador Helge Ingstad nació el 30 de diciembre de 1899 en Meråker, Noruega.",
+      "En 1960, guiado por las sagas nórdicas y por un vecino del lugar, encontró con su esposa, la arqueóloga Anne Stine Ingstad, las ruinas de un poblado vikingo en L’Anse aux Meadows, en Terranova, Canadá: la prueba de que los vikingos llegaron a América unos 500 años antes que Colón. Este hecho está en Este día en la aventura, de la WAS."
+     ],
+     "alt": "Reconstrucción de las casas vikingas de L’Anse aux Meadows, en Terranova"
+    },
+    "fr": {
+     "titulo": "Il y a 127 ans naissait Helge Ingstad, le Norvégien qui a retrouvé les Vikings en Amérique",
+     "resumo": [
+      "L’explorateur Helge Ingstad est né le 30 décembre 1899 à Meråker, en Norvège.",
+      "En 1960, guidé par les sagas nordiques et par un habitant, il a découvert avec sa femme, l’archéologue Anne Stine Ingstad, les ruines d’un village viking à L’Anse aux Meadows, à Terre-Neuve, au Canada : la preuve que les Vikings ont atteint l’Amérique environ 500 ans avant Colomb. Ce fait figure dans « Ce jour-là dans l’aventure », de la WAS."
+     ],
+     "alt": "Maisons vikings reconstituées à L’Anse aux Meadows, à Terre-Neuve"
+    }
+   }
+  },
+  {
+   "id": "31d1028681",
+   "cat": "ciencia",
+   "fonte": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-29T23:18:10+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Formigas mortas pelo “fungo zumbi” ficam presas às plantas por pelo menos 10 meses",
+     "resumo": [
+      "Uma equipe internacional liderada pela Queen Mary University of London acompanhou formigas mortas pelo fungo Ophiocordyceps unilateralis em floresta tropical de Bornéu, na Malásia. Os corpos continuaram presos às plantas por pelo menos 10 meses, bem mais do que os de outros insetos mortos por fungos parecidos.",
+      "Os cadáveres se acumulam em “cemitérios”, o que pode fazer um surto do fungo parecer maior do que é. O estudo saiu na revista PeerJ."
+     ],
+     "alt": "Formiga morta pelo fungo Ophiocordyceps presa a uma folha"
+    },
+    "en": {
+     "titulo": "Ants killed by the “zombie fungus” stay stuck to plants for at least 10 months",
+     "resumo": [
+      "An international team led by Queen Mary University of London followed ants killed by the fungus Ophiocordyceps unilateralis in tropical forest in Malaysian Borneo. The corpses stayed attached to plants for at least 10 months, far longer than other insects killed by similar fungi.",
+      "The bodies pile up in “graveyards”, which could make an outbreak of the fungus look bigger than it is. The study was published in PeerJ."
+     ],
+     "alt": "Ant killed by the Ophiocordyceps fungus attached to a leaf"
+    },
+    "es": {
+     "titulo": "Las hormigas muertas por el “hongo zombi” quedan pegadas a las plantas al menos 10 meses",
+     "resumo": [
+      "Un equipo internacional encabezado por la Queen Mary University of London siguió hormigas muertas por el hongo Ophiocordyceps unilateralis en la selva tropical de Borneo, en Malasia. Los cuerpos siguieron adheridos a las plantas al menos 10 meses, mucho más que los de otros insectos muertos por hongos parecidos.",
+      "Los cadáveres se acumulan en “cementerios”, lo que puede hacer que un brote del hongo parezca mayor de lo que es. El estudio se publicó en PeerJ."
+     ],
+     "alt": "Hormiga muerta por el hongo Ophiocordyceps pegada a una hoja"
+    },
+    "fr": {
+     "titulo": "Les fourmis tuées par le « champignon zombie » restent accrochées aux plantes au moins 10 mois",
+     "resumo": [
+      "Une équipe internationale dirigée par la Queen Mary University of London a suivi des fourmis tuées par le champignon Ophiocordyceps unilateralis dans la forêt tropicale de Bornéo, en Malaisie. Les cadavres sont restés fixés aux plantes au moins 10 mois, bien plus longtemps que ceux d’autres insectes tués par des champignons semblables.",
+      "Les corps s’accumulent dans des « cimetières », ce qui peut faire paraître une épidémie du champignon plus étendue qu’elle ne l’est. L’étude est parue dans PeerJ."
+     ],
+     "alt": "Fourmi tuée par le champignon Ophiocordyceps, accrochée à une feuille"
+    }
+   }
+  },
+  {
+   "id": "87446d46a3",
+   "cat": "terra",
+   "fonte": "Mongabay",
+   "link": "https://news.mongabay.com/2026/12/brazils-offshore-wind-push-raises-concerns-for-traditional-fishing-communities/",
+   "lic": "cc-by-nd",
+   "lang_fonte": "en",
+   "data": "2026-12-29T12:06:25+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Eólicas no mar preocupam pescadores tradicionais de Areia Branca, no Rio Grande do Norte",
+     "resumo": [
+      "Dezenas de aerogeradores já quase cercam as comunidades de pesca tradicional nos arredores de Areia Branca, no litoral do Rio Grande do Norte.",
+      "O cerco pode se fechar com as eólicas no mar: três grandes projetos aguardam licenciamento ambiental para instalar cerca de 400 turbinas na costa, segundo reportagem do Mongabay."
+     ],
+     "alt": "Jangada na praia de Upanema, em Areia Branca, no Rio Grande do Norte"
+    },
+    "en": {
+     "titulo": "Offshore wind worries traditional fishers in Areia Branca, in Brazil’s Rio Grande do Norte",
+     "resumo": [
+      "Dozens of wind turbines already nearly surround traditional fishing communities on the outskirts of Areia Branca, on the coast of Brazil’s Rio Grande do Norte state.",
+      "The ring could close with offshore wind: three large projects are awaiting environmental licensing to install around 400 turbines at sea, Mongabay reports."
+     ],
+     "alt": "Sailing raft on Upanema beach, Areia Branca, Rio Grande do Norte"
+    },
+    "es": {
+     "titulo": "La eólica marina preocupa a los pescadores tradicionales de Areia Branca, en Brasil",
+     "resumo": [
+      "Decenas de aerogeneradores ya casi rodean a las comunidades de pesca tradicional en las afueras de Areia Branca, en la costa del estado brasileño de Rio Grande do Norte.",
+      "El cerco podría cerrarse con la eólica marina: tres grandes proyectos esperan la licencia ambiental para instalar unas 400 turbinas en el mar, según Mongabay."
+     ],
+     "alt": "Jangada en la playa de Upanema, en Areia Branca, Rio Grande do Norte"
+    },
+    "fr": {
+     "titulo": "L’éolien en mer inquiète les pêcheurs traditionnels d’Areia Branca, au Brésil",
+     "resumo": [
+      "Des dizaines d’éoliennes encerclent déjà presque les communautés de pêche traditionnelle aux abords d’Areia Branca, sur la côte de l’État brésilien du Rio Grande do Norte.",
+      "L’encerclement pourrait se refermer avec l’éolien en mer : trois grands projets attendent leur autorisation environnementale pour installer environ 400 turbines au large, selon Mongabay."
+     ],
+     "alt": "Jangada sur la plage d’Upanema, à Areia Branca, dans le Rio Grande do Norte"
+    }
+   }
+  },
+  {
+   "id": "46b3f6ab00",
+   "cat": "oceanos",
+   "fonte": "Mongabay",
+   "link": "https://news.mongabay.com/2026/12/mine-expansion-threatens-to-drown-out-marine-soundscape-for-whales-in-canadian-arctic-wwf-warns/",
+   "lic": "cc-by-nd",
+   "lang_fonte": "en",
+   "data": "2026-12-30T01:01:23+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Expansão de mina ameaça abafar o canto das baleias no Ártico canadense, alerta o WWF",
+     "resumo": [
+      "Hoje, o som debaixo d’água na bacia de Foxe e no estreito de Hudson, ao sul da ilha de Baffin, no território canadense de Nunavut, é dominado pelo gelo, pelo canto das baleias e pelos cliques dos narvais.",
+      "Isso pode mudar se a expansão de uma mina for adiante, disse Sam Davin, especialista em conservação marinha e navegação do WWF-Canadá, ao Mongabay."
+     ],
+     "alt": "Grupo de narvais nadando no Ártico"
+    },
+    "en": {
+     "titulo": "Mine expansion could drown out whale song in the Canadian Arctic, WWF warns",
+     "resumo": [
+      "For now, the underwater soundscape of Foxe Basin and Hudson Strait, south of Baffin Island in Canada’s Nunavut territory, is dominated by ice, whale song and the clicks of narwhals.",
+      "That could change if a mine expansion goes ahead, Sam Davin, marine conservation and shipping specialist at WWF-Canada, told Mongabay."
+     ],
+     "alt": "Pod of narwhals swimming in the Arctic"
+    },
+    "es": {
+     "titulo": "La ampliación de una mina podría ahogar el canto de las ballenas en el Ártico canadiense, advierte WWF",
+     "resumo": [
+      "Por ahora, el paisaje sonoro submarino de la cuenca de Foxe y el estrecho de Hudson, al sur de la isla de Baffin, en el territorio canadiense de Nunavut, lo dominan el hielo, el canto de las ballenas y los chasquidos de los narvales.",
+      "Eso podría cambiar si sigue adelante la ampliación de una mina, dijo a Mongabay Sam Davin, especialista en conservación marina y navegación de WWF-Canadá."
+     ],
+     "alt": "Grupo de narvales nadando en el Ártico"
+    },
+    "fr": {
+     "titulo": "L’agrandissement d’une mine pourrait couvrir le chant des baleines dans l’Arctique canadien, prévient le WWF",
+     "resumo": [
+      "Pour l’instant, le paysage sonore sous-marin du bassin de Foxe et du détroit d’Hudson, au sud de l’île de Baffin, dans le territoire canadien du Nunavut, est dominé par la glace, le chant des baleines et les clics des narvals.",
+      "Cela pourrait changer si l’agrandissement d’une mine se confirme, a déclaré à Mongabay Sam Davin, spécialiste de la conservation marine et du transport maritime au WWF-Canada."
+     ],
+     "alt": "Groupe de narvals nageant dans l’Arctique"
+    }
+   }
+  },
+  {
+   "id": "b707f33c0d",
+   "cat": "aventura",
+   "fonte": "Gripped",
+   "link": "https://gripped.com/news/open-air-likely-the-worlds-first-5-15-has-only-been-repeated-once-in-32-years/",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-29T14:54:25+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Open Air, talvez o primeiro 5.15 do mundo, só foi repetida uma vez em 30 anos",
+     "resumo": [
+      "Alexander Huber encadenou a Open Air em junho de 1996, no Schleierwasserfall, no Wilder Kaiser, no Tirol austríaco. A via esportiva de calcário tem 55 metros e foi graduada 9a (5.14d) na época.",
+      "A única repetição veio em novembro de 2008, com Adam Ondra, que subiu o grau para 9a+ (5.15a). Por isso muitos a consideram o primeiro 5.15 da história."
+     ],
+     "alt": "Paredão de calcário do Schleierwasserfall, no Tirol, na Áustria"
+    },
+    "en": {
+     "titulo": "Open Air, perhaps the world’s first 5.15, has been repeated only once in 30 years",
+     "resumo": [
+      "Alexander Huber sent Open Air in June 1996 at the Schleierwasserfall, in the Wilder Kaiser, in Austria’s Tyrol. The 55-metre limestone sport route was graded 9a (5.14d) at the time.",
+      "The only repeat came in November 2008, from Adam Ondra, who upgraded it to 9a+ (5.15a). That is why many consider it the first 5.15 in history."
+     ],
+     "alt": "Limestone wall of the Schleierwasserfall, Tyrol, Austria"
+    },
+    "es": {
+     "titulo": "Open Air, quizá el primer 5.15 del mundo, solo se ha repetido una vez en 30 años",
+     "resumo": [
+      "Alexander Huber encadenó Open Air en junio de 1996 en el Schleierwasserfall, en el Wilder Kaiser, en el Tirol austriaco. La vía deportiva de caliza mide 55 metros y se graduó 9a (5.14d) en su momento.",
+      "La única repetición llegó en noviembre de 2008, de Adam Ondra, que subió el grado a 9a+ (5.15a). Por eso muchos la consideran el primer 5.15 de la historia."
+     ],
+     "alt": "Pared de caliza del Schleierwasserfall, en el Tirol, Austria"
+    },
+    "fr": {
+     "titulo": "Open Air, peut-être le premier 5.15 du monde, n’a été répétée qu’une fois en 30 ans",
+     "resumo": [
+      "Alexander Huber a enchaîné Open Air en juin 1996 au Schleierwasserfall, dans le Wilder Kaiser, au Tyrol autrichien. Cette voie sportive de 55 mètres en calcaire était alors cotée 9a (5.14d).",
+      "La seule répétition est venue en novembre 2008, d’Adam Ondra, qui l’a recotée 9a+ (5.15a). C’est pourquoi beaucoup la considèrent comme le premier 5.15 de l’histoire."
+     ],
+     "alt": "Paroi calcaire du Schleierwasserfall, au Tyrol, en Autriche"
+    }
+   }
+  },
   {
    "id": "ha-2026-12-30-2000",
    "cat": "historia",
