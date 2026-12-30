@@ -16,7 +16,7 @@ Eles tinham saído dali em 28 de maio. Agora era outubro, e a luz do dia encolhi
 
 Baffin, ou Qikiqtaaluk em inuktitut, tem cerca de 507 mil km², área parecida com a da Espanha, e pouco mais de 13 mil habitantes. Mais da metade mora em Iqaluit. Os [inuítes](/world/inuit) viajam pela ilha de moto de neve, de quadriciclo, de barco, com cães e a pé, por caminhos que muitas famílias usam há gerações.
 
-Os dois escolheram as pernas, os esquis e o packraft, um bote inflável que cabe na mochila. Quando a terra acaba, ele vira barco. Quando a água acaba, volta a ser bagagem. A troca toma uns vinte minutos. Cerca de 20% do percurso foi de esqui; o resto se dividiu, meio a meio, entre caminhar e remar.
+Os dois escolheram as pernas, os esquis e o packraft, um bote inflável que cabe na mochila. Quando a terra acaba, ele vira barco. Quando a água acaba, volta a ser bagagem. A troca toma uns vinte minutos. Pelas contas de McDaniels, cerca de 20% da viagem foi de esqui; o resto se dividiu, meio a meio, entre caminhar e remar.
 
 <!-- I:modos -->
 
@@ -40,13 +40,13 @@ O plano era seguir no sentido anti-horário e reabastecer nas comunidades inuít
 
 Na antevéspera da partida, a máxima foi de 3 °C. O sol se punha depois das dez da noite e voltava antes das três. Com neve mole à tarde e firme de madrugada, a solução foi inverter o relógio: esqui à noite, sono nas horas quentes e café da manhã às onze da noite.
 
-Cada um puxava um trenó de plástico fino, do tipo que os esquiadores chamam de pulk. Foi ele, e não o frio, quem mais deu trabalho. Rachava no caminho, e à noite a barraca virava oficina: agulha, prego, linha, arame, fita adesiva. As pipas que levaram para esquiar com o vento serviram pouco.
+Cada um puxava um trenó de plástico fino, do tipo que os esquiadores chamam de pulk. Foi ele que deu mais trabalho. Rachava no caminho, e à noite a barraca virava oficina: agulha, prego, linha, arame, fita adesiva. As pipas que levaram para esquiar com o vento serviram pouco.
 
 Houve um erro que custou caro. Partes de um remo escorregaram do trenó, e foi preciso voltar 16 km para buscá-las. Numa cachoeira congelada, a carga desceu devagar, parede abaixo. Nos rios gelados, apareceram caribus, raposas e uma doninha.
 
 <!-- F:esquis -->
 
-Foram cerca de 320 km sobre esquis. Os 80 finais, no estreito de Cumberland, pediram os botes: o gelo do mar não deixava esquiar. A água estava cheia de blocos, com céu azul e uma multidão de aves marinhas. Sobrava tanta comida que os últimos jantares viraram banquete.
+Foram cerca de 320 km sobre esquis. Os 80 finais, na baía de Cumberland, pediram os botes: o gelo do mar não deixava esquiar. A água estava cheia de blocos, com céu azul e uma multidão de aves marinhas. Sobrava tanta comida que os últimos jantares viraram banquete.
 
 Na entrada do fiorde de Pangnirtung, os dois esvaziavam os packrafts na beira do gelo quando chegaram caçadores que voltavam de quatro dias atrás de narvais. Ganharam muktuk, a pele com gordura da baleia, alimento tradicional inuíte. Trocaram histórias. Depois os caçadores partiram em motos de neve, puxando os barcos, e o rastro deles serviu de caminho até a vila: **Pangnirtung**, ou Panniqtuuq, "lugar do caribu macho".
 
@@ -58,7 +58,7 @@ Na entrada do fiorde de Pangnirtung, os dois esvaziavam os packrafts na beira do
 
 A segunda etapa foi a mais curta: 211 km em oito dias. Boa parte dela passa pelo Parque Nacional Auyuittuq, nome que em inuktitut quer dizer "a terra que nunca derrete". O gelo do parque, porém, derrete cada vez mais depressa. A calota Penny, que cobre mais de um quarto da área, está encolhendo com o aquecimento.
 
-O caminho natural entre as montanhas é o passo Akshayuk. Os dois cruzaram ali o Círculo Polar Ártico e subiram o rio Weasel, entre cachoeiras e morenas, os montes de pedra que as geleiras empurram. Passaram embaixo do pico Thor, com uma parede de cerca de 1.200 metros que costuma ser citada como a maior do mundo na vertical. Os inuítes têm nomes próprios para ele: Qaisualuk, "rocha enorme", e Kigutinnguaq, "parecido com um dente". Mais adiante, depois de dois lagos ainda congelados, foi o topo plano do monte Asgard que ganhou a preferência da dupla.
+O caminho natural entre as montanhas é o passo Akshayuk. Os dois cruzaram ali o Círculo Polar Ártico e subiram o rio Weasel, entre cachoeiras e morenas, os montes de pedra que as geleiras empurram. Passaram embaixo do pico Thor, com uma parede de cerca de 1.250 metros que costuma ser citada como a maior do mundo na vertical. Os inuítes têm nomes próprios para ele: Qaisualuk, "rocha enorme", e Kigutinnguaq, "parecido com um dente". Mais adiante, depois de dois lagos ainda congelados, foi o topo plano do monte Asgard que ganhou a preferência da dupla.
 
 <!-- F:thor -->
 <!-- F:asgard -->
@@ -76,7 +76,7 @@ No solstício, dormiram 22 horas seguidas. Lá fora chovia e ventava. Quando abr
 
 ## De Qikiqtarjuaq a Clyde River: dias de 33 horas
 
-Antes de sair, uma visita ao lixão. Com quilômetros de gelo liso pela frente, a dupla catou chapas de metal e montou dois trenós. No primeiro dia, funcionaram muito bem, com mais de 36 kg cada. No fim do segundo, estavam rachados, sem conserto. O que restou foi para a pilha de sucata de uma cabana, e a carga, para as costas. Logo adiante vinha um labirinto de cristas e buracos onde trenó nenhum passaria.
+Antes de sair, uma visita ao lixão. Com quilômetros de gelo liso pela frente, a dupla catou chapas de metal e montou dois trenós. No primeiro dia, funcionaram muito bem, com mais de 36 kg de carga em cada um. No fim do segundo, estavam rachados, sem conserto. O que restou foi para a pilha de sucata de uma cabana, e a carga, para as costas. Não fez falta: o gelo adiante era tão quebrado que puxar carga seria inviável.
 
 <!-- F:trenos -->
 
@@ -102,7 +102,7 @@ Já em terra, na beira de um fiorde, a dupla passou por mais de uma dúzia de ru
 
 Os 547 km seguintes, em 22 dias, foram os dos fiordes. As paredes caem direto na água, e geleiras descem até a praia. Um deles é o Kangiqtualuk Uqquqti, que os mapas antigos chamam de Sam Ford. Fazia calor, e havia mirtilos maduros para colher.
 
-No fiorde Gibbs, a dupla parou de remar e ficou à deriva. Em volta, passavam centenas de narvais, em fila, com as presas furando a superfície. Vinham respirar bem ao lado dos botes. Foram os animais que chegaram perto. Quem navega não deve fazer o contrário: no Canadá, a regra geral para embarcações é ficar a pelo menos 100 metros de baleias. Para morsas na água, também 100; no gelo, 200; em terra, 300, de junho a outubro. Dias depois, uma morsa quase saiu inteira do mar atrás de uma ave.
+No fiorde Gibbs, a dupla parou de remar e ficou à deriva. Em volta, passavam centenas de narvais, em fila, com as presas furando a superfície. Vinham respirar bem ao lado dos botes. Os dois estavam parados, e os animais subiam em volta. Quem navega não deve ir até eles: no Canadá, a regra geral para embarcações é ficar a pelo menos 100 metros de baleias, e a 200 se o animal estiver descansando ou com filhote. Para morsas, são 100 metros na água; de junho a outubro, 200 se estiverem no gelo e 300 se estiverem em terra. Dias depois, uma morsa quase saiu inteira do mar atrás de uma ave.
 
 <!-- F:fiorde -->
 
@@ -128,9 +128,9 @@ A 16 km da vila, ao dobrar uma ponta, viram um urso-polar gordo, de pé nas pedr
 
 Foram 480 km em 16 dias. As montanhas ficaram para trás e veio a tundra, baixa e barulhenta: grous, gansos-das-neves, caribus que não apareciam havia semanas. Tinha tanto mirtilo que, em certas horas, a marcha seguia de joelhos.
 
-No meio do nada, uma cidade de caminhões. A mina de ferro de Mary River funciona dia e noite, o ano inteiro, com mais de 800 pessoas. Fica em terra de propriedade inuíte, e o acordo de uso prevê comida, combustível e transporte para quem caça ou viaja por ali. Alguns trabalhadores deram à dupla uma montanha de comida, bem-vinda, porque o cardápio andava repetitivo.
+No meio da tundra, uma cidade de caminhões. A mina de ferro de Mary River funciona dia e noite, o ano inteiro, com mais de 800 pessoas. Fica em terra de propriedade inuíte, e o acordo de uso prevê comida, combustível e transporte para quem caça ou viaja por ali. Dali a dupla saiu abastecida: funcionários da mina dividiram comida com os dois, cansados do próprio cardápio.
 
-A mina também divide opiniões. A área era lugar de encontro e de caça ao caribu, segundo a Associação Inuíte Qikiqtani. Caçadores de Pond Inlet e Arctic Bay chegaram a bloquear a pista e a estrada em protesto contra a expansão, com medo de que mais navios afastassem os narvais. A empresa dizia que os animais se adaptariam. Em 2022, o órgão que avalia impactos em Nunavut foi contra o projeto.
+A mina também divide opiniões. A área era lugar de encontro e de caça ao caribu, segundo a Associação Inuíte Qikiqtani. Caçadores de Pond Inlet e Arctic Bay chegaram a bloquear a pista e a estrada, em fevereiro de 2021, em protesto contra a expansão, com medo de que mais navios afastassem os narvais. A empresa dizia que os animais se adaptariam. Em maio de 2022, o órgão que avalia impactos em Nunavut recomendou que a expansão não fosse adiante. Em novembro, o governo federal [aceitou a recomendação](https://www.canada.ca/en/crown-indigenous-relations-northern-affairs/news/2022/11/statement-by-the-minister-of-northern-affairs-regarding-the-federal-governments-decision-on-baffinlands-mary-river-mine-phase-2-development-project.html).
 
 De volta ao mar, veio o estreito de Fury e Hecla. Num atalho de 150 metros por terra, os dois pisaram por um instante no continente americano. Mais algumas travessias, e estavam em **Igloolik**, ou Iglulik, "ali há uma casa", numa ilhota fora de Baffin. A primeira alegria foi uma máquina de lavar roupa. A anterior tinha sido onze semanas antes.
 
@@ -145,7 +145,7 @@ De Igloolik até Iqaluit não há onde reabastecer. São 1.130 km pelas contas d
 
 Era peso demais para as costas, mas não para os botes. Nos primeiros 640 km, desceram a bacia de Foxe entre recifes, corredeiras de maré e morsas. A bacia é rasa, com 90 metros no ponto mais fundo, e em alguns cantos a maré sobe e desce até 9 metros. As corredeiras surgiam onde ninguém espera, a quilômetros da costa, em volta de recifes.
 
-Com vento a favor, os bastões de caminhada viravam mastros, e os panos de uma barraca velha, velas. Passaram dos 8 km/h. Um macho de morsa dormia na água, de cara para baixo, bufando de vez em quando. O vento levou os botes para longe sem que ele acordasse.
+Com vento a favor, os bastões de caminhada viravam mastros, e os panos de uma barraca velha, velas. Passaram dos 8 km/h. Numa dessas, passaram por uma morsa adormecida na água, um macho grande. Ela não acordou.
 
 Num dia de vendaval, presos em terra, os dois foram conhecer a estação de radar de Longstaff Bluff. Ela nasceu na linha DEW, a corrente de radares que Estados Unidos e Canadá ergueram nos anos 1950 para avisar de bombardeiros soviéticos. A obra deu empregos aos inuítes, quase sempre curtos, mudou o modo de vida de muitas famílias e deixou uma poluição que custou caro limpar. Nos anos 1990, o posto passou para a rede de radares que substituiu a linha. No meio da visita, uma voz saiu dos alto-falantes e mandou que os dois se identificassem. Foi um pulo.
 
@@ -159,11 +159,11 @@ Pouco depois, o respingo dos remos começou a congelar. Do cordame do bote de Pe
 
 ## O vizinho que dormia
 
-A carga incluía um alarme de fio em volta do acampamento, sinalizadores, outros meios de afugentar ursos-polares sem feri-los e, em último caso, uma espingarda. Na bacia de Foxe, os ursos eram muitos, a maioria mães com filhotes.
+No plano de segurança havia um alarme de fio em volta do acampamento, sinalizadores, outros meios de afugentar ursos-polares sem feri-los e, em último caso, uma espingarda. Remando para o sul, a dupla viu vários ursos, a maioria mães com filhotes.
 
-Numa manhã, McDaniels foi encher as garrafas e topou com um deles dormindo atrás de uma elevação, a poucos metros. A barraca estava logo ali. O animal ergueu a cabeça, encarou o visitante e voltou a dormir. Os dois deixaram a espingarda à mão, puseram os botes na água e foram embora.
+Numa manhã, McDaniels foi encher as garrafas e topou com um deles dormindo atrás de uma elevação, a poucos metros. A barraca ficava a uns cem metros. O animal ergueu a cabeça, encarou o visitante e voltou a dormir. Os dois deixaram a espingarda à mão, puseram os botes na água e foram embora.
 
-Nem sempre acaba assim. Em abril de 2025, uma esquiadora foi atacada na barraca, no Auyuittuq, e sobreviveu; o urso, uma fêmea jovem, foi sacrificado. A Parks Canada, que cuida do parque, avisa que nenhum repelente é garantia e que o melhor é evitar o encontro. Quem pensa em ir precisa saber: ali, só guias e monitores de ursos com licença podem levar arma de fogo, além dos inuítes em suas atividades tradicionais.
+Nem sempre acaba assim. Em abril de 2025, uma esquiadora foi atacada na barraca, no Auyuittuq, e sobreviveu; o urso, uma fêmea jovem, foi sacrificado. A Parks Canada, que cuida do parque, avisa que nenhum repelente é garantia e que o melhor é evitar o encontro. Quem pensa em ir precisa saber: no parque, ter arma de fogo sem licença é proibido. A Parks Canada cita como exceções guias e monitores de ursos licenciados e os inuítes em suas atividades tradicionais.
 
 ## O que o gelo fez em 2026
 
@@ -173,7 +173,7 @@ Os boletins do serviço de gelo do Canadá e dos Estados Unidos ajudam a entende
 
 <!-- I:gelo -->
 
-Ela se fecharia logo. Em Iqaluit, a média de setembro é de 2,9 °C. A de outubro cai para 3,2 °C negativos, com 21 cm de neve no mês. Esse foi o prêmio e o preço da rota: um verão inteiro aproveitado até o último dia, e um pouco além.
+Ela se fecharia logo. Em Iqaluit, a média de setembro, entre 1991 e 2020, foi de 2,9 °C. A de outubro cai para 3,2 °C negativos, com 21 cm de neve no mês. Esse foi o prêmio e o preço da rota: um verão inteiro aproveitado até o último dia, e um pouco além.
 
 <!-- F:caribu -->
 
@@ -199,7 +199,7 @@ A WAS também tem laço com Baffin. Foi em Arctic Bay, no norte da ilha, que ter
 |---|---|
 | **Distância** | 3.262 km (2.027 milhas) |
 | **Tempo** | 145 dias, de 28 de maio a 19 de outubro de 2026 |
-| **Como** | cerca de 20% de esqui; o resto, metade a pé, metade de packraft |
+| **Como** | cerca de 20% de esqui, segundo McDaniels; o resto, metade a pé, metade de packraft |
 | **Trecho mais longo** | 40 dias, de Igloolik a Iqaluit |
 | **Comida na última partida** | 82 kg |
 | **"Dia" mais longo** | quase 49 horas: 25 em movimento, 24 dormindo |
@@ -210,7 +210,7 @@ A WAS também tem laço com Baffin. Foi em Arctic Bay, no norte da ilha, que ter
 
 ## O que ainda falta saber
 
-O diário é generoso, mas deixa perguntas. Quem eram os caçadores do muktuk? Que fim levou o remo de madeira? Quantos quilômetros teve a etapa até Clyde River, a única sem distância publicada além da primeira? E o que dizem os dados do solo e das plantas?
+O diário é generoso, mas deixa perguntas. Quem eram os caçadores do muktuk? Que fim levou o remo de madeira? Quantos quilômetros teve a etapa até Clyde River, a única sem distância publicada? E o que dizem os dados do solo e das plantas?
 
 São perguntas que só os dois podem responder.
 
@@ -255,11 +255,13 @@ Antes de decidir, fale com as autoridades locais, com a Parks Canada, com as com
 - Qikiqtani Inuit Association: [comunidades e nomes](https://qia.ca/about-us/communities) e [viagens e trilhas inuítes](https://www.qia.ca/travel-trails-and-habitation)
 - Governo de Nunavut: [comunidades](https://www.premier.gov.nu.ca/sites/default/files/public/Files/About_Nunavut/nu_communities.pdf)
 - Serviço de gelo norte-americano (Canadá e Estados Unidos), boletins de 2026: [Ártico leste, 30/6](https://usicecenter.gov/current/nais_east_20260730.pdf); [Ártico leste, 30/7](https://usicecenter.gov/current/nais_east_20260830.pdf); [bacia de Foxe, 14/8](https://usicecenter.gov/current/nais_hudson_20260914.pdf); e [épocas de gelo no Ártico](https://www.canada.ca/content/dam/eccc/documents/pdf/RegionalIceFacts_Arctic.pdf)
-- Parks Canada: [regras para visitantes do Auyuittuq](https://parks.canada.ca/pn-np/nu/auyuittuq/securite-safety/comportements-guidelines), [ursos-polares e armas no Auyuittuq](https://parks.canada.ca/pn-np/nu/auyuittuq/securite-safety/ours-bears/dispositifs-deterrents) e [segurança](https://parks.canada.ca/pn-np/nu/auyuittuq/securite-safety)
+- Parks Canada: [regras para visitantes do Auyuittuq](https://parks.canada.ca/pn-np/nu/auyuittuq/securite-safety/comportements-guidelines), [ursos-polares e armas no Auyuittuq](https://parks.canada.ca/pn-np/nu/auyuittuq/securite-safety/ours-bears/dispositifs-deterrents), [licenças do parque](https://parks.canada.ca/pn-np/nu/auyuittuq/info/permis-licenses-permits) e [segurança](https://parks.canada.ca/pn-np/nu/auyuittuq/securite-safety)
 - Leis do Canadá: [mamíferos marinhos](https://laws-lois.justice.gc.ca/eng/regulations/sor-93-56/fulltext.html) e [sítios arqueológicos de Nunavut](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2001-220/page-1.html)
 - Nunatsiaq News: [ataque de urso em 2025](https://nunatsiaq.com/stories/article/skier-released-from-health-centre-after-polar-bear-attack/), 28/4/2025; ExplorersWeb: [mais detalhes](https://explorersweb.com/polar-bear-in-baffin-island-attack-was-injured/), 1/5/2025
 - The Canadian Encyclopedia: [ilha de Baffin](https://www.thecanadianencyclopedia.ca/en/article/baffin-island), [lago Nettilling](https://thecanadianencyclopedia.ca/en/article/nettilling-lake), [Auyuittuq](https://www.thecanadianencyclopedia.ca/en/article/auyuittuq-national-park), [bacia de Foxe](https://thecanadianencyclopedia.ca/en/article/foxe-basin), [linha DEW](https://thecanadianencyclopedia.ca/en/article/distant-early-warning-radar-line-dew-line), [cultura Thule](https://thecanadianencyclopedia.ca/en/article/thule-culture) e [casas de inverno](https://thecanadianencyclopedia.ca/en/article/thule-winter-house)
 - Universidade de Cambridge: [testes para engrossar o gelo do mar](https://www.climaterepair.cam.ac.uk/sea-ice-thickening)
+- Governo do Canadá: [decisão de 16/11/2022 sobre a mina de Mary River](https://www.canada.ca/en/crown-indigenous-relations-northern-affairs/news/2022/11/statement-by-the-minister-of-northern-affairs-regarding-the-federal-governments-decision-on-baffinlands-mary-river-mine-phase-2-development-project.html); Nunatsiaq News: [o bloqueio de 2021](https://nunatsiaq.com/stories/article/mary-river-mine-comes-to-standstill-as-blockades-enters-5th-day/)
+- Cidade de Iqaluit: [a história do nome](https://iqaluit.ca/node/533); Bowdoin College: [Robert Peary](https://www.bowdoin.edu/arctic-museum/educational-resources/arctic-biographies/peary.html)
 - Wikipédia, em inglês: [clima e nome de Iqaluit](https://en.wikipedia.org/wiki/Iqaluit), [pico Thor](https://en.wikipedia.org/wiki/Mount_Thor), [mina de Mary River](https://en.wikipedia.org/wiki/Mary_River_Mine), [postos da linha DEW](https://en.wikipedia.org/wiki/List_of_DEW_Line_Sites), [Therkel Mathiassen](https://en.wikipedia.org/wiki/Therkel_Mathiassen) e [Robert Peary](https://en.wikipedia.org/wiki/Robert_Peary)
 
 <!-- seo -->
