@@ -1096,3 +1096,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 30/12, conferência dos Serviços no espelho: diagramas certos em 8 páginas (1440) e 4 (500). A corrigir: /travel-health diz "sete guias curtos" e são 8; título da aba de /when-to-go diz 370 lugares e a página diz mais de 400. Mapa de /travel-requirements não abre no navegador de teste (sem WebGL): ele confere no aparelho dele.
 - 30/12, 23h34: DIAGRAMAS DOS SERVIÇOS APROVADOS por ele: podem ir ao oficial. A publicação leva junto as correções dos perfis (Laços, tema 1.1.47, índices), que ele autorizou só no espelho: falta o ok dele para o oficial.
 - 30/12, 23h35: "Acompanhe a WAS" pode ser criada NO ESPELHO; texto da Ética aprovado para ele mandar ao Eduardo.
+- 30/12, 23h36: ele foi dormir e pediu para trabalhar o máximo possível durante a noite, sem ele. Lista e limites no BASTAO.md: nada no oficial.

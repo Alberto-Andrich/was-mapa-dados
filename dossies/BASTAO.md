@@ -5,6 +5,25 @@ Só UMA conta mexe no Webflow, em `v1/`, em `worker/` e publica. É a que está 
 **A Conta 2 (WAS Inicial 83) ASSUMIU em 30/12/2026, 00h47, de Brasília: cópia nova clonada, histórico conferido, nenhum "CMS gravar" rodando.**
 **Limpeza do histórico já feita? SIM, em 29/12/2026, às 8h41. Toda cópia do repositório anterior a esse horário tem de ser APAGADA e CLONADA de novo. Nunca `git pull` nem `--force` nela.**
 
+## TURNO DA NOITE, 30 para 31/12 (pedido do Alberto, 23h36: trabalhar o máximo sem ele)
+REGRAS: nada no oficial; nada apagado; nenhuma mensagem enviada; no máximo 2 assistentes; tudo com cópia e volta atrás. O que mexe em muitas páginas fica só PREPARADO, para o espelho continuar pronto para o oficial.
+NO ESPELHO:
+- [ ] Acompanhe a WAS (/about/follow-the-was)
+- [ ] Item 3 dos perfis: índices de Bartolomeu Dias, Matthew Henson e Robert Peary; link do Vicente Albanez para perfil fora do ar
+- [ ] Dois textos: Saúde (são 8 guias) e título da aba de /when-to-go (370 x mais de 400), 4 línguas
+- [ ] Página das galerias: título ilegível e rolagem lateral
+- [ ] Crédito "acervo pessoal" na foto do Beto nos cartões de sugestão
+SÓ PREPARAR:
+- [ ] Guias (512) e expedições históricas (40): foto antes do texto, com backup, verificação de todos e imagens de antes e depois
+- [ ] Ligações do relato do Aconcágua (perfil dele, Celso, guia, galeria, Silvio)
+- [ ] Prompt curto da Conta 1 para a noite de 31/12
+CONFERIR:
+- [ ] Correções dos perfis no espelho (assistente lançado às 23h35)
+- [ ] Passada geral no espelho, amostra nas 4 línguas
+- [ ] 6h10: releituras de segurança
+- [ ] Relatório da manhã
+ESPERA O ALBERTO: oficial dos diagramas (aprovados) junto com as correções dos perfis; cartões de perfis fora do ar; Ética (Eduardo); botão de RSS do rodapé.
+
 ## Regras
 1. A outra conta só assume quando o Alberto escrever, no chat dela: "A Conta 1 parou, pode assumir".
 2. Quem assume: `git pull --rebase`, confere que nenhum "CMS gravar" está rodando (`gh run list -L 5`), troca a linha acima, faz push e só então começa.
