@@ -1,6 +1,6 @@
 // Parte 5: páginas retidas continuam escondidas depois da hora; desvios levam a páginas que existem; todas as páginas do índice abrem; links do teaser. Uso: node 4_escondidas_e_desvios.mjs
 import fs from 'node:fs'; import path from 'node:path'; import { sobe, placar, HORAS, H0, LGS, W, RAIZ } from './base.mjs'; import { gunzipSync } from 'node:zlib';
-const { ok, fim } = placar(), { mf, pede, idas } = await sobe(), idx = JSON.parse(fs.readFileSync(RAIZ + '/v1/busca/indice.json')), tem = new Set(idx.itens.map(x => x.p));
+const { ok, fim } = placar(), { mf, pede, idas } = await sobe(), idx = JSON.parse(fs.readFileSync(RAIZ + '/v1/busca/indice.json')), tem = new Set(idx.itens.map(x => x.p)).add('/world/explorers-and-adventurers'); // 31/12/2026: página 'Nosso time, em breve', fora da busca
 const RET = ['/historias/um-amigo-na-fronteira', '/world/huni-kuin', '/mundo-was/huni-kuin', '/world/itineraries', '/mundo-was/roteiros', '/aventureiros-e-exploradores/karina-oliani', '/aventureiros-e-exploradores/maximo-kausch', '/aventureiros-e-exploradores/max-fercondini', '/membership/plans', '/membros', '/planos-de-associacao', '/contact/members-area/register-member', '/conteudo-geral/marrakech', '/product/camisa-was', '/checkout', '/category/x', '/order-confirmation', '/site-styles', '/em-breve-teaser', '/departamentos/audiovisual', '/especialidades-do-staff/x', '/historico-de-atividades/edital-de-convocacao', '/temas/mergulho'];
 try {
   const horas = Object.entries(HORAS).filter(([, t]) => t >= H0);
