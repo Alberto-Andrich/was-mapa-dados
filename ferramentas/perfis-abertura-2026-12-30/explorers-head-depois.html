@@ -1,0 +1,11 @@
+<meta property="og:image" content="{{wf {&quot;path&quot;:&quot;foto-principal&quot;,&quot;type&quot;:&quot;ImageRef&quot;\} }}{{wf {&quot;path&quot;:&quot;foto-de-compartilhamento-worker&quot;,&quot;type&quot;:&quot;PlainText&quot;\} }}">
+<style id="was-perfis-abertura">
+/* WAS perfis-abertura 1.0.0 (30/12/2026): foto e quadro antes do texto. So CSS: o HTML nao muda. Sem foto ou sem quadro, nada muda. Desfazer: apagar este bloco. */
+.dw-wrap:has(>.dw-kicker):has(>.dw-lead):has(>.dw-grid2>figure img):has(>.dw-grid2>.dw-facts){display:flex;flex-direction:column}
+.dw-wrap:has(>.dw-kicker):has(>.dw-lead):has(>.dw-grid2>figure img):has(>.dw-grid2>.dw-facts)>*{order:1;width:100%}
+.dw-wrap:has(>.dw-kicker):has(>.dw-lead):has(>.dw-grid2>figure img):has(>.dw-grid2>.dw-facts)>:is(.dw-kicker,.dw-lead,.dw-p){order:0}
+.dw-wrap:has(>.dw-kicker):has(>.dw-lead):has(>.dw-grid2>figure img):has(>.dw-grid2>.dw-facts)>.dw-grid2{order:-1;margin-bottom:44px}
+.dw-wrap:has(>.dw-kicker):has(>.dw-lead):has(>.dw-grid2>figure img):has(>.dw-grid2>.dw-facts)>.dw-grid2~*{order:2}
+.dw-wrap:has(>.dw-kicker):has(>.dw-lead):has(>.dw-grid2>figure img):has(>.dw-grid2>.dw-facts)>.dw-grid2>figure{margin-top:0;margin-bottom:0}
+@media(min-width:992px){.dw-wrap:has(>.dw-kicker)>.dw-grid2>figure img{width:auto;max-width:100%;max-height:760px}}
+</style>

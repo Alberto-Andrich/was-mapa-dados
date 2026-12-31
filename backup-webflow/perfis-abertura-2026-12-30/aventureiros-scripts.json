@@ -1,0 +1,48 @@
+{
+ "scripts": [
+  {
+   "id": "avfundow",
+   "displayName": "avfundow",
+   "version": "1.1.0",
+   "location": "footer",
+   "attributes": {}
+  },
+  {
+   "id": "wasrevisao",
+   "displayName": "WASrevisao",
+   "version": "1.0.0",
+   "location": "footer",
+   "attributes": {}
+  },
+  {
+   "id": "wasmapasfrw",
+   "displayName": "wasmapasfrw",
+   "version": "1.0.0",
+   "location": "footer",
+   "attributes": {}
+  },
+  {
+   "id": "wasmapatelacheiaw",
+   "displayName": "wasmapatelacheiaw",
+   "version": "1.1.0",
+   "location": "header",
+   "attributes": {}
+  },
+  {
+   "id": "wasmapatoquew",
+   "displayName": "wasmapatoquew",
+   "version": "1.0.12",
+   "location": "footer",
+   "attributes": {}
+  },
+  {
+   "id": "wascontinue",
+   "displayName": "wascontinue",
+   "version": "1.1.10",
+   "location": "footer",
+   "attributes": {}
+  }
+ ],
+ "lastUpdated": "2026-12-28T22:34:49.182Z",
+ "createdOn": "2026-11-26T19:54:54.730Z"
+}

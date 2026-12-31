@@ -1,0 +1,76 @@
+{
+ "scripts": [
+  {
+   "id": "wasmapasfrw",
+   "displayName": "wasmapasfrw",
+   "version": "1.0.0",
+   "location": "footer",
+   "attributes": {}
+  },
+  {
+   "id": "wasancorasw",
+   "displayName": "wasancorasw",
+   "version": "1.0.0",
+   "location": "footer",
+   "attributes": {}
+  },
+  {
+   "id": "wasmapatelacheiaw",
+   "displayName": "wasmapatelacheiaw",
+   "version": "1.1.0",
+   "location": "header",
+   "attributes": {}
+  },
+  {
+   "id": "waslivrobotoes101w",
+   "displayName": "waslivrobotoes101w",
+   "version": "1.0.1",
+   "location": "footer",
+   "attributes": {}
+  },
+  {
+   "id": "wasparalerfrw",
+   "displayName": "wasparalerfrw",
+   "version": "1.0.1",
+   "location": "footer",
+   "attributes": {}
+  },
+  {
+   "id": "wasmapatoquew",
+   "displayName": "wasmapatoquew",
+   "version": "1.0.12",
+   "location": "footer",
+   "attributes": {}
+  },
+  {
+   "id": "wasaudiosnaspaginasw",
+   "displayName": "wasaudiosnaspaginasw",
+   "version": "1.0.0",
+   "location": "footer",
+   "attributes": {}
+  },
+  {
+   "id": "livrosfoto",
+   "displayName": "livrosfoto",
+   "version": "1.0.0",
+   "location": "footer",
+   "attributes": {}
+  },
+  {
+   "id": "wasmosaicolivros",
+   "displayName": "wasmosaicolivros",
+   "version": "1.2.51",
+   "location": "footer",
+   "attributes": {}
+  },
+  {
+   "id": "wascontinue",
+   "displayName": "wascontinue",
+   "version": "1.1.10",
+   "location": "footer",
+   "attributes": {}
+  }
+ ],
+ "lastUpdated": "2026-12-28T22:34:49.400Z",
+ "createdOn": "2026-12-04T20:17:43.048Z"
+}

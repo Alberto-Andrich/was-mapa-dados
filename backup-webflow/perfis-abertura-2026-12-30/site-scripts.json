@@ -1,0 +1,20 @@
+{
+ "scripts": [
+  {
+   "id": "siteregistrados",
+   "displayName": "siteregistrados",
+   "version": "1.0.2",
+   "location": "footer",
+   "attributes": {}
+  },
+  {
+   "id": "waslegendas",
+   "displayName": "WASlegendas",
+   "version": "1.0.28",
+   "location": "footer",
+   "attributes": {}
+  }
+ ],
+ "lastUpdated": "2026-12-27T02:34:32.467Z",
+ "createdOn": "2026-11-26T18:03:15.962Z"
+}

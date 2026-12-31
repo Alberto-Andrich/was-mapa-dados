@@ -1083,3 +1083,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 30/12, 21h08: lista das páginas que abrem com texto pronta e entregue a ele (40 páginas únicas e 7 moldes com 985 páginas). À espera da decisão dele: o que muda antes das 14h e às 18h de 31/12 e o que fica para janeiro.
 - 30/12, 21h20: EXPLORADORES são a primeira página a corrigir: nome grande, foto com o quadro de resumo, depois o texto introdutório.
 - 30/12, 21h21: AUTORIZADO aplicar o modelo novo nas duas coleções: exploradores (375) e aventureiros e exploradores da WAS (25). Backup antes. Primeiro no espelho; oficial depois de ele ver.
+- 30/12, 21h40: modelo novo dos perfis (foto e quadro antes do texto) gravado nas duas páginas-modelo e publicado SÓ NO ESPELHO. ATENÇÃO: publicar no oficial leva junto; esperar o ok dele. Desfazer: ferramentas/perfis-abertura-2026-12-30/LEIA.md. Retratos muito altos limitados a 760 px, sem corte.
