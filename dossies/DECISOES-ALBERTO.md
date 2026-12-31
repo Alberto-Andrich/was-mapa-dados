@@ -1110,3 +1110,8 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 31/12, 13h40: **QUEM PUBLICA:** depois que a Conta 2 terminar as tarefas começadas, passa TUDO para a Conta 1 por prompt de retorno, completo e revisado. A partir daí, SÓ A CONTA 1 PUBLICA; a Conta 2 fica com tarefas auxiliares.
 - 31/12, 14h (REGISTRO da Conta 2): Fish River Canyon e Cabo Polonio aplicados e publicados no oficial em 31/12/2026, 13h58 e 14h, nas 4 línguas. Programas: frase de Segurança e Código de Conduta feitos; WAS Bases por ligar.
 - 31/12, 14h37: mandou conferir com rigor o prompt de retorno da Conta 2 contra as fontes, corrigir e conferir de novo do zero; gravar em `dossies/RETORNO-WAS-INICIAL-83.md`. Depois disso a Conta 2 PARA: não publica, não grava no CMS e não mexe em `v1/` nem em `worker/`; só recebe tarefas pontuais. Das 18h às 20h59, só conferência e correção de última hora.
+- 31/12, 15h29 (WAS Inicial 84): **WAS Bases:** texto aprovado, com "Em construção". Publicada no oficial às 15h37 e 15h39.
+- 31/12, 15h29: **cinco formulários antigos: PODE FECHAR.** Aplicado no porteiro às 15h40 (ensaio 53017865623, 0 falhas). O sexto (`submit-content`) não foi respondido: continua como está.
+- 31/12, 15h29: **Marrakech:** as fotos 3 e 11 são a estação de trem; fica SÓ a 11 (sai a 3). A foto 1 é do Les Jardins de l'Agdal. Foto 8: ele acha que são sais e vai se certificar. Ele quer ver as legendas uma a uma na tela.
+- 31/12, 15h29 e 15h30: **MIGRAÇÕES HUMANAS APROVADAS para fazer** (pendência 83). O trabalho pesado de produção vai para a Conta 2, em conversa nova: "WAS Conta 2 J". A Conta 2 não publica.
+- 31/12, 15h30: REFORÇO: trabalho com assistentes; a conversa principal fica sempre livre para ele.

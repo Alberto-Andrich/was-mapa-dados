@@ -1,5 +1,8 @@
 # "O que fazemos" em cinco verbos
 
+## 1.1.2 (31/12/2026): WAS Bases ligada. APLICADA
+Texto aprovado pelo Alberto às 15h29, com a etiqueta "Em construção". No espelho às 15h34 e no oficial às 15h37 e 15h39. O rodapé da página `64deae254b5dc28b318042a2` chama `o-que-fazemos-1.1.2.js` (não se cola HTML). **Desfazer:** voltar a linha para a 1.1.1 (`backup-webflow/o-que-fazemos-2026-12-31/rodape-antes.html`) e publicar.
+
 ## 1.1.0 (27/12/2026, 16h32): nomes separados e WAS Sentinel. PRONTA, não aplicada
 `v1/site/o-que-fazemos-1.1.0.js`, no lugar da 1.0.1. A folha é a mesma, `o-que-fazemos-1.0.0.css`.
 - WASlives, WASculture e WASconservation viram **WAS Lives, WAS Culture, WAS Conservation** (e WAS Bases, desligado).

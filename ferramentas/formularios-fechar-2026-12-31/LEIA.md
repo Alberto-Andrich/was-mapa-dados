@@ -1,6 +1,6 @@
-# Fechar cinco formulários antigos (preparado em 31/12/2026, NÃO aplicado)
+# Fechar cinco formulários antigos (APLICADO em 31/12/2026, 15h40, com o sim do Alberto às 15h29; ensaio com 0 falhas, execução 53017865623)
 
-Só aplicar com o sim do Alberto. Muda **uma linha** em `worker/porteiro.js`, dentro da lista FECHADAS.
+Mudou **uma linha** em `worker/porteiro.js`, dentro da lista FECHADAS.
 
 ## O que muda
 Depois da abertura (31/12, 20h59), quem abrir um destes endereços vai para `/contact/send-a-message`, na mesma língua (302, sem cache). Eles também saem do mapa do site. Antes da abertura, o público não vê diferença; quem entra pelo link secreto já vê o desvio.
