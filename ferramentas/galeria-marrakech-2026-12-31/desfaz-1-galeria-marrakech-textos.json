@@ -1,0 +1,90 @@
+{
+ "colecao": "64deae254b5dc28b318043cd",
+ "aviso": "Devolve os textos de antes. Rodar ANTES do desfaz-2, porque gravar.py tira do rascunho.",
+ "itens": [
+  {
+   "id": "64fa1b314b92ceca3b85d581",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alberto-andrich-marrakech",
+   "lingua": "pt",
+   "antes_sha256": {
+    "nome-da-galeria": "5672f90a293ce7e7bad02c32175931d1046be0df672775380f6a6a5552a1f544",
+    "descricao-rte": "97b48577221d7b6c52fc2e2a301b9ff24aacbc13ffab2f3073213e63a5f51fcb",
+    "descricao-html": "f2cddf1e016d04b7a129af299fff707effb1030ba837f13ce0546f8b881025d7",
+    "tags": "4b2d50bd0ecbdb31fd18d85df570a1d0b971e7308f89730ffb36326d49859ba0",
+    "guia-do-lugar": "b6d748a725c3c187de71984e9da4386beda358767743168a3ff51c4ed6f5c60a"
+   },
+   "fieldData": {
+    "nome-da-galeria": "Marrakech: Aventura Cultural",
+    "descricao-rte": "<p id=\"\">Nenhuma aventura a Marrocos está completa sem uma imersão nos encantos de Marrakech. Nesta galeria de fotos, a World Adventure Society convida você a embarcar em uma viagem visual por esta cidade icônica, onde tradição e modernidade se fundem em um espetáculo vibrante para os sentidos.</p><p id=\"\">Ao navegar por estas imagens, permita-se ser transportado para as ruelas serpenteantes da medina, onde artesãos esculpem, tecem e moldam heranças centenárias. Veja as cores brilhantes dos souks, onde especiarias, têxteis e joias são negociados em um ritmo que parece uma dança entre o passado e o presente.</p><p id=\"\">Não muito longe, os majestosos minaretes das mesquitas de Marrakech se erguem, contrastando com o céu azul profundo e servindo como lembrete das raízes profundas da cidade na cultura e na fé islâmicas.</p><p id=\"\">Mas Marrakech também é uma cidade de jardins. A serenidade dos palmeirais e dos jardins exuberantes proporciona um refúgio do burburinho do dia-a-dia, onde o som da água corrente e o canto dos pássaros oferecem um momento de paz.</p><p id=\"\">Termine esta jornada visual nos arredores do deserto, com camelos desenhando silhuetas contra o pôr do sol, e imagine as histórias ancestrais que essas areias poderiam contar.</p><p id=\"\">Esta é Marrakech, um mosaico de experiências, emoções e histórias. Uma cidade que, a cada visita, revela um novo segredo, uma nova paixão. Esperamos que esta galeria capture pelo menos um fragmento da magia desta cidade inesquecível. Bem-vindo à Marrakech, a joia do Marrocos!</p><p>‍</p>",
+    "descricao-html": "Nenhuma aventura a Marrocos está completa sem uma imersão nos encantos de Marrakech. Nesta galeria de fotos, a World Adventure Society convida você a embarcar em uma viagem visual por esta cidade icônica, onde tradição e modernidade se fundem em um espetáculo vibrante para os sentidos. Ao navegar por estas imagens, permita-se ser transportado para as ruelas serpenteantes da medina, onde artesãos esculpem, tecem e moldam heranças centenárias. Veja as cores brilhantes dos souks, onde especiarias, têxteis e joias são negociados em um ritmo que parece uma dança entre o passado e o presente. Não muito longe, os majestosos minaretes das mesquitas de Marrakech se erguem, contrastando com o céu azul profundo e servindo como lembrete das raízes profundas da cidade na cultura e na fé islâmicas. Mas Marrakech também é uma cidade de jardins. A serenidade dos palmeirais e dos jardins exuberantes proporciona um refúgio do burburinho do dia-a-dia, onde o som da água corrente e o canto dos pássaros oferecem um momento de paz. Termine esta jornada visual nos arredores do deserto, com camelos desenhando silhuetas contra o pôr do sol, e imagine as histórias ancestrais que essas areias poderiam contar. Esta é Marrakech, um mosaico de experiências, emoções e histórias. Uma cidade que, a cada visita, revela um novo segredo, uma nova paixão. Esperamos que esta galeria capture pelo menos um fragmento da magia desta cidade inesquecível. Bem-vindo à Marrakech, a joia do Marrocos!",
+    "tags": "Magia Marrakech, Mistérios Medina, Cores Souks, Herança Marroquina, Sonhos Deserto, Silhueta Minaretes, Maravilhas Palácio, Caminhos Especiarias, Tradições Berberes, Oásis Jardins, Aventuras Atlas, Contornos Camelo, Maravilhas Mosaico, Zest Zellige, Luzes Lanternas, Momentos Marrakech, Encruzilhada Cultural, Passeio Cidade Vermelha, Majestade Marroquina, Pôr do Sol Sahara.",
+    "guia-do-lugar": null
+   }
+  },
+  {
+   "id": "64fa1b314b92ceca3b85d581",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "alberto-andrich-marrakech",
+   "lingua": "en",
+   "antes_sha256": {
+    "nome-da-galeria": "df91062955bfb544f4355a9a66c71bd72158061c5d09caaf6e3ff1fe91c00261",
+    "descricao-rte": "5951920bcfb1227a3e6c93413f4952317f9ed1818bce8ca2c2564614a96f063c",
+    "descricao-html": "62b6db29f1f2bc3137d3a0c93d906c1a0aa48c6fc10c19357cf864dbbf3a0eef",
+    "tags": "47bd7ca083d131c45cbc6327b69772c0594fe068caf221797e4bd81ca2a3dc5c",
+    "guia-do-lugar": "b6d748a725c3c187de71984e9da4386beda358767743168a3ff51c4ed6f5c60a",
+    "slug": "49b922eb79bc9e96a88d2a15d45e4ddb07ed9289d48110c248f1d69a09c5041d"
+   },
+   "fieldData": {
+    "nome-da-galeria": "Marrakech: A Cultural Adventure",
+    "descricao-rte": "<p id=\"\">No adventure in Morocco is complete without immersing yourself in the charms of Marrakech. In this photo gallery, the World Adventure Society invites you on a visual journey through this iconic city, where tradition and modernity merge into a vibrant feast for the senses.</p><p id=\"\">As you browse these images, let yourself be carried into the winding alleys of the medina, where artisans carve, weave and shape centuries-old traditions. See the bright colors of the souks, where spices, textiles and jewelry are traded at a pace that feels like a dance between past and present.</p><p id=\"\">Not far away, the majestic minarets of Marrakech's mosques rise against the deep blue sky, a reminder of the city's deep roots in Islamic culture and faith.</p><p id=\"\">But Marrakech is also a city of gardens. The serenity of its palm groves and lush gardens offers a refuge from the bustle of daily life, where the sound of running water and birdsong bring a moment of peace.</p><p id=\"\">End this visual journey on the edge of the desert, with camels drawing silhouettes against the sunset, and imagine the ancient stories these sands could tell.</p><p id=\"\">This is Marrakech, a mosaic of experiences, emotions and stories. A city that reveals a new secret, a new passion, on every visit. We hope this gallery captures at least a fragment of the magic of this unforgettable city. Welcome to Marrakech, the jewel of Morocco!</p><p>‍</p>",
+    "descricao-html": "No adventure in Morocco is complete without immersing yourself in the charms of Marrakech. In this photo gallery, the World Adventure Society invites you on a visual journey through this iconic city, where tradition and modernity merge into a vibrant feast for the senses. As you browse these images, let yourself be carried into the winding alleys of the medina, where artisans carve, weave and shape centuries-old traditions. See the bright colors of the souks, where spices, textiles and jewelry are traded at a pace that feels like a dance between past and present. Not far away, the majestic minarets of Marrakech's mosques rise against the deep blue sky, a reminder of the city's deep roots in Islamic culture and faith. But Marrakech is also a city of gardens. The serenity of its palm groves and lush gardens offers a refuge from the bustle of daily life, where the sound of running water and birdsong bring a moment of peace. End this visual journey on the edge of the desert, with camels drawing silhouettes against the sunset, and imagine the ancient stories these sands could tell. This is Marrakech, a mosaic of experiences, emotions and stories. A city that reveals a new secret, a new passion, on every visit. We hope this gallery captures at least a fragment of the magic of this unforgettable city. Welcome to Marrakech, the jewel of Morocco!",
+    "tags": "Marrakech magic, medina mysteries, souk colors, Moroccan heritage, desert dreams, minaret silhouettes, palace wonders, spice routes, Berber traditions, garden oases, Atlas adventures, camel outlines, mosaic wonders, zellige, lantern lights, Marrakech moments, cultural crossroads, Red City walk, Moroccan majesty, Sahara sunset.",
+    "guia-do-lugar": null,
+    "slug": "al-andrich-marrakech"
+   }
+  },
+  {
+   "id": "64fa1b314b92ceca3b85d581",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "alberto-andrich-marrakech",
+   "lingua": "es",
+   "antes_sha256": {
+    "nome-da-galeria": "b2e76c08896e55db787ff50ba82060ae60ad4ac7b1c708cd56c78f9374872a75",
+    "descricao-rte": "25e505929c3dda14bb4a55f62578d4b90f530938c8c884341f06f5a968f26990",
+    "descricao-html": "c2ccc661a1c8c73bd457e9d421860f9f102f6a31d068c3d786973369989a6921",
+    "tags": "cf3dfedc1712e6ccfc0cb253a450d1702971ea6248f085e44ca9609d2a8e3e94",
+    "guia-do-lugar": "b6d748a725c3c187de71984e9da4386beda358767743168a3ff51c4ed6f5c60a",
+    "slug": "49b922eb79bc9e96a88d2a15d45e4ddb07ed9289d48110c248f1d69a09c5041d"
+   },
+   "fieldData": {
+    "nome-da-galeria": "Marrakech: aventura cultural",
+    "descricao-rte": "<p id=\"\">Ninguna aventura en Marruecos está completa sin sumergirse en los encantos de Marrakech. En esta galería de fotos, la World Adventure Society lo invita a un viaje visual por esta ciudad icónica, donde la tradición y la modernidad se funden en un espectáculo vibrante para los sentidos.</p><p id=\"\">Al recorrer estas imágenes, déjese llevar por los callejones sinuosos de la medina, donde los artesanos tallan, tejen y moldean tradiciones centenarias. Vea los colores brillantes de los zocos, donde se negocian especias, tejidos y joyas a un ritmo que parece una danza entre el pasado y el presente.</p><p id=\"\">No muy lejos, los majestuosos minaretes de las mezquitas de Marrakech se alzan contra el cielo azul intenso y recuerdan las profundas raíces de la ciudad en la cultura y la fe islámicas.</p><p id=\"\">Pero Marrakech es también una ciudad de jardines. La serenidad de sus palmerales y de sus jardines exuberantes ofrece un refugio del bullicio diario, donde el sonido del agua y el canto de los pájaros regalan un momento de paz.</p><p id=\"\">Termine este viaje visual en las afueras del desierto, con camellos dibujando siluetas contra el atardecer, e imagine las historias ancestrales que estas arenas podrían contar.</p><p id=\"\">Esta es Marrakech, un mosaico de experiencias, emociones e historias. Una ciudad que en cada visita revela un nuevo secreto, una nueva pasión. Esperamos que esta galería capte al menos un fragmento de la magia de esta ciudad inolvidable. ¡Bienvenido a Marrakech, la joya de Marruecos!</p><p>‍</p>",
+    "descricao-html": "Ninguna aventura en Marruecos está completa sin sumergirse en los encantos de Marrakech. En esta galería de fotos, la World Adventure Society lo invita a un viaje visual por esta ciudad icónica, donde la tradición y la modernidad se funden en un espectáculo vibrante para los sentidos. Al recorrer estas imágenes, déjese llevar por los callejones sinuosos de la medina, donde los artesanos tallan, tejen y moldean tradiciones centenarias. Vea los colores brillantes de los zocos, donde se negocian especias, tejidos y joyas a un ritmo que parece una danza entre el pasado y el presente. No muy lejos, los majestuosos minaretes de las mezquitas de Marrakech se alzan contra el cielo azul intenso y recuerdan las profundas raíces de la ciudad en la cultura y la fe islámicas. Pero Marrakech es también una ciudad de jardines. La serenidad de sus palmerales y de sus jardines exuberantes ofrece un refugio del bullicio diario, donde el sonido del agua y el canto de los pájaros regalan un momento de paz. Termine este viaje visual en las afueras del desierto, con camellos dibujando siluetas contra el atardecer, e imagine las historias ancestrales que estas arenas podrían contar. Esta es Marrakech, un mosaico de experiencias, emociones e historias. Una ciudad que en cada visita revela un nuevo secreto, una nueva pasión. Esperamos que esta galería capte al menos un fragmento de la magia de esta ciudad inolvidable. ¡Bienvenido a Marrakech, la joya de Marruecos!",
+    "tags": "magia de Marrakech, misterios de la medina, colores de los zocos, herencia marroquí, sueños del desierto, siluetas de minaretes, maravillas de palacio, rutas de especias, tradiciones bereberes, jardines oasis, aventuras en el Atlas, siluetas de camellos, maravillas del mosaico, zellige, luces de faroles, momentos en Marrakech, encrucijada cultural, paseo por la Ciudad Roja, majestad marroquí, atardecer en el Sahara.",
+    "guia-do-lugar": null,
+    "slug": "al-andrich-marrakech"
+   }
+  },
+  {
+   "id": "64fa1b314b92ceca3b85d581",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "alberto-andrich-marrakech",
+   "lingua": "fr",
+   "antes_sha256": {
+    "nome-da-galeria": "3d59b3c9a103ed86e15c021b679972c1a57b697b5f0e859be8beef8b08d858ce",
+    "descricao-rte": "c472baba49846b405ceb52b2783f0cfcf5e161854d79a5d5361bb3b503334f45",
+    "descricao-html": "0ecbe01afe44aa3d3c6974cf6ba20f8a88bda16d68baa6a2b7e8b7eaef327cf5",
+    "tags": "43b4455d1a4ddeef709f0d9b936dd1b58e78fda9ee82510fbdf8fb7557d0c6ca",
+    "guia-do-lugar": "b6d748a725c3c187de71984e9da4386beda358767743168a3ff51c4ed6f5c60a"
+   },
+   "fieldData": {
+    "nome-da-galeria": "Marrakech : une aventure culturelle",
+    "descricao-rte": "<p id=\"\">Nenhuma aventura a Marrocos está completa sem uma imersão nos encantos de Marrakech. Nesta galeria de fotos, a World Adventure Society convida você a embarcar em uma viagem visual por esta cidade icônica, onde tradição e modernidade se fundem em um espetáculo vibrante para os sentidos.</p><p id=\"\">Ao navegar por estas imagens, permita-se ser transportado para as ruelas serpenteantes da medina, onde artesãos esculpem, tecem e moldam heranças centenárias. Veja as cores brilhantes dos souks, onde especiarias, têxteis e joias são negociados em um ritmo que parece uma dança entre o passado e o presente.</p><p id=\"\">Não muito longe, os majestosos minaretes das mesquitas de Marrakech se erguem, contrastando com o céu azul profundo e servindo como lembrete das raízes profundas da cidade na cultura e na fé islâmicas.</p><p id=\"\">Mas Marrakech também é uma cidade de jardins. A serenidade dos palmeirais e dos jardins exuberantes proporciona um refúgio do burburinho do dia-a-dia, onde o som da água corrente e o canto dos pássaros oferecem um momento de paz.</p><p id=\"\">Termine esta jornada visual nos arredores do deserto, com camelos desenhando silhuetas contra o pôr do sol, e imagine as histórias ancestrais que essas areias poderiam contar.</p><p id=\"\">Esta é Marrakech, um mosaico de experiências, emoções e histórias. Uma cidade que, a cada visita, revela um novo segredo, uma nova paixão. Esperamos que esta galeria capture pelo menos um fragmento da magia desta cidade inesquecível. Bem-vindo à Marrakech, a joia do Marrocos!</p><p>‍</p>",
+    "descricao-html": "Nenhuma aventura a Marrocos está completa sem uma imersão nos encantos de Marrakech. Nesta galeria de fotos, a World Adventure Society convida você a embarcar em uma viagem visual por esta cidade icônica, onde tradição e modernidade se fundem em um espetáculo vibrante para os sentidos. Ao navegar por estas imagens, permita-se ser transportado para as ruelas serpenteantes da medina, onde artesãos esculpem, tecem e moldam heranças centenárias. Veja as cores brilhantes dos souks, onde especiarias, têxteis e joias são negociados em um ritmo que parece uma dança entre o passado e o presente. Não muito longe, os majestosos minaretes das mesquitas de Marrakech se erguem, contrastando com o céu azul profundo e servindo como lembrete das raízes profundas da cidade na cultura e na fé islâmicas. Mas Marrakech também é uma cidade de jardins. A serenidade dos palmeirais e dos jardins exuberantes proporciona um refúgio do burburinho do dia-a-dia, onde o som da água corrente e o canto dos pássaros oferecem um momento de paz. Termine esta jornada visual nos arredores do deserto, com camelos desenhando silhuetas contra o pôr do sol, e imagine as histórias ancestrais que essas areias poderiam contar. Esta é Marrakech, um mosaico de experiências, emoções e histórias. Uma cidade que, a cada visita, revela um novo segredo, uma nova paixão. Esperamos que esta galeria capture pelo menos um fragmento da magia desta cidade inesquecível. Bem-vindo à Marrakech, a joia do Marrocos!",
+    "tags": "Magia Marrakech, Mistérios Medina, Cores Souks, Herança Marroquina, Sonhos Deserto, Silhueta Minaretes, Maravilhas Palácio, Caminhos Especiarias, Tradições Berberes, Oásis Jardins, Aventuras Atlas, Contornos Camelo, Maravilhas Mosaico, Zest Zellige, Luzes Lanternas, Momentos Marrakech, Encruzilhada Cultural, Passeio Cidade Vermelha, Majestade Marroquina, Pôr do Sol Sahara.",
+    "guia-do-lugar": null
+   }
+  }
+ ]
+}
