@@ -1118,3 +1118,8 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 31/12, 15h40: REGRA PERMANENTE: toda vez que publicar alguma coisa, mandar o LINK para ele na conversa.
 - 31/12, 16h32: **AVISOS LEGAIS:** publicar hoje, com a análise e as mudanças da Conta 1; a leitura do diretor jurídico fica para segunda, 4/1 (lembrete marcado, 9h15). Rodapé com os links e copyright **2016–2027**. Às 16h34 mandou o cartão do CNPJ.
 - 31/12, 16h45 (REGISTRO): Privacidade, Termos, Pedido de retirada e Crianças publicados; formulários de Contato, Newsletter e Reportar um erro desligados, com contact@ no lugar (ensaio 53026504990, 0 falhas). Ícone das 4 páginas: documento, provisório, à espera do ok dele. Guia: ferramentas/legal-2026-12-31/LEIA.md.
+
+- 31/12, 17h38: **Galeria do Afeganistão (Roy e Michelle) EM RESERVA**, nada apagado, até haver autorização ou ele escolher as fotos. Como voltar: ferramentas/galeria-afeganistao-reserva-2026-12-31/LEIA.md.
+- 31/12, 17h30: contact@ é lido por ele por enquanto; na semana de 4/1 entra ao menos mais uma pessoa. E-mail da abertura: 1/1. Ícone das páginas legais aprovado.
+- 31/12, 17h32: a Conta 2 pode subir entregas em ramificação `conta2-j/<tarefa>`, nunca na main; a Conta 1 confere e publica. Nada particular no GitHub.
+- 31/12, 17h35: fluxo com ele de UMA coisa por vez.
