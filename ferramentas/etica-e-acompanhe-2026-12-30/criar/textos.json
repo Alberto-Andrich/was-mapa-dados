@@ -1,0 +1,68 @@
+{
+ "textos": {
+  "pt": [
+   "RSS: o que é",
+   "RSS é um endereço que mostra as páginas novas de um site. Um aplicativo leitor consulta esse endereço e reúne as novidades da WAS com as de outros sites que você segue.",
+   "Endereço do RSS em português: https://www.worldadventuresociety.org/rss.xml",
+   "Três passos",
+   "Copie o endereço acima.",
+   "Abra um leitor de RSS, como Feedly ou Thunderbird.",
+   "Cole o endereço onde o leitor pede para adicionar um site.",
+   "Se abrir o endereço no navegador, você verá código. É normal.",
+   "Para quem serve",
+   "Para quem quer saber das novidades sem deixar o e-mail e sem depender de rede social. Também ajuda professores, jornalistas e bibliotecas.",
+   "A lista traz até 40 páginas recentes, entre guias, reportagens, histórias, exploradores e galerias. Cada uma vem com título, resumo e link."
+  ],
+  "en": [
+   "RSS: what it is",
+   "RSS is an address that lists a website’s new pages. A reader app checks that address and gathers what is new at WAS alongside the other sites you follow.",
+   "RSS address in English: https://www.worldadventuresociety.org/en/rss.xml",
+   "Three steps",
+   "Copy the address above.",
+   "Open an RSS reader, such as Feedly or Thunderbird.",
+   "Paste the address where the reader asks you to add a site.",
+   "If you open the address in your browser, you will see code. That is normal.",
+   "Who it is for",
+   "Anyone who wants our news without giving an email address or relying on social media. It is also handy for teachers, journalists and libraries.",
+   "The list holds up to 40 recent pages: guides, feature stories, histories, explorers and galleries. Each comes with a title, a summary and a link."
+  ],
+  "es": [
+   "RSS: qué es",
+   "El RSS es una dirección que muestra las páginas nuevas de un sitio. Una aplicación lectora consulta esa dirección y reúne las novedades de la WAS con las de otros sitios que sigues.",
+   "Dirección del RSS en español: https://www.worldadventuresociety.org/es/rss.xml",
+   "Tres pasos",
+   "Copia la dirección de arriba.",
+   "Abre un lector de RSS, como Feedly o Thunderbird.",
+   "Pega la dirección donde el lector pide agregar un sitio.",
+   "Si abres la dirección en el navegador, verás código. Es normal.",
+   "Para quién sirve",
+   "Para quien quiere enterarse de las novedades sin dejar su correo ni depender de las redes sociales. También ayuda a docentes, periodistas y bibliotecas.",
+   "La lista trae hasta 40 páginas recientes, entre guías, reportajes, historias, exploradores y galerías. Cada una viene con título, resumen y enlace."
+  ],
+  "fr": [
+   "Le RSS, c’est quoi ?",
+   "Le RSS est une adresse qui affiche les nouvelles pages d’un site. Une application de lecture consulte cette adresse et réunit les nouveautés de la WAS et celles des autres sites que vous suivez.",
+   "Adresse du RSS en français : https://www.worldadventuresociety.org/fr/rss.xml",
+   "Trois étapes",
+   "Copiez l’adresse ci-dessus.",
+   "Ouvrez un lecteur RSS, comme Feedly ou Thunderbird.",
+   "Collez l’adresse là où le lecteur propose d’ajouter un site.",
+   "Si vous ouvrez l’adresse dans le navigateur, vous verrez du code. C’est normal.",
+   "À qui ça sert ?",
+   "À ceux qui veulent connaître les nouveautés sans laisser leur e-mail ni dépendre des réseaux sociaux. C’est aussi utile aux enseignants, aux journalistes et aux bibliothèques.",
+   "La liste contient jusqu’à 40 pages récentes : guides, reportages, récits, explorateurs et galeries. Chacune est accompagnée d’un titre, d’un résumé et d’un lien."
+  ]
+ },
+ "h1": {
+  "pt": "Acompanhe a WAS",
+  "en": "Follow WAS",
+  "es": "Sigue a la WAS",
+  "fr": "Suivre la WAS"
+ },
+ "locales": {
+  "en": "6b084c5316d65d07bf2c66d0",
+  "es": "6b084c5316d65d07bf2c66d1",
+  "fr": "6b0db0cbbd280a2da6c9d11a"
+ },
+ "h1_id": "029b97b6-9ae0-93fe-d849-21645a9b14f9"
+}

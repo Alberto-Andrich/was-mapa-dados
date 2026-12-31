@@ -9,7 +9,7 @@ Só UMA conta mexe no Webflow, em `v1/`, em `worker/` e publica. É a que está 
 REGRAS: nada no oficial; nada apagado; nenhuma mensagem enviada; no máximo 2 assistentes; tudo com cópia e volta atrás. O que mexe em muitas páginas fica só PREPARADO, para o espelho continuar pronto para o oficial.
 NO ESPELHO:
 - [ ] Acompanhe a WAS (/about/follow-the-was)
-- [ ] Item 3 dos perfis: índices de Bartolomeu Dias, Matthew Henson e Robert Peary; link do Vicente Albanez para perfil fora do ar
+- [x] Item 3 dos perfis (gravado, falta publicar o espelho): índices de Bartolomeu Dias, Matthew Henson e Robert Peary; link do Vicente Albanez para perfil fora do ar
 - [ ] Dois textos: Saúde (são 8 guias) e título da aba de /when-to-go (370 x mais de 400), 4 línguas
 - [ ] Página das galerias: título ilegível e rolagem lateral
 - [ ] Crédito "acervo pessoal" na foto do Beto nos cartões de sugestão
@@ -19,7 +19,7 @@ SÓ PREPARAR:
 - [ ] Prompt curto da Conta 1 para a noite de 31/12
 - [ ] Política de Privacidade (com cookies) e Termos de Uso (com aviso de risco): textos e um PDF para o Eduardo; proposta visual do rodapé (Privacidade, Termos, Ética, Acompanhe). Pedido dele, 30/12, 23h38. NÃO publicar: falta Eduardo, razão social, CNPJ
 CONFERIR:
-- [ ] Correções dos perfis no espelho (assistente lançado às 23h35)
+- [x] Correções dos perfis no espelho: conferidas, sem defeito; busca funciona
 - [ ] Passada geral no espelho, amostra nas 4 línguas
 - [ ] 6h10: releituras de segurança
 - [ ] Relatório da manhã
