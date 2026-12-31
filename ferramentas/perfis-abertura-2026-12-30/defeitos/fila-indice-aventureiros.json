@@ -1,0 +1,134 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "Perfis: tira do indice o item Videos, que nao tem secao (Al Andrich e Roy e Michelle, 4 linguas). Rodar teste antes.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "al-andrich",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "d9c13eca99376ac701caac497c2997074010f1e12d81e247d586bb4b4289eb39"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<a href='#videos' class='dw-nav-a'>Vídeos</a>",
+     "depois": ""
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "al-andrich",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "1f1ef503db9c68039b11dfd303fd7dad80511cdc6d6bdc1e1eb7123cb63369e9"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<a href='#videos' class='dw-nav-a'>Videos</a>",
+     "depois": ""
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "al-andrich",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "b3e869c43001517ab3dd9770a8ce474e478d7389b4541c936e1666c7530ded48"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<a href='#videos' class='dw-nav-a'>Videos</a>",
+     "depois": ""
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "al-andrich",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "79e908d6ded00dc30bdf218fa60423c9bbd7124a54f4d2970ca06ad964dfba48"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<a href='#videos' class='dw-nav-a'>Vidéos</a>",
+     "depois": ""
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046cc",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "roy-rudnick-e-michelle-weiss",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "be5060a9e1d8a896e4692f07a064363470d7ea1141f45df8cdad20d818580f63"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<a href='#videos' class='dw-nav-a'>Vídeos</a>",
+     "depois": ""
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046cc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "roy-rudnick-e-michelle-weiss",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "94c91d23fca3c7309249c28a923459aa89afb9200e3a007cc7841fc02be2fec5"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<a href='#videos' class='dw-nav-a'>Videos</a>",
+     "depois": ""
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046cc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "roy-rudnick-e-michelle-weiss",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "f2e651fc6d20f1a6b9927a21209fbeaf3c63ba1c695ffd63c8ef152574622ece"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<a href='#videos' class='dw-nav-a'>Vídeos</a>",
+     "depois": ""
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046cc",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "roy-rudnick-e-michelle-weiss",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "a440d70da1f1f88d2a7c13f593a4d709314391cb3068aba61bc7e1545e5f8fbd"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<a href='#videos' class='dw-nav-a'>Vidéos</a>",
+     "depois": ""
+    }
+   ]
+  }
+ ]
+}
