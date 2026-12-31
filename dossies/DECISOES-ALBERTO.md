@@ -1116,3 +1116,5 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 31/12, 15h29 e 15h30: **MIGRAÇÕES HUMANAS APROVADAS para fazer** (pendência 83). O trabalho pesado de produção vai para a Conta 2, em conversa nova: "WAS Conta 2 J". A Conta 2 não publica.
 - 31/12, 15h30: REFORÇO: trabalho com assistentes; a conversa principal fica sempre livre para ele.
 - 31/12, 15h40: REGRA PERMANENTE: toda vez que publicar alguma coisa, mandar o LINK para ele na conversa.
+- 31/12, 16h32: **AVISOS LEGAIS:** publicar hoje, com a análise e as mudanças da Conta 1; a leitura do diretor jurídico fica para segunda, 4/1 (lembrete marcado, 9h15). Rodapé com os links e copyright **2016–2027**. Às 16h34 mandou o cartão do CNPJ.
+- 31/12, 16h45 (REGISTRO): Privacidade, Termos, Pedido de retirada e Crianças publicados; formulários de Contato, Newsletter e Reportar um erro desligados, com contact@ no lugar (ensaio 53026504990, 0 falhas). Ícone das 4 páginas: documento, provisório, à espera do ok dele. Guia: ferramentas/legal-2026-12-31/LEIA.md.
