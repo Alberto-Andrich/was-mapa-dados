@@ -469,6 +469,7 @@ const SCRIPTS_NOVOS = [['mini-mapa-reportagens-v8.js', 'mini-mapa-reportagens-v9
   ['perfil-livros-explorador-1.0.6.js', 'perfil-livros-explorador-1.0.7.js', 'sha384-sAe+oxF//koO7jl03pXUL3mA4e5minRXCyCn5K+Z4TJTPoCfIsOMaAHCh+zqoJw1'],
   ['reportagem-livros-1.0.5.js', 'reportagem-livros-1.0.6.js', 'sha384-EgSgF3pClUhgL+1vsZZPWiQfNmFpme/WgNIjqtwwwQQAK4ptexk+kPAAwKu5fLC6'],
   ['bib-complemento-1.0.5.js', 'bib-complemento-1.0.6.js', 'sha384-mAPBRXole/BVKiyQgWuHb70J6T6SMtYu5WObXUhOTUNo+8wJArAqiSGh3uwIsAfL'],
+  ['menu-3.88.js', 'menu-3.89.js', ''],
   ['radar-home-1.0.14.js', 'radar-home-1.0.15.js', 'sha384-SoHY+HwpXfAZtVa0yefeoY3nFr07PMbVMfi41TpfrztowiWRsXnHndlwEELXCMaP']];
 const TROCA_SCRIPT = { element(e) { const v = e.getAttribute('src') || ''; for (const [de, para, i] of SCRIPTS_NOVOS) if (v.includes(de)) { e.setAttribute('src', v.replace(de, para)); if (e.getAttribute('integrity')) e.setAttribute('integrity', i); } } };
 const TIRA_PERFIL = { element(e) { const d = perfilFora(e.getAttribute('href')); if (!d) return; if (d.includes('/aventureiros-e-exploradores/')) e.setAttribute('href', d); else if (/card-link|btn/.test(e.getAttribute('class') || '')) e.remove(); else e.removeAndKeepContent(); } };
