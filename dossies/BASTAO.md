@@ -25,7 +25,7 @@ CONFERIR:
 - [x] Correções dos perfis no espelho: conferidas, sem defeito; busca funciona
 - [x] Passada geral no espelho, cerca de 30 páginas nas 4 línguas (topo em imagem, resto pela estrutura). Pequenos, não mexidos: link "Wikipedia" em português nos exploradores Henson (en) e Peary (es); 2 créditos com texto cru em /news-now; travessão nos títulos de muitos guias; detalhes de pontuação em es e fr
 - [x] Links da Wikipédia em outra língua: 162 perfis (en 77, es 77, fr 6, pt 2). PREPARADO e deixado para JANEIRO: pôr "(in Portuguese)" / "(en portugués)" no texto, como 66 perfis em francês já fazem. Ver `ferramentas/links-wikipedia-2026-12-31/LEIA.md`
-- [x] Porteiro, fechar 5 formulários antigos: PREPARADO, NÃO APLICADO (1 linha). `ferramentas/formularios-fechar-2026-12-31/LEIA.md`. Só com o sim do Alberto: em 26/12 ele disse que não fecham (13h13) e vão só para quem combinou (22h10); em 29/12, travados até o jurídico. Perguntar se alguém já recebeu o endereço
+- [x] Porteiro, fechar 5 formulários antigos: PREPARADO, NÃO APLICADO (1 linha). `ferramentas/formularios-fechar-2026-12-31/LEIA.md`. Só com o sim do Alberto: em 26/12 ele disse que não fecham (13h13) e vão só para quem combinou (22h10); em 29/12, travados até o jurídico. Perguntar se alguém já recebeu o endereço. Ensaio no GitHub com o remendo, 1h23: 2539, 5285 e 55 certos, 0 falhas (execução 52900482624)
 - [ ] 6h10: releituras de segurança
 - [ ] Relatório da manhã
 ESPERA O ALBERTO: oficial dos diagramas (aprovados) junto com as correções dos perfis; cartões de perfis fora do ar; Ética (Eduardo); botão de RSS do rodapé.
