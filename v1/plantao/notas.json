@@ -43,7 +43,27 @@
      ],
      "alt": "Temple des Jaguars, à Chichén Itzá, au Mexique"
     }
-   }
+   },
+   "img": "h-breton-1849",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Chichen_Itza_-_Templo_de_los_Jaguares_2006-07-01_-Yucatan-Mexico.jpg/1920px-Chichen_Itza_-_Templo_de_los_Jaguares_2006-07-01_-Yucatan-Mexico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Diego Delso, Wikimedia Commons, CC BY-SA 3.0",
+   "galeria": [
+    {
+     "img": "h-breton-1849-2",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/98/Maya_Facade_-_Upper_Temple_of_Jaguars%2C_Chichen_Itza%2C_1969.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Jeff Hart, Wikimedia Commons, CC BY 2.0",
+     "ilustr": true,
+     "arquivo": "File:Maya Facade - Upper Temple of Jaguars, Chichen Itza, 1969.jpg"
+    },
+    {
+     "img": "h-breton-1849-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Acanceh_pyramid%2C_Yucatan%2C_Mexico_April_2021.jpg/1920px-Acanceh_pyramid%2C_Yucatan%2C_Mexico_April_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Sharon Hahn Darlin, Wikimedia Commons, CC BY 2.0",
+     "ilustr": true,
+     "arquivo": "File:Acanceh pyramid, Yucatan, Mexico April 2021.jpg"
+    }
+   ]
   },
   {
    "id": "h-morize-1860",
@@ -87,7 +107,11 @@
      ],
      "alt": "Instruments installés à Sobral pour l’éclipse de 1919"
     }
-   }
+   },
+   "img": "h-morize-1860",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Eclipse_instruments_at_Sobral.jpg/1920px-Eclipse_instruments_at_Sobral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "C. Davidson, Wikimedia Commons, Public domain"
   },
   {
    "id": "h-panama-1999",
@@ -131,7 +155,34 @@
      ],
      "alt": "Navire franchissant les écluses de Miraflores, canal de Panama"
     }
-   }
+   },
+   "img": "h-panama-1999",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Cruise_ship_passing_Miraflores_Locks_2019-10-24.jpg/1920px-Cruise_ship_passing_Miraflores_Locks_2019-10-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Alexey Komarov, Wikimedia Commons, CC BY-SA 4.0",
+   "galeria": [
+    {
+     "img": "h-panama-1999-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/06._Canal_de_Panama_%2824%29.JPG/1920px-06._Canal_de_Panama_%2824%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Elemaki, Wikimedia Commons, CC BY 3.0",
+     "ilustr": true,
+     "arquivo": "File:06. Canal de Panama (24).JPG"
+    },
+    {
+     "img": "h-panama-1999-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/06._Canal_de_Panama_%2817%29.JPG/1920px-06._Canal_de_Panama_%2817%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Elemaki, Wikimedia Commons, CC BY 3.0",
+     "ilustr": true,
+     "arquivo": "File:06. Canal de Panama (17).JPG"
+    },
+    {
+     "img": "h-panama-1999-4",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Panama_Canal_locks_1994_ships.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Ancestor of Infrogmation of New Orleans, Wikimedia Commons, CC BY-SA 3.0",
+     "ilustr": true,
+     "arquivo": "File:Panama Canal locks 1994 ships.jpg"
+    }
+   ]
   },
   {
    "id": "ha-2026-12-31-1491",
@@ -222,7 +273,34 @@
      ],
      "alt": "Image d’illustration : gypaète barbu en vol dans les Alpes"
     }
-   }
+   },
+   "img": "6d8268f3c7",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Gipeto_%28Gypaetus_barbatus%29.jpg/1920px-Gipeto_%28Gypaetus_barbatus%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Fabio Usvardi, Wikimedia Commons, CC BY-SA 4.0",
+   "galeria": [
+    {
+     "img": "6d8268f3c7-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Gipeto_adulto_in_volo.jpg/1920px-Gipeto_adulto_in_volo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Morgancasale, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Gipeto adulto in volo.jpg"
+    },
+    {
+     "img": "6d8268f3c7-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Gipeto_adulto.jpg/1920px-Gipeto_adulto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Luca Casale, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Gipeto adulto.jpg"
+    },
+    {
+     "img": "6d8268f3c7-4",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Gypaetus_Barbatus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Aangelo, Wikimedia Commons, CC BY-SA 3.0",
+     "ilustr": true,
+     "arquivo": "File:Gypaetus Barbatus.jpg"
+    }
+   ]
   },
   {
    "id": "ad163a8ce7",
@@ -573,7 +651,20 @@
      ],
      "alt": "Image d’illustration : montagnes du Karakoram, au Pakistan"
     }
-   }
+   },
+   "img": "c395edcbc9",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Trekkers_along_with_porters_towards_Snow_Lake%2C_over_Biafo_Glacier_61Km.jpg/1920px-Trekkers_along_with_porters_towards_Snow_Lake%2C_over_Biafo_Glacier_61Km.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Vasiq Eqbal, Wikimedia Commons, CC BY-SA 4.0",
+   "galeria": [
+    {
+     "img": "c395edcbc9-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/ESC_large_ISS014_ISS014-E-6852.JPG/1920px-ESC_large_ISS014_ISS014-E-6852.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Nasa, ISS, Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:ESC large ISS014 ISS014-E-6852.JPG"
+    }
+   ]
   },
   {
    "id": "b42d877e3a",
