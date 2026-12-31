@@ -1129,3 +1129,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 31/12, 18h43: **Menu Exploradores, nomes finais:** Grandes exploradores da História; Exploradores contemporâneos; Exploradores da WAS *(em breve)*, sem nada embaixo. Substitui "Nosso time" e a lista de ofícios (guardada no menu 3.84 e na linha das 18h26). Menu 3.86.
 - 31/12, 18h45: **"Nosso time" vai para A WAS > Quem somos**, só "(em breve)", sem detalhes. Os ofícios (Aeronáutica e espaço até Resgate e sobrevivência) serão as subdivisões dele.
 - 31/12, 18h46: **Saem todos os selos "novo" dos menus**: no portal novo, tudo é novidade. Menu 3.87.
+- 31/12, 18h51: **Ordem do menu:** à esquerda, Histórias, Conhecimento, Destinos, Exploradores; à direita, Serviços, Acervo, A WAS. Menu 3.88.
