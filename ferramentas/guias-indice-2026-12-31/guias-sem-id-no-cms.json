@@ -1,0 +1,290 @@
+{
+ "aconcagua": {
+  "en": 12,
+  "es": 12
+ },
+ "banff-national-park": {
+  "en": 13,
+  "es": 13,
+  "fr": 13,
+  "pt": 13
+ },
+ "bwindi-mountain-gorillas": {
+  "en": 12,
+  "es": 12
+ },
+ "canaima-national-park": {
+  "en": 13,
+  "es": 13,
+  "fr": 13,
+  "pt": 13
+ },
+ "cappadocia-hot-air-balloons": {
+  "en": 12,
+  "es": 12
+ },
+ "chapada-diamantina-national-park": {
+  "en": 13,
+  "es": 13,
+  "fr": 13,
+  "pt": 13
+ },
+ "chapada-dos-veadeiros-national-park": {
+  "en": 13,
+  "es": 13,
+  "fr": 13,
+  "pt": 13
+ },
+ "churchill-manitoba": {
+  "en": 12,
+  "es": 12
+ },
+ "corcovado-national-park": {
+  "en": 13,
+  "es": 13,
+  "fr": 13,
+  "pt": 13
+ },
+ "denali-national-park-and-preserve": {
+  "en": 13,
+  "es": 13,
+  "fr": 13,
+  "pt": 13
+ },
+ "erta-ale": {
+  "en": 9,
+  "es": 9
+ },
+ "etosha-national-park": {
+  "en": 13,
+  "es": 13,
+  "fr": 13,
+  "pt": 13
+ },
+ "fernando-de-noronha-marine-national-park": {
+  "en": 13,
+  "es": 13,
+  "fr": 13,
+  "pt": 13
+ },
+ "fimmvorduhals-eyjafjallajokull": {
+  "en": 12,
+  "es": 12
+ },
+ "galapagos-national-park": {
+  "en": 13,
+  "es": 13,
+  "fr": 13,
+  "pt": 13
+ },
+ "grand-canyon-national-park": {
+  "en": 13,
+  "es": 13,
+  "fr": 13,
+  "pt": 13
+ },
+ "hekla": {
+  "en": 12,
+  "es": 12
+ },
+ "itatiaia-national-park": {
+  "en": 13,
+  "es": 13,
+  "fr": 13,
+  "pt": 13
+ },
+ "jalapao-state-park": {
+  "en": 12,
+  "es": 12
+ },
+ "kawah-ijen": {
+  "es": 12,
+  "en": 12
+ },
+ "kilauea": {
+  "es": 12,
+  "en": 12
+ },
+ "kilimanjaro-national-park": {
+  "es": 13,
+  "en": 13,
+  "pt": 13,
+  "fr": 13
+ },
+ "krakatoa": {
+  "es": 12,
+  "en": 12
+ },
+ "kruger-national-park": {
+  "es": 13,
+  "en": 13,
+  "pt": 13,
+  "fr": 13
+ },
+ "lencois-maranhenses-national-park": {
+  "es": 13,
+  "en": 13,
+  "pt": 13,
+  "fr": 13
+ },
+ "los-glaciares-national-park": {
+  "es": 13,
+  "en": 13,
+  "pt": 13,
+  "fr": 13
+ },
+ "manu-national-park": {
+  "es": 13,
+  "en": 13,
+  "pt": 13,
+  "fr": 13
+ },
+ "milford-track": {
+  "es": 12,
+  "en": 12
+ },
+ "moremi-game-reserve": {
+  "es": 13,
+  "en": 13,
+  "pt": 13,
+  "fr": 13
+ },
+ "mount-bromo": {
+  "es": 12,
+  "en": 12
+ },
+ "mount-etna": {
+  "es": 12,
+  "en": 12
+ },
+ "mount-nyiragongo": {
+  "es": 12,
+  "en": 12
+ },
+ "mount-pico": {
+  "es": 12,
+  "en": 12
+ },
+ "mount-rinjani": {
+  "es": 12,
+  "en": 12
+ },
+ "mount-teide": {
+  "es": 12,
+  "en": 12
+ },
+ "mount-vesuvius": {
+  "es": 12,
+  "en": 12
+ },
+ "mount-yasur": {
+  "es": 12,
+  "en": 12
+ },
+ "northeast-greenland-national-park": {
+  "es": 13,
+  "en": 13,
+  "pt": 13,
+  "fr": 13
+ },
+ "ol-doinyo-lengai": {
+  "es": 12,
+  "en": 12
+ },
+ "pantanal-matogrossense-national-park": {
+  "es": 13,
+  "en": 13,
+  "pt": 13,
+  "fr": 13
+ },
+ "piton-de-la-fournaise": {
+  "es": 12,
+  "en": 12
+ },
+ "plitvice-lakes-national-park": {
+  "es": 13,
+  "en": 13,
+  "pt": 13,
+  "fr": 13
+ },
+ "raja-ampat": {
+  "es": 12,
+  "en": 12
+ },
+ "sagarmatha-national-park": {
+  "es": 13,
+  "en": 13,
+  "pt": 13,
+  "fr": 13
+ },
+ "sakurajima": {
+  "es": 12,
+  "en": 12
+ },
+ "santorini-volcano": {
+  "es": 12,
+  "en": 12
+ },
+ "sarek-national-park": {
+  "fr": 13,
+  "pt": 13,
+  "es": 13,
+  "en": 13
+ },
+ "serengeti-national-park": {
+  "fr": 13,
+  "pt": 13,
+  "es": 13,
+  "en": 13
+ },
+ "serra-da-capivara-national-park": {
+  "fr": 13,
+  "pt": 13,
+  "es": 13,
+  "en": 13
+ },
+ "ss-thistlegorm": {
+  "es": 12,
+  "en": 12
+ },
+ "stromboli": {
+  "es": 12,
+  "en": 12
+ },
+ "timanfaya-national-park": {
+  "es": 12,
+  "en": 12
+ },
+ "torres-del-paine-national-park": {
+  "fr": 13,
+  "pt": 13,
+  "es": 13,
+  "en": 13
+ },
+ "valdes-peninsula": {
+  "es": 12,
+  "en": 12
+ },
+ "vatnajokull-national-park": {
+  "fr": 13,
+  "pt": 13,
+  "es": 13,
+  "en": 13
+ },
+ "villarrica-volcano": {
+  "es": 12,
+  "en": 12
+ },
+ "yellowstone-national-park": {
+  "fr": 13,
+  "pt": 13,
+  "es": 13,
+  "en": 13
+ },
+ "yosemite-national-park": {
+  "fr": 13,
+  "pt": 13,
+  "es": 13,
+  "en": 13
+ }
+}

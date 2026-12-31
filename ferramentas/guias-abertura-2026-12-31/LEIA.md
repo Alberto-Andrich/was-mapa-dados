@@ -50,5 +50,5 @@ Páginas montadas aqui com os corpos do Webflow, as classes lidas e os scripts d
 - Leitor de tela e tecla Tab seguem a ordem do HTML: texto e Compartilhar antes do link de crédito da foto.
 - Navegador sem `:has()`: vê a página como hoje.
 
-## Defeito antigo achado (não mexido)
-No índice de 58 guias há links que não levam a lugar nenhum, porque faltam os ids das seções. Uns têm 6 links mortos nas 4 línguas (ex.: banff, serengeti); outros, o índice todo em en e es (ex.: aconcagua). Visto no teste daqui; confirmar no espelho.
+## Índice dos 58 guias: alarme falso
+Os ids faltam no CMS, mas a página-modelo já carrega um script que os cria (`6b0f0c9170a277be5f588020_wasancoras-1.0.0.js`). Os 18.472 links funcionam. Não trocar esse script pela cópia de v1/. Ver `ferramentas/guias-indice-2026-12-31/LEIA.md`.

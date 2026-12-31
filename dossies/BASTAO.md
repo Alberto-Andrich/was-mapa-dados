@@ -16,13 +16,14 @@ NO ESPELHO:
 - [ ] Crédito da foto do Beto: PRONTO, NÃO APLICADO. O perfil dele credita o retrato a "Alberto Andrich / WAS", com data e lugar da viagem que a WAS acompanhou; a decisão de 22h08 pede "acervo pessoal". Alberto confirma em 31/12 de quem é a foto. Se for "acervo pessoal": mudar também o perfil nas 4 línguas
 SÓ PREPARAR:
 - [x] Guias (512) e expedições (40), foto antes do texto: PREPARADO, nada aplicado. Dois blocos de CSS para o fim do head das duas páginas-modelo; passos em `ferramentas/guias-abertura-2026-12-31/LEIA.md`. Avisos de segurança continuam antes da foto. Espera o ok do Alberto; depois espelho, 8 páginas conferidas, oficial até as 14h
-- [ ] Índice de 58 guias com links que não levam a lugar nenhum (achado hoje): assistente apura e prepara
+- [x] Índice de 58 guias: ALARME FALSO, tudo funciona (`ferramentas/guias-indice-2026-12-31/LEIA.md`)
+- [x] Links dos parques: 248 links de 35 páginas (30 guias, 1 explorador, 4 aventureiros, 4 línguas) caíam em "página não encontrada"; corrigidos, 140 itens conferidos iguais, no espelho. Guia e desfazer: `ferramentas/links-parques-2026-12-31/LEIA.md`
 - [x] Ligações do relato do Aconcágua: PREPARADAS (3 filas do CMS e 5 arquivos do Silvio), nada gravado. Passos em `ferramentas/relatos/aconcagua/ligacoes-2026-12-31/LEIA.md`. A do Silvio mexe em `worker/corpos.js`: só com ensaio e junto com as correções dele, se vierem
 - [x] Prompt curto da Conta 1 para a noite de 31/12: `ferramentas/abertura-2026-12-31/PROMPT-CONTA-1.md` (falta o ok do Alberto para a passagem às 20h e a linha da Brevo)
 - [x] Política de Privacidade (com cookies), Termos de Uso (com aviso de risco), PDF para o Eduardo e proposta visual do rodapé: PREPARADOS, nada aplicado; arquivos fora do repositório. Falta: leitura do Eduardo, razão social, CNPJ, prazos, foro; ok do Alberto para as frases que são compromisso; en, es e fr depois disso. Passar com ele de manhã a pergunta dos formulários de colaboradores (antes das 14h)
 CONFERIR:
 - [x] Correções dos perfis no espelho: conferidas, sem defeito; busca funciona
-- [ ] Passada geral no espelho, amostra nas 4 línguas
+- [x] Passada geral no espelho, cerca de 30 páginas nas 4 línguas (topo em imagem, resto pela estrutura). Pequenos, não mexidos: link "Wikipedia" em português nos exploradores Henson (en) e Peary (es); 2 créditos com texto cru em /news-now; travessão nos títulos de muitos guias; detalhes de pontuação em es e fr
 - [ ] 6h10: releituras de segurança
 - [ ] Relatório da manhã
 ESPERA O ALBERTO: oficial dos diagramas (aprovados) junto com as correções dos perfis; cartões de perfis fora do ar; Ética (Eduardo); botão de RSS do rodapé.

@@ -1,0 +1,12 @@
+paginas 2048
+links 18472
+cms certo 16302
+v1 certo 16302
+site certo 18472
+cms morto 2170
+v1 morto 1386
+v1 secao errada 784
+gabarito: ids reais na ordem dos titulos 16166 fora de ordem 0 | guias en/es com a mesma ordem de ids reais do pt 60 diferente 0
+guias sem id no CMS 58 | por linguas {'en es': 30, 'en es fr pt': 28}
+erros de script 0 []
+PROBLEMAS 0 []
