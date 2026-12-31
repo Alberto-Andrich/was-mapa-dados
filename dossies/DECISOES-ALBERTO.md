@@ -1080,3 +1080,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 30/12, 20h42: BAFFIN, cortes pedidos por ele: barco azul inteiro (placas 80%), pés e um pouco de chão (fiorde 85%), topo dos remos (remo 0%), mar parado 15% para cima (espelho 86%), chifres inteiros com a lua (galhada 100%).
 - 30/12, 20h42: AUTORIZADA, para depois das 21h, a lista das páginas que abrem com texto, para ele revisar.
 - 30/12, 20h49: Baffin com os cinco cortes novos publicada no espelho e no OFICIAL, atrás da contagem.
+- 30/12, 21h08: lista das páginas que abrem com texto pronta e entregue a ele (40 páginas únicas e 7 moldes com 985 páginas). À espera da decisão dele: o que muda antes das 14h e às 18h de 31/12 e o que fica para janeiro.
