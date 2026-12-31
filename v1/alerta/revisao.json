@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T07:14:14Z",
+ "atualizado": "2026-12-31T17:30:19Z",
  "sem_texto_revisado": [
   {
    "p": "af",
@@ -365,6 +365,21 @@
    ]
   },
   {
+   "p": "il",
+   "nome": "Israel",
+   "porque": "fonte mudou em 2026-12-31",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.isr.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/israel"
+    }
+   ]
+  },
+  {
    "p": "ke",
    "nome": "Quênia",
    "porque": "fonte mudou em 2026-12-24",
@@ -402,6 +417,36 @@
     {
      "n": "UK FCDO",
      "u": "https://www.gov.uk/foreign-travel-advice/mozambique"
+    }
+   ]
+  },
+  {
+   "p": "pk",
+   "nome": "Paquistão",
+   "porque": "fonte mudou em 2026-12-31",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.pak.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/pakistan"
+    }
+   ]
+  },
+  {
+   "p": "ps",
+   "nome": "Palestina",
+   "porque": "fonte mudou em 2026-12-31",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.xwb.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/palestine"
     }
    ]
   },
