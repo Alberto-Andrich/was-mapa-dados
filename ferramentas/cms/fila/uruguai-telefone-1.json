@@ -1,0 +1,94 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Telefone de emergência do Uruguai no guia Colonia, 31/12/2026. ferramentas/emergencia-telefones-2026-12-31/",
+ "itens": [
+  {
+   "id": "6b2d5d5a6c83cbee27e502a7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "colonia-del-sacramento",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "7ebb6d23406f692e803cda0de4f7f9e50b0525ca3fe86cc841c8a35c86e2d89d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-31T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Australia says to dial 02911 outside Montevideo, and Canada also gives",
+     "depois": "Dial it directly, with no prefix, or use the 911 app. Canada also gives"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uruguay\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gub.uy/ministerio-interior/comunicacion/noticias/policia-rocha-informa-sus-telefonos-contacto\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Rocha police, Uruguay’s Ministry of the Interior: 911 direct, with no prefix (17/08/2026), checked on 31/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uruguay\""
+    }
+   ]
+  },
+  {
+   "id": "6b2d5d5a6c83cbee27e502a7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "colonia-del-sacramento",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "603e5d7f9e733aef8bdec0147208ee328d88fc14b9792a6d299438b5fadabbd7"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-31T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Australia indica marcar 02911 fuera de Montevideo, y Canadá da también",
+     "depois": "Llama directo, sin prefijo, o usa la aplicación 911. Canadá da también"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uruguay\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gub.uy/ministerio-interior/comunicacion/noticias/policia-rocha-informa-sus-telefonos-contacto\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Policía de Rocha, Ministerio del Interior de Uruguay: 911 directo, sin prefijo (17/08/2026), consultado el 31/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uruguay\""
+    }
+   ]
+  },
+  {
+   "id": "6b2d5d5a6c83cbee27e502a7",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "colonia-del-sacramento",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "506266a03601dea4e12b9d1bf583d2a8e36518736bdddd566f6483207f6c0323"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-31T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "L’Australie indique de composer le 02911 hors de Montevideo, et le Canada donne aussi",
+     "depois": "Appelez directement, sans préfixe, ou utilisez l’application 911. Le Canada donne aussi"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uruguay\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gub.uy/ministerio-interior/comunicacion/noticias/policia-rocha-informa-sus-telefonos-contacto\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Police de Rocha, ministère de l’Intérieur de l’Uruguay : 911 direct, sans préfixe (17/08/2026), consulté le 31/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uruguay\""
+    }
+   ]
+  },
+  {
+   "id": "6b2d5d5a6c83cbee27e502a7",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "colonia-del-sacramento",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "04ec4bb849f2b566f538fe6d840fe22dd3f6380a6ea263bdda115788c387ae02"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-31T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "A Austrália manda discar 02911 fora de Montevidéu, e o Canadá indica também",
+     "depois": "Ligue direto, sem prefixo, ou use o aplicativo 911. O Canadá indica também"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uruguay\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gub.uy/ministerio-interior/comunicacion/noticias/policia-rocha-informa-sus-telefonos-contacto\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Polícia de Rocha, Ministério do Interior do Uruguai: 911 direto, sem prefixo (17/08/2026), consultado em 31/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uruguay\""
+    }
+   ]
+  }
+ ]
+}

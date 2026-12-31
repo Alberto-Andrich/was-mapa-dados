@@ -1,0 +1,94 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Volta da fila uruguai-telefone-1",
+ "itens": [
+  {
+   "id": "6b2d5d5a6c83cbee27e502a7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "colonia-del-sacramento",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "c5a6737fcccd80ead39a8d440319ea3beb1c1b7d6c8ed386fd12782fb5b182d3"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-24T17:30:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Dial it directly, with no prefix, or use the 911 app. Canada also gives",
+     "depois": "Australia says to dial 02911 outside Montevideo, and Canada also gives"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gub.uy/ministerio-interior/comunicacion/noticias/policia-rocha-informa-sus-telefonos-contacto\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Rocha police, Uruguay’s Ministry of the Interior: 911 direct, with no prefix (17/08/2026), checked on 31/12/2026</a></p>",
+     "depois": ""
+    }
+   ]
+  },
+  {
+   "id": "6b2d5d5a6c83cbee27e502a7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "colonia-del-sacramento",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "73d3eb9c45446393d1e31b9b90100fdb68569bf99f0a6f6b865711ff44e25b4b"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-24T17:30:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Llama directo, sin prefijo, o usa la aplicación 911. Canadá da también",
+     "depois": "Australia indica marcar 02911 fuera de Montevideo, y Canadá da también"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gub.uy/ministerio-interior/comunicacion/noticias/policia-rocha-informa-sus-telefonos-contacto\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Policía de Rocha, Ministerio del Interior de Uruguay: 911 directo, sin prefijo (17/08/2026), consultado el 31/12/2026</a></p>",
+     "depois": ""
+    }
+   ]
+  },
+  {
+   "id": "6b2d5d5a6c83cbee27e502a7",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "colonia-del-sacramento",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "69373d06d8498325faf30ae8c86154c02405c3e8c6e82e46e1601bb5955f9da5"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-24T17:30:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Appelez directement, sans préfixe, ou utilisez l’application 911. Le Canada donne aussi",
+     "depois": "L’Australie indique de composer le 02911 hors de Montevideo, et le Canada donne aussi"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gub.uy/ministerio-interior/comunicacion/noticias/policia-rocha-informa-sus-telefonos-contacto\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Police de Rocha, ministère de l’Intérieur de l’Uruguay : 911 direct, sans préfixe (17/08/2026), consulté le 31/12/2026</a></p>",
+     "depois": ""
+    }
+   ]
+  },
+  {
+   "id": "6b2d5d5a6c83cbee27e502a7",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "colonia-del-sacramento",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "a6c75280a00544cc33b668d013145492ee607f1021680008a5fefe8b68f224a6"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-24T17:30:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Ligue direto, sem prefixo, ou use o aplicativo 911. O Canadá indica também",
+     "depois": "A Austrália manda discar 02911 fora de Montevidéu, e o Canadá indica também"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gub.uy/ministerio-interior/comunicacion/noticias/policia-rocha-informa-sus-telefonos-contacto\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Polícia de Rocha, Ministério do Interior do Uruguai: 911 direto, sem prefixo (17/08/2026), consultado em 31/12/2026</a></p>",
+     "depois": ""
+    }
+   ]
+  }
+ ]
+}
