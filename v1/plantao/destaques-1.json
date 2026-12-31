@@ -48,6 +48,7 @@
   },
   {
    "slug": "baffin-island-loop-ski-foot-packraft",
+   "fixo": true,
    "ligado": true,
    "noAr": true,
    "data": "2026-12-28T11:29:22-03:00",
