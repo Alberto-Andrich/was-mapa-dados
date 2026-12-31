@@ -1,52 +1,53 @@
 {
- "atualizado": "2026-12-30T21:10+00:00",
+ "atualizado": "2026-12-31T09:41+00:00",
  "notas": [
   {
-   "id": "dba347fa5e",
-   "cat": "espaco",
-   "fonte": "NASA Image of the Day",
-   "link": "https://www.nasa.gov/image-detail/iss075e0327335/",
-   "lic": "pd",
-   "lang_fonte": "en",
-   "data": "2026-12-30T16:36:00+00:00",
-   "img_src": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg",
-   "img_credito": "NASA",
+   "id": "ha-2026-12-31-1491",
+   "cat": "historia",
+   "auto": 1,
+   "fonte": "WAS · Linha do tempo",
+   "link": "/#lt-n735",
+   "int": "lt",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-31T03:05:00+00:00",
    "t": {
     "pt": {
-     "titulo": "Chicago coberta de neve vista da Estação Espacial",
+     "titulo": "Há 535 anos: Nasce em Saint-Malo Jacques Cartier, explorador do Canadá",
      "resumo": [
-      "Astronautas da Estação Espacial Internacional fotografaram Chicago, nos Estados Unidos, cercada de neve na margem sul do Lago Michigan.",
-      "A estação passava a 259 milhas, cerca de 417 km, acima da Terra."
+      "31 de dezembro de 1491. Nasce em Saint-Malo Jacques Cartier, explorador do Canadá.",
+      "Este fato está na Linha do tempo da aventura e das descobertas, da WAS."
      ],
-     "alt": "Chicago e arredores cobertos de neve à beira do Lago Michigan, vistos da Estação Espacial Internacional"
+     "alt": "Há 535 anos: Nasce em Saint-Malo Jacques Cartier, explorador do Canadá"
     },
     "en": {
-     "titulo": "Snow-covered Chicago seen from the space station",
+     "titulo": "535 years ago: Jacques Cartier, explorer of Canada, is born in Saint-Malo",
      "resumo": [
-      "Astronauts on the International Space Station photographed Chicago, in the United States, surrounded by snow on the southern shore of Lake Michigan.",
-      "The station was orbiting 259 miles, about 417 km, above Earth."
+      "31 December 1491. Jacques Cartier, explorer of Canada, is born in Saint-Malo.",
+      "This event is on the Timeline of adventure and discovery, by WAS."
      ],
-     "alt": "Snow-covered Chicago and surroundings on the shore of Lake Michigan, seen from the International Space Station"
+     "alt": "535 years ago: Jacques Cartier, explorer of Canada, is born in Saint-Malo"
     },
     "es": {
-     "titulo": "Chicago cubierta de nieve vista desde la estación espacial",
+     "titulo": "Hace 535 años: Nace en Saint-Malo Jacques Cartier, explorador de Canadá",
      "resumo": [
-      "Astronautas de la Estación Espacial Internacional fotografiaron Chicago, en Estados Unidos, rodeada de nieve en la orilla sur del lago Michigan.",
-      "La estación orbitaba a 259 millas, unos 417 km, sobre la Tierra."
+      "31 de diciembre de 1491. Nace en Saint-Malo Jacques Cartier, explorador de Canadá.",
+      "Este hecho está en la Línea del tiempo de la aventura y los descubrimientos, de la WAS."
      ],
-     "alt": "Chicago y sus alrededores cubiertos de nieve junto al lago Michigan, vistos desde la Estación Espacial Internacional"
+     "alt": "Hace 535 años: Nace en Saint-Malo Jacques Cartier, explorador de Canadá"
     },
     "fr": {
-     "titulo": "Chicago sous la neige vue depuis la station spatiale",
+     "titulo": "Il y a 535 ans : Naissance à Saint-Malo de Jacques Cartier, explorateur du Canada",
      "resumo": [
-      "Des astronautes de la Station spatiale internationale ont photographié Chicago, aux États-Unis, entourée de neige sur la rive sud du lac Michigan.",
-      "La station orbitait à 259 milles, environ 417 km, au-dessus de la Terre."
+      "31 décembre 1491. Naissance à Saint-Malo de Jacques Cartier, explorateur du Canada.",
+      "Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS."
      ],
-     "alt": "Chicago et ses environs enneigés au bord du lac Michigan, vus depuis la Station spatiale internationale"
+     "alt": "Il y a 535 ans : Naissance à Saint-Malo de Jacques Cartier, explorateur du Canada"
     }
    },
-   "img": "dba347fa5e",
-   "foco": 35
+   "img": "ha-2026-12-31-1491",
+   "img_credito": "Théophile Hamel · CC BY-SA 4.0 · Wikimedia Commons",
+   "foco": 6
   },
   {
    "id": "ad163a8ce7",
@@ -191,6 +192,53 @@
    "foco": 35
   },
   {
+   "id": "dba347fa5e",
+   "cat": "espaco",
+   "fonte": "NASA Image of the Day",
+   "link": "https://www.nasa.gov/image-detail/iss075e0327335/",
+   "lic": "pd",
+   "lang_fonte": "en",
+   "data": "2026-12-30T16:36:00+00:00",
+   "img_src": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg",
+   "img_credito": "NASA",
+   "t": {
+    "pt": {
+     "titulo": "Chicago coberta de neve vista da Estação Espacial",
+     "resumo": [
+      "Astronautas da Estação Espacial Internacional fotografaram Chicago, nos Estados Unidos, cercada de neve na margem sul do Lago Michigan.",
+      "A estação passava a 259 milhas, cerca de 417 km, acima da Terra."
+     ],
+     "alt": "Chicago e arredores cobertos de neve à beira do Lago Michigan, vistos da Estação Espacial Internacional"
+    },
+    "en": {
+     "titulo": "Snow-covered Chicago seen from the space station",
+     "resumo": [
+      "Astronauts on the International Space Station photographed Chicago, in the United States, surrounded by snow on the southern shore of Lake Michigan.",
+      "The station was orbiting 259 miles, about 417 km, above Earth."
+     ],
+     "alt": "Snow-covered Chicago and surroundings on the shore of Lake Michigan, seen from the International Space Station"
+    },
+    "es": {
+     "titulo": "Chicago cubierta de nieve vista desde la estación espacial",
+     "resumo": [
+      "Astronautas de la Estación Espacial Internacional fotografiaron Chicago, en Estados Unidos, rodeada de nieve en la orilla sur del lago Michigan.",
+      "La estación orbitaba a 259 millas, unos 417 km, sobre la Tierra."
+     ],
+     "alt": "Chicago y sus alrededores cubiertos de nieve junto al lago Michigan, vistos desde la Estación Espacial Internacional"
+    },
+    "fr": {
+     "titulo": "Chicago sous la neige vue depuis la station spatiale",
+     "resumo": [
+      "Des astronautes de la Station spatiale internationale ont photographié Chicago, aux États-Unis, entourée de neige sur la rive sud du lac Michigan.",
+      "La station orbitait à 259 milles, environ 417 km, au-dessus de la Terre."
+     ],
+     "alt": "Chicago et ses environs enneigés au bord du lac Michigan, vus depuis la Station spatiale internationale"
+    }
+   },
+   "img": "dba347fa5e",
+   "foco": 35
+  },
+  {
    "id": "ca3ad27f19",
    "cat": "ciencia",
    "fonte": "ScienceDaily",
@@ -236,70 +284,6 @@
    "img_src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/First_two_full-resolution_images_from_the_Curosity_rover.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "img_ilustr": true,
    "img_credito": "NASA/JPL-Caltech, Wikimedia Commons, Public domain"
-  },
-  {
-   "id": "b42d877e3a",
-   "cat": "oceanos",
-   "fonte": "Mongabay",
-   "link": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
-   "lic": "cc-by-nd",
-   "lang_fonte": "en",
-   "data": "2026-12-30T06:10:50+00:00",
-   "t": {
-    "pt": {
-     "titulo": "Milhões de ovos de raia revelam berçários no fundo do mar do Canadá",
-     "resumo": [
-      "No alto de dois montes submarinos na costa da Colúmbia Britânica, Ts’íidaa e Endeavour, cientistas da expedição NEPDEP contaram quase 2 milhões de cápsulas de ovos de raia em cada cume, a mais de 1,5 km de profundidade no caso de Ts’íidaa.",
-      "Cerca de 80% são da raia-branca-do-pacífico (Bathyraja spinosissima). Endeavour fica numa área marinha protegida; Ts’íidaa, achado em 2021, ainda está aberto à pesca de arrasto de fundo."
-     ],
-     "alt": "Imagem ilustrativa: raia do gênero Bathyraja no fundo do mar"
-    },
-    "en": {
-     "titulo": "Millions of skate eggs reveal deep-sea nurseries off Canada",
-     "resumo": [
-      "On the summits of two seamounts off British Columbia, Ts’íidaa and Endeavour, scientists from the NEPDEP expedition counted nearly 2 million skate egg cases on each peak, more than 1.5 km deep in the case of Ts’íidaa.",
-      "About 80% belong to the Pacific white skate (Bathyraja spinosissima). Endeavour lies inside a marine protected area; Ts’íidaa, found in 2021, is still open to bottom-contact fishing."
-     ],
-     "alt": "Illustrative image: a Bathyraja skate on the seabed"
-    },
-    "es": {
-     "titulo": "Millones de huevos de raya revelan criaderos en el fondo del mar de Canadá",
-     "resumo": [
-      "En la cima de dos montes submarinos frente a la Columbia Británica, Ts’íidaa y Endeavour, científicos de la expedición NEPDEP contaron casi 2 millones de cápsulas de huevos de raya en cada cumbre, a más de 1,5 km de profundidad en el caso de Ts’íidaa.",
-      "Cerca del 80 % son de la raya blanca del Pacífico (Bathyraja spinosissima). Endeavour está dentro de un área marina protegida; Ts’íidaa, hallado en 2021, sigue abierto a la pesca de fondo."
-     ],
-     "alt": "Imagen ilustrativa: raya del género Bathyraja en el fondo marino"
-    },
-    "fr": {
-     "titulo": "Des millions d’œufs de raie révèlent des nurseries abyssales au large du Canada",
-     "resumo": [
-      "Au sommet de deux monts sous-marins au large de la Colombie-Britannique, Ts’íidaa et Endeavour, les scientifiques de l’expédition NEPDEP ont compté près de 2 millions de capsules d’œufs de raie sur chaque sommet, à plus de 1,5 km de profondeur pour Ts’íidaa.",
-      "Environ 80 % appartiennent à la raie blanche du Pacifique (Bathyraja spinosissima). Endeavour se trouve dans une aire marine protégée ; Ts’íidaa, découvert en 2021, reste ouvert au chalutage de fond."
-     ],
-     "alt": "Image d’illustration : raie du genre Bathyraja sur le fond marin"
-    }
-   },
-   "img": "b42d877e3a",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Bathyraja_side_view.tif/lossy-page1-1920px-Bathyraja_side_view.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "Bjorn G. Altenburg, Wikimedia Commons, CC0",
-   "galeria": [
-    {
-     "img": "b42d877e3a-2",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Bathyraja.jpg/1920px-Bathyraja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "This illustration was made by Citron You must credit this : Citron / CC-BY-SA-3., Wikimedia Commons, CC BY-SA 3.0",
-     "ilustr": true,
-     "arquivo": "File:Bathyraja.jpg"
-    },
-    {
-     "img": "b42d877e3a-3",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Bathyraja_top_view_in_mud.tif/lossy-page1-1920px-Bathyraja_top_view_in_mud.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "Bjorn G. Altenburg, Wikimedia Commons, CC0",
-     "ilustr": true,
-     "arquivo": "File:Bathyraja top view in mud.tif"
-    }
-   ],
-   "foco": 50
   },
   {
    "id": "h-ingstad-1899",
@@ -374,287 +358,68 @@
    "foco": 35
   },
   {
-   "id": "31d1028681",
-   "cat": "ciencia",
-   "fonte": "ScienceDaily",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
-   "lic": "com",
-   "lang_fonte": "en",
-   "data": "2026-12-29T23:18:10+00:00",
-   "t": {
-    "pt": {
-     "titulo": "Formigas mortas pelo “fungo zumbi” ficam presas às plantas por pelo menos 10 meses",
-     "resumo": [
-      "Uma equipe internacional liderada pela Queen Mary University of London acompanhou formigas mortas pelo fungo Ophiocordyceps unilateralis em floresta tropical de Bornéu, na Malásia. Os corpos continuaram presos às plantas por pelo menos 10 meses, bem mais do que os de outros insetos mortos por fungos parecidos.",
-      "Os cadáveres se acumulam em “cemitérios”, o que pode fazer um surto do fungo parecer maior do que é. O estudo saiu na revista PeerJ."
-     ],
-     "alt": "Formiga morta pelo fungo Ophiocordyceps presa a uma folha"
-    },
-    "en": {
-     "titulo": "Ants killed by the “zombie fungus” stay stuck to plants for at least 10 months",
-     "resumo": [
-      "An international team led by Queen Mary University of London followed ants killed by the fungus Ophiocordyceps unilateralis in tropical forest in Malaysian Borneo. The corpses stayed attached to plants for at least 10 months, far longer than other insects killed by similar fungi.",
-      "The bodies pile up in “graveyards”, which could make an outbreak of the fungus look bigger than it is. The study was published in PeerJ."
-     ],
-     "alt": "Ant killed by the Ophiocordyceps fungus attached to a leaf"
-    },
-    "es": {
-     "titulo": "Las hormigas muertas por el “hongo zombi” quedan pegadas a las plantas al menos 10 meses",
-     "resumo": [
-      "Un equipo internacional encabezado por la Queen Mary University of London siguió hormigas muertas por el hongo Ophiocordyceps unilateralis en la selva tropical de Borneo, en Malasia. Los cuerpos siguieron adheridos a las plantas al menos 10 meses, mucho más que los de otros insectos muertos por hongos parecidos.",
-      "Los cadáveres se acumulan en “cementerios”, lo que puede hacer que un brote del hongo parezca mayor de lo que es. El estudio se publicó en PeerJ."
-     ],
-     "alt": "Hormiga muerta por el hongo Ophiocordyceps pegada a una hoja"
-    },
-    "fr": {
-     "titulo": "Les fourmis tuées par le « champignon zombie » restent accrochées aux plantes au moins 10 mois",
-     "resumo": [
-      "Une équipe internationale dirigée par la Queen Mary University of London a suivi des fourmis tuées par le champignon Ophiocordyceps unilateralis dans la forêt tropicale de Bornéo, en Malaisie. Les cadavres sont restés fixés aux plantes au moins 10 mois, bien plus longtemps que ceux d’autres insectes tués par des champignons semblables.",
-      "Les corps s’accumulent dans des « cimetières », ce qui peut faire paraître une épidémie du champignon plus étendue qu’elle ne l’est. L’étude est parue dans PeerJ."
-     ],
-     "alt": "Fourmi tuée par le champignon Ophiocordyceps, accrochée à une feuille"
-    }
-   },
-   "img": "31d1028681",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ophiocordyceps_ant.jpg/1920px-Ophiocordyceps_ant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "Buddhika.jm, Wikimedia Commons, CC BY 4.0",
-   "galeria": [
-    {
-     "img": "31d1028681-2",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ant_and_Ophiocordyceps.jpg/1920px-Ant_and_Ophiocordyceps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "Bealeiderman, Wikimedia Commons, CC BY-SA 4.0",
-     "ilustr": true,
-     "arquivo": "File:Ant and Ophiocordyceps.jpg"
-    },
-    {
-     "img": "31d1028681-3",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Ophiocordyceps_unilateralis_group_346872.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credito": "This image was created by user walt sturgeon (Mycowalt) at Mushroom Observer, a , Wikimedia Commons, CC BY-SA 3.0",
-     "ilustr": true,
-     "arquivo": "File:Ophiocordyceps unilateralis group 346872.jpg"
-    },
-    {
-     "img": "31d1028681-4",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Complex_Ophiocordyceps_unilateralis_%28Zombie_Ant_Fungus%29.jpg/1920px-Complex_Ophiocordyceps_unilateralis_%28Zombie_Ant_Fungus%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "Aloony loon, Wikimedia Commons, CC BY 4.0",
-     "ilustr": true,
-     "arquivo": "File:Complex Ophiocordyceps unilateralis (Zombie Ant Fungus).jpg"
-    }
-   ],
-   "foco": 50
-  },
-  {
-   "id": "87446d46a3",
-   "cat": "terra",
-   "fonte": "Mongabay",
-   "link": "https://news.mongabay.com/2026/12/brazils-offshore-wind-push-raises-concerns-for-traditional-fishing-communities/",
-   "lic": "cc-by-nd",
-   "lang_fonte": "en",
-   "data": "2026-12-29T12:06:25+00:00",
-   "t": {
-    "pt": {
-     "titulo": "Eólicas no mar preocupam pescadores tradicionais de Areia Branca, no Rio Grande do Norte",
-     "resumo": [
-      "Dezenas de aerogeradores já quase cercam as comunidades de pesca tradicional nos arredores de Areia Branca, no litoral do Rio Grande do Norte.",
-      "O cerco pode se fechar com as eólicas no mar: três grandes projetos aguardam licenciamento ambiental para instalar cerca de 400 turbinas na costa, segundo reportagem do Mongabay."
-     ],
-     "alt": "Jangada na praia de Upanema, em Areia Branca, no Rio Grande do Norte"
-    },
-    "en": {
-     "titulo": "Offshore wind worries traditional fishers in Areia Branca, in Brazil’s Rio Grande do Norte",
-     "resumo": [
-      "Dozens of wind turbines already nearly surround traditional fishing communities on the outskirts of Areia Branca, on the coast of Brazil’s Rio Grande do Norte state.",
-      "The ring could close with offshore wind: three large projects are awaiting environmental licensing to install around 400 turbines at sea, Mongabay reports."
-     ],
-     "alt": "Sailing raft on Upanema beach, Areia Branca, Rio Grande do Norte"
-    },
-    "es": {
-     "titulo": "La eólica marina preocupa a los pescadores tradicionales de Areia Branca, en Brasil",
-     "resumo": [
-      "Decenas de aerogeneradores ya casi rodean a las comunidades de pesca tradicional en las afueras de Areia Branca, en la costa del estado brasileño de Rio Grande do Norte.",
-      "El cerco podría cerrarse con la eólica marina: tres grandes proyectos esperan la licencia ambiental para instalar unas 400 turbinas en el mar, según Mongabay."
-     ],
-     "alt": "Jangada en la playa de Upanema, en Areia Branca, Rio Grande do Norte"
-    },
-    "fr": {
-     "titulo": "L’éolien en mer inquiète les pêcheurs traditionnels d’Areia Branca, au Brésil",
-     "resumo": [
-      "Des dizaines d’éoliennes encerclent déjà presque les communautés de pêche traditionnelle aux abords d’Areia Branca, sur la côte de l’État brésilien du Rio Grande do Norte.",
-      "L’encerclement pourrait se refermer avec l’éolien en mer : trois grands projets attendent leur autorisation environnementale pour installer environ 400 turbines au large, selon Mongabay."
-     ],
-     "alt": "Jangada sur la plage d’Upanema, à Areia Branca, dans le Rio Grande do Norte"
-    }
-   },
-   "img": "87446d46a3",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Praia_de_Upanema_-_Areia_Branca_-_Rio_Grande_do_Norte.jpg/1920px-Praia_de_Upanema_-_Areia_Branca_-_Rio_Grande_do_Norte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "Fábio Pinheiro, Wikimedia Commons, CC BY 2.0",
-   "galeria": [
-    {
-     "img": "87446d46a3-2",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Areia_Branca_-_State_of_Rio_Grande_do_Norte%2C_Brazil_-_panoramio.jpg/1920px-Areia_Branca_-_State_of_Rio_Grande_do_Norte%2C_Brazil_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "Pablo Soares, Wikimedia Commons, CC BY-SA 3.0",
-     "ilustr": true,
-     "arquivo": "File:Areia Branca - State of Rio Grande do Norte, Brazil - panoramio.jpg"
-    },
-    {
-     "img": "87446d46a3-3",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Centro_de_Areia_Branca_-_Vista_do_Rio_Mossor%C3%B3.jpg/1920px-Centro_de_Areia_Branca_-_Vista_do_Rio_Mossor%C3%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "allanpatrick, Wikimedia Commons, CC BY-SA 2.0",
-     "ilustr": true,
-     "arquivo": "File:Centro de Areia Branca - Vista do Rio Mossoró.jpg"
-    },
-    {
-     "img": "87446d46a3-4",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/Terminal_Salineiro_no_Rio_Grande_do_Norte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credito": "marcusrg, Wikimedia Commons, CC BY 2.0",
-     "ilustr": true,
-     "arquivo": "File:Terminal Salineiro no Rio Grande do Norte.jpg"
-    }
-   ],
-   "foco": 50
-  },
-  {
-   "id": "46b3f6ab00",
+   "id": "b42d877e3a",
    "cat": "oceanos",
    "fonte": "Mongabay",
-   "link": "https://news.mongabay.com/2026/12/mine-expansion-threatens-to-drown-out-marine-soundscape-for-whales-in-canadian-arctic-wwf-warns/",
+   "link": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
    "lic": "cc-by-nd",
    "lang_fonte": "en",
-   "data": "2026-12-30T01:01:23+00:00",
+   "data": "2026-12-30T06:10:50+00:00",
    "t": {
     "pt": {
-     "titulo": "Expansão de mina ameaça abafar o canto das baleias no Ártico canadense, alerta o WWF",
+     "titulo": "Milhões de ovos de raia revelam berçários no fundo do mar do Canadá",
      "resumo": [
-      "Hoje, o som debaixo d’água na bacia de Foxe e no estreito de Hudson, ao sul da ilha de Baffin, no território canadense de Nunavut, é dominado pelo gelo, pelo canto das baleias e pelos cliques dos narvais.",
-      "Isso pode mudar se a expansão de uma mina for adiante, disse Sam Davin, especialista em conservação marinha e navegação do WWF-Canadá, ao Mongabay."
+      "No alto de dois montes submarinos na costa da Colúmbia Britânica, Ts’íidaa e Endeavour, cientistas da expedição NEPDEP contaram quase 2 milhões de cápsulas de ovos de raia em cada cume, a mais de 1,5 km de profundidade no caso de Ts’íidaa.",
+      "Cerca de 80% são da raia-branca-do-pacífico (Bathyraja spinosissima). Endeavour fica numa área marinha protegida; Ts’íidaa, achado em 2021, ainda está aberto à pesca de arrasto de fundo."
      ],
-     "alt": "Grupo de narvais nadando no Ártico"
+     "alt": "Imagem ilustrativa: raia do gênero Bathyraja no fundo do mar"
     },
     "en": {
-     "titulo": "Mine expansion could drown out whale song in the Canadian Arctic, WWF warns",
+     "titulo": "Millions of skate eggs reveal deep-sea nurseries off Canada",
      "resumo": [
-      "For now, the underwater soundscape of Foxe Basin and Hudson Strait, south of Baffin Island in Canada’s Nunavut territory, is dominated by ice, whale song and the clicks of narwhals.",
-      "That could change if a mine expansion goes ahead, Sam Davin, marine conservation and shipping specialist at WWF-Canada, told Mongabay."
+      "On the summits of two seamounts off British Columbia, Ts’íidaa and Endeavour, scientists from the NEPDEP expedition counted nearly 2 million skate egg cases on each peak, more than 1.5 km deep in the case of Ts’íidaa.",
+      "About 80% belong to the Pacific white skate (Bathyraja spinosissima). Endeavour lies inside a marine protected area; Ts’íidaa, found in 2021, is still open to bottom-contact fishing."
      ],
-     "alt": "Pod of narwhals swimming in the Arctic"
+     "alt": "Illustrative image: a Bathyraja skate on the seabed"
     },
     "es": {
-     "titulo": "La ampliación de una mina podría ahogar el canto de las ballenas en el Ártico canadiense, advierte WWF",
+     "titulo": "Millones de huevos de raya revelan criaderos en el fondo del mar de Canadá",
      "resumo": [
-      "Por ahora, el paisaje sonoro submarino de la cuenca de Foxe y el estrecho de Hudson, al sur de la isla de Baffin, en el territorio canadiense de Nunavut, lo dominan el hielo, el canto de las ballenas y los chasquidos de los narvales.",
-      "Eso podría cambiar si sigue adelante la ampliación de una mina, dijo a Mongabay Sam Davin, especialista en conservación marina y navegación de WWF-Canadá."
+      "En la cima de dos montes submarinos frente a la Columbia Británica, Ts’íidaa y Endeavour, científicos de la expedición NEPDEP contaron casi 2 millones de cápsulas de huevos de raya en cada cumbre, a más de 1,5 km de profundidad en el caso de Ts’íidaa.",
+      "Cerca del 80 % son de la raya blanca del Pacífico (Bathyraja spinosissima). Endeavour está dentro de un área marina protegida; Ts’íidaa, hallado en 2021, sigue abierto a la pesca de fondo."
      ],
-     "alt": "Grupo de narvales nadando en el Ártico"
+     "alt": "Imagen ilustrativa: raya del género Bathyraja en el fondo marino"
     },
     "fr": {
-     "titulo": "L’agrandissement d’une mine pourrait couvrir le chant des baleines dans l’Arctique canadien, prévient le WWF",
+     "titulo": "Des millions d’œufs de raie révèlent des nurseries abyssales au large du Canada",
      "resumo": [
-      "Pour l’instant, le paysage sonore sous-marin du bassin de Foxe et du détroit d’Hudson, au sud de l’île de Baffin, dans le territoire canadien du Nunavut, est dominé par la glace, le chant des baleines et les clics des narvals.",
-      "Cela pourrait changer si l’agrandissement d’une mine se confirme, a déclaré à Mongabay Sam Davin, spécialiste de la conservation marine et du transport maritime au WWF-Canada."
+      "Au sommet de deux monts sous-marins au large de la Colombie-Britannique, Ts’íidaa et Endeavour, les scientifiques de l’expédition NEPDEP ont compté près de 2 millions de capsules d’œufs de raie sur chaque sommet, à plus de 1,5 km de profondeur pour Ts’íidaa.",
+      "Environ 80 % appartiennent à la raie blanche du Pacifique (Bathyraja spinosissima). Endeavour se trouve dans une aire marine protégée ; Ts’íidaa, découvert en 2021, reste ouvert au chalutage de fond."
      ],
-     "alt": "Groupe de narvals nageant dans l’Arctique"
+     "alt": "Image d’illustration : raie du genre Bathyraja sur le fond marin"
     }
    },
-   "img": "46b3f6ab00",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Pod_Monodon_monoceros.jpg/1920px-Pod_Monodon_monoceros.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img": "b42d877e3a",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Bathyraja_side_view.tif/lossy-page1-1920px-Bathyraja_side_view.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Dr. Kristin Laidre, Polar Science Center, UW NOAA/OAR/OER, Wikimedia Commons, Public domain",
+   "img_credito": "Bjorn G. Altenburg, Wikimedia Commons, CC0",
    "galeria": [
     {
-     "img": "46b3f6ab00-2",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Monodon_monoceros_pod.jpg/1920px-Monodon_monoceros_pod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "Dr. Kristin Laidre, Polar Science Center, UW NOAA/OAR/OER, Wikimedia Commons, Public domain",
+     "img": "b42d877e3a-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Bathyraja.jpg/1920px-Bathyraja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "This illustration was made by Citron You must credit this : Citron / CC-BY-SA-3., Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:Monodon monoceros pod.jpg"
+     "arquivo": "File:Bathyraja.jpg"
     },
     {
-     "img": "46b3f6ab00-3",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Narwhal_at_ice_edge.jpg/1920px-Narwhal_at_ice_edge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "Paul Gierszewski, Wikimedia Commons, CC BY-SA 4.0",
+     "img": "b42d877e3a-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Bathyraja_top_view_in_mud.tif/lossy-page1-1920px-Bathyraja_top_view_in_mud.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Bjorn G. Altenburg, Wikimedia Commons, CC0",
      "ilustr": true,
-     "arquivo": "File:Narwhal at ice edge.jpg"
-    },
-    {
-     "img": "46b3f6ab00-4",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Narwhal_tail_above_surface.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credito": "Gazprom neft, Wikimedia Commons, CC BY-SA 4.0",
-     "ilustr": true,
-     "arquivo": "File:Narwhal tail above surface.jpg"
-    }
-   ]
-  },
-  {
-   "id": "b707f33c0d",
-   "cat": "aventura",
-   "fonte": "Gripped",
-   "link": "https://gripped.com/news/open-air-likely-the-worlds-first-5-15-has-only-been-repeated-once-in-32-years/",
-   "lic": "com",
-   "lang_fonte": "en",
-   "data": "2026-12-29T14:54:25+00:00",
-   "t": {
-    "pt": {
-     "titulo": "Open Air, talvez o primeiro 5.15 do mundo, só foi repetida uma vez em 30 anos",
-     "resumo": [
-      "Alexander Huber encadenou a Open Air em junho de 1996, no Schleierwasserfall, no Wilder Kaiser, no Tirol austríaco. A via esportiva de calcário tem 55 metros e foi graduada 9a (5.14d) na época.",
-      "A única repetição veio em novembro de 2008, com Adam Ondra, que subiu o grau para 9a+ (5.15a). Por isso muitos a consideram o primeiro 5.15 da história."
-     ],
-     "alt": "Paredão de calcário do Schleierwasserfall, no Tirol, na Áustria"
-    },
-    "en": {
-     "titulo": "Open Air, perhaps the world’s first 5.15, has been repeated only once in 30 years",
-     "resumo": [
-      "Alexander Huber sent Open Air in June 1996 at the Schleierwasserfall, in the Wilder Kaiser, in Austria’s Tyrol. The 55-metre limestone sport route was graded 9a (5.14d) at the time.",
-      "The only repeat came in November 2008, from Adam Ondra, who upgraded it to 9a+ (5.15a). That is why many consider it the first 5.15 in history."
-     ],
-     "alt": "Limestone wall of the Schleierwasserfall, Tyrol, Austria"
-    },
-    "es": {
-     "titulo": "Open Air, quizá el primer 5.15 del mundo, solo se ha repetido una vez en 30 años",
-     "resumo": [
-      "Alexander Huber encadenó Open Air en junio de 1996 en el Schleierwasserfall, en el Wilder Kaiser, en el Tirol austriaco. La vía deportiva de caliza mide 55 metros y se graduó 9a (5.14d) en su momento.",
-      "La única repetición llegó en noviembre de 2008, de Adam Ondra, que subió el grado a 9a+ (5.15a). Por eso muchos la consideran el primer 5.15 de la historia."
-     ],
-     "alt": "Pared de caliza del Schleierwasserfall, en el Tirol, Austria"
-    },
-    "fr": {
-     "titulo": "Open Air, peut-être le premier 5.15 du monde, n’a été répétée qu’une fois en 30 ans",
-     "resumo": [
-      "Alexander Huber a enchaîné Open Air en juin 1996 au Schleierwasserfall, dans le Wilder Kaiser, au Tyrol autrichien. Cette voie sportive de 55 mètres en calcaire était alors cotée 9a (5.14d).",
-      "La seule répétition est venue en novembre 2008, d’Adam Ondra, qui l’a recotée 9a+ (5.15a). C’est pourquoi beaucoup la considèrent comme le premier 5.15 de l’histoire."
-     ],
-     "alt": "Paroi calcaire du Schleierwasserfall, au Tyrol, en Autriche"
-    }
-   },
-   "img": "b707f33c0d",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Schleierwasserfall_klettern.JPG/1920px-Schleierwasserfall_klettern.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "Ironbernietyrol at German Wikipedia, Wikimedia Commons, CC BY-SA 3.0",
-   "galeria": [
-    {
-     "img": "b707f33c0d-2",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Schleierwasserfall_wilder_kaiser.JPG/1920px-Schleierwasserfall_wilder_kaiser.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "Ironbernietyrol at German Wikipedia, Wikimedia Commons, CC BY-SA 3.0",
-     "ilustr": true,
-     "arquivo": "File:Schleierwasserfall wilder kaiser.JPG"
-    },
-    {
-     "img": "b707f33c0d-3",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Schleierwasserfall_im_Herbst_II.jpg/1920px-Schleierwasserfall_im_Herbst_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "Ironbernietyrol, Wikimedia Commons, CC BY-SA 4.0",
-     "ilustr": true,
-     "arquivo": "File:Schleierwasserfall im Herbst II.jpg"
-    },
-    {
-     "img": "b707f33c0d-4",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Schleierwasserfall_im_Herbst_I.jpg/1920px-Schleierwasserfall_im_Herbst_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "Ironbernietyrol, Wikimedia Commons, CC BY-SA 4.0",
-     "ilustr": true,
-     "arquivo": "File:Schleierwasserfall im Herbst I.jpg"
+     "arquivo": "File:Bathyraja top view in mud.tif"
     }
    ],
-   "foco": 35
+   "foco": 50
   },
   {
    "id": "ha-2026-12-30-2000",
@@ -751,6 +516,147 @@
    "img": "ha-2026-12-30-1902",
    "img_credito": "Maull & Fox · Public domain · Wikimedia Commons",
    "foco": 0
+  },
+  {
+   "id": "46b3f6ab00",
+   "cat": "oceanos",
+   "fonte": "Mongabay",
+   "link": "https://news.mongabay.com/2026/12/mine-expansion-threatens-to-drown-out-marine-soundscape-for-whales-in-canadian-arctic-wwf-warns/",
+   "lic": "cc-by-nd",
+   "lang_fonte": "en",
+   "data": "2026-12-30T01:01:23+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Expansão de mina ameaça abafar o canto das baleias no Ártico canadense, alerta o WWF",
+     "resumo": [
+      "Hoje, o som debaixo d’água na bacia de Foxe e no estreito de Hudson, ao sul da ilha de Baffin, no território canadense de Nunavut, é dominado pelo gelo, pelo canto das baleias e pelos cliques dos narvais.",
+      "Isso pode mudar se a expansão de uma mina for adiante, disse Sam Davin, especialista em conservação marinha e navegação do WWF-Canadá, ao Mongabay."
+     ],
+     "alt": "Grupo de narvais nadando no Ártico"
+    },
+    "en": {
+     "titulo": "Mine expansion could drown out whale song in the Canadian Arctic, WWF warns",
+     "resumo": [
+      "For now, the underwater soundscape of Foxe Basin and Hudson Strait, south of Baffin Island in Canada’s Nunavut territory, is dominated by ice, whale song and the clicks of narwhals.",
+      "That could change if a mine expansion goes ahead, Sam Davin, marine conservation and shipping specialist at WWF-Canada, told Mongabay."
+     ],
+     "alt": "Pod of narwhals swimming in the Arctic"
+    },
+    "es": {
+     "titulo": "La ampliación de una mina podría ahogar el canto de las ballenas en el Ártico canadiense, advierte WWF",
+     "resumo": [
+      "Por ahora, el paisaje sonoro submarino de la cuenca de Foxe y el estrecho de Hudson, al sur de la isla de Baffin, en el territorio canadiense de Nunavut, lo dominan el hielo, el canto de las ballenas y los chasquidos de los narvales.",
+      "Eso podría cambiar si sigue adelante la ampliación de una mina, dijo a Mongabay Sam Davin, especialista en conservación marina y navegación de WWF-Canadá."
+     ],
+     "alt": "Grupo de narvales nadando en el Ártico"
+    },
+    "fr": {
+     "titulo": "L’agrandissement d’une mine pourrait couvrir le chant des baleines dans l’Arctique canadien, prévient le WWF",
+     "resumo": [
+      "Pour l’instant, le paysage sonore sous-marin du bassin de Foxe et du détroit d’Hudson, au sud de l’île de Baffin, dans le territoire canadien du Nunavut, est dominé par la glace, le chant des baleines et les clics des narvals.",
+      "Cela pourrait changer si l’agrandissement d’une mine se confirme, a déclaré à Mongabay Sam Davin, spécialiste de la conservation marine et du transport maritime au WWF-Canada."
+     ],
+     "alt": "Groupe de narvals nageant dans l’Arctique"
+    }
+   },
+   "img": "46b3f6ab00",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Pod_Monodon_monoceros.jpg/1920px-Pod_Monodon_monoceros.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Dr. Kristin Laidre, Polar Science Center, UW NOAA/OAR/OER, Wikimedia Commons, Public domain",
+   "galeria": [
+    {
+     "img": "46b3f6ab00-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Monodon_monoceros_pod.jpg/1920px-Monodon_monoceros_pod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Dr. Kristin Laidre, Polar Science Center, UW NOAA/OAR/OER, Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:Monodon monoceros pod.jpg"
+    },
+    {
+     "img": "46b3f6ab00-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Narwhal_at_ice_edge.jpg/1920px-Narwhal_at_ice_edge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Paul Gierszewski, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Narwhal at ice edge.jpg"
+    },
+    {
+     "img": "46b3f6ab00-4",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Narwhal_tail_above_surface.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Gazprom neft, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Narwhal tail above surface.jpg"
+    }
+   ]
+  },
+  {
+   "id": "31d1028681",
+   "cat": "ciencia",
+   "fonte": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-29T23:18:10+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Formigas mortas pelo “fungo zumbi” ficam presas às plantas por pelo menos 10 meses",
+     "resumo": [
+      "Uma equipe internacional liderada pela Queen Mary University of London acompanhou formigas mortas pelo fungo Ophiocordyceps unilateralis em floresta tropical de Bornéu, na Malásia. Os corpos continuaram presos às plantas por pelo menos 10 meses, bem mais do que os de outros insetos mortos por fungos parecidos.",
+      "Os cadáveres se acumulam em “cemitérios”, o que pode fazer um surto do fungo parecer maior do que é. O estudo saiu na revista PeerJ."
+     ],
+     "alt": "Formiga morta pelo fungo Ophiocordyceps presa a uma folha"
+    },
+    "en": {
+     "titulo": "Ants killed by the “zombie fungus” stay stuck to plants for at least 10 months",
+     "resumo": [
+      "An international team led by Queen Mary University of London followed ants killed by the fungus Ophiocordyceps unilateralis in tropical forest in Malaysian Borneo. The corpses stayed attached to plants for at least 10 months, far longer than other insects killed by similar fungi.",
+      "The bodies pile up in “graveyards”, which could make an outbreak of the fungus look bigger than it is. The study was published in PeerJ."
+     ],
+     "alt": "Ant killed by the Ophiocordyceps fungus attached to a leaf"
+    },
+    "es": {
+     "titulo": "Las hormigas muertas por el “hongo zombi” quedan pegadas a las plantas al menos 10 meses",
+     "resumo": [
+      "Un equipo internacional encabezado por la Queen Mary University of London siguió hormigas muertas por el hongo Ophiocordyceps unilateralis en la selva tropical de Borneo, en Malasia. Los cuerpos siguieron adheridos a las plantas al menos 10 meses, mucho más que los de otros insectos muertos por hongos parecidos.",
+      "Los cadáveres se acumulan en “cementerios”, lo que puede hacer que un brote del hongo parezca mayor de lo que es. El estudio se publicó en PeerJ."
+     ],
+     "alt": "Hormiga muerta por el hongo Ophiocordyceps pegada a una hoja"
+    },
+    "fr": {
+     "titulo": "Les fourmis tuées par le « champignon zombie » restent accrochées aux plantes au moins 10 mois",
+     "resumo": [
+      "Une équipe internationale dirigée par la Queen Mary University of London a suivi des fourmis tuées par le champignon Ophiocordyceps unilateralis dans la forêt tropicale de Bornéo, en Malaisie. Les cadavres sont restés fixés aux plantes au moins 10 mois, bien plus longtemps que ceux d’autres insectes tués par des champignons semblables.",
+      "Les corps s’accumulent dans des « cimetières », ce qui peut faire paraître une épidémie du champignon plus étendue qu’elle ne l’est. L’étude est parue dans PeerJ."
+     ],
+     "alt": "Fourmi tuée par le champignon Ophiocordyceps, accrochée à une feuille"
+    }
+   },
+   "img": "31d1028681",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ophiocordyceps_ant.jpg/1920px-Ophiocordyceps_ant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Buddhika.jm, Wikimedia Commons, CC BY 4.0",
+   "galeria": [
+    {
+     "img": "31d1028681-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ant_and_Ophiocordyceps.jpg/1920px-Ant_and_Ophiocordyceps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Bealeiderman, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Ant and Ophiocordyceps.jpg"
+    },
+    {
+     "img": "31d1028681-3",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Ophiocordyceps_unilateralis_group_346872.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "This image was created by user walt sturgeon (Mycowalt) at Mushroom Observer, a , Wikimedia Commons, CC BY-SA 3.0",
+     "ilustr": true,
+     "arquivo": "File:Ophiocordyceps unilateralis group 346872.jpg"
+    },
+    {
+     "img": "31d1028681-4",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Complex_Ophiocordyceps_unilateralis_%28Zombie_Ant_Fungus%29.jpg/1920px-Complex_Ophiocordyceps_unilateralis_%28Zombie_Ant_Fungus%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Aloony loon, Wikimedia Commons, CC BY 4.0",
+     "ilustr": true,
+     "arquivo": "File:Complex Ophiocordyceps unilateralis (Zombie Ant Fungus).jpg"
+    }
+   ],
+   "foco": 50
   },
   {
    "id": "61a932a5bb",
@@ -1061,6 +967,77 @@
    ]
   },
   {
+   "id": "b707f33c0d",
+   "cat": "aventura",
+   "fonte": "Gripped",
+   "link": "https://gripped.com/news/open-air-likely-the-worlds-first-5-15-has-only-been-repeated-once-in-32-years/",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-29T14:54:25+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Open Air, talvez o primeiro 5.15 do mundo, só foi repetida uma vez em 30 anos",
+     "resumo": [
+      "Alexander Huber encadenou a Open Air em junho de 1996, no Schleierwasserfall, no Wilder Kaiser, no Tirol austríaco. A via esportiva de calcário tem 55 metros e foi graduada 9a (5.14d) na época.",
+      "A única repetição veio em novembro de 2008, com Adam Ondra, que subiu o grau para 9a+ (5.15a). Por isso muitos a consideram o primeiro 5.15 da história."
+     ],
+     "alt": "Paredão de calcário do Schleierwasserfall, no Tirol, na Áustria"
+    },
+    "en": {
+     "titulo": "Open Air, perhaps the world’s first 5.15, has been repeated only once in 30 years",
+     "resumo": [
+      "Alexander Huber sent Open Air in June 1996 at the Schleierwasserfall, in the Wilder Kaiser, in Austria’s Tyrol. The 55-metre limestone sport route was graded 9a (5.14d) at the time.",
+      "The only repeat came in November 2008, from Adam Ondra, who upgraded it to 9a+ (5.15a). That is why many consider it the first 5.15 in history."
+     ],
+     "alt": "Limestone wall of the Schleierwasserfall, Tyrol, Austria"
+    },
+    "es": {
+     "titulo": "Open Air, quizá el primer 5.15 del mundo, solo se ha repetido una vez en 30 años",
+     "resumo": [
+      "Alexander Huber encadenó Open Air en junio de 1996 en el Schleierwasserfall, en el Wilder Kaiser, en el Tirol austriaco. La vía deportiva de caliza mide 55 metros y se graduó 9a (5.14d) en su momento.",
+      "La única repetición llegó en noviembre de 2008, de Adam Ondra, que subió el grado a 9a+ (5.15a). Por eso muchos la consideran el primer 5.15 de la historia."
+     ],
+     "alt": "Pared de caliza del Schleierwasserfall, en el Tirol, Austria"
+    },
+    "fr": {
+     "titulo": "Open Air, peut-être le premier 5.15 du monde, n’a été répétée qu’une fois en 30 ans",
+     "resumo": [
+      "Alexander Huber a enchaîné Open Air en juin 1996 au Schleierwasserfall, dans le Wilder Kaiser, au Tyrol autrichien. Cette voie sportive de 55 mètres en calcaire était alors cotée 9a (5.14d).",
+      "La seule répétition est venue en novembre 2008, d’Adam Ondra, qui l’a recotée 9a+ (5.15a). C’est pourquoi beaucoup la considèrent comme le premier 5.15 de l’histoire."
+     ],
+     "alt": "Paroi calcaire du Schleierwasserfall, au Tyrol, en Autriche"
+    }
+   },
+   "img": "b707f33c0d",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Schleierwasserfall_klettern.JPG/1920px-Schleierwasserfall_klettern.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Ironbernietyrol at German Wikipedia, Wikimedia Commons, CC BY-SA 3.0",
+   "galeria": [
+    {
+     "img": "b707f33c0d-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Schleierwasserfall_wilder_kaiser.JPG/1920px-Schleierwasserfall_wilder_kaiser.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Ironbernietyrol at German Wikipedia, Wikimedia Commons, CC BY-SA 3.0",
+     "ilustr": true,
+     "arquivo": "File:Schleierwasserfall wilder kaiser.JPG"
+    },
+    {
+     "img": "b707f33c0d-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Schleierwasserfall_im_Herbst_II.jpg/1920px-Schleierwasserfall_im_Herbst_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Ironbernietyrol, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Schleierwasserfall im Herbst II.jpg"
+    },
+    {
+     "img": "b707f33c0d-4",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Schleierwasserfall_im_Herbst_I.jpg/1920px-Schleierwasserfall_im_Herbst_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Ironbernietyrol, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Schleierwasserfall im Herbst I.jpg"
+    }
+   ],
+   "foco": 35
+  },
+  {
    "id": "77e0f30c5b",
    "cat": "terra",
    "fonte": "Mongabay",
@@ -1171,6 +1148,77 @@
     }
    ],
    "foco": 35
+  },
+  {
+   "id": "87446d46a3",
+   "cat": "terra",
+   "fonte": "Mongabay",
+   "link": "https://news.mongabay.com/2026/12/brazils-offshore-wind-push-raises-concerns-for-traditional-fishing-communities/",
+   "lic": "cc-by-nd",
+   "lang_fonte": "en",
+   "data": "2026-12-29T12:06:25+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Eólicas no mar preocupam pescadores tradicionais de Areia Branca, no Rio Grande do Norte",
+     "resumo": [
+      "Dezenas de aerogeradores já quase cercam as comunidades de pesca tradicional nos arredores de Areia Branca, no litoral do Rio Grande do Norte.",
+      "O cerco pode se fechar com as eólicas no mar: três grandes projetos aguardam licenciamento ambiental para instalar cerca de 400 turbinas na costa, segundo reportagem do Mongabay."
+     ],
+     "alt": "Jangada na praia de Upanema, em Areia Branca, no Rio Grande do Norte"
+    },
+    "en": {
+     "titulo": "Offshore wind worries traditional fishers in Areia Branca, in Brazil’s Rio Grande do Norte",
+     "resumo": [
+      "Dozens of wind turbines already nearly surround traditional fishing communities on the outskirts of Areia Branca, on the coast of Brazil’s Rio Grande do Norte state.",
+      "The ring could close with offshore wind: three large projects are awaiting environmental licensing to install around 400 turbines at sea, Mongabay reports."
+     ],
+     "alt": "Sailing raft on Upanema beach, Areia Branca, Rio Grande do Norte"
+    },
+    "es": {
+     "titulo": "La eólica marina preocupa a los pescadores tradicionales de Areia Branca, en Brasil",
+     "resumo": [
+      "Decenas de aerogeneradores ya casi rodean a las comunidades de pesca tradicional en las afueras de Areia Branca, en la costa del estado brasileño de Rio Grande do Norte.",
+      "El cerco podría cerrarse con la eólica marina: tres grandes proyectos esperan la licencia ambiental para instalar unas 400 turbinas en el mar, según Mongabay."
+     ],
+     "alt": "Jangada en la playa de Upanema, en Areia Branca, Rio Grande do Norte"
+    },
+    "fr": {
+     "titulo": "L’éolien en mer inquiète les pêcheurs traditionnels d’Areia Branca, au Brésil",
+     "resumo": [
+      "Des dizaines d’éoliennes encerclent déjà presque les communautés de pêche traditionnelle aux abords d’Areia Branca, sur la côte de l’État brésilien du Rio Grande do Norte.",
+      "L’encerclement pourrait se refermer avec l’éolien en mer : trois grands projets attendent leur autorisation environnementale pour installer environ 400 turbines au large, selon Mongabay."
+     ],
+     "alt": "Jangada sur la plage d’Upanema, à Areia Branca, dans le Rio Grande do Norte"
+    }
+   },
+   "img": "87446d46a3",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Praia_de_Upanema_-_Areia_Branca_-_Rio_Grande_do_Norte.jpg/1920px-Praia_de_Upanema_-_Areia_Branca_-_Rio_Grande_do_Norte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Fábio Pinheiro, Wikimedia Commons, CC BY 2.0",
+   "galeria": [
+    {
+     "img": "87446d46a3-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Areia_Branca_-_State_of_Rio_Grande_do_Norte%2C_Brazil_-_panoramio.jpg/1920px-Areia_Branca_-_State_of_Rio_Grande_do_Norte%2C_Brazil_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Pablo Soares, Wikimedia Commons, CC BY-SA 3.0",
+     "ilustr": true,
+     "arquivo": "File:Areia Branca - State of Rio Grande do Norte, Brazil - panoramio.jpg"
+    },
+    {
+     "img": "87446d46a3-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Centro_de_Areia_Branca_-_Vista_do_Rio_Mossor%C3%B3.jpg/1920px-Centro_de_Areia_Branca_-_Vista_do_Rio_Mossor%C3%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "allanpatrick, Wikimedia Commons, CC BY-SA 2.0",
+     "ilustr": true,
+     "arquivo": "File:Centro de Areia Branca - Vista do Rio Mossoró.jpg"
+    },
+    {
+     "img": "87446d46a3-4",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/Terminal_Salineiro_no_Rio_Grande_do_Norte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "marcusrg, Wikimedia Commons, CC BY 2.0",
+     "ilustr": true,
+     "arquivo": "File:Terminal Salineiro no Rio Grande do Norte.jpg"
+    }
+   ],
+   "foco": 50
   },
   {
    "id": "7dc4f16a01",
