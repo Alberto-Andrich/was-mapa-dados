@@ -279,10 +279,10 @@ export const comCartoes = (t, lingua) => {
 // 31/12/2026, 18h06, pedido do Alberto: a lista de exploradores da WAS sai do ar e a página vira "Nosso time, em breve". Nada apagado; os perfis continuam. Voltar: TIME_EM_BREVE = false (e menu-3.81.js, e o índice da busca).
 const TIME_EM_BREVE = true;
 const TIME_TXT = {
-  pt: ['Nosso time', 'Em breve', 'Estamos preparando a página do time da WAS: quem explora, mergulha, fotografa, filma e ensina com a gente.'],
-  en: ['Our team', 'Coming soon', 'We are preparing the WAS team page: the people who explore, dive, photograph, film and teach with us.'],
-  es: ['Nuestro equipo', 'Próximamente', 'Estamos preparando la página del equipo de la WAS: quienes exploran, bucean, fotografían, filman y enseñan con nosotros.'],
-  fr: ['Notre équipe', 'Bientôt', 'Nous préparons la page de l’équipe de la WAS : celles et ceux qui explorent, plongent, photographient, filment et enseignent avec nous.'],
+  pt: ['Exploradores da WAS', 'Em breve', 'Estamos preparando a página dos exploradores da WAS.'],
+  en: ['WAS explorers', 'Coming soon', 'We are preparing the WAS explorers page.'],
+  es: ['Exploradores de la WAS', 'Próximamente', 'Estamos preparando la página de los exploradores de la WAS.'],
+  fr: ['Explorateurs de la WAS', 'Bientôt', 'Nous préparons la page des explorateurs de la WAS.'],
 };
 const emBreve = (r, l) => { const [t, b, x] = TIME_TXT[l], poe = v => ({ element(e) { e.setAttribute('content', v); } });
   return new HTMLRewriter().on('title', { element(e) { e.setInnerContent(t + ' | World Adventure Society'); } }).on('.pg-avex-head-title', { element(e) { e.setInnerContent(t); } })
