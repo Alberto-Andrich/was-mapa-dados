@@ -357,13 +357,10 @@ export const tiraFotos = (t, lingua) => {
   if (t.includes('mc-abertura-cap') && t.includes(FOTOS_TROCA['6b148e085aeb351dd3821dc5'])) { const x = TREK[lingua] || TREK.pt; t = t.replace(/(<p\b[^>]*mc-abertura-cap[^>]*>)[\s\S]*?<\/p>/, (m, a) => a + x[0] + 'Adrian Trendall, CC BY-SA 3.0, ' + x[1] + ' <a href="https://commons.wikimedia.org/wiki/File:Ogwen_Cottage_Mountain_Leader.jpg" rel="noopener" class="dw-link" target="_blank">Wikimedia Commons</a>.</p>').replace(/\*-0\.1674\)/g, '*-0.09)'); }
   return t.replace('</head>', '<style>.dw-grid2>:only-child,.dw-grid2r>:only-child{grid-column:1/-1;max-width:760px}</style></head>');
 };
-// 31/12/2026, 19h52, pedido do Alberto: sai da lista o filme "Lisboa, Outras Formas de Vida" (só abre em Portugal). Tirar também do corpo da página no Webflow depois da abertura e apagar isto.
-const FILME_FORA = 'lisboa-outras-formas';
-export const tiraFilme = t => { const a = t.indexOf('<article class="fv-c" id="' + FILME_FORA + '"'), f = a < 0 ? -1 : t.indexOf('</article>', a); if (f < 0) return t; t = t.slice(0, a) + t.slice(f + 10); return t.replace(/\b215(?= (?:filmes|títulos|titles|titres|films|películas))/g, '214').replace('>105<', '>104<'); };
 export async function semFotos(r, url) {
   if (r.status !== 200 || !/^text\/html/i.test(r.headers.get('content-type') || '')) return r;
   const copia = r.clone();
-  try { const t = await r.text(); const filme = t.includes('id="' + FILME_FORA + '"'); if (!filme && !TEM_FOTO.test(t)) return copia; const h = new Headers(r.headers); h.delete('content-length'); h.delete('content-encoding'); return new Response(filme ? tiraFilme(t) : tiraFotos(t, (url.pathname.match(/^\/(en|es|fr)(?:\/|$)/) || [])[1] || 'pt'), { status: 200, headers: h }); } catch (e) { return copia; }
+  try { const t = await r.text(); if (!TEM_FOTO.test(t)) return copia; const h = new Headers(r.headers); h.delete('content-length'); h.delete('content-encoding'); return new Response(tiraFotos(t, (url.pathname.match(/^\/(en|es|fr)(?:\/|$)/) || [])[1] || 'pt'), { status: 200, headers: h }); } catch (e) { return copia; }
 }
 
 // 25/12/2026: páginas cujo título na tela não era H1. O próprio título visível vira H1 (mesmo texto, mesma língua, mesmas classes). Se a página já tiver um H1, nada muda. Guia: ferramentas/robos/H1-4-PAGINAS.md
