@@ -1,0 +1,71 @@
+{
+ "versao": "2026-12-31",
+ "nota": "Propostas do Radar de 31/12/2026, ainda NÃO aprovadas pelo Alberto e fora de radar-dados.json. Mesmo formato e mesmos passos de radar-propostas-2026-12-12.json (criar a página /radar/<slug> no Webflow nas 4 línguas, foto livre pelo Worker, tirar u/u2/fr, mover para ativos e pôr fr em radar-fr.json com a chave fnv1a32(t[0])). img vazio = falta foto. Um par (1 em baixa, 1 em alta) para manter o equilíbrio. As propostas de 12/12 e de 20/12 seguem pendentes.",
+ "propostas": [
+  {
+   "k": "radar",
+   "slug": "california-new-year-storm-parks-2026",
+   "s": "neg",
+   "i": 2,
+   "r": "sem",
+   "pub": "",
+   "atu": "2026-12-30",
+   "ch": [
+    "Parques",
+    "Parks",
+    "Parques"
+   ],
+   "t": [
+    "Tempestade de Ano-Novo fecha Yosemite e esvazia o Vale da Morte",
+    "New Year storm closes Yosemite and empties Death Valley",
+    "La tormenta de Año Nuevo cierra Yosemite y vacía el Valle de la Muerte"
+   ],
+   "x": [
+    "O Serviço de Parques dos EUA fechou Yosemite das 8h de 30 de dezembro às 8h de 1º de janeiro, com previsão de 200 a 300 mm de chuva e neve forte na serra. No Vale da Morte, sob alerta de enchente até 2 de janeiro, os visitantes foram orientados a sair antes do fechamento das estradas.",
+    "The US National Park Service closed Yosemite from 8 a.m. on 30 December to 8 a.m. on 1 January, with 200 to 300 mm of rain and heavy mountain snow forecast. In Death Valley, under a flood watch until 2 January, visitors were told to leave before the roads closed.",
+    "El Servicio de Parques de EE. UU. cerró Yosemite desde las 8 h del 30 de diciembre hasta las 8 h del 1 de enero, con un pronóstico de 200 a 300 mm de lluvia y nieve intensa en la sierra. En el Valle de la Muerte, bajo alerta de inundación hasta el 2 de enero, se pidió a los visitantes salir antes del cierre de las carreteras."
+   ],
+   "img": "",
+   "u": "https://www.rustourismnews.com/2026/12/30/yosemite-closes-to-visitors-as-death-valley-urges-tourists-to-leave-ahead-of-new-year-storm/",
+   "u2": "https://deeparrival.com/news/big-sur-highway-1-closed-fernwood-ragged-point-december-30-2026/",
+   "fr": [
+    "Parcs",
+    "La tempête du Nouvel An ferme Yosemite et vide la vallée de la Mort",
+    "Le Service des parcs nationaux des États-Unis a fermé Yosemite du 30 décembre à 8 h au 1er janvier à 8 h, avec 200 à 300 mm de pluie et de fortes chutes de neige prévues en montagne. Dans la vallée de la Mort, en alerte aux crues jusqu’au 2 janvier, les visiteurs ont été invités à partir avant la fermeture des routes.",
+    ""
+   ]
+  },
+  {
+   "k": "radar",
+   "slug": "indonesia-java-bali-marine-conservation-plan",
+   "s": "pos",
+   "i": 2,
+   "r": "men",
+   "pub": "",
+   "atu": "2026-12-28",
+   "ch": [
+    "Oceano",
+    "Ocean",
+    "Océano"
+   ],
+   "t": [
+    "Indonésia planeja área marinha de 12,4 milhões de hectares ao sul de Java e Bali",
+    "Indonesia plans a 12.4-million-hectare marine area south of Java and Bali",
+    "Indonesia planea un área marina de 12,4 millones de hectáreas al sur de Java y Bali"
+   ],
+   "x": [
+    "O Ministério dos Assuntos Marítimos anunciou em 28 de dezembro o plano de uma área de conservação de 12,4 milhões de hectares ao sul de Java, Bali e Nusa Tenggara, um corredor migratório entre o Índico e o leste do país. O estudo de custos fica pronto em março; as regras ainda não existem.",
+    "Indonesia’s Ministry of Marine Affairs announced on 28 December a plan for a 12.4-million-hectare conservation area south of Java, Bali and Nusa Tenggara, a migration corridor between the Indian Ocean and the east of the country. The cost study is due in March; there are no rules yet.",
+    "El Ministerio de Asuntos Marítimos de Indonesia anunció el 28 de diciembre el plan de un área de conservación de 12,4 millones de hectáreas al sur de Java, Bali y Nusa Tenggara, un corredor migratorio entre el Índico y el este del país. El estudio de costos estará listo en marzo; las reglas aún no existen."
+   ],
+   "img": "",
+   "u": "https://en.antaranews.com/news/451787/indonesia-plans-124-million-hectare-marine-conservation-area",
+   "fr": [
+    "Océan",
+    "L’Indonésie prévoit une aire marine de 12,4 millions d’hectares au sud de Java et de Bali",
+    "Le ministère indonésien des Affaires maritimes a annoncé le 28 décembre le projet d’une aire de conservation de 12,4 millions d’hectares au sud de Java, de Bali et des petites îles de la Sonde, un corridor migratoire entre l’océan Indien et l’est du pays. L’étude des coûts est attendue en mars ; les règles n’existent pas encore.",
+    ""
+   ]
+  }
+ ]
+}

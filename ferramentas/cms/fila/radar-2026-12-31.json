@@ -1,0 +1,157 @@
+{
+ "colecao": "6b0980a99af63138cccd2430",
+ "itens": [
+  {
+   "id": "6b3170c1e7c2f941f5f51d69",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "portugal-rei-dom-carlos-marine-reserve",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-29T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "</div></section><section id=\"para-quem-viaja\"",
+     "depois": "<p class=\"dw-p\"><strong>Actualización del 29 de diciembre.</strong> El presidente de la República, António José Seguro, promulgó el decreto del gobierno que crea la reserva, según una nota publicada en el sitio de la Presidencia el 29 de diciembre. Las críticas siguen: las organizaciones ambientales y el Consejo Nacional del Ambiente y del Desarrollo Sostenible dicen que el texto todavía permite técnicas de pesca incompatibles con la protección de los montes submarinos. Aún no hay fecha de entrada en vigor ni detalles sobre la vigilancia.</p><p class=\"dw-small\">Actualizado el 29 de diciembre de 2026</p></div></section><section id=\"para-quem-viaja\""
+    },
+    {
+     "antes": "<p class=\"dw-small\">Fotos: Wikimedia Commons, con autor y licencia en cada pie de foto.</p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://observador.pt/2026/12/29/presidente-da-republica-promulga-diploma-que-cria-reserva-marinha-rei-dom-carlos/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Observador y Lusa, 29/12/2026: la promulgación (en portugués)</a></p><p class=\"dw-small\">Fotos: Wikimedia Commons, con autor y licencia en cada pie de foto.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b3170c1e7c2f941f5f51d69",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "portugal-rei-dom-carlos-marine-reserve",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-29T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "</div></section><section id=\"para-quem-viaja\"",
+     "depois": "<p class=\"dw-p\"><strong>Mise à jour du 29 décembre.</strong> Le président de la République, António José Seguro, a promulgué le décret du gouvernement qui crée la réserve, selon une note publiée sur le site de la présidence le 29 décembre. Les critiques continuent : les organisations environnementales et le Conseil national de l’environnement et du développement durable estiment que le texte autorise encore des techniques de pêche incompatibles avec la protection des monts sous-marins. Aucune date d’entrée en vigueur n’a encore été fixée, et rien n’est précisé sur les contrôles.</p><p class=\"dw-small\">Mis à jour le 29 décembre 2026</p></div></section><section id=\"para-quem-viaja\""
+    },
+    {
+     "antes": "<p class=\"dw-small\">Photos : Wikimedia Commons, avec l’auteur et la licence dans chaque légende.</p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://observador.pt/2026/12/29/presidente-da-republica-promulga-diploma-que-cria-reserva-marinha-rei-dom-carlos/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Observador et Lusa, 29/12/2026 : la promulgation (en portugais)</a></p><p class=\"dw-small\">Photos : Wikimedia Commons, avec l’auteur et la licence dans chaque légende.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b3170c1e7c2f941f5f51d69",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "portugal-rei-dom-carlos-marine-reserve",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-29T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "</div></section><section id=\"para-quem-viaja\"",
+     "depois": "<p class=\"dw-p\"><strong>Update, 29 December.</strong> President António José Seguro signed into law the government decree creating the reserve, according to a note posted on the Presidency’s website on 29 December. The criticism continues: environmental organisations and the National Council for the Environment and Sustainable Development say the text still allows fishing techniques that are incompatible with protecting the seamounts. There is still no date for it to take effect and no detail on enforcement.</p><p class=\"dw-small\">Updated 29 December 2026</p></div></section><section id=\"para-quem-viaja\""
+    },
+    {
+     "antes": "<p class=\"dw-small\">Photos: Wikimedia Commons, with author and licence in each caption.</p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://observador.pt/2026/12/29/presidente-da-republica-promulga-diploma-que-cria-reserva-marinha-rei-dom-carlos/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Observador and Lusa, 29/12/2026: the decree signed into law (in Portuguese)</a></p><p class=\"dw-small\">Photos: Wikimedia Commons, with author and licence in each caption.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b3170c1e7c2f941f5f51d69",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "portugal-rei-dom-carlos-marine-reserve",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-29T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "</div></section><section id=\"para-quem-viaja\"",
+     "depois": "<p class=\"dw-p\"><strong>Atualização de 29 de dezembro.</strong> O presidente da República, António José Seguro, promulgou o decreto do governo que cria a reserva, segundo nota publicada no site da Presidência em 29 de dezembro. As críticas continuam: as organizações ambientais e o Conselho Nacional do Ambiente e do Desenvolvimento Sustentável dizem que o texto ainda permite técnicas de pesca incompatíveis com a proteção dos montes submarinos. Ainda não há data para a entrada em vigor nem detalhes sobre a fiscalização.</p><p class=\"dw-small\">Atualizado em 29 de dezembro de 2026</p></div></section><section id=\"para-quem-viaja\""
+    },
+    {
+     "antes": "<p class=\"dw-small\">Fotos: Wikimedia Commons, com autor e licença em cada legenda.</p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://observador.pt/2026/12/29/presidente-da-republica-promulga-diploma-que-cria-reserva-marinha-rei-dom-carlos/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Observador e Lusa, 29/12/2026: a promulgação</a></p><p class=\"dw-small\">Fotos: Wikimedia Commons, com autor e licença em cada legenda.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09896d46bc592a9d3549ce",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "super-el-nino-2026",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-29T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-small\">Mis à jour le 23 décembre 2026</p>",
+     "depois": "<p class=\"dw-p\"><strong>Mise à jour du 29 décembre.</strong> Selon le bilan hebdomadaire de l’AFP, le fleuve Paraguay a dépassé à Asunción son record historique de 9,01 m, établi en 1983, et le pays compte au moins 28 morts et plus de 160 000 personnes touchées. Au Pérou, la crue qui a commencé le 21 décembre près de San Gabán, dans la région de Puno, a fait 73 morts et 60 disparus. En Équateur, des glissements de terrain ont tué 18 personnes dans la province d’Esmeraldas. En Bolivie, une chaleur allant jusqu’à 42 °C a fait 13 morts en trois jours à Tarija, et la pluie dans les Andes, près de La Paz, a tué 9 personnes. L’Organisation météorologique mondiale donne à El Niño 80 % de chances de durer jusqu’en mai. Si vous allez sur la côte d’Esmeraldas, dans le Chaco ou sur les routes de Puno, vérifiez la situation le jour même.</p><p class=\"dw-small\">Mis à jour le 29 décembre 2026</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\">Photos : Wikimedia Commons, avec auteur et licence dans chaque légende.</p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.opovo.com.br/noticias/mundo/2026/12/29/impacto-do-fenomeno-el-nino-no-mundo-nesta-semana.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">O Povo et AFP, 29/12/2026 : El Niño cette semaine (en portugais)</a></p><p class=\"dw-small\">Photos : Wikimedia Commons, avec auteur et licence dans chaque légende.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09896d46bc592a9d3549ce",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "super-el-nino-2026",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-29T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-small\">Actualizado el 23 de diciembre de 2026</p>",
+     "depois": "<p class=\"dw-p\"><strong>Actualización del 29 de diciembre.</strong> Según el balance semanal de la AFP, el río Paraguay superó en Asunción su récord histórico de 9,01 m, de 1983, y el país ya suma al menos 28 muertos y más de 160.000 personas afectadas. En Perú, la riada que empezó el 21 de diciembre cerca de San Gabán, en Puno, dejó 73 muertos y 60 desaparecidos. En Ecuador, deslizamientos mataron a 18 personas en la provincia de Esmeraldas. En Bolivia, el calor de hasta 42 °C mató a 13 personas en tres días en Tarija, y la lluvia en los Andes, cerca de La Paz, mató a 9. La Organización Meteorológica Mundial da un 80% de probabilidad de que El Niño dure hasta mayo. Quien vaya a la costa de Esmeraldas, al Chaco o a las carreteras de Puno debe revisar la situación el mismo día.</p><p class=\"dw-small\">Actualizado el 29 de diciembre de 2026</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\">Fotos: Wikimedia Commons, con autor y licencia en cada pie de foto.</p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.opovo.com.br/noticias/mundo/2026/12/29/impacto-do-fenomeno-el-nino-no-mundo-nesta-semana.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">O Povo y AFP, 29/12/2026: El Niño en la semana (en portugués)</a></p><p class=\"dw-small\">Fotos: Wikimedia Commons, con autor y licencia en cada pie de foto.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09896d46bc592a9d3549ce",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "super-el-nino-2026",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-29T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-small\">Updated 23 December 2026</p>",
+     "depois": "<p class=\"dw-p\"><strong>Update, 29 December.</strong> According to AFP’s weekly round-up, the Paraguay River in Asunción broke its historic 1983 record of 9.01 m, and the country has counted at least 28 deaths and more than 160,000 people affected. In Peru, the flash flood that began on 21 December near San Gabán, in Puno, has killed 73 people, with 60 missing. In Ecuador, landslides killed 18 people in Esmeraldas province. In Bolivia, heat of up to 42 °C killed 13 people in three days in Tarija, and rain in the Andes near La Paz killed 9. The World Meteorological Organization gives El Niño an 80% chance of lasting into May. Anyone heading to the Esmeraldas coast, the Chaco or the roads of Puno should check conditions on the day.</p><p class=\"dw-small\">Updated 29 December 2026</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\">Photos: Wikimedia Commons, with author and licence in each caption.</p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.opovo.com.br/noticias/mundo/2026/12/29/impacto-do-fenomeno-el-nino-no-mundo-nesta-semana.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">O Povo and AFP, 29/12/2026: El Niño this week (in Portuguese)</a></p><p class=\"dw-small\">Photos: Wikimedia Commons, with author and licence in each caption.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09896d46bc592a9d3549ce",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "super-el-nino-2026",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-29T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-small\">Atualizado em 23 de dezembro de 2026</p>",
+     "depois": "<p class=\"dw-p\"><strong>Atualização de 29 de dezembro.</strong> No balanço da semana feito pela AFP, o rio Paraguai passou em Assunção o recorde histórico de 9,01 m, de 1983, e o país já soma ao menos 28 mortos e mais de 160 mil pessoas afetadas. No Peru, a enxurrada que começou em 21 de dezembro perto de San Gabán, em Puno, chegou a 73 mortos e 60 desaparecidos. No Equador, deslizamentos mataram 18 pessoas na província de Esmeraldas. Na Bolívia, o calor de até 42 °C matou 13 pessoas em três dias em Tarija, e a chuva nos Andes, perto de La Paz, matou 9. A Organização Meteorológica Mundial dá 80% de chance de o El Niño durar até maio. Quem vai ao litoral de Esmeraldas, ao Chaco ou às estradas de Puno deve conferir a situação no próprio dia.</p><p class=\"dw-small\">Atualizado em 29 de dezembro de 2026</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\">Fotos: Wikimedia Commons, com autor e licença em cada legenda.</p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.opovo.com.br/noticias/mundo/2026/12/29/impacto-do-fenomeno-el-nino-no-mundo-nesta-semana.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">O Povo e AFP, 29/12/2026: o El Niño na semana</a></p><p class=\"dw-small\">Fotos: Wikimedia Commons, com autor e licença em cada legenda.</p>"
+    }
+   ]
+  }
+ ]
+}
