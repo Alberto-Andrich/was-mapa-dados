@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-31T01:13+00:00",
+ "gerado": "2026-12-31T09:41+00:00",
  "status": {
   "sd-sci": "ok 30 de 60",
   "sd-env": "ok 22 de 60",
@@ -7,7 +7,7 @@
   "mongabay": "ok 22 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 18 de 30",
+  "deeperblue": "ok 16 de 30",
   "divemag": "ok 10 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 10 de 10",
@@ -15,11 +15,119 @@
   "nasa-iotd": "ok 6 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 2 de 15",
-  "explorersweb": "ok 19 de 63",
-  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
+  "explorersweb": "ok 20 de 63",
+  "gripped": "ok 10 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "5111b8a0e9",
+   "feed": "explorersweb",
+   "fonte": "ExplorersWeb",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Other Notable Expeditions of 2026",
+   "link": "https://explorersweb.com/other-notable-expeditions-of-2026/",
+   "data": "2026-12-31T08:00:53+00:00",
+   "desc": "Now that we've presented our list of the 10 best expeditions of 2026, we'd like to pay tribute to some of the many other impressive projects from this year.",
+   "img": ""
+  },
+  {
+   "id": "8fca5c9542",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Officially declared extinct in 2026: A look back at some of the species we lost",
+   "link": "https://news.mongabay.com/short-article/2026/12/officially-declared-extinct-in-2026-a-look-back-at-some-of-the-species-we-lost/",
+   "data": "2026-12-31T07:46:24+00:00",
+   "desc": "Across the world, species are disappearing. Some may have been long gone. However, it takes decades of surveys and detailed assessments before researchers can officially label a species “extinct” on the IUCN Red List, considered the global authority on species’ conservation status. Below are some species formally categorized as extinct following assessments in 2026. Javan […]",
+   "img": ""
+  },
+  {
+   "id": "a68a442b27",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "The local costs of mining in 2026",
+   "link": "https://news.mongabay.com/short-article/2026/12/the-local-costs-of-mining-in-2026/",
+   "data": "2026-12-31T07:06:58+00:00",
+   "desc": "The global energy transition from fossil fuels to renewable energy requires rare earth minerals often found in areas where marginalized communities live. Such minerals are also essential to the development of artificial intelligence, advanced technologies and military systems. Mongabay has reported globally on what the push for those minerals looks like in the communities where […]",
+   "img": ""
+  },
+  {
+   "id": "8337508a83",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "APOD: 2026 December 31 – A Year of Launches",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+   "data": "2026-12-31T05:05:00+00:00",
+   "desc": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. A Year […]",
+   "img": ""
+  },
+  {
+   "id": "ffa7db6867",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "Counting Down to 2027: One",
+   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+   "data": "2026-12-31T05:00:00+00:00",
+   "desc": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+   "img": ""
+  },
+  {
+   "id": "8e327814f9",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "The year in insects: New species described and emerging conservation challenges",
+   "link": "https://news.mongabay.com/short-article/2026/12/the-year-in-insects-new-species-described-and-emerging-conservation-challenges/",
+   "data": "2026-12-31T04:29:16+00:00",
+   "desc": "Mongabay reported on the global ecological and cultural importance of insects in 2026. New-to-science species were described while scientists emphasized the need for more research. 80% of all insects are tropical but rarely studied: Why are they so ignored? Roughly 80% of the world’s insects (between 13 million and 40 million species) live in the […]",
+   "img": ""
+  },
+  {
+   "id": "74183ce891",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Taiwan’s wind energy ambition collides with island’s endangered white dolphins",
+   "link": "https://news.mongabay.com/2026/12/taiwans-wind-energy-ambition-collides-with-islands-endangered-white-dolphins/",
+   "data": "2026-12-31T03:00:21+00:00",
+   "desc": "TAIPEI — Off Taiwan’s west coast, spotting a white dolphin has become something of a miracle. The reason is the number. First identified in 2002, the Taiwanese white dolphin (Sousa chinensis taiwanensis) is a subspecies of the Indo-Pacific humpback dolphin (Sousa chinensis). At the time, scientists estimated that at least 100 individuals lived in Taiwanese […]",
+   "img": ""
+  },
+  {
+   "id": "d5fab991bd",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Solo Mountaineer Has Reached Camp Two on Everest",
+   "link": "https://gripped.com/news/solo-mountaineer-has-reached-camp-two-on-everest/",
+   "data": "2026-12-31T01:21:46+00:00",
+   "desc": "Jost Kobusch is hoping to climb the world's tallest peak without support or bottled oxygen and in winter The post Solo Mountaineer Has Reached Camp Two on Everest appeared first on Gripped Magazine .",
+   "img": ""
+  },
+  {
+   "id": "6d8268f3c7",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "18 Ice Climbs Closed to Protect Bearded Vultures",
+   "link": "https://gripped.com/news/18-ice-climbs-closed-to-protect-bearded-vultures/",
+   "data": "2026-12-31T00:49:24+00:00",
+   "desc": "Italy's Gran Paradiso National Park has closed several popular climbs for a pair of nesting bearded vultures The post 18 Ice Climbs Closed to Protect Bearded Vultures appeared first on Gripped Magazine .",
+   "img": ""
+  },
   {
    "id": "ab390aa96c",
    "feed": "mongabay",
@@ -537,18 +645,6 @@
    "img": ""
   },
   {
-   "id": "87446d46a3",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Brazil’s offshore wind push raises concerns for traditional fishing communities",
-   "link": "https://news.mongabay.com/2026/12/brazils-offshore-wind-push-raises-concerns-for-traditional-fishing-communities/",
-   "data": "2026-12-29T12:06:25+00:00",
-   "desc": "AREIA BRANCA, Brazil — Dozens of wind turbines nearly surround traditional fishing communities on the outskirts of Areia Branca, a coastal town in Brazil’s Rio Grande do Norte state. That encirclement could become complete if offshore wind farms move forward: Three large projects are awaiting environmental licensing to install around 400 turbines out at sea, […]",
-   "img": ""
-  },
-  {
    "id": "7dc4f16a01",
    "feed": "divemag",
    "fonte": "DIVE Magazine",
@@ -558,18 +654,6 @@
    "link": "https://divemagazine.com/scuba-diving-travel/turtle-city-bonaire-east-coast",
    "data": "2026-12-29T10:00:00+00:00",
    "desc": "Writer and photographer Rachel Plunkett on why Bonaire is home to some of the Caribbean’s most important turtle habitats The post Turtle City – why chelonians thrive on Bonaire’s wild east coast appeared first on DIVE Magazine .",
-   "img": ""
-  },
-  {
-   "id": "3fefd96896",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Watch Mongabay’s top videos of 2026",
-   "link": "https://news.mongabay.com/2026/12/watch-mongabays-top-videos-of-2026/",
-   "data": "2026-12-29T08:30:31+00:00",
-   "desc": "From a West African deity protecting mangroves, to a British island rebuilding its wildlife, Mongabay’s video team traveled the world this year to tell stories of people and communities working together to protect nature. Our standout videos took viewers from Patagonia to the forests of Central Africa and the islands of Indonesia, highlighting the people, […]",
    "img": ""
   },
   {
@@ -586,50 +670,14 @@
   },
   {
    "id": "3035d8a744",
-   "feed": "nasa-news",
-   "fonte": "NASA",
+   "feed": "nasa-apod",
+   "fonte": "NASA APOD",
    "cat": "espaco",
    "lic": "pd",
-   "titulo": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+   "titulo": "The Rings and Moons of Uranus",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
    "data": "2026-12-29T05:05:00+00:00",
-   "desc": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The […]",
-   "img": ""
-  },
-  {
-   "id": "9dbf9ecb5c",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Counting Down to 2027: Three",
-   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
-   "data": "2026-12-29T05:00:00+00:00",
-   "desc": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
-   "img": ""
-  },
-  {
-   "id": "93d446ebe2",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Mongabay mercury contamination series wins top Brazilian journalism award",
-   "link": "https://news.mongabay.com/short-article/2026/12/mongabay-mercury-contamination-series-wins-top-brazilian-journalism-award/",
-   "data": "2026-12-29T04:59:48+00:00",
-   "desc": "A Mongabay investigation that mapped mercury contamination across three connected Amazonian river systems — the Madeira River in Brazil, Madre de Dios in Peru, and Beni in Bolivia — has won first place at a major journalism prize in Brazil. The 68th ARI/Banrisul Journalism Award ceremony, held Dec. 16, recognized the series “The threat of […]",
-   "img": ""
-  },
-  {
-   "id": "908e78fe7a",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
-   "link": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
-   "data": "2026-12-29T01:41:18+00:00",
-   "desc": "From dugong-friendly fishing practices in Thailand to former poachers switching to monitoring the birds they once hunted in Indonesia, grassroots conservation efforts across Southeast Asia provided some precious glimmers of hope in 2026. The past year has seen conservation in the region contend with booming demand for natural resources and infrastructure growth to fuel emerging […]",
+   "desc": "Explanation: “ O, swear not by the moon, the inconstant moon ,” Juliet pleads with Romeo, wishing for his unwavering love. Although we see our Moon change phase as it orbits the Earth, moons are more consistent than Juliet realizes. Today’s image , taken by the James Webb Space Telescope , shows Uranus surrounded by its vertical rings and nine of its twenty-nine moons in infrared light . Most of Uranus’s moons are na",
    "img": ""
   },
   {
@@ -957,18 +1005,6 @@
    "img": ""
   },
   {
-   "id": "61e809c51f",
-   "feed": "gripped",
-   "fonte": "Gripped",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Solo Climber on Everest and a New 5.15c | Climbing News on Christmas Day",
-   "link": "https://gripped.com/climbing-podcast/solo-climber-on-everest-and-a-new-5-15c-climbing-news-on-christmas-day/",
-   "data": "2026-12-25T14:11:36+00:00",
-   "desc": "Some climbing news on Christmas Day 2026 The post Solo Climber on Everest and a New 5.15c | Climbing News on Christmas Day appeared first on Gripped Magazine .",
-   "img": ""
-  },
-  {
    "id": "65b5bea336",
    "feed": "explorersweb",
    "fonte": "ExplorersWeb",
@@ -990,18 +1026,6 @@
    "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
    "data": "2026-12-25T05:05:00+00:00",
    "desc": "Explanation: How does an angel get its wings ? In this case, it all starts with a star. The featured image shows a star forming region called Sharpless 2-106 ( S106 ), observed in visible light by NASA ’s Hubble Space Telescope and the Subaru Telescope in Hawaii (shown in red, brown, and blue). The purple dots are X-ray sources observed with NASA's Chandra X-ray Observatory . At the center there is a massive, hot sta",
-   "img": ""
-  },
-  {
-   "id": "fffa0990a9",
-   "feed": "gripped",
-   "fonte": "Gripped",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "The Year in Bouldering: 2026’s Biggest Sends",
-   "link": "https://gripped.com/news/the-year-in-bouldering-2026s-biggest-sends/",
-   "data": "2026-12-24T22:46:30+00:00",
-   "desc": "From V18 breakthroughs to a record number of V17 sends, it was a historic year in bouldering The post The Year in Bouldering: 2026’s Biggest Sends appeared first on Gripped Magazine .",
    "img": ""
   },
   {
@@ -1662,42 +1686,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
    "data": "2026-12-20T12:30:54+00:00",
    "desc": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy consumption, and treatment costs.",
-   "img": ""
-  },
-  {
-   "id": "40fe21ecc3",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "Wooden Schooner Tom Boy, Lost in 1880, Found Upright in Lake Superior",
-   "link": "https://www.deeperblue.com/wooden-schooner-tom-boy-lost-in-1880-found-upright-in-lake-superior/",
-   "data": "2026-12-20T06:00:00+00:00",
-   "desc": "The Great Lakes Shipwreck Historical Society (GLSHS) has found a wooden schooner standing upright on the bottom of Lake Superior near Marquette, Michigan.",
-   "img": ""
-  },
-  {
-   "id": "eea94a2c58",
-   "feed": "nasa-apod",
-   "fonte": "NASA APOD",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Solstice: A Year of California Sunsets",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-   "data": "2026-12-20T05:05:00+00:00",
-   "desc": "Explanation: Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too. The featured image shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica , California , USA . The camera is always facing west, with north toward the right and south toward the left. Although the Sun always sets in the west in genera",
-   "img": ""
-  },
-  {
-   "id": "9e7b330a33",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "GMSO Wins NOAA Fisheries Research Contract, Its First Federal Prime Award",
-   "link": "https://www.deeperblue.com/gmso-wins-noaa-fisheries-research-contract-its-first-federal-prime-award/",
-   "data": "2026-12-20T02:00:00+00:00",
-   "desc": "Greenwater Marine Sciences Offshore (GMSO) has been awarded its first prime NOAA Fisheries research contract.",
    "img": ""
   },
   {
