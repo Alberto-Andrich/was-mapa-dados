@@ -1,0 +1,134 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "PREPARADA em 31/12/2026, nada gravado. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR. Perfis do Alberto e do Celso: uma frase com link para o relato.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "al-andrich",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "c3794efe7d2033b9553be7db8374b61868fc53745be5440b01855cb6da480e89"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "talvez Alberto seja o único fotógrafo com fotos assim.</p>",
+     "depois": "talvez Alberto seja o único fotógrafo com fotos assim. Ele conta esse voo no relato <a href='/world/hanging-over-aconcagua' class='dw-link'>Pendurado na porta, sobre o Aconcágua</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "al-andrich",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "9451baa6df8fe00d01921cd28df9093eaf2c3e58ac032c3cd46f1c98063f6f72"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Alberto may be the only photographer with photos like these.</p>",
+     "depois": "Alberto may be the only photographer with photos like these. He tells the story of that flight in <a href='/en/world/hanging-over-aconcagua' class='dw-link'>Hanging out of the door, over Aconcagua</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "al-andrich",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "cdd9bb4eec2eebcd04c09ae83baf08d95170d250869d688c553d3e6e00c5151d"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "quizá Alberto sea el único fotógrafo con fotos así.</p>",
+     "depois": "quizá Alberto sea el único fotógrafo con fotos así. Él mismo cuenta ese vuelo en el relato <a href='/es/world/hanging-over-aconcagua' class='dw-link'>Colgado de la puerta, sobre el Aconcagua</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "al-andrich",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "d0e28677aa02bcbaba4f4486999e687dfa055b322cb4a8eea2203797c3d78a8b"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Alberto est donc peut-être le seul photographe à avoir de telles photos.</p>",
+     "depois": "Alberto est donc peut-être le seul photographe à avoir de telles photos. Il raconte ce vol dans le récit <a href='/fr/world/hanging-over-aconcagua' class='dw-link'>Suspendu à la porte, au-dessus de l’Aconcagua</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804700",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "celso-cavallini",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "423170fde27bb34e7a0b59fffa80c8a7af07dbdb60f65a6a2a12c6a06e9eca12"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Foi um voo, não uma escalada.</p>",
+     "depois": "Foi um voo, não uma escalada. Alberto conta como foi no relato <a href='/world/hanging-over-aconcagua' class='dw-link'>Pendurado na porta, sobre o Aconcágua</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804700",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "celso-cavallini",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "e53b97c730f64e67918928e2bbb4088a070072d05097ed980bee6bc5eaa11a1d"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "It was a flight, not a climb.</p>",
+     "depois": "It was a flight, not a climb. Alberto tells the story in <a href='/en/world/hanging-over-aconcagua' class='dw-link'>Hanging out of the door, over Aconcagua</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804700",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "celso-cavallini",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "baf7e91792f09319d30b2373c0ab0ca48fc5ef84ed50d1d0efcc318a3491134c"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Fue un vuelo, no una escalada.</p>",
+     "depois": "Fue un vuelo, no una escalada. Alberto cuenta cómo fue en el relato <a href='/es/world/hanging-over-aconcagua' class='dw-link'>Colgado de la puerta, sobre el Aconcagua</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804700",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "celso-cavallini",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "7fc230530386885998c889fd979df68b4f6807b49f693f9e5a33c06e437c0f5a"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "C’était un vol, pas une ascension.</p>",
+     "depois": "C’était un vol, pas une ascension. Alberto le raconte dans le récit <a href='/fr/world/hanging-over-aconcagua' class='dw-link'>Suspendu à la porte, au-dessus de l’Aconcagua</a>.</p>"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "DESFAZ aconcagua-ligacoes-guia. Só depois de ela ter sido gravada.",
+ "itens": [
+  {
+   "id": "6b08534b6a462c6b86fb4629",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "aconcagua",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "6f596342a4baa1041b3eaf7c958620610ee82f82a6c21494acbda794e3c60787"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class=\"ds-more\">Ver a galeria ›</div></div></a><a href=\"/world/hanging-over-aconcagua\" class=\"ds-card ds-card-link\"><img src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b087089af8603712b0c92ea_5d4f37ac326ec1b41a44bfac_aa_20130325_094843__G0A7225-960.webp\" data-orig=\"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b087089af8603712b0c92ea_5d4f37ac326ec1b41a44bfac_aa_20130325_094843__G0A7225.jpeg\" onerror=\"this.onerror=null;this.src=this.dataset.orig\" alt=\"Crista coberta de neve vista de cima, com outras montanhas ao longe\" class=\"ds-card-img\" style=\"height:260px\" loading=\"lazy\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Relato · Março de 2013</div><h3 class=\"dw-card-h\">Pendurado na porta, sobre o Aconcágua</h3><p class=\"dw-card-p\">Alberto Andrich conta o voo de 25 de março de 2013, de porta aberta, em torno da montanha.</p><div class=\"ds-more\">Ler o relato ›</div></div></a>",
+     "depois": "<div class=\"ds-more\">Ver a galeria ›</div></div></a>"
+    }
+   ]
+  },
+  {
+   "id": "6b08534b6a462c6b86fb4629",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "aconcagua",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "c142d3d3886fc14eab1149df6f1e76ff3b57af266663dcde6ece3fc4f7425a10"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class=\"ds-more\">See the gallery ›</div></div></a><a href=\"/en/world/hanging-over-aconcagua\" class=\"ds-card ds-card-link\"><img src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b087089af8603712b0c92ea_5d4f37ac326ec1b41a44bfac_aa_20130325_094843__G0A7225-960.webp\" data-orig=\"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b087089af8603712b0c92ea_5d4f37ac326ec1b41a44bfac_aa_20130325_094843__G0A7225.jpeg\" onerror=\"this.onerror=null;this.src=this.dataset.orig\" alt=\"Snow-covered ridge seen from above, with other mountains far away\" class=\"ds-card-img\" style=\"height:260px\" loading=\"lazy\"><div class=\"ds-card-body\"><div class=\"ds-meta\">First-hand account · March 2013</div><h3 class=\"dw-card-h\">Hanging out of the door, over Aconcagua</h3><p class=\"dw-card-p\">Alberto Andrich tells the story of the flight around the mountain on 25 March 2013, with the door open.</p><div class=\"ds-more\">Read the account ›</div></div></a>",
+     "depois": "<div class=\"ds-more\">See the gallery ›</div></div></a>"
+    }
+   ]
+  },
+  {
+   "id": "6b08534b6a462c6b86fb4629",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "aconcagua",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "596ba393945488983c07b50ed8e320ac9bb18fdca137cc46261ffe02fd8b6e23"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class=\"ds-more\">Ver la galería ›</div></div></a><a href=\"/es/world/hanging-over-aconcagua\" class=\"ds-card ds-card-link\"><img src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b087089af8603712b0c92ea_5d4f37ac326ec1b41a44bfac_aa_20130325_094843__G0A7225-960.webp\" data-orig=\"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b087089af8603712b0c92ea_5d4f37ac326ec1b41a44bfac_aa_20130325_094843__G0A7225.jpeg\" onerror=\"this.onerror=null;this.src=this.dataset.orig\" alt=\"Cresta cubierta de nieve vista desde arriba, con otras montañas a lo lejos\" class=\"ds-card-img\" style=\"height:260px\" loading=\"lazy\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Relato · Marzo de 2013</div><h3 class=\"dw-card-h\">Colgado de la puerta, sobre el Aconcagua</h3><p class=\"dw-card-p\">Alberto Andrich cuenta el vuelo del 25 de marzo de 2013, con la puerta abierta, alrededor de la montaña.</p><div class=\"ds-more\">Leer el relato ›</div></div></a>",
+     "depois": "<div class=\"ds-more\">Ver la galería ›</div></div></a>"
+    }
+   ]
+  },
+  {
+   "id": "6b08534b6a462c6b86fb4629",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "aconcagua",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "57ed576c2c7427571bafdef2e38405aa3f41645091966cbe53bb1af5c27c1672"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class=\"ds-more\">Voir la galerie ›</div></div></a><a href=\"/fr/world/hanging-over-aconcagua\" class=\"ds-card ds-card-link\"><img src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b087089af8603712b0c92ea_5d4f37ac326ec1b41a44bfac_aa_20130325_094843__G0A7225-960.webp\" data-orig=\"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b087089af8603712b0c92ea_5d4f37ac326ec1b41a44bfac_aa_20130325_094843__G0A7225.jpeg\" onerror=\"this.onerror=null;this.src=this.dataset.orig\" alt=\"Crête enneigée vue d’en haut, avec d’autres montagnes au loin\" class=\"ds-card-img\" style=\"height:260px\" loading=\"lazy\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Récit vécu · Mars 2013</div><h3 class=\"dw-card-h\">Suspendu à la porte, au-dessus de l’Aconcagua</h3><p class=\"dw-card-p\">Alberto Andrich raconte le vol du 25 mars 2013, porte ouverte, autour de la montagne.</p><div class=\"ds-more\">Lire le récit ›</div></div></a>",
+     "depois": "<div class=\"ds-more\">Voir la galerie ›</div></div></a>"
+    }
+   ]
+  }
+ ]
+}

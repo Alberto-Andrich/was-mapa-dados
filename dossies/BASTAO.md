@@ -16,7 +16,7 @@ NO ESPELHO:
 - [ ] Crédito da foto do Beto: PRONTO, NÃO APLICADO. O perfil dele credita o retrato a "Alberto Andrich / WAS", com data e lugar da viagem que a WAS acompanhou; a decisão de 22h08 pede "acervo pessoal". Alberto confirma em 31/12 de quem é a foto. Se for "acervo pessoal": mudar também o perfil nas 4 línguas
 SÓ PREPARAR:
 - [ ] Guias (512) e expedições históricas (40): foto antes do texto, com backup, verificação de todos e imagens de antes e depois
-- [ ] Ligações do relato do Aconcágua (perfil dele, Celso, guia, galeria, Silvio)
+- [x] Ligações do relato do Aconcágua: PREPARADAS (3 filas do CMS e 5 arquivos do Silvio), nada gravado. Passos em `ferramentas/relatos/aconcagua/ligacoes-2026-12-31/LEIA.md`. A do Silvio mexe em `worker/corpos.js`: só com ensaio e junto com as correções dele, se vierem
 - [x] Prompt curto da Conta 1 para a noite de 31/12: `ferramentas/abertura-2026-12-31/PROMPT-CONTA-1.md` (falta o ok do Alberto para a passagem às 20h e a linha da Brevo)
 - [x] Política de Privacidade (com cookies), Termos de Uso (com aviso de risco), PDF para o Eduardo e proposta visual do rodapé: PREPARADOS, nada aplicado; arquivos fora do repositório. Falta: leitura do Eduardo, razão social, CNPJ, prazos, foro; ok do Alberto para as frases que são compromisso; en, es e fr depois disso. Passar com ele de manhã a pergunta dos formulários de colaboradores (antes das 14h)
 CONFERIR:
