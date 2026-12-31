@@ -18,17 +18,15 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 62 | Média | 23/12 12h11 | Menu novo de pesquisa, antes de Acervo; sugestão de nome: "Ciência". Só entra com o termo com o Instituto Museu das Cachoeiras assinado e o material em mãos | Nome; mandar datas, medidas, participantes e fotos |
 | 63 | Baixa | 23/12 12h22 | Fotógrafos, em janeiro: Gorana Gomirac hoje assina Cerovac (qual nome no certificado?); três autores passaram a foto para "todos os direitos reservados" no Flickr (Darvaza, Tavurvur e baleia de Tonga): manter ou trocar? | Decidir em janeiro |
 | 67 | Média | 23/12 13h20 | Idade de Flávio Leão: nasceu em 1947, então tinha 63 ou 64 anos em 15/6/2011 e 64 ou 65 em 25/5/2012. O perfil diz 65 já na partida. No post, a idade sai. Para corrigir o perfil, falta o dia e o mês do nascimento | Perguntar ao Flávio |
-| 65 | **COBRAR** | 23/12 13h15 | Saúde do viajante: ele vai falar com conselheiros da área da saúde para lerem os 7 guias. Pediu: "me cobre isso depois" | Nome de quem vai ler  23/12 18h09: ainda precisa falar com os conselheiros para convidar |
+| 65 | **COBRAR** | 23/12 13h15 | Saúde do viajante: ele vai falar com conselheiros da área da saúde para lerem os guias (hoje são **8**: entrou "Mordida de animal e raiva"). Pediu: "me cobre isso depois" | Nome de quem vai ler  23/12 18h09: ainda precisa falar com os conselheiros para convidar. 31/12 12h: links dos 8 guias mostrados a ele (was-mirror.webflow.io/travel-health#guia-<id>) |
 | 66 | Depois do lançamento | 23/12 12h22 | **Aplicativo da WAS** com todos os serviços, para computador, tablet e telefone, feito no Claude Code. Ele quer esperar o público usar o site antes de discutir. NÃO lembrar antes do lançamento. Caminho sugerido: 1) site instalável (PWA) com fichas de Saúde, Resgate e destinos sem internet; 2) lojas da Apple e do Google, se o uso justificar | Conversar em janeiro, com os números de uso dos serviços |
 | 68 | **Antecipada** (28/12: fazer antes do lançamento, ver item 163) | 23/12 13h13 | Exploradores da WAS: criar divisões e os "grandes exploradores da WAS". Ele pediu para lembrar depois do lançamento | Conversar em janeiro |
-| 69 | **COBRAR** (já esses dias) | 23/12 15h34 | Grande reportagem sobre comida na aventura: "a comida dos aventureiros". Pediu para eu perguntar já, porque vem essa e várias outras | Ângulo, histórias dele e fotos próprias; e a lista das outras reportagens  23/12 18h09: "devo ter alguma coisa" (histórias e fotos): pedir de novo |
+| 69 | Janeiro (lembrete marcado para 7/1, 9h) | 23/12 15h34 | Grande reportagem sobre comida na aventura: "a comida dos aventureiros" | 31/12 12h: "vai ficar para janeiro; me lembre em uma semana". Em 7/1: histórias e fotos dele e a lista das outras reportagens |
 | 70 | Média | 23/12 15h42 | Blog dele: ter sempre "expedições culturais" e a seção "O Olhar do Explorador" | Explicar o que quer em cada uma e com que frequência  23/12 18h09: nome correto "O Olhar do Explorador"; não é crônica nem foto comentada, é outra coisa: perguntar o quê |
-| 71 | **COBRAR** | 23/12 15h42 | "Me lembre que eu preciso lembrar de algo que eu tenho que escrever para o site": esqueceu o quê | Perguntar se já lembrou  23/12 18h09: ainda não lembrou; acha que lembra quando relaxar |
 | 72 | Média | 24/12 07h39 | ChatGPT: lote 4 completo (Fawcett foi escrito por assistente nosso). Lote 5: casos 1 a 4 recebidos; faltam 5 a 10 | Mandar "continue" lá e colar as respostas aqui |
 | 73 | Média | 24/12 00h10 | Tom e tamanho da primeira história dos Sobreviventes, "Os seis de ʻAta" (/survivors/six-tongans-ata-island) | Dizer se está bom |
 | 75 | **Alta** | 24/12 07h39 | Quem do Conselho Editorial pode reler guias (5 por semana cada um já ajuda). O Claude prepara a ficha de leitura | Nomes |
 | 78 | Média | 24/12 07h45 | Perguntar ao suporte do Webflow se as línguas contam no limite de 20.000 itens do CMS (o texto da pergunta, em inglês, o Claude prepara) | Mandar a pergunta |
-| 79 | **COBRAR** (hoje à tarde ou 26/12) | 25/12 09h57 | Fotos de Marrakech para a galeria vazia. Ele: "mando sim, mas não posso agora; pode me cobrar hoje mais à tarde ou amanhã" | Mandar as fotos |
 | 80 | Média | 25/12 09h57 | **A FAZER: texto dos 13 programas da WAS**, escondidos em "O que fazemos" por ordem dele até terem descrição: Ambassadors Program, Mais Verde Que Nunca, WASbases, WAScamp, WAScampus, WASconservation, WASculture, WASchampions, WASbrothers, WASlives, WAS Official Expeditions, WASrescue, WASscience | Uma ou duas frases de cada um, quando puder |
 | 81 | Média | 25/12 09h57 | **Reportagem Huni Kuin fora do ar por ordem dele**: precisa ser mais bem trabalhada. A galeria (26 quadros) também espera. Sobre o direito das imagens: "acho que temos" (confirmar antes de voltar) | Dizer o que quer melhorar; confirmar o direito das imagens |
 | 82 | Depois do lançamento (**COBRAR** em janeiro) | 25/12 11h41 | **29 textos do blog antigo FORA DO SITE por ordem dele**: "todos vão ficar fora por enquanto; anote para me cobrar depois, ver quais vão entrar e onde; textos antigos não nos interessam agora". Inclui a matéria antiga de Marrakech. Nada apagado: backup-webflow/textos-gerais-fora-2026-12-25/LEIA.md | Em janeiro: escolher quais entram e onde |
@@ -41,15 +39,14 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 100 | Baixa | 26/12 20h20 | Todas as outras perguntas: RELATORIO-PENDENCIAS-2026-12-26-2020.md, parte K | Responder quando puder |
 | 118 | Média | 27/12 11h35 | Reportagens (Heinz, deficiência, comida, ilhas), lista dos perfis e fotos de Marrakech em DNG: ele revisa no computador | LEMBRAR quando ele avisar que está no computador |
 | 122 | **Alta** (até 30/12) | 27/12 12h10 | Os 13 programas escondidos: documento com textos e perguntas (responder "1a sim, 1b não"). Urgentes: 5a Socorro ainda é base?; 7a WAS Science aparece no lançamento?; 1a lista de embaixadores vai ao ar como está?; 13a WASrescue vira "WAS Aventura Segura"?; 14a trocar "ajudar na busca" em Conhecendo a WAS?; 14b WAS na Escola em "O que fazemos"? | Responder com número e letra |
-| 123 | **Alta** (até 29/12) | 27/12 12h17 | Lives de 2020 no site: ver se as gravações ainda abrem no Instagram da WAS (há links de 6 partes) ou se ele tem os arquivos; faltam a do Alasca e a primeira, com Celso Cavallini | Olhar e dizer |
+| 123 | Média | 27/12 12h17 | Lives de 2020: 31/12 12h ele conferiu por amostragem e as que abriu no Instagram abrem. Continuam faltando a do Alasca e a primeira, com Celso Cavallini | Dizer se tem os arquivos dessas duas |
 | 125 | Média | 27/12 12h33 | Master plans: os cinco programas de 2027 são History, Lives, Embaixadores, Aventura Segura e um mutirão do Conservation? Os cinco verbos (Encontrar, Explorar, Conhecer, Ensinar, Cuidar) organizam a página "O que fazemos"? | RESPONDIDA 27/12 12h56: sim, os cinco como base (pode trocar algum); os verbos organizam a página |
 | 163 | **Alta** (até 30/12) | 28/12 18h | Menu Exploradores em três colunas (aprovado): falta dizer em que grupo fica cada pessoa da WAS (Exploradores, Mestres, Referências, Especialistas, Documentaristas, Autores, Fotógrafos). Proposta no chat do lembrete de 28/12 14h | Confirmar ou corrigir a lista nome a nome |
 | 173 | **Alta** (quando o WhatsApp voltar) | 28/12 18h45 | 13 mensagens aos exploradores, prontas em arquivo no chat 81; começar por Kodja, João Allievi e Chicco | Mandar uma a uma |
 | 180 | **Alta** (30/12) | 30/12 00h30 | Brevo: montar as 4 campanhas do e-mail da abertura e testar | Pedir "vamos à Brevo" no chat 83, no computador |
-| 181 | **Alta** (até 31/12, 14h) | 29/12 17h44 | Silvio Martins: ele está lendo o relato da Antártica | Trazer as correções dele |
 | 182 | **Alta** (30/12) | 29/12 17h30 | Relato do Aconcágua no espelho: https://was-mirror.webflow.io/world/hanging-over-aconcagua | Ler, dizer se libera e mandar a foto na porta ou com a câmera |
 | 183 | **Alta** (30/12) | 29/12 17h30 | Uyuni: texto da versão 4, foto 8 e a das barracas com o carro (no Mac, pasta "WAS Inicial 80") | Mandar no chat 83 |
-| 184 | Média (30/12) | 29/12 | Marrakech (fotos) e Flávio Leão (material do perfil) | Mandar no chat 83 |
+| 184 | Média (30/12) | 29/12 | Flávio Leão (material do perfil). Fotos de Marrakech: enviadas na outra conta em 31/12 | Mandar o material do Flávio no chat 83 |
 | 185 | Média | 29/12 18h32 | Porto Jofre: 20 minutos "segundo as notícias"? E tirar o filme "Lisboa, Outras Formas de Vida"? | Sim ou não para cada um |
 | 186 | Média | 29/12 | Esperando outros: Marcos Palhares (duas reportagens e a foto das ruínas), Eduardo Nery (revisão jurídica), Beto Pavani, suporte do GitHub (resposta no Gmail) | Trazer as respostas; mostrar a do GitHub antes de clicar em algo |
 
@@ -57,6 +54,9 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 
 ## Resolvidas
 
+- 31/12 12h: 181 resolvida: Silvio Martins já viu e aprovou o relato da Antártica.
+- 31/12 12h: 71 descartada por ele: "pode descartar essa lembrança; com certeza já está anotado em algum lugar".
+- 31/12 12h: 79 resolvida: fotos de Marrakech enviadas por ele na outra conta (conferir lá antes de montar a galeria).
 - 28/12: 136 resolvida: ícone 1.
 - 28/12: 138 resolvida: sim (12h32), no ar.
 - 28/12: 139 resolvida: pode instalar (12h31).
