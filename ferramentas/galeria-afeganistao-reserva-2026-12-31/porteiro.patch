@@ -1,12 +1,21 @@
 diff --git a/worker/porteiro.js b/worker/porteiro.js
-index 9c45f29c..487d93d2 100644
+index 9c45f29c..9bd55f37 100644
 --- a/worker/porteiro.js
 +++ b/worker/porteiro.js
+@@ -314,7 +314,7 @@ export function completa(r, url, ensaio, rss) {
+     return comLd(new HTMLRewriter(), ld)
+       .on('link[rel="canonical"]', { element(e) { tem = true; if ((e.getAttribute('href') || '').replace(/\/+$/, '') !== canon.replace(/\/+$/, '')) outro = true; } })
+       .on('link[type="application/rss+xml"]', { element(e) { if (rss) e.remove(); } }).on('link[rel="alternate"][hreflang]', { element() { linguas = true; } }).on('meta[name="robots"]', { element(e) { if (ficha) e.remove(); else if (/noindex/i.test(e.getAttribute('content') || '')) outro = true; } })
+-      .on('meta[property="og:image"]', { element(e) { if ((e.getAttribute('content') || '').trim()) foto = true; else e.remove(); } }).on('meta[property="twitter:image"]', VAZIO).on('[style*="6b0958f0403e40f0086938cc"]', RETRATO_FUNDO).on('img[src*="6b0958f0403e40f0086938cc"]', RETRATO_IMG).on('meta[content*="6b0958f0403e40f0086938cc"]', RETRATO_META).on('[style*="6b32b75f48b51d207023a639"]', RETRATO_FUNDO).on('img[src*="6b32b75f48b51d207023a639"]', RETRATO_IMG).on('meta[content*="6b32b75f48b51d207023a639"]', RETRATO_META).on('a[data-slug]', CARTAO).on('a[href*="/historias/"]', TIRA_HIST).on('a[href*="/aventureiros-e-exploradores/"], a[href*="/explorers/"], a[href*="/autores/"]', TIRA_PERFIL)
++      .on('meta[property="og:image"]', { element(e) { if ((e.getAttribute('content') || '').trim()) foto = true; else e.remove(); } }).on('meta[property="twitter:image"]', VAZIO).on('[style*="6b0958f0403e40f0086938cc"]', RETRATO_FUNDO).on('img[src*="6b0958f0403e40f0086938cc"]', RETRATO_IMG).on('meta[content*="6b0958f0403e40f0086938cc"]', RETRATO_META).on('[style*="6b32b75f48b51d207023a639"]', RETRATO_FUNDO).on('img[src*="6b32b75f48b51d207023a639"]', RETRATO_IMG).on('meta[content*="6b32b75f48b51d207023a639"]', RETRATO_META).on('a[data-slug]', CARTAO).on('a[href*="/historias/"]', TIRA_HIST).on('a[href*="/aventureiros-e-exploradores/"], a[href*="/explorers/"], a[href*="/autores/"]', TIRA_PERFIL).on('a.ds-card[href*="weiss-afeganistao"]', { element(e) { e.remove(); } })
+       .on('nav a[href*="itineraries"], nav a[href*="roteiros"], footer a[href*="itineraries"], footer a[href*="roteiros"], [class*="menu"] a[href*="itineraries"], [class*="menu"] a[href*="roteiros"], [class*="footer"] a[href*="itineraries"], [class*="footer"] a[href*="roteiros"]', TIRA_ROT).on('a[href*="itineraries"], a[href*="roteiros"]', MUDA_ROT) // esta ordem: a segunda troca o endereço
+       .on('a[href*="facebook.com/worldadventuresociety" i]', TROCA_FACE).on('script[type="application/ld+json"]', limpaLd(ld)) // 24/12/2026: o Webflow escreve uma etiqueta vazia antes da nossa, e a prévia podia sair sem foto
+       .on('a[data-was-rss]', { element(e) { if (!rss) { e.remove(); return; } const m = url.pathname.match(/^\/(en|es|fr)(?:\/|$)/); e.setAttribute('href', (m ? '/' + m[1] : '') + '/rss.xml'); } }) // 26/12/2026: ícone do RSS no rodapé leva ao da língua da página; com o RSS desligado, o ícone some
 @@ -419,6 +419,7 @@ const FECHADAS = [
    [/^(?:departamentos|especialidades-do-staff)(?:\/|$)/, '/about/who-we-are'],
    [/^(?:staff|parceiros-institucionais)\/?$/, '/about/who-we-are'], // 27/12/2026: ver FAMILIAS_FORA
    [/^(?:contact|contato)\/(?:members-area|area-restrita|restrito)\/(?:register-(?:contributor|live|operating-partner)|submit-photo-gallery|upload-files|cadastrar-(?:colaborador|membro-colaborador|live|parceiro-(?:operacional|institucional))|cadastro-de-lives|enviar-(?:galeria-de-fotos|arquivos))(?:\/|$)/, '/contact/send-a-message'], // 31/12/2026: cinco formulários antigos (colaborador, galeria, arquivos, live, parceiro). Voltar: apagar esta linha
-+  [/^galerias\/roy-rudnick-e-michelle-weiss-afeganistao(?:\/|$)/, '/content/photo-galleries'], // 31/12/2026, 17h38, ok do Alberto: em reserva, nada apagado. Voltar: apagar esta linha e publicar o item no CMS
++  [/^galerias\/roy-rudnick-e-michelle-weiss-afeganistao(?:\/|$)/, '/content/photo-galleries'], // 31/12/2026, 17h38, ok do Alberto: em reserva, nada apagado. Voltar: ferramentas/galeria-afeganistao-reserva-2026-12-31/LEIA.md
    [/^historico-de-atividades\/edital-de-convocacao(?:\/|$)/, '/about/activity-history'], // 26/12/2026, 18h04, pedido do Alberto: convocação de 2022 fora do site; o texto fica guardado no CMS, em rascunho
  ];
  const semFechadas = p => rede(() => { const m = p.match(/^(\/(?:en|es|fr))?\/(.+)$/); if (!m) return null; for (const [re, para] of FECHADAS) if (re.test(m[2])) return vai((m[1] || '') + para || '/', 302, { 'cache-control': 'no-store' }); return null; }, null);
