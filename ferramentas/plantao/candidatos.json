@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-30T21:07+00:00",
+ "gerado": "2026-12-31T01:13+00:00",
  "status": {
   "sd-sci": "ok 30 de 60",
   "sd-env": "ok 22 de 60",
@@ -16,10 +16,22 @@
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 2 de 15",
   "explorersweb": "ok 19 de 63",
-  "gripped": "ok 10 de 10",
+  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "ab390aa96c",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Environmental crises gripped Southeast Asia’s air, water and wildlife in 2026",
+   "link": "https://news.mongabay.com/2026/12/environmental-crises-gripped-southeast-asias-air-water-and-wildlife-in-2026/",
+   "data": "2026-12-30T22:00:18+00:00",
+   "desc": "CHIANG MAI, Thailand — For Southeast Asia, 2026 was often a year of grappling with external uncertainties. Against a backdrop of wars, disruptive artificial intelligence (AI) advances and a deepening climate crisis, the U.N.’s 31st annual round of climate negotiations, known as COP 31, failed to reach an agreement. These continued conflicts and technological developments both […]",
+   "img": ""
+  },
   {
    "id": "b8d2785689",
    "feed": "mongabay",
@@ -357,6 +369,18 @@
    "img": ""
   },
   {
+   "id": "fd3ef88de4",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Mongabay’s most-read Southeast Asia stories of 2026",
+   "link": "https://news.mongabay.com/2026/12/mongabays-most-read-southeast-asia-stories-of-2026/",
+   "data": "2026-12-29T21:00:42+00:00",
+   "desc": "Community-led conservation dominated in Mongabay’s most-read stories from Southeast Asia in 2026, including Thai villagers turning a recovering herd of banteng, a rare wild cattle species, into an ecotourism livelihood; and volunteers in Singapore and Malaysia’s Penang state helping endangered langurs cross roads on rope and canopy bridges that reconnect fragmented forest patches. In Indonesia, […]",
+   "img": ""
+  },
+  {
    "id": "6d406494d1",
    "feed": "mongabay",
    "fonte": "Mongabay",
@@ -537,18 +561,6 @@
    "img": ""
   },
   {
-   "id": "fd3ef88de4",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Mongabay’s most-read Southeast Asia stories of 2026",
-   "link": "https://news.mongabay.com/2026/12/mongabays-most-read-southeast-asia-stories-of-2026/",
-   "data": "2026-12-29T09:12:42+00:00",
-   "desc": "Community-led conservation dominated in Mongabay’s most-read stories from Southeast Asia in 2026, including Thai villagers turning a recovering herd of banteng, a rare wild cattle species, into an ecotourism livelihood; and volunteers in Singapore and Malaysia’s Penang state helping endangered langurs cross roads on rope and canopy bridges that reconnect fragmented forest patches. In Indonesia, […]",
-   "img": ""
-  },
-  {
    "id": "3fefd96896",
    "feed": "mongabay",
    "fonte": "Mongabay",
@@ -654,18 +666,6 @@
    "link": "https://explorersweb.com/oswald-pereira-launches-surprise-solo-attempt-on-winter-broad-peak/",
    "data": "2026-12-28T18:19:34+00:00",
    "desc": "Oswald Pereira's definition of a solo climb is as strict as Urubko's definition of winter. Urubko's presence puts a crimp on Pereira's planned climb.",
-   "img": ""
-  },
-  {
-   "id": "f3b11a6e9c",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Four stories of elephants in 2026 and their conservation challenges",
-   "link": "https://news.mongabay.com/short-article/2026/12/four-stories-of-elephants-in-2026-and-their-conservation-challenges/",
-   "data": "2026-12-28T16:10:56+00:00",
-   "desc": "In 2026 Mongabay reported extensively on Earth’s largest land mammals across Africa and Asia, with a focus on their conservation challenges and conflicts with people. African elephant genomes reveal ancient mixing — and modern pressures A continent-wide genomic study of savanna and forest elephants in Africa has found that both species of African elephants once roamed widely, […]",
    "img": ""
   },
   {
