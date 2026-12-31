@@ -1,0 +1,182 @@
+{
+ "atualizado": "2026-12-31T20:55+00:00",
+ "notas": [
+  {
+   "id": "a3c4d5794f",
+   "cat": "espaco",
+   "fonte": "NASA",
+   "link": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+   "lic": "pd",
+   "lang_fonte": "en",
+   "data": "2026-12-31T15:38:00+00:00",
+   "ilustrar": "Cassiopeia A Webb MIRI",
+   "t": {
+    "pt": {
+     "titulo": "Webb lê na poeira de Cassiopeia A as últimas horas da estrela antes de explodir",
+     "resumo": [
+      "Com o instrumento MIRI do telescópio Webb, a equipe de Tea Temim, da Universidade Columbia, mapeou a poeira de Cassiopeia A, resto de uma supernova a cerca de 11 mil anos-luz, na Via Láctea.",
+      "A química da poeira indica que camadas internas da estrela, onde queimavam oxigênio e carbono, se misturaram pouco antes do colapso, talvez poucas horas antes. O estudo saiu na The Astrophysical Journal Letters, com dados também dos telescópios de raios X Chandra e XRISM."
+     ],
+     "alt": "Resto de supernova Cassiopeia A visto pelo telescópio Webb"
+    },
+    "en": {
+     "titulo": "Webb reads the last hours of a star in the dust of Cassiopeia A",
+     "resumo": [
+      "Using Webb's MIRI instrument, a team led by Tea Temim of Columbia University mapped the dust in Cassiopeia A, the remains of a supernova about 11,000 light-years away in the Milky Way.",
+      "The dust chemistry suggests that inner layers of the star, where oxygen and carbon were burning, merged shortly before collapse, possibly only hours before. The study appeared in The Astrophysical Journal Letters, also using data from the Chandra and XRISM X-ray telescopes."
+     ],
+     "alt": "Cassiopeia A supernova remnant seen by the Webb telescope"
+    },
+    "es": {
+     "titulo": "Webb lee en el polvo de Casiopea A las últimas horas de la estrella antes de estallar",
+     "resumo": [
+      "Con el instrumento MIRI del telescopio Webb, el equipo de Tea Temim, de la Universidad de Columbia, cartografió el polvo de Casiopea A, resto de una supernova a unos 11.000 años luz, en la Vía Láctea.",
+      "La química del polvo indica que capas internas de la estrella, donde ardían oxígeno y carbono, se mezclaron poco antes del colapso, quizá solo horas antes. El estudio salió en The Astrophysical Journal Letters, con datos también de los telescopios de rayos X Chandra y XRISM."
+     ],
+     "alt": "Resto de supernova Casiopea A visto por el telescopio Webb"
+    },
+    "fr": {
+     "titulo": "Webb lit dans la poussière de Cassiopée A les dernières heures de l’étoile avant l’explosion",
+     "resumo": [
+      "Avec l’instrument MIRI du télescope Webb, l’équipe de Tea Temim, de l’université Columbia, a cartographié la poussière de Cassiopée A, reste d’une supernova à environ 11 000 années-lumière, dans la Voie lactée.",
+      "La chimie de la poussière indique que des couches internes de l’étoile, où brûlaient l’oxygène et le carbone, se sont mêlées peu avant l’effondrement, peut-être quelques heures avant. L’étude est parue dans The Astrophysical Journal Letters, avec aussi des données des télescopes à rayons X Chandra et XRISM."
+     ],
+     "alt": "Rémanent de supernova Cassiopée A vu par le télescope Webb"
+    }
+   }
+  },
+  {
+   "id": "425227da03",
+   "cat": "terra",
+   "fonte": "Agência FAPESP",
+   "link": "https://agencia.fapesp.br/named-maria-a-new-species-of-amphibian-pays-tribute-to-the-worlds-most-popular-name/59675",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-31T14:48:00+00:00",
+   "ilustrar": "Siphonops caecilian",
+   "t": {
+    "pt": {
+     "titulo": "Cecília nova, a Siphonops maria, estava em museu desde 1902 com o nome errado",
+     "resumo": [
+      "Um anfíbio sem patas e quase cego, que vive enterrado, foi descrito como espécie nova do estado do Rio de Janeiro: Siphonops maria. O exemplar mais antigo, coletado em 1902 na serra dos Órgãos, estava classificado como Siphonops hardyi.",
+      "Contagem de anéis do corpo, dentes, tomografia do crânio e DNA separaram a espécie. O estudo é de Adriano Maciel, do Museu Paraense Emílio Goeldi, e Luís Felipe Toledo, da Unicamp. O nome homenageia Maria, mulher escravizada que ajudou a plantar a Floresta da Tijuca."
+     ],
+     "alt": "Imagem ilustrativa: cecília do gênero Siphonops"
+    },
+    "en": {
+     "titulo": "New caecilian Siphonops maria sat in a museum under the wrong name since 1902",
+     "resumo": [
+      "A legless, nearly blind amphibian that lives underground has been described as a new species from Rio de Janeiro state, Brazil: Siphonops maria. The oldest specimen, collected in 1902 in the Serra dos Órgãos, had been filed as Siphonops hardyi.",
+      "Body-ring counts, teeth, skull CT scans and DNA set the species apart. The study is by Adriano Maciel of the Emílio Goeldi Museum and Luís Felipe Toledo of Unicamp. The name honours Maria, an enslaved woman who helped plant the Tijuca Forest."
+     ],
+     "alt": "Illustrative image: a Siphonops caecilian"
+    },
+    "es": {
+     "titulo": "La nueva cecilia Siphonops maria estaba en un museo desde 1902 con el nombre equivocado",
+     "resumo": [
+      "Un anfibio sin patas y casi ciego, que vive bajo tierra, fue descrito como especie nueva del estado de Río de Janeiro, en Brasil: Siphonops maria. El ejemplar más antiguo, colectado en 1902 en la sierra de los Órganos, estaba clasificado como Siphonops hardyi.",
+      "El conteo de anillos del cuerpo, los dientes, la tomografía del cráneo y el ADN separaron la especie. El estudio es de Adriano Maciel, del Museo Paraense Emílio Goeldi, y Luís Felipe Toledo, de la Unicamp. El nombre homenajea a María, mujer esclavizada que ayudó a plantar el bosque de Tijuca."
+     ],
+     "alt": "Imagen ilustrativa: cecilia del género Siphonops"
+    },
+    "fr": {
+     "titulo": "La nouvelle cécilie Siphonops maria dormait dans un musée sous un faux nom depuis 1902",
+     "resumo": [
+      "Un amphibien sans pattes et presque aveugle, qui vit sous terre, a été décrit comme espèce nouvelle de l’État de Rio de Janeiro, au Brésil : Siphonops maria. Le plus ancien spécimen, collecté en 1902 dans la serra dos Órgãos, était classé comme Siphonops hardyi.",
+      "Le nombre d’anneaux du corps, les dents, le scanner du crâne et l’ADN ont distingué l’espèce. L’étude est d’Adriano Maciel, du musée Emílio Goeldi, et de Luís Felipe Toledo, de l’Unicamp. Le nom rend hommage à Maria, femme réduite en esclavage qui a aidé à planter la forêt de Tijuca."
+     ],
+     "alt": "Image d’illustration : cécilie du genre Siphonops"
+    }
+   }
+  },
+  {
+   "id": "695000c0a3",
+   "cat": "ciencia",
+   "fonte": "James Cook University",
+   "link": "https://researchonline.jcu.edu.au/91930/",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-31T09:07:00+00:00",
+   "ilustrar": "Quinkana fossil skull",
+   "t": {
+    "pt": {
+     "titulo": "Os estranhos crocodilos que reinaram na Australásia por 50 milhões de anos",
+     "resumo": [
+      "Os mecossuquíneos, crocodilos hoje extintos, dominaram a Australásia por mais de 50 milhões de anos: havia predadores gigantes de emboscada, espécies anãs de ilhas e caçadores de terra com dentes serrilhados. Uma revisão de restos dos últimos 129 mil anos, de mais de 20 sítios, saiu no Zoological Journal of the Linnean Society.",
+      "Na Austrália, o fóssil confiável mais recente tem cerca de 20 mil anos. Na Nova Caledônia, em Vanuatu e em Fiji, alguns sobreviveram muito mais e sumiram poucos séculos depois da chegada dos humanos, o que aponta um provável papel das pessoas, ainda não comprovado."
+     ],
+     "alt": "Imagem ilustrativa: fóssil de crocodilo mecossuquíneo"
+    },
+    "en": {
+     "titulo": "The strange crocodiles that ruled Australasia for 50 million years",
+     "resumo": [
+      "Mekosuchines, now-extinct crocodiles, dominated Australasia for more than 50 million years: there were giant ambush predators, dwarf island species and land hunters with serrated teeth. A review of remains from the past 129,000 years, from more than 20 sites, appeared in the Zoological Journal of the Linnean Society.",
+      "In Australia the youngest reliably dated fossil is about 20,000 years old. On New Caledonia, Vanuatu and Fiji some survived much longer and vanished within a few centuries of human arrival, pointing to a likely but unproven role for people."
+     ],
+     "alt": "Illustrative image: fossil of a mekosuchine crocodile"
+    },
+    "es": {
+     "titulo": "Los extraños cocodrilos que reinaron en Australasia durante 50 millones de años",
+     "resumo": [
+      "Los mekosuquinos, cocodrilos hoy extintos, dominaron Australasia durante más de 50 millones de años: había depredadores gigantes de emboscada, especies enanas de islas y cazadores terrestres con dientes aserrados. Una revisión de restos de los últimos 129.000 años, de más de 20 sitios, salió en el Zoological Journal of the Linnean Society.",
+      "En Australia, el fósil fiable más reciente tiene unos 20.000 años. En Nueva Caledonia, Vanuatu y Fiyi algunos sobrevivieron mucho más y desaparecieron pocos siglos después de la llegada de los humanos, lo que apunta a un papel probable, aún no probado, de las personas."
+     ],
+     "alt": "Imagen ilustrativa: fósil de cocodrilo mekosuquino"
+    },
+    "fr": {
+     "titulo": "Les étranges crocodiles qui ont régné sur l’Australasie pendant 50 millions d’années",
+     "resumo": [
+      "Les mékosuchinés, crocodiles aujourd’hui disparus, ont dominé l’Australasie pendant plus de 50 millions d’années : prédateurs géants à l’affût, espèces naines des îles et chasseurs terrestres aux dents dentelées. Une revue des restes des 129 000 dernières années, issus de plus de 20 sites, est parue dans le Zoological Journal of the Linnean Society.",
+      "En Australie, le fossile fiable le plus récent a environ 20 000 ans. En Nouvelle-Calédonie, au Vanuatu et aux Fidji, certains ont survécu bien plus longtemps et ont disparu quelques siècles après l’arrivée des humains, ce qui suggère un rôle probable, mais non prouvé, de l’homme."
+     ],
+     "alt": "Image d’illustration : fossile de crocodile mékosuchiné"
+    }
+   }
+  },
+  {
+   "id": "5c270a80ec",
+   "cat": "espaco",
+   "fonte": "NASA Image of the Day",
+   "link": "https://www.nasa.gov/image-detail/artemis-iii-space-launch-system-short-stack-rollout/",
+   "lic": "pd",
+   "lang_fonte": "en",
+   "data": "2026-12-31T15:38:00+00:00",
+   "img_src": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg",
+   "img_credito": "NASA",
+   "t": {
+    "pt": {
+     "titulo": "Atualização do Artemis III: foguete chega à plataforma 39B para o teste de abastecimento",
+     "resumo": [
+      "Na segunda-feira, 28 de dezembro, o transportador levou a parte de baixo do foguete SLS do Artemis III, o estágio central com os dois propulsores laterais, do prédio de montagem até a plataforma 39B do Centro Espacial Kennedy, na Flórida. Saiu pouco depois das 6h e chegou por volta das 16h (hora da Flórida), em cerca de 10 horas e 6,4 km.",
+      "Na plataforma, a equipe vai testar o abastecimento com propelentes, para conferir as conexões redesenhadas da linha de hidrogênio líquido, onde houve vazamentos no Artemis I e no II."
+     ],
+     "alt": "Foguete SLS do Artemis III saindo do prédio de montagem no Centro Espacial Kennedy"
+    },
+    "en": {
+     "titulo": "Artemis III update: rocket reaches Pad 39B for its fuelling test",
+     "resumo": [
+      "On Monday 28 December the crawler-transporter carried the lower part of the Artemis III SLS rocket, the core stage with its two solid rocket boosters, from the Vehicle Assembly Building to Pad 39B at Kennedy Space Center, Florida. It left shortly after 6 a.m. and arrived around 4 p.m. Florida time, about 10 hours for 6.4 km.",
+      "At the pad the team will run a propellant loading test to check the redesigned connections on the liquid hydrogen line, where leaks occurred on Artemis I and II."
+     ],
+     "alt": "Artemis III SLS rocket rolling out of the Vehicle Assembly Building at Kennedy Space Center"
+    },
+    "es": {
+     "titulo": "Actualización del Artemis III: el cohete llega a la plataforma 39B para la prueba de carga de combustible",
+     "resumo": [
+      "El lunes 28 de diciembre, el transportador llevó la parte inferior del cohete SLS del Artemis III, la etapa central con sus dos propulsores laterales, del edificio de ensamblaje a la plataforma 39B del Centro Espacial Kennedy, en Florida. Salió poco después de las 6 h y llegó hacia las 16 h (hora de Florida), en unas 10 horas y 6,4 km.",
+      "En la plataforma, el equipo probará la carga de propelentes para comprobar las conexiones rediseñadas de la línea de hidrógeno líquido, donde hubo fugas en el Artemis I y II."
+     ],
+     "alt": "Cohete SLS del Artemis III saliendo del edificio de ensamblaje en el Centro Espacial Kennedy"
+    },
+    "fr": {
+     "titulo": "Point sur Artemis III : la fusée arrive au pas de tir 39B pour son essai de remplissage",
+     "resumo": [
+      "Le lundi 28 décembre, le transporteur a conduit la partie basse de la fusée SLS d’Artemis III, l’étage central et ses deux propulseurs d’appoint, du bâtiment d’assemblage au pas de tir 39B du centre spatial Kennedy, en Floride. Parti peu après 6 h, il est arrivé vers 16 h (heure de Floride), en 10 heures environ pour 6,4 km.",
+      "Sur le pas de tir, l’équipe va tester le remplissage en ergols pour vérifier les raccords redessinés de la ligne d’hydrogène liquide, où des fuites avaient eu lieu lors d’Artemis I et II."
+     ],
+     "alt": "Fusée SLS d’Artemis III sortant du bâtiment d’assemblage au centre spatial Kennedy"
+    }
+   }
+  }
+ ]
+}
