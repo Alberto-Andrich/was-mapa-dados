@@ -8,7 +8,7 @@ Só UMA conta mexe no Webflow, em `v1/`, em `worker/` e publica. É a que está 
 ## TURNO DA NOITE, 30 para 31/12 (pedido do Alberto, 23h36: trabalhar o máximo sem ele)
 REGRAS: nada no oficial; nada apagado; nenhuma mensagem enviada; no máximo 2 assistentes; tudo com cópia e volta atrás. O que mexe em muitas páginas fica só PREPARADO, para o espelho continuar pronto para o oficial.
 NO ESPELHO:
-- [ ] Acompanhe a WAS (/about/follow-the-was)
+- [x] Acompanhe a WAS: criada (página 6b35c2b1673585341fa6add4) e publicada no espelho; o oficial leva junto na próxima publicação (desfazer: pôr em rascunho)
 - [x] Item 3 dos perfis (gravado, falta publicar o espelho): índices de Bartolomeu Dias, Matthew Henson e Robert Peary; link do Vicente Albanez para perfil fora do ar
 - [ ] Dois textos: Saúde (são 8 guias) e título da aba de /when-to-go (370 x mais de 400), 4 línguas
 - [ ] Página das galerias: título ilegível e rolagem lateral

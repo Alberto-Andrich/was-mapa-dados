@@ -1097,3 +1097,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 30/12, 23h34: DIAGRAMAS DOS SERVIÇOS APROVADOS por ele: podem ir ao oficial. A publicação leva junto as correções dos perfis (Laços, tema 1.1.47, índices), que ele autorizou só no espelho: falta o ok dele para o oficial.
 - 30/12, 23h35: "Acompanhe a WAS" pode ser criada NO ESPELHO; texto da Ética aprovado para ele mandar ao Eduardo.
 - 30/12, 23h36: ele foi dormir e pediu para trabalhar o máximo possível durante a noite, sem ele. Lista e limites no BASTAO.md: nada no oficial.
+- 30/12, 23h58: "Acompanhe a WAS" criada e publicada só no espelho, com o ícone de ondas de sinal (ele ainda não confirmou o ícone).
