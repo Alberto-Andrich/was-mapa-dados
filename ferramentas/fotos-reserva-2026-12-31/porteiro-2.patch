@@ -1,0 +1,43 @@
+diff --git a/worker/porteiro.js b/worker/porteiro.js
+index e07db8cf..1fdbcbe1 100644
+--- a/worker/porteiro.js
++++ b/worker/porteiro.js
+@@ -342,16 +342,17 @@ export function completa(r, url, ensaio, rss) {
+ 
+ // 31/12/2026, 19h22, pedido do Alberto (orientação do jurídico): 18 fotos em reserva. Nada apagado no Webflow; só não saem no site oficial. Voltar uma foto: tirar o número dela daqui. Guia: ferramentas/fotos-reserva-2026-12-31/LEIA.md
+ const LEVES = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/';
+-const FOTOS_FORA = ['6b098c8c05f96e428b8e605f', '6b079e0dde5e590d946a96a2', '6b079e0f4b33e63d6337adb5', '6b081acb5ea55ff62a56027b', '6b081abe77092e30f79d5ea3', '64c3d345e6f4de1947619a0c', '6b07938f108d502d2576c1ab', '6b148e09736d1228e5579e54', '6b148e09ed8b0ebd24b0542b', '6b148e09acb9c4a48177c700', '6b149e1f05451a15d1347b58']; // sai a figura inteira, com a legenda
+-const FOTO_ITEM = '6b1034c5c5e2d50a35b78df9', FOTO_CARTAO = '6b0991578f8abec10b6a27bf'; // galeria (sai o item) e cartão (sai só a foto)
++const FOTOS_FORA = ['6b098c8c05f96e428b8e605f', '6b079e0dde5e590d946a96a2', '6b079e0f4b33e63d6337adb5', '6b081acb5ea55ff62a56027b', '6b081abe77092e30f79d5ea3', '64c3d345e6f4de1947619a0c', '6b07938f108d502d2576c1ab', '6b148e09736d1228e5579e54', '6b148e09ed8b0ebd24b0542b', '6b148e09acb9c4a48177c700', '6b149e1f05451a15d1347b58',
++  '6b079372362fbccf3951862b', '6b148e08e97c595fca1f6791', '6b148e085aeb351dd3821df6', '6b149e1f16668ccd7385aacc', '6b148e09ed8b0ebd24b0544f', '6b148e089950f09dfb665c5e']; // 2ª leva, 19h45: outras com menores reconhecíveis. sai a figura inteira, com a legenda
++const FOTO_ITEM = ['6b1034c5c5e2d50a35b78df9', '6b1034c5c5e2d50a35b78dff'], FOTO_CARTAO = ['6b0991578f8abec10b6a27bf', '6b13f919f60a88937161d222']; // galeria (sai o item) e cartão (sai só a foto)
+ const FOTOS_TROCA = { '64e63d5a1a6ee6c0554b572e': '6b08707daf8603712b0c9084_5d4f34cda53fc78dbca93e75_aa_20170603_124603-960.webp', '64e3b34ad24e0870e5ef1c26': '64fa230dea0a8bbd1f082a5a_aa_20050421_103243-Enhanced-NR__16x9_-960.webp', '64e3b4eca395dd52e8caa386': '5d4f3c17a53fc7f043a95253_aa_20180429_184438-960.webp', '6b148e085aeb351dd3821dc5': '6b148e08f1dd4db8d2ea0aa5_fs-trek-1600.webp' };
+-const TEM_FOTO = new RegExp([...FOTOS_FORA, FOTO_ITEM, FOTO_CARTAO, ...Object.keys(FOTOS_TROCA)].join('|'));
++const TEM_FOTO = new RegExp([...FOTOS_FORA, ...FOTO_ITEM, ...FOTO_CARTAO, ...Object.keys(FOTOS_TROCA)].join('|'));
+ const TREK = { pt: ['Na foto de abertura, treinamento de líderes de montanha em Ogwen, no País de Gales, 2007. Foto: ', 'via'], en: ['In the opening photo, mountain leader training at Ogwen, Wales, 2007. Photo: ', 'via'], es: ['En la foto de apertura, formación de líderes de montaña en Ogwen, Gales, 2007. Foto: ', 'vía'], fr: ['Sur la photo d’ouverture, formation d’encadrants de montagne à Ogwen, au pays de Galles, en 2007. Photo : ', 'via'] };
+ export const tiraFotos = (t, lingua) => {
+   const corta = (id, ab, fe) => { for (let n = 0; n < 9; n++) { const i = t.indexOf(id), a = i < 0 ? -1 : t.lastIndexOf(ab, i), f = a < 0 ? -1 : t.indexOf(fe, i); if (f < 0 || i - a > 3000 || f - i > 5000) return; t = t.slice(0, a) + t.slice(fe === '</figure>' ? f + 9 : f); } };
+   for (const id of FOTOS_FORA) corta(id, '<figure', '</figure>');
+-  corta(FOTO_ITEM, '<div role="listitem"', '<div role="listitem"');
+-  t = t.replace(new RegExp('<img\\b[^>]*' + FOTO_CARTAO + '[^>]*>', 'g'), '').replace(/<div class="dw-grid2"><\/div>/g, '');
++  for (const id of FOTO_ITEM) corta(id, '<div role="listitem"', '<div role="listitem"');
++  t = t.replace(new RegExp('<img\\b[^>]*(?:' + FOTO_CARTAO.join('|') + ')[^>]*>', 'g'), '').replace(/<div class="dw-grid2"><\/div>/g, '');
+   for (const id in FOTOS_TROCA) t = t.replace(new RegExp('<img\\b[^>]*' + id + '[^>]*>', 'g'), m => m.replace(/ (?:srcset|sizes|data-orig|data-leve|onerror)="[^"]*"/g, '').replace(/ alt="[^"]*"/, ' alt=""')).replace(new RegExp('https?://[^\\s"\')(&]*' + id + '[^\\s"\'&]*?\\.(?:webp|jpe?g|png)', 'g'), LEVES + FOTOS_TROCA[id]);
+   if (t.includes('mc-abertura-cap') && t.includes(FOTOS_TROCA['6b148e085aeb351dd3821dc5'])) { const x = TREK[lingua] || TREK.pt; t = t.replace(/(<p\b[^>]*mc-abertura-cap[^>]*>)[\s\S]*?<\/p>/, (m, a) => a + x[0] + 'Adrian Trendall, CC BY-SA 3.0, ' + x[1] + ' <a href="https://commons.wikimedia.org/wiki/File:Ogwen_Cottage_Mountain_Leader.jpg" rel="noopener" class="dw-link" target="_blank">Wikimedia Commons</a>.</p>').replace(/\*-0\.1674\)/g, '*-0.09)'); }
+   return t.replace('</head>', '<style>.dw-grid2>:only-child,.dw-grid2r>:only-child{grid-column:1/-1;max-width:760px}</style></head>');
+@@ -462,12 +463,13 @@ const SCRIPTS_NOVOS = [['mini-mapa-reportagens-v8.js', 'mini-mapa-reportagens-v9
+   ['globo-tempo-1.8.8.js', 'globo-tempo-1.8.9.js', 'sha384-40TvIgtkHrRV5s4wwHZYazz45Oyv1VjPDr5iNq0e4fXQdS3+Pw2eFxEJprwtUMi4'],
+   ['mapa-tutorial-2.0.1.js', 'mapa-tutorial-2.0.2.js', 'sha384-PxV2G1/BZacCzcFqGIV1N6gh2N/qkqMbLcg61ZOWkaBQTgNzg6T2dm/CVaJB9sGI'],
+   ['linha-do-tempo-1.10.4.js', 'linha-do-tempo-1.10.5.js', 'sha384-DUGkk/rQynkXHhowNWBvMqhnGc26424gmM/sK2qo/VdUoTXLWoTZUVHePHtHhSUk'],
+-  ['wasmosaico-1.0.9.js', 'wasmosaico-1.0.10.js', 'sha384-OsCrT2kRUrGBcCXK7g4m6KDo/D7JYh5UDORwvCE0SMUz+5mZp6BQOimCq7kmp9pv'],
++  ['wasmosaico-1.0.9.js', 'wasmosaico-1.0.11.js', 'sha384-A71+Lw3m77S16DclltJgklLrkhJUgSrEFAeVvOy8iCSE6Fyg+uozbv6rzlH4eeOU'],
+   ['wasmosaicolivros-1.2.51.js', 'wasmosaicolivros-1.2.52.js', 'sha384-NSVVAl4dNhP1gSsJFZVuQPTcgMKDLuSl5N2GSA1HVAgts1CJH8A4ibjNqSmXMc+4'],
+   ['perfil-livros-1.0.9.js', 'perfil-livros-1.0.10.js', 'sha384-aBgzFJEfZlc0WNDV7lLlECyFPju6HWIolC8KXlD1f4SYaMCKtU7vZDXVCMQd4xDR'],
+   ['perfil-livros-explorador-1.0.6.js', 'perfil-livros-explorador-1.0.7.js', 'sha384-sAe+oxF//koO7jl03pXUL3mA4e5minRXCyCn5K+Z4TJTPoCfIsOMaAHCh+zqoJw1'],
+   ['reportagem-livros-1.0.5.js', 'reportagem-livros-1.0.6.js', 'sha384-EgSgF3pClUhgL+1vsZZPWiQfNmFpme/WgNIjqtwwwQQAK4ptexk+kPAAwKu5fLC6'],
+-  ['bib-complemento-1.0.5.js', 'bib-complemento-1.0.6.js', 'sha384-mAPBRXole/BVKiyQgWuHb70J6T6SMtYu5WObXUhOTUNo+8wJArAqiSGh3uwIsAfL']];
++  ['bib-complemento-1.0.5.js', 'bib-complemento-1.0.6.js', 'sha384-mAPBRXole/BVKiyQgWuHb70J6T6SMtYu5WObXUhOTUNo+8wJArAqiSGh3uwIsAfL'],
++  ['radar-home-1.0.14.js', 'radar-home-1.0.15.js', 'sha384-SoHY+HwpXfAZtVa0yefeoY3nFr07PMbVMfi41TpfrztowiWRsXnHndlwEELXCMaP']];
+ const TROCA_SCRIPT = { element(e) { const v = e.getAttribute('src') || ''; for (const [de, para, i] of SCRIPTS_NOVOS) if (v.includes(de)) { e.setAttribute('src', v.replace(de, para)); if (e.getAttribute('integrity')) e.setAttribute('integrity', i); } } };
+ const TIRA_PERFIL = { element(e) { const d = perfilFora(e.getAttribute('href')); if (!d) return; if (d.includes('/aventureiros-e-exploradores/')) e.setAttribute('href', d); else if (/card-link|btn/.test(e.getAttribute('class') || '')) e.remove(); else e.removeAndKeepContent(); } };
+ // fim de PERFIS_FORA

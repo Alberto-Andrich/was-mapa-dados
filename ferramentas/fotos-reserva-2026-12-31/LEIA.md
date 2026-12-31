@@ -1,9 +1,10 @@
 # Pedidos do Alberto de 31/12/2026, 19h21 a 19h26
 
 1. **Mapa da aventura:** o comutador Geográfico | Cronológico fica escondido; o Mapa abre só no geográfico, com globo e plano. Scripts: globo-tempo-1.8.9, mapa-tutorial-2.0.2 e linha-do-tempo-1.10.5 (sem os links para o modo cronológico). Tarefa: o modo cronológico precisa de muito trabalho a partir de agora.
-2. **Fotos em reserva (18):** só escondidas. Nada foi apagado do Webflow, e o Alberto vai precisar delas. Quem tira é o porteiro (`FOTOS_FORA`, `FOTO_ITEM`, `FOTO_CARTAO`, `FOTOS_TROCA`), além de wasmosaico-1.0.10, wasmos51.json e `v1/busca/indice.json`. A lista com o motivo de cada uma fica fora do repositório.
+2. **Fotos em reserva (18, e mais 8 às 19h45):** só escondidas. Nada foi apagado do Webflow, e o Alberto vai precisar delas. Quem tira é o porteiro (`FOTOS_FORA`, `FOTO_ITEM`, `FOTO_CARTAO`, `FOTOS_TROCA`), além de wasmosaico-1.0.11, wasmos51.json e `v1/busca/indice.json`. A lista com o motivo de cada uma fica fora do repositório.
 3. **Perfis dos exploradores da WAS:** o painel "Outros exploradores e aventureiros" fica desligado; "Laços de aventura" continua. Lembrar o Alberto em 4/1/2027.
 
 Voltar: no porteiro, tirar o número da foto da lista; para os scripts, apagar as linhas de `SCRIPTS_NOVOS` com o comentário "19h21 e 19h22"; para o painel, apagar a linha `.cpg-explorers-outros-title`.
 O espelho continua mostrando tudo.
 Ao gerar de novo o índice da busca, conferir as imagens de `/world/adventure-in-education` e do treinamento no Nepal.
+4. **Radar (19h38):** radar-home-1.0.15 põe "Atualizado há X dias" no fim de cada assunto; a data é o campo `atu` de radar-dados.json.
