@@ -63,7 +63,8 @@
      "ilustr": true,
      "arquivo": "File:Acanceh pyramid, Yucatan, Mexico April 2021.jpg"
     }
-   ]
+   ],
+   "foco": 35
   },
   {
    "id": "h-morize-1860",
@@ -111,7 +112,8 @@
    "img": "h-morize-1860",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Eclipse_instruments_at_Sobral.jpg/1920px-Eclipse_instruments_at_Sobral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "C. Davidson, Wikimedia Commons, Public domain"
+   "img_credito": "C. Davidson, Wikimedia Commons, Public domain",
+   "foco": 50
   },
   {
    "id": "h-panama-1999",
@@ -182,7 +184,8 @@
      "ilustr": true,
      "arquivo": "File:Panama Canal locks 1994 ships.jpg"
     }
-   ]
+   ],
+   "foco": 50
   },
   {
    "id": "ha-2026-12-31-1491",
@@ -300,7 +303,8 @@
      "ilustr": true,
      "arquivo": "File:Gypaetus Barbatus.jpg"
     }
-   ]
+   ],
+   "foco": 50
   },
   {
    "id": "ad163a8ce7",
@@ -664,7 +668,8 @@
      "ilustr": true,
      "arquivo": "File:ESC large ISS014 ISS014-E-6852.JPG"
     }
-   ]
+   ],
+   "foco": 50
   },
   {
    "id": "b42d877e3a",

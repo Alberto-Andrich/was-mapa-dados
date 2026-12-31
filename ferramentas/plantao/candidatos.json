@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-31T18:01+00:00",
+ "gerado": "2026-12-31T18:31+00:00",
  "status": {
   "sd-sci": "ok 33 de 60",
   "sd-env": "ok 24 de 60",
@@ -20,6 +20,30 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "57d5a13fe8",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Six Tips to Prepare for a Successful Climbing Trip",
+   "link": "https://gripped.com/profiles/six-tips-to-prepare-for-a-successful-climbing-trip-2/",
+   "data": "2026-12-31T18:01:49+00:00",
+   "desc": "Do these six things in the lead up to your next climbing trip to make the most out of your visit The post Six Tips to Prepare for a Successful Climbing Trip appeared first on Gripped Magazine .",
+   "img": ""
+  },
+  {
+   "id": "4811db8ae0",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "What’s Up: January 2027 Skywatching Tips from NASA",
+   "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "data": "2026-12-31T17:00:05+00:00",
+   "desc": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and […]",
+   "img": ""
+  },
   {
    "id": "9075c9ecbb",
    "feed": "mongabay",
@@ -645,18 +669,6 @@
    "img": ""
   },
   {
-   "id": "563251f0e3",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "NASA Awards Program Analysis, Support Services Contract",
-   "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-   "data": "2026-12-29T21:05:59+00:00",
-   "desc": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, […]",
-   "img": ""
-  },
-  {
    "id": "fd3ef88de4",
    "feed": "mongabay",
    "fonte": "Mongabay",
@@ -1026,18 +1038,6 @@
    "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
    "data": "2026-12-27T05:05:00+00:00",
    "desc": "Explanation: Meteors have been flowing out from the constellation Gemini . This was expected, as mid-December is the time of the yearly Geminid Meteor Shower . Pictured here, over a hundred meteors were caught in successively added exposures taken over the night of December 14 and 15 before the Mangyu Waterfall in Yunnan Province , China . The constellation of Orion is visible on the lower left, while the faint band ",
-   "img": ""
-  },
-  {
-   "id": "06bf229c43",
-   "feed": "gripped",
-   "fonte": "Gripped",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "The Year in Sport Climbing: 2026’s Biggest Sends",
-   "link": "https://gripped.com/profiles/the-year-in-sport-climbing-2026s-biggest-sends/",
-   "data": "2026-12-26T22:01:54+00:00",
-   "desc": "Here are the top ascents of the year, including 5.15c and 5.15d repeats and first ascents The post The Year in Sport Climbing: 2026’s Biggest Sends appeared first on Gripped Magazine .",
    "img": ""
   },
   {
