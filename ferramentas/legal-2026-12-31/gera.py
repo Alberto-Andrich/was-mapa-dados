@@ -9,6 +9,7 @@ CL={'pt':('o mecanismo previsto são as cláusulas-padrão da ANPD.','pretendemo
 'fr':('le mécanisme prévu est celui des clauses types de l’ANPD.','nous prévoyons d’adopter les clauses types de l’ANPD, qui ne sont pas encore signées.')}
 # o cartão do CNPJ (2023) traz outro endereço: não dizer 'sede' até a atualização
 EN={'pt':('com sede na Rua','com endereço na Rua'),'en':('with its registered office at Rua','with its address at Rua'),'es':('con sede en Rua','con dirección en Rua'),'fr':('dont le siège est situé Rua','dont l’adresse est Rua')}
+PR={'pt':('por ','pela '),'en':('by ','by the '),'es':('por ','por la '),'fr':('par ','par la ')}
 for f,s in A.items():
   for l in D:
     t=open(f'{P}/{f}-{l}.html',encoding='utf-8').read(); t=re.sub(r'<!--.*?-->\s*','',t,flags=re.S)
@@ -16,6 +17,8 @@ for f,s in A.items():
     if f=='privacidade':
       a,b=CL[l]; assert t.count(a)==1,(l,a); t=t.replace(a,b)
       a,b=EN[l]; assert t.count(a)==1,(l,a); t=t.replace(a,b)
+    if f=='privacidade':
+      a,b=PR[l]; assert t.count(a+'{{RAZAO')==1,l; t=t.replace(a+'{{RAZAO',b+'{{RAZAO')
     t=t.replace('{{RAZAO_SOCIAL}}','World Adventure Society').replace('{{CNPJ}}','26.052.573/0001-52').replace('{{DATA_VERSAO}}',D[l]).replace('{{EMAIL}}','<a href="mailto:contact@worldadventuresociety.org">contact@worldadventuresociety.org</a>')
     assert '{{' not in t and '[' not in t,(f,l)
     if f=='termos': # aviso de risco em destaque
