@@ -26,8 +26,8 @@ CONFERIR:
 - [x] Passada geral no espelho, cerca de 30 páginas nas 4 línguas (topo em imagem, resto pela estrutura). Pequenos, não mexidos: link "Wikipedia" em português nos exploradores Henson (en) e Peary (es); 2 créditos com texto cru em /news-now; travessão nos títulos de muitos guias; detalhes de pontuação em es e fr
 - [x] Links da Wikipédia em outra língua: 162 perfis (en 77, es 77, fr 6, pt 2). PREPARADO e deixado para JANEIRO: pôr "(in Portuguese)" / "(en portugués)" no texto, como 66 perfis em francês já fazem. Ver `ferramentas/links-wikipedia-2026-12-31/LEIA.md`
 - [x] Porteiro, fechar 5 formulários antigos: PREPARADO, NÃO APLICADO (1 linha). `ferramentas/formularios-fechar-2026-12-31/LEIA.md`. Só com o sim do Alberto: em 26/12 ele disse que não fecham (13h13) e vão só para quem combinou (22h10); em 29/12, travados até o jurídico. Perguntar se alguém já recebeu o endereço. Ensaio no GitHub com o remendo, 1h23: 2539, 5285 e 55 certos, 0 falhas (execução 52900482624)
-- [ ] 6h10: releituras de segurança
-- [ ] Relatório da manhã
+- [x] 6h10, 31/12: releituras de segurança. Nenhum guia precisou mudar. Reino Unido lido na página oficial (Cuba 30/12, Jordânia 18/11, Emirados 18/11, Paquistão 23/12, Malvinas 10/8); USGS, Kilauea 30/12: pausa, nível Advisory; OVPF, Piton: vigilância (boletins de 2/12 e 13/12); Stromboli: boletim do INGV de 29/12, regras de 290 e 400 m valendo; Etna: pré-alerta e crateras fechadas em 4/12, por fonte de turismo, sem achar aviso oficial de reabertura. Reler Cuba e Kilauea às 17h
+- [x] Relatório da manhã, 6h20
 ESPERA O ALBERTO: oficial dos diagramas (aprovados) junto com as correções dos perfis; cartões de perfis fora do ar; Ética (Eduardo); botão de RSS do rodapé.
 
 ## Regras
