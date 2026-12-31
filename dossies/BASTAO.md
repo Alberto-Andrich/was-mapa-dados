@@ -9,14 +9,15 @@ Só UMA conta mexe no Webflow, em `v1/`, em `worker/` e publica. É a que está 
 REGRAS: nada no oficial; nada apagado; nenhuma mensagem enviada; no máximo 2 assistentes; tudo com cópia e volta atrás. O que mexe em muitas páginas fica só PREPARADO, para o espelho continuar pronto para o oficial.
 NO ESPELHO:
 - [x] Acompanhe a WAS: criada (página 6b35c2b1673585341fa6add4) e publicada no espelho; o oficial leva junto na próxima publicação (desfazer: pôr em rascunho)
-- [x] Item 3 dos perfis (gravado, falta publicar o espelho): índices de Bartolomeu Dias, Matthew Henson e Robert Peary; link do Vicente Albanez para perfil fora do ar
-- [x] Dois textos gravados (falta publicar o espelho): Saúde diz oito guias; título de /when-to-go diz 400+ (são 456 no dado). Desfazer: "sete" e "370"
+- [x] Item 3 dos perfis (publicado no espelho à 0h): índices de Bartolomeu Dias, Matthew Henson e Robert Peary; link do Vicente Albanez para perfil fora do ar
+- [x] Dois textos publicados no espelho e conferidos (Saúde em francês, /when-to-go em inglês): oito guias; 400+ lugares. Desfazer: "sete" e "370"
+- [x] Acompanhe a WAS vista também em inglês, no claro: certa
 - [ ] Página das galerias (/conteudo/galerias-de-fotos): no claro, título branco sobre bege; em 1040 px, grade sai pelos dois lados e rola para o lado. Próximo assistente
 - [ ] Crédito "acervo pessoal" na foto do Beto nos cartões de sugestão
 SÓ PREPARAR:
 - [ ] Guias (512) e expedições históricas (40): foto antes do texto, com backup, verificação de todos e imagens de antes e depois
 - [ ] Ligações do relato do Aconcágua (perfil dele, Celso, guia, galeria, Silvio)
-- [ ] Prompt curto da Conta 1 para a noite de 31/12
+- [x] Prompt curto da Conta 1 para a noite de 31/12: `ferramentas/abertura-2026-12-31/PROMPT-CONTA-1.md` (falta o ok do Alberto para a passagem às 20h e a linha da Brevo)
 - [x] Política de Privacidade (com cookies), Termos de Uso (com aviso de risco), PDF para o Eduardo e proposta visual do rodapé: PREPARADOS, nada aplicado; arquivos fora do repositório. Falta: leitura do Eduardo, razão social, CNPJ, prazos, foro; ok do Alberto para as frases que são compromisso; en, es e fr depois disso. Passar com ele de manhã a pergunta dos formulários de colaboradores (antes das 14h)
 CONFERIR:
 - [x] Correções dos perfis no espelho: conferidas, sem defeito; busca funciona
