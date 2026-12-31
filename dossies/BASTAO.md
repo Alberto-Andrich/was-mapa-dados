@@ -10,8 +10,8 @@ REGRAS: nada no oficial; nada apagado; nenhuma mensagem enviada; no máximo 2 as
 NO ESPELHO:
 - [x] Acompanhe a WAS: criada (página 6b35c2b1673585341fa6add4) e publicada no espelho; o oficial leva junto na próxima publicação (desfazer: pôr em rascunho)
 - [x] Item 3 dos perfis (gravado, falta publicar o espelho): índices de Bartolomeu Dias, Matthew Henson e Robert Peary; link do Vicente Albanez para perfil fora do ar
-- [ ] Dois textos: Saúde (são 8 guias) e título da aba de /when-to-go (370 x mais de 400), 4 línguas
-- [ ] Página das galerias: título ilegível e rolagem lateral
+- [x] Dois textos gravados (falta publicar o espelho): Saúde diz oito guias; título de /when-to-go diz 400+ (são 456 no dado). Desfazer: "sete" e "370"
+- [ ] Página das galerias (/conteudo/galerias-de-fotos): no claro, título branco sobre bege; em 1040 px, grade sai pelos dois lados e rola para o lado. Próximo assistente
 - [ ] Crédito "acervo pessoal" na foto do Beto nos cartões de sugestão
 SÓ PREPARAR:
 - [ ] Guias (512) e expedições históricas (40): foto antes do texto, com backup, verificação de todos e imagens de antes e depois
