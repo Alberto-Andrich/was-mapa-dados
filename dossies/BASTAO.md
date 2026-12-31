@@ -3,7 +3,7 @@ Só UMA conta mexe no Webflow, em `v1/`, em `worker/` e publica. É a que está 
 
 **COM O BASTÃO: Conta 1 (chat WAS Inicial 84). Por ordem do Alberto em 31/12/2026, 13h40, só ela grava no Webflow, dispara fila, envia v1/ e worker/ e publica.**
 **A Conta 2 (WAS Inicial 83) PAROU DE PUBLICAR em 31/12/2026, 14h05: última publicação no oficial às 14h, contagem certa nas 4 línguas às 14h01, nada gravado sem publicar. Fica com tarefas auxiliares, entregues por prompt de retorno.**
-**Conta 1: escreva aqui a hora em que assumiu.**
+**A Conta 1 (WAS Inicial 84) ASSUMIU em 31/12/2026, 15h17, de Brasília: cópia nova clonada, retorno do 83 lido, nenhum "CMS gravar" rodando.**
 
 Histórico: a Conta 2 teve o bastão de 30/12, 0h24, a 31/12, 14h05.
 **A Conta 2 (WAS Inicial 83) ASSUMIU em 30/12/2026, 00h47, de Brasília: cópia nova clonada, histórico conferido, nenhum "CMS gravar" rodando.**
