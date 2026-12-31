@@ -1088,3 +1088,5 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 30/12, 22h08: autorizado aplicar no espelho as correções dos Laços e dos índices; preparar as de Bartolomeu Dias, Matthew Henson, Robert Peary e dos links para perfis fora do ar.
 - 30/12, 22h08: perfil dele: tirar o botão "Vídeos" por enquanto. LEMBRAR EM 31/12: ele quer pôr vídeos ali.
 - 30/12, 22h08: foto do Beto Pandiani: crédito "acervo pessoal" em todo o site. LEMBRAR EM 31/12: ele vai conferir se a foto é dele.
+- 30/12, 22h18: ÉTICA E TRANSPARÊNCIA: uma página curta agora, o resto do prompt do ChatGPT em janeiro. Conselho Editorial existe, com nomes. Biblioteca Horizontes e Guardiões do Conhecimento NÃO existem ainda: não citar. Ele responde os pedidos, pelo contact@; outras pessoas em janeiro. Eduardo lê um texto curto em 31/12 de manhã. Página "Acompanhe a WAS" (com RSS): pode fazer.
+- 30/12, 22h19: SERVIÇOS: páginas mais instrutivas; cada uma abre com um DIAGRAMA que explica o serviço (não foto). Substitui a sugestão de fotos.

@@ -1,0 +1,446 @@
+{
+ "colecao": "6b0837c0a87db1ef502abe95",
+ "aviso": "Perfis, item 3: poe id nas secoes que o indice chama (Bartolomeu Dias, pt en es; Matthew Henson e Robert Peary, 4 linguas). So atributo, nenhum texto. Rodar teste antes.",
+ "itens": [
+  {
+   "id": "6b0855de4fe2db674f2ef78c",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "bartolomeu-dias",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "13ed2c096bc9bc84ff13c148675c6077cb306eb64fc373e3832452e88053377d"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>A missão de D. João II</h2>",
+     "depois": "<div class='dw-alt' id='missao'><div class='dw-wrap'><h2 class='dw-h2'>A missão de D. João II</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>A tempestade e a volta pelo sul (1488)</h2>",
+     "depois": "<div class='dw-section' id='o-cabo'><div class='dw-wrap'><h2 class='dw-h2'>A tempestade e a volta pelo sul (1488)</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>Depois do cabo</h2>",
+     "depois": "<div class='dw-alt' id='depois'><div class='dw-wrap'><h2 class='dw-h2'>Depois do cabo</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>No mapa: a viagem de 1487–1488</h2>",
+     "depois": "<div class='dw-section' id='mapa'><div class='dw-wrap'><h2 class='dw-h2'>No mapa: a viagem de 1487–1488</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>Os maiores feitos de Bartolomeu Dias</h2>",
+     "depois": "<div class='dw-alt' id='feitos'><div class='dw-wrap'><h2 class='dw-h2'>Os maiores feitos de Bartolomeu Dias</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>Linha do tempo</h2>",
+     "depois": "<div class='dw-section' id='linha-do-tempo'><div class='dw-wrap'><h2 class='dw-h2'>Linha do tempo</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>O legado de Bartolomeu Dias</h2>",
+     "depois": "<div class='dw-alt' id='legado'><div class='dw-wrap'><h2 class='dw-h2'>O legado de Bartolomeu Dias</h2>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855de4fe2db674f2ef78c",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "bartolomeu-dias",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "e02f2d81c5f372789f14c0d1b5d9817d757d0233470b3a89902b5b3694f6a1a2"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>King John II's mission</h2>",
+     "depois": "<div class='dw-alt' id='missao'><div class='dw-wrap'><h2 class='dw-h2'>King John II's mission</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>The storm and the swing south (1488)</h2>",
+     "depois": "<div class='dw-section' id='o-cabo'><div class='dw-wrap'><h2 class='dw-h2'>The storm and the swing south (1488)</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>After the cape</h2>",
+     "depois": "<div class='dw-alt' id='depois'><div class='dw-wrap'><h2 class='dw-h2'>After the cape</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>On the map: the 1487–1488 voyage</h2>",
+     "depois": "<div class='dw-section' id='mapa'><div class='dw-wrap'><h2 class='dw-h2'>On the map: the 1487–1488 voyage</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>Bartolomeu Dias's greatest achievements</h2>",
+     "depois": "<div class='dw-alt' id='feitos'><div class='dw-wrap'><h2 class='dw-h2'>Bartolomeu Dias's greatest achievements</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>Timeline</h2>",
+     "depois": "<div class='dw-section' id='linha-do-tempo'><div class='dw-wrap'><h2 class='dw-h2'>Timeline</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>The legacy of Bartolomeu Dias</h2>",
+     "depois": "<div class='dw-alt' id='legado'><div class='dw-wrap'><h2 class='dw-h2'>The legacy of Bartolomeu Dias</h2>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855de4fe2db674f2ef78c",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "bartolomeu-dias",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "c757b287d8e19f8fbf923ad7266271c09b6d5f07c1794db0de88b5f3b264ca8a"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>La misión de Juan II</h2>",
+     "depois": "<div class='dw-alt' id='missao'><div class='dw-wrap'><h2 class='dw-h2'>La misión de Juan II</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>La tormenta y la vuelta por el sur (1488)</h2>",
+     "depois": "<div class='dw-section' id='o-cabo'><div class='dw-wrap'><h2 class='dw-h2'>La tormenta y la vuelta por el sur (1488)</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>Después del cabo</h2>",
+     "depois": "<div class='dw-alt' id='depois'><div class='dw-wrap'><h2 class='dw-h2'>Después del cabo</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>En el mapa: el viaje de 1487–1488</h2>",
+     "depois": "<div class='dw-section' id='mapa'><div class='dw-wrap'><h2 class='dw-h2'>En el mapa: el viaje de 1487–1488</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>Los mayores logros de Bartolomé Díaz</h2>",
+     "depois": "<div class='dw-alt' id='feitos'><div class='dw-wrap'><h2 class='dw-h2'>Los mayores logros de Bartolomé Díaz</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>Cronología</h2>",
+     "depois": "<div class='dw-section' id='linha-do-tempo'><div class='dw-wrap'><h2 class='dw-h2'>Cronología</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>El legado de Bartolomé Díaz</h2>",
+     "depois": "<div class='dw-alt' id='legado'><div class='dw-wrap'><h2 class='dw-h2'>El legado de Bartolomé Díaz</h2>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855d627c6d7df4021d92c",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "matthew-henson",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "8e2f0dc8524c8d135d22eef6fa3624fed87edfa43a9a7c69e49486a59a0ec804"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>De grumete a navegador</h2>",
+     "depois": "<div class='dw-alt' id='marinheiro'><div class='dw-wrap'><h2 class='dw-h2'>De grumete a navegador</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>O homem que os inuítes chamavam de Mahri-Pahluk</h2>",
+     "depois": "<div class='dw-section' id='artico'><div class='dw-wrap'><h2 class='dw-h2'>O homem que os inuítes chamavam de Mahri-Pahluk</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>6 de abril de 1909</h2>",
+     "depois": "<div class='dw-alt' id='polo'><div class='dw-wrap'><h2 class='dw-h2'>6 de abril de 1909</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>No mapa: a última etapa até o polo</h2>",
+     "depois": "<div class='dw-section' id='mapa'><div class='dw-wrap'><h2 class='dw-h2'>No mapa: a última etapa até o polo</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>O reconhecimento que demorou</h2>",
+     "depois": "<div class='dw-alt' id='reconhecimento'><div class='dw-wrap'><h2 class='dw-h2'>O reconhecimento que demorou</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>Linha do tempo</h2>",
+     "depois": "<div class='dw-section' id='linha-do-tempo'><div class='dw-wrap'><h2 class='dw-h2'>Linha do tempo</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>O legado de Matthew Henson</h2>",
+     "depois": "<div class='dw-alt' id='legado'><div class='dw-wrap'><h2 class='dw-h2'>O legado de Matthew Henson</h2>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855d627c6d7df4021d92c",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "matthew-henson",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "ddfd1bd7e2428f98aeef04ecf76ad29e87f65299289179ac0c02fde08770c59b"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>From cabin boy to navigator</h2>",
+     "depois": "<div class='dw-alt' id='marinheiro'><div class='dw-wrap'><h2 class='dw-h2'>From cabin boy to navigator</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>The man the Inuit called Mahri-Pahluk</h2>",
+     "depois": "<div class='dw-section' id='artico'><div class='dw-wrap'><h2 class='dw-h2'>The man the Inuit called Mahri-Pahluk</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>April 6, 1909</h2>",
+     "depois": "<div class='dw-alt' id='polo'><div class='dw-wrap'><h2 class='dw-h2'>April 6, 1909</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>On the map: the last stage to the pole</h2>",
+     "depois": "<div class='dw-section' id='mapa'><div class='dw-wrap'><h2 class='dw-h2'>On the map: the last stage to the pole</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>The recognition that was slow to come</h2>",
+     "depois": "<div class='dw-alt' id='reconhecimento'><div class='dw-wrap'><h2 class='dw-h2'>The recognition that was slow to come</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>Timeline</h2>",
+     "depois": "<div class='dw-section' id='linha-do-tempo'><div class='dw-wrap'><h2 class='dw-h2'>Timeline</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>The legacy of Matthew Henson</h2>",
+     "depois": "<div class='dw-alt' id='legado'><div class='dw-wrap'><h2 class='dw-h2'>The legacy of Matthew Henson</h2>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855d627c6d7df4021d92c",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "matthew-henson",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "1a7232ce96ea4d1178aa067a89b0a378c7dd2a5fe6b6539a234e04cc9394259b"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>De grumete a navegante</h2>",
+     "depois": "<div class='dw-alt' id='marinheiro'><div class='dw-wrap'><h2 class='dw-h2'>De grumete a navegante</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>El hombre al que los inuit llamaban Mahri-Pahluk</h2>",
+     "depois": "<div class='dw-section' id='artico'><div class='dw-wrap'><h2 class='dw-h2'>El hombre al que los inuit llamaban Mahri-Pahluk</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>6 de abril de 1909</h2>",
+     "depois": "<div class='dw-alt' id='polo'><div class='dw-wrap'><h2 class='dw-h2'>6 de abril de 1909</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>En el mapa: la última etapa hasta el polo</h2>",
+     "depois": "<div class='dw-section' id='mapa'><div class='dw-wrap'><h2 class='dw-h2'>En el mapa: la última etapa hasta el polo</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>El reconocimiento que tardó</h2>",
+     "depois": "<div class='dw-alt' id='reconhecimento'><div class='dw-wrap'><h2 class='dw-h2'>El reconocimiento que tardó</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>Cronología</h2>",
+     "depois": "<div class='dw-section' id='linha-do-tempo'><div class='dw-wrap'><h2 class='dw-h2'>Cronología</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>El legado de Matthew Henson</h2>",
+     "depois": "<div class='dw-alt' id='legado'><div class='dw-wrap'><h2 class='dw-h2'>El legado de Matthew Henson</h2>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855d627c6d7df4021d92c",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "matthew-henson",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "bee149cc3abee0b50c9e2bbb3b6dc17a8bfc97ce5a34ee6b6b15dfae460a6521"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>De mousse à navigateur</h2>",
+     "depois": "<div class='dw-alt' id='marinheiro'><div class='dw-wrap'><h2 class='dw-h2'>De mousse à navigateur</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>L’homme que les Inuits appelaient Mahri-Pahluk</h2>",
+     "depois": "<div class='dw-section' id='artico'><div class='dw-wrap'><h2 class='dw-h2'>L’homme que les Inuits appelaient Mahri-Pahluk</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>Le 6 avril 1909</h2>",
+     "depois": "<div class='dw-alt' id='polo'><div class='dw-wrap'><h2 class='dw-h2'>Le 6 avril 1909</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>Sur la carte : la dernière étape vers le pôle</h2>",
+     "depois": "<div class='dw-section' id='mapa'><div class='dw-wrap'><h2 class='dw-h2'>Sur la carte : la dernière étape vers le pôle</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>Une reconnaissance tardive</h2>",
+     "depois": "<div class='dw-alt' id='reconhecimento'><div class='dw-wrap'><h2 class='dw-h2'>Une reconnaissance tardive</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>Chronologie</h2>",
+     "depois": "<div class='dw-section' id='linha-do-tempo'><div class='dw-wrap'><h2 class='dw-h2'>Chronologie</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>L’héritage de Matthew Henson</h2>",
+     "depois": "<div class='dw-alt' id='legado'><div class='dw-wrap'><h2 class='dw-h2'>L’héritage de Matthew Henson</h2>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855f0b8a196e78ce1593a",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "robert-peary",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "924fdbcfb1823f846b7879afac02c7fb7381961729c76c28ebb2cf636e93922e"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>O engenheiro que mapeou o norte da Groenlândia</h2>",
+     "depois": "<div class='dw-alt' id='groenlandia'><div class='dw-wrap'><h2 class='dw-h2'>O engenheiro que mapeou o norte da Groenlândia</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>O sistema Peary e o recorde de 1906</h2>",
+     "depois": "<div class='dw-section' id='rumo-ao-norte'><div class='dw-wrap'><h2 class='dw-h2'>O sistema Peary e o recorde de 1906</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>1909: o Polo Norte</h2>",
+     "depois": "<div class='dw-alt' id='1909'><div class='dw-wrap'><h2 class='dw-h2'>1909: o Polo Norte</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>No mapa: vinte anos de Ártico</h2>",
+     "depois": "<div class='dw-section' id='mapa'><div class='dw-wrap'><h2 class='dw-h2'>No mapa: vinte anos de Ártico</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>As dúvidas e as polêmicas</h2>",
+     "depois": "<div class='dw-alt' id='polemicas'><div class='dw-wrap'><h2 class='dw-h2'>As dúvidas e as polêmicas</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>Linha do tempo</h2>",
+     "depois": "<div class='dw-section' id='linha-do-tempo'><div class='dw-wrap'><h2 class='dw-h2'>Linha do tempo</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>O legado de Robert Peary</h2>",
+     "depois": "<div class='dw-alt' id='legado'><div class='dw-wrap'><h2 class='dw-h2'>O legado de Robert Peary</h2>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855f0b8a196e78ce1593a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "robert-peary",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "4606d8c58b8107f74a9b96623fd9822cc086a6d72f87a5d19267e22f02fcf9bf"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>The engineer who mapped northern Greenland</h2>",
+     "depois": "<div class='dw-alt' id='groenlandia'><div class='dw-wrap'><h2 class='dw-h2'>The engineer who mapped northern Greenland</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>The Peary system and the 1906 record</h2>",
+     "depois": "<div class='dw-section' id='rumo-ao-norte'><div class='dw-wrap'><h2 class='dw-h2'>The Peary system and the 1906 record</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>1909: the North Pole</h2>",
+     "depois": "<div class='dw-alt' id='1909'><div class='dw-wrap'><h2 class='dw-h2'>1909: the North Pole</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>On the map: twenty years in the Arctic</h2>",
+     "depois": "<div class='dw-section' id='mapa'><div class='dw-wrap'><h2 class='dw-h2'>On the map: twenty years in the Arctic</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>The doubts and the controversies</h2>",
+     "depois": "<div class='dw-alt' id='polemicas'><div class='dw-wrap'><h2 class='dw-h2'>The doubts and the controversies</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>Timeline</h2>",
+     "depois": "<div class='dw-section' id='linha-do-tempo'><div class='dw-wrap'><h2 class='dw-h2'>Timeline</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>The legacy of Robert Peary</h2>",
+     "depois": "<div class='dw-alt' id='legado'><div class='dw-wrap'><h2 class='dw-h2'>The legacy of Robert Peary</h2>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855f0b8a196e78ce1593a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "robert-peary",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "caf55f33302cb445bd8129c1ca9345a1f7439a42db164828c81526a1a6c3d835"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>El ingeniero que cartografió el norte de Groenlandia</h2>",
+     "depois": "<div class='dw-alt' id='groenlandia'><div class='dw-wrap'><h2 class='dw-h2'>El ingeniero que cartografió el norte de Groenlandia</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>El sistema Peary y el récord de 1906</h2>",
+     "depois": "<div class='dw-section' id='rumo-ao-norte'><div class='dw-wrap'><h2 class='dw-h2'>El sistema Peary y el récord de 1906</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>1909: el Polo Norte</h2>",
+     "depois": "<div class='dw-alt' id='1909'><div class='dw-wrap'><h2 class='dw-h2'>1909: el Polo Norte</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>En el mapa: veinte años de Ártico</h2>",
+     "depois": "<div class='dw-section' id='mapa'><div class='dw-wrap'><h2 class='dw-h2'>En el mapa: veinte años de Ártico</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>Las dudas y las polémicas</h2>",
+     "depois": "<div class='dw-alt' id='polemicas'><div class='dw-wrap'><h2 class='dw-h2'>Las dudas y las polémicas</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>Cronología</h2>",
+     "depois": "<div class='dw-section' id='linha-do-tempo'><div class='dw-wrap'><h2 class='dw-h2'>Cronología</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>El legado de Robert Peary</h2>",
+     "depois": "<div class='dw-alt' id='legado'><div class='dw-wrap'><h2 class='dw-h2'>El legado de Robert Peary</h2>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855f0b8a196e78ce1593a",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "robert-peary",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "62656372e0fbb18bab9e33b7892e965aecfb0c263334dba924d70f7800b87517"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>L’ingénieur qui cartographia le nord du Groenland</h2>",
+     "depois": "<div class='dw-alt' id='groenlandia'><div class='dw-wrap'><h2 class='dw-h2'>L’ingénieur qui cartographia le nord du Groenland</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>Le système Peary et le record de 1906</h2>",
+     "depois": "<div class='dw-section' id='rumo-ao-norte'><div class='dw-wrap'><h2 class='dw-h2'>Le système Peary et le record de 1906</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>1909 : le pôle Nord</h2>",
+     "depois": "<div class='dw-alt' id='1909'><div class='dw-wrap'><h2 class='dw-h2'>1909 : le pôle Nord</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>Sur la carte : vingt ans d’Arctique</h2>",
+     "depois": "<div class='dw-section' id='mapa'><div class='dw-wrap'><h2 class='dw-h2'>Sur la carte : vingt ans d’Arctique</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>Les doutes et les polémiques</h2>",
+     "depois": "<div class='dw-alt' id='polemicas'><div class='dw-wrap'><h2 class='dw-h2'>Les doutes et les polémiques</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>Chronologie</h2>",
+     "depois": "<div class='dw-section' id='linha-do-tempo'><div class='dw-wrap'><h2 class='dw-h2'>Chronologie</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>L’héritage de Robert Peary</h2>",
+     "depois": "<div class='dw-alt' id='legado'><div class='dw-wrap'><h2 class='dw-h2'>L’héritage de Robert Peary</h2>"
+    }
+   ]
+  }
+ ]
+}
