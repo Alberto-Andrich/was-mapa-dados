@@ -1,0 +1,16 @@
+<style id="was-guias-abertura">
+/* WAS guias-abertura 1.0.0 (31/12/2026): foto antes do texto; aviso de seguranca antes da foto. So CSS: o HTML nao muda. Na impressao fica a ordem de hoje. Desfazer: apagar este bloco. */
+@media screen{
+.dw-wrap:has(>.dw-kicker):has(>.dw-lead):has(>.ds-hero .ds-hero-img){display:flex;flex-direction:column}
+.dw-wrap:has(>.dw-kicker):has(>.dw-lead):has(>.ds-hero .ds-hero-img)>*{order:2;width:100%}
+.dw-wrap:has(>.dw-kicker):has(>.dw-lead):has(>.ds-hero .ds-hero-img)>:is(.dw-kicker,.dw-lead){order:1}
+.dw-wrap:has(>.dw-kicker):has(>.dw-lead):has(>.ds-hero .ds-hero-img)>.ds-hero{order:0;margin-top:0}
+.dw-wrap:has(>.dw-kicker):has(>.dw-lead):has(>.ds-hero .ds-hero-img)>:is(.ds-note,.ds-alerta):has(~.ds-hero){order:-1;margin-top:0!important;margin-bottom:32px!important}
+.dw-wrap:has(>.dw-kicker):has(>.dw-lead):has(>.ds-hero .ds-hero-img)>.dw-lead~:is(.was-assin,.wl-shb,.aw-cx){order:1}
+.dw-wrap:has(>.dw-kicker):has(>.dw-lead):has(>.ds-hero .ds-hero-img):not(:has(>:is(.ds-note,.ds-alerta)))>.aw-cx.g3{order:-1;margin-top:0!important;margin-bottom:32px!important}
+.dw-wrap:has(>.dw-kicker):has(>.dw-lead):has(>.ds-hero .ds-hero-img)>:is(.dw-stats+.dw-nav,.dw-lead~.aw-cx,.ds-hero~.ds-note){margin-top:0}
+@media(min-width:992px){.dw-wrap:has(>.dw-kicker):has(>.dw-lead):has(>.ds-hero .ds-hero-img)>.ds-hero>.ds-hero-img{height:auto;min-height:560px;aspect-ratio:17/9}
+/* panoramas: 17:9 cortaria os lados e ampliaria a foto; ficam com a altura de hoje */
+.dw-wrap:has(>.dw-kicker):has(>.dw-lead):has(>.ds-hero .ds-hero-img)>.ds-hero>.ds-hero-img:is([src*="Asmara__teatro_d_opera"],[src*="Chichen_Itza_2-26138e80"],[src*="Vall_e_de_Colca"],[src*="noronha-hero-1600"],[src*="Registan_01-73379c59"],[src*="Riding_at_Song_Kol_lake"],[src*="Panorama_of_Canal_Grande_and_Ponte"],[src*="L_Anse_aux_Meadows-95fa50f6"],[src*="Panorama_of_Aiguille_du_Midi"],[src*="lugar-bromo-caldeira"],[src*="lugar-elbrus-hero"],[src*="lugar-etna-hero"],[src*="Overviewing_to_Karthala"],[src*="lugar-teide-hero"],[src*="lugar-pan-aguapano"]){height:560px;aspect-ratio:auto}}
+}
+</style>

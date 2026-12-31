@@ -1,0 +1,130 @@
+[
+ {
+  "label": "destinos-embed-topo",
+  "action": "get_settings",
+  "result": [
+   {
+    "status": "success",
+    "message": "Settings retrieved",
+    "data": {
+     "type": "all_raw_settings",
+     "total_matches": 4,
+     "matches": [
+      {
+       "key": "domId",
+       "value": ""
+      },
+      {
+       "key": "visibility",
+       "value": true
+      },
+      {
+       "key": "code",
+       "value": "<style>body{padding-top:70px;background-color:#11161d}.w-richtext figure{max-width:none;position:static}.w-richtext .ds-fig-map{max-width:1100px}.w-richtext .ds-fig-tall{max-width:820px}.w-richtext .dw-fig-map{max-width:720px}.w-richtext .dw-fig-sm{max-width:640px}.w-richtext ul,.w-richtext ol{overflow:visible}.w-richtext:before,.w-richtext:after{content:none;display:none}.w-richtext>div[data-rt-embed-type]{display:block}</style>"
+      },
+      {
+       "key": "attributes",
+       "value": []
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "label": "destinos-embed-exploradores",
+  "action": "get_settings",
+  "result": [
+   {
+    "status": "success",
+    "message": "Settings retrieved",
+    "data": {
+     "type": "all_raw_settings",
+     "total_matches": 4,
+     "matches": [
+      {
+       "key": "domId",
+       "value": ""
+      },
+      {
+       "key": "visibility",
+       "value": true
+      },
+      {
+       "key": "code",
+       "value": "<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/site/emb-dest-xc-1.0.0.js\" integrity=\"sha384-uVeUUlXWEfTQEMzvLGF6tScuzGqk5SfBPqlE1FCYqJAfELQPJdYaIVcYl+zRc/iu\" crossorigin=\"anonymous\"></script>"
+      },
+      {
+       "key": "attributes",
+       "value": []
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "label": "destinos-embed-livros",
+  "action": "get_settings",
+  "result": [
+   {
+    "status": "success",
+    "message": "Settings retrieved",
+    "data": {
+     "type": "all_raw_settings",
+     "total_matches": 4,
+     "matches": [
+      {
+       "key": "domId",
+       "value": ""
+      },
+      {
+       "key": "visibility",
+       "value": true
+      },
+      {
+       "key": "code",
+       "value": "<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/site/emb-dest-para-ler-1.0.0.js\" integrity=\"sha384-Qp0UbGXBDST0oKxJCY4lIdrhM2uHZQfCRPxHdjKNV7jWWphr0KngX8QXsUI6OGTI\" crossorigin=\"anonymous\"></script>\n<script src=\"https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b095c28e72928fe84a49808%2Fwasidiomascss-1.0.0.js\"></script>\n<script src=\"https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b095c288ab6cc6fb1061683%2Fwasidiomas-1.0.0.js\"></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/livros/wasmosaicolivros-1.2.4.js\"></script>"
+      },
+      {
+       "key": "attributes",
+       "value": []
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "label": "destinos-embed-fim",
+  "action": "get_settings",
+  "result": [
+   {
+    "status": "success",
+    "message": "Settings retrieved",
+    "data": {
+     "type": "all_raw_settings",
+     "total_matches": 4,
+     "matches": [
+      {
+       "key": "domId",
+       "value": ""
+      },
+      {
+       "key": "visibility",
+       "value": true
+      },
+      {
+       "key": "code",
+       "value": "<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/site/emb-galeria-1.0.2.js\" integrity=\"sha384-NbIR8bvk2KOpTttv0MJnirz7aDAOScvgUxFbjS3AgPU9Wzj8douaR27XUpGRK+0X\" crossorigin=\"anonymous\"></script>"
+      },
+      {
+       "key": "attributes",
+       "value": []
+      }
+     ]
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,200 @@
+{
+ "label": "expedicoes-arvore",
+ "action": "get_all_elements",
+ "result": [
+  {
+   "status": "success",
+   "message": "Elements tree loaded",
+   "data": {
+    "id": {
+     "component": "6b1914422cd4eee437582df8",
+     "element": "6b1914422cd4eee437582e00"
+    },
+    "type": "Body",
+    "children": [
+     {
+      "id": {
+       "component": "6b1914422cd4eee437582df8",
+       "element": "eef2942e-326a-85ca-5e2b-109477bf9f4b"
+      },
+      "type": "ComponentInstance",
+      "instanceDetails": {
+       "type": "ComponentInstance",
+       "id": "2c994716-ad85-3558-7de3-e9bd2d07c280",
+       "name": "WAS-MENU-TrigGER",
+       "props": [],
+       "slots": []
+      }
+     },
+     {
+      "id": {
+       "component": "6b1914422cd4eee437582df8",
+       "element": "427bdfd3-328d-513c-11cb-9558b170b1ec"
+      },
+      "type": "ComponentInstance",
+      "instanceDetails": {
+       "type": "ComponentInstance",
+       "id": "9cb71b9f-d333-2636-1ee3-4da6ae9b94e6",
+       "name": "WAS-MENU-HomeLink",
+       "props": [],
+       "slots": []
+      }
+     },
+     {
+      "id": {
+       "component": "6b1914422cd4eee437582df8",
+       "element": "0cdd15d4-a864-bbcb-44d8-aa59052b2e19"
+      },
+      "type": "ComponentInstance",
+      "instanceDetails": {
+       "type": "ComponentInstance",
+       "id": "4b3534f0-f4d1-73f4-4bfb-22095287b7b6",
+       "name": "WAS-MENU-TopBAR",
+       "props": [],
+       "slots": []
+      }
+     },
+     {
+      "id": {
+       "component": "6b1914422cd4eee437582df8",
+       "element": "271b09f0-35fa-b4ee-19c6-1a15b378a59b"
+      },
+      "type": "ComponentInstance",
+      "instanceDetails": {
+       "type": "ComponentInstance",
+       "id": "d78d72e9-9230-feb7-a0ea-8948d0c4a7c8",
+       "name": "WAS-MENU-MasterDIV",
+       "props": [],
+       "slots": []
+      }
+     },
+     {
+      "id": {
+       "component": "6b1914422cd4eee437582df8",
+       "element": "0b065180-6f59-bc4d-53ce-b024a7a1741a"
+      },
+      "type": "Block",
+      "styleNames": [
+       "PG-AVEX-Section"
+      ],
+      "settings": {
+       "tag": "header",
+       "visibility": true,
+       "block": {
+        "tag": "header"
+       }
+      },
+      "children": [
+       {
+        "id": {
+         "component": "6b1914422cd4eee437582df8",
+         "element": "0a3975b3-28b9-4dc9-1008-79070418df7e"
+        },
+        "type": "Block",
+        "styleNames": [
+         "PG-AVEX-Container-A"
+        ],
+        "settings": {
+         "tag": "div",
+         "visibility": true,
+         "block": {
+          "tag": "div"
+         }
+        },
+        "children": [
+         {
+          "id": {
+           "component": "6b1914422cd4eee437582df8",
+           "element": "6be4e3f7-defa-442b-7809-07db94a8a7c2"
+          },
+          "type": "Block",
+          "styleNames": [
+           "PG-AVEX-Head-Div"
+          ],
+          "settings": {
+           "tag": "div",
+           "visibility": true,
+           "block": {
+            "tag": "div"
+           }
+          },
+          "children": [
+           {
+            "id": {
+             "component": "6b1914422cd4eee437582df8",
+             "element": "892f2a4b-9230-d1b6-5e3d-8cbeb204126e"
+            },
+            "type": "Heading",
+            "styleNames": [
+             "PG-AVEX-Head-Title"
+            ],
+            "settings": {
+             "tag": "h1",
+             "visibility": true,
+             "headingLevel": 1
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": {
+       "component": "6b1914422cd4eee437582df8",
+       "element": "92e1d28e-afa4-150b-1b5d-1a23d01dff39"
+      },
+      "type": "HtmlEmbed",
+      "settings": {
+       "visibility": true
+      }
+     },
+     {
+      "id": {
+       "component": "6b1914422cd4eee437582df8",
+       "element": "498bad6b-55aa-7d65-3c32-a47aff11adf0"
+      },
+      "type": "RichText",
+      "settings": {
+       "tag": "div",
+       "visibility": true
+      }
+     },
+     {
+      "id": {
+       "component": "6b1914422cd4eee437582df8",
+       "element": "e4eedb21-2272-3b89-25a0-6aa0622b432c"
+      },
+      "type": "DOM",
+      "attributes": {
+       "src": "https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0f0c9170a277be5f588020_wasancoras-1.0.0.js",
+       "defer": "defer"
+      },
+      "settings": {
+       "tag": "script",
+       "visibility": true,
+       "dom": {
+        "tag": "script"
+       }
+      }
+     },
+     {
+      "id": {
+       "component": "6b1914422cd4eee437582df8",
+       "element": "246f7b61-13cc-dc67-58e3-7bcef34101e6"
+      },
+      "type": "ComponentInstance",
+      "instanceDetails": {
+       "type": "ComponentInstance",
+       "id": "8beea769-ee8f-7e04-f742-216a682cfb73",
+       "name": "WAS-FOOTER",
+       "props": [],
+       "slots": []
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,909 @@
+{
+ "registeredScripts": [
+  {
+   "id": "wascatgaleria",
+   "canCopy": true,
+   "displayName": "wascatgaleria",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/catgaleria-1.0.9.js",
+   "integrityHash": "sha384-6uN8cJp/Ge805HP2+GthCltkzvNu/ZbmS6mqvY0POeK6aGwxoPZ2odmY8LUMkKYN",
+   "createdOn": "2026-12-29T14:01:48.305Z",
+   "version": "1.0.9"
+  },
+  {
+   "id": "alertawas117",
+   "canCopy": true,
+   "displayName": "AlertaWAS117",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/alerta/alerta-was-1.2.0.js",
+   "integrityHash": "sha384-9DGEGUIriceLhn6lwX0dvZGITabnGUOTjAljLRVgoZNc5kPiT8l1K08fZXT7Ddpq",
+   "createdOn": "2026-12-29T13:40:22.581Z",
+   "version": "1.2.0"
+  },
+  {
+   "id": "seriehome",
+   "canCopy": true,
+   "displayName": "seriehome",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/home/serie-home-1.8.0.js",
+   "integrityHash": "sha384-FET8GsFYBYRDGGPq+xNokilVYHkqqDCZlO2Y93uUfFdzH0+4T24nxkNDaw39zTQC",
+   "createdOn": "2026-12-29T13:40:22.317Z",
+   "version": "1.8.0"
+  },
+  {
+   "id": "wascatgaleria",
+   "canCopy": true,
+   "displayName": "wascatgaleria",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/catgaleria-1.0.8.js",
+   "integrityHash": "sha384-XQu+DnQBDwZtediC0zVbSP8ztoj/wWmVt/BWa0h+ICMNwTQBVElaOKwBp2VgLWED",
+   "createdOn": "2026-12-29T04:48:16.104Z",
+   "version": "1.0.8"
+  },
+  {
+   "id": "wascatexploradores",
+   "canCopy": true,
+   "displayName": "wascatexploradores",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/categorias-exploradores-1.0.8.js",
+   "integrityHash": "sha384-rstdlGqACFZxu2oZRJ4Sb5V7Mw70ack7yLa9dixeRtUQq2uR4al0qUT/03S5UkZU",
+   "createdOn": "2026-12-29T04:48:16.021Z",
+   "version": "1.0.8"
+  },
+  {
+   "id": "seriehome",
+   "canCopy": true,
+   "displayName": "seriehome",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/home/serie-home-1.7.0.js",
+   "integrityHash": "sha384-MFmYrPZnH67D0w/X9v7qWz9z/UxAAPpOHGBPUso/r9yamIIhkgfK+G6JmWk8l2QX",
+   "createdOn": "2026-12-29T04:37:17.792Z",
+   "version": "1.7.0"
+  },
+  {
+   "id": "wasdestav",
+   "canCopy": true,
+   "displayName": "wasdestav",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/destinos/wasdestav-1.0.8.js",
+   "integrityHash": "sha384-Xrf//o7NlSWcqN77lnA1YdwI5f2JbpNgiEv4o60i4neHnAEDDEwBmPqiYzBbPlCs",
+   "createdOn": "2026-12-28T22:34:48.999Z",
+   "version": "1.0.8"
+  },
+  {
+   "id": "wascontinue",
+   "canCopy": true,
+   "displayName": "wascontinue",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/sugestoes/wascontinue-1.1.10.js",
+   "integrityHash": "sha384-V/S4a5XZIf+goQjEktdqYH/xO1AblzDLx4tSxu8LoIR5RGAnFxBjUF/bCm1FBXnL",
+   "createdOn": "2026-12-28T22:34:48.932Z",
+   "version": "1.1.10"
+  },
+  {
+   "id": "wascatgaleria",
+   "canCopy": true,
+   "displayName": "wascatgaleria",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/catgaleria-1.0.7.js",
+   "integrityHash": "sha384-0QQJbTva8dirsvCW/1hC2dD8jKE1nvjGBf+luyBtNkGHU5ilaQNfmYe5qaqyWBJq",
+   "createdOn": "2026-12-28T17:45:30.242Z",
+   "version": "1.0.7"
+  },
+  {
+   "id": "wascatexploradores",
+   "canCopy": true,
+   "displayName": "wascatexploradores",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/categorias-exploradores-1.0.7.js",
+   "integrityHash": "sha384-WEK3+6GjNg3BzCwaBobbh1fz7YnjKGJ5dV6M+Q6WL//N790KxJ1wobDTHT9W210H",
+   "createdOn": "2026-12-28T17:45:30.121Z",
+   "version": "1.0.7"
+  },
+  {
+   "id": "reportagemlivros",
+   "canCopy": true,
+   "displayName": "reportagemlivros",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/livros/reportagem-livros-1.0.5.js",
+   "integrityHash": "sha384-YVrFTthIfkI92AK+YCLhybwowE3GaLK85rJ8hflLhzJAUlVn4rayT7rLPLUeEuBL",
+   "createdOn": "2026-12-28T15:28:21.381Z",
+   "version": "1.0.5"
+  },
+  {
+   "id": "bibcomplemento",
+   "canCopy": true,
+   "displayName": "bibcomplemento",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/biblioteca/bib-complemento-1.0.5.js",
+   "integrityHash": "sha384-RJfEu7H5eijXHYLi7lxvk5wSWjVBhRHgGLAvn421r5FWA42c6KGufR5srtYnFNUL",
+   "createdOn": "2026-12-28T15:28:21.298Z",
+   "version": "1.0.5"
+  },
+  {
+   "id": "wasbuscaassunto",
+   "canCopy": true,
+   "displayName": "wasbuscaassunto",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/literatura/busca-assunto-1.2.4.js",
+   "integrityHash": "sha384-boD9UZ56XOBx/kiHfY8xH+UhBajJX0iOXiDZeOGIu8RQ9BROkr+QJ/zyXfbX0x0E",
+   "createdOn": "2026-12-28T15:28:21.210Z",
+   "version": "1.2.4"
+  },
+  {
+   "id": "seriehome",
+   "canCopy": true,
+   "displayName": "seriehome",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/home/serie-home-1.6.0.js",
+   "integrityHash": "sha384-aZen2EyEwx1b2xY7YfSw9iPWNIRpTskKiW/8FinHRS5Lol9+5qXrZJJz9vid/oBq",
+   "createdOn": "2026-12-28T15:28:21.127Z",
+   "version": "1.6.0"
+  },
+  {
+   "id": "wascatgaleria",
+   "canCopy": true,
+   "displayName": "wascatgaleria",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/catgaleria-1.0.6.js",
+   "integrityHash": "sha384-Z0tlOMb56GQCVZfnyEJa9jDEETYbAtyFlqanIRqdop+4jl1cLDflgBFFZATaWokr",
+   "createdOn": "2026-12-27T23:59:08.832Z",
+   "version": "1.0.6"
+  },
+  {
+   "id": "wascatexploradores",
+   "canCopy": true,
+   "displayName": "wascatexploradores",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/categorias-exploradores-1.0.6.js",
+   "integrityHash": "sha384-YbRF2ftRf8mY9Ecm3R7j2kEUuaUQ2XqlP7523UfU48Au9ic3zr6mWTlXq6P4DXn7",
+   "createdOn": "2026-12-27T23:59:08.639Z",
+   "version": "1.0.6"
+  },
+  {
+   "id": "wasplantaohome",
+   "canCopy": true,
+   "displayName": "wasplantaohome",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/plantao/home-plantao-1.0.11.js",
+   "integrityHash": "sha384-xpxAfmNiBIgGovR5RZuJgv0boLODJTlAYTvGlDl8AjvzMEaUA6XWUY/f8xX6tG9i",
+   "createdOn": "2026-12-27T20:55:35.823Z",
+   "version": "1.0.11"
+  },
+  {
+   "id": "seriehome",
+   "canCopy": true,
+   "displayName": "seriehome",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/home/serie-home-1.5.0.js",
+   "integrityHash": "sha384-x410IyqgEK1pEbseqbX4irTJRAxCViynj3ei6MV04PFHefBldBz7edXkhrbFQmmk",
+   "createdOn": "2026-12-27T20:35:47.991Z",
+   "version": "1.5.0"
+  },
+  {
+   "id": "seriehome",
+   "canCopy": true,
+   "displayName": "seriehome",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/home/serie-home-1.4.0.js",
+   "integrityHash": "sha384-1aZt5EFRKsZfOuPziqrZnlLIwfWpRrOQMmWUxBWjD99cxHWZK98SrVzVpfrcrffY",
+   "createdOn": "2026-12-27T17:04:05.839Z",
+   "version": "1.4.0"
+  },
+  {
+   "id": "wasminimapa",
+   "canCopy": true,
+   "displayName": "wasminimapa",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-reportagens-v8.js",
+   "integrityHash": "sha384-6YEaTVOzYYpP/FXA0m5NUq2tWu3JgeZK3HYRpnqvpYQzbPiTDKBzxz8gTzYd7gKG",
+   "createdOn": "2026-12-27T16:49:40.819Z",
+   "version": "207.0.0"
+  },
+  {
+   "id": "seriehome",
+   "canCopy": true,
+   "displayName": "seriehome",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/home/serie-home-1.3.0.js",
+   "integrityHash": "sha384-XejvhmIr5YbTXrSgXPu4LPjhDc0NkfeGgB6yVQX1d6FRPZ1s20inkJnmhizZy7xJ",
+   "createdOn": "2026-12-27T16:28:06.860Z",
+   "version": "1.3.0"
+  },
+  {
+   "id": "wascatgaleria",
+   "canCopy": true,
+   "displayName": "wascatgaleria",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/catgaleria-1.0.4.js",
+   "integrityHash": "sha384-UOTLFxEAHXwRvQH/NZ+CQuHQe3zhqOqJ1WRAQyywczIs9uugQYZCHBk5xVzB1xNR",
+   "createdOn": "2026-12-27T15:17:38.397Z",
+   "version": "1.0.4"
+  },
+  {
+   "id": "wascatexploradores",
+   "canCopy": true,
+   "displayName": "wascatexploradores",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/categorias-exploradores-1.0.4.js",
+   "integrityHash": "sha384-SM2eQCbX0yCdrMHG5FGWyQHNIcqncEoCwtn8Yueu/c7Ajk23ITSTUuC4mMKKasLk",
+   "createdOn": "2026-12-27T15:17:38.308Z",
+   "version": "1.0.4"
+  },
+  {
+   "id": "wasplantaohome",
+   "canCopy": true,
+   "displayName": "wasplantaohome",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/plantao/home-plantao-1.0.10.js",
+   "integrityHash": "sha384-5tTK8yvLFbE9dBYYk68Pj0mwySRzi2yJ2P9aHuevayDKZlkJrFE6GVeDSRCg3JX2",
+   "createdOn": "2026-12-27T14:54:54.010Z",
+   "version": "1.0.10"
+  },
+  {
+   "id": "wasminimapa",
+   "canCopy": true,
+   "displayName": "wasminimapa",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-reportagens-v7.js",
+   "integrityHash": "sha384-urgXELRyQGFcGPxk0ugRfhLKSKg9vBnsA9IYiqxqRnVrqS60bl2Yc11ZpJmesnFj",
+   "createdOn": "2026-12-27T02:34:29.984Z",
+   "version": "206.0.0"
+  },
+  {
+   "id": "homeregistrados",
+   "canCopy": true,
+   "displayName": "homeregistrados",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/site/home-registrados-1.0.2.js",
+   "integrityHash": "sha384-Adaxs36kPcLEJV2iDgx9FDGIWZfr6HwmoEeZ1BvwRpIIIzWAUkLAux/9VGaM0iMr",
+   "createdOn": "2026-12-27T02:34:29.900Z",
+   "version": "1.0.2"
+  },
+  {
+   "id": "waslegendas",
+   "canCopy": true,
+   "displayName": "WASlegendas",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/legendas/waslegendas-1.0.28.js",
+   "integrityHash": "sha384-RO1E2kcLGGWDXPZRiWyzi+C6ajCp6un0dRQAoLw9F7+uTlIWGfqky0SdeHtIUOn+",
+   "createdOn": "2026-12-27T02:34:29.811Z",
+   "version": "1.0.28"
+  },
+  {
+   "id": "wasdestav",
+   "canCopy": true,
+   "displayName": "wasdestav",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/destinos/wasdestav-1.0.7.js",
+   "integrityHash": "sha384-QgpWAHcTBX8O5bDlEodtpnLItbT5UUpK65JeQ9oa66fnswfD1CN3O/FutCDqTkX6",
+   "createdOn": "2026-12-27T02:34:29.702Z",
+   "version": "1.0.7"
+  },
+  {
+   "id": "wascontinue",
+   "canCopy": true,
+   "displayName": "wascontinue",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/sugestoes/wascontinue-1.1.9.js",
+   "integrityHash": "sha384-vXOVDLJqLb7nBA4wxPQgvNPI+ys/HoKFIiVqpoCsVKiXAeFqyFiJnoyiU0X2LuuX",
+   "createdOn": "2026-12-27T02:34:29.359Z",
+   "version": "1.1.9"
+  },
+  {
+   "id": "wasdestav",
+   "canCopy": true,
+   "displayName": "wasdestav",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/destinos/wasdestav-1.0.6.js",
+   "integrityHash": "sha384-Zt0E6o6G0O2gVzurn9Ng+91X5n7GKfsm2qTuhyYLsRdz9xwaL9yrj/GtKJgCBtXc",
+   "createdOn": "2026-12-27T02:00:48.035Z",
+   "version": "1.0.6"
+  },
+  {
+   "id": "wascontinue",
+   "canCopy": true,
+   "displayName": "wascontinue",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/sugestoes/wascontinue-1.1.8.js",
+   "integrityHash": "sha384-hnuKizx1T/GFiEdxGHHzwlGG+/AhYUzG3p1RCqKttrxGRV8Bcc79Nl6AV815wie7",
+   "createdOn": "2026-12-27T02:00:47.964Z",
+   "version": "1.1.8"
+  },
+  {
+   "id": "wasplantaohome",
+   "canCopy": true,
+   "displayName": "wasplantaohome",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/plantao/home-plantao-1.0.9.js",
+   "integrityHash": "sha384-julCBBUO+ifiAcfiaeLcua5tN0Zy376p3lXllNLmNTZa+U+LBo2NllnxxM5V1Kc6",
+   "createdOn": "2026-12-27T01:48:11.246Z",
+   "version": "1.0.9"
+  },
+  {
+   "id": "wasdestav",
+   "canCopy": true,
+   "displayName": "wasdestav",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/destinos/wasdestav-1.0.5.js",
+   "integrityHash": "sha384-lzummYi6nZ4XZ3cIOFN/4odKgm/Gf8cs4SBqzVMWTRKCuNCBzV06qUX6gwn6lss2",
+   "createdOn": "2026-12-27T01:09:07.771Z",
+   "version": "1.0.5"
+  },
+  {
+   "id": "wascontinue",
+   "canCopy": true,
+   "displayName": "wascontinue",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/sugestoes/wascontinue-1.1.7.js",
+   "integrityHash": "sha384-eGQJjUv34GJ3C+CLP8V99lZM9vBRXOH1RaMGcLU3/4fZZV33S2CdzgV1rXkPvnsg",
+   "createdOn": "2026-12-27T01:09:07.685Z",
+   "version": "1.1.7"
+  },
+  {
+   "id": "wasinfograficos",
+   "canCopy": true,
+   "displayName": "wasinfograficos",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/infograficos/infograficos-1.0.1.js",
+   "integrityHash": "sha384-t6oKujgo7S7ieJ1XTdVzD5ZniYSyyTjxskUF0mz6bikbYmKdS+6Fle5ySkSMHfkZ",
+   "createdOn": "2026-12-27T00:56:34.138Z",
+   "version": "1.0.1"
+  },
+  {
+   "id": "bibcomplemento",
+   "canCopy": true,
+   "displayName": "bibcomplemento",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/biblioteca/bib-complemento-1.0.4.js",
+   "integrityHash": "sha384-zPlsNcN0yz0ewNa+Bf4od3lQg1utpsSlwq5Lte9xCOzs6zEMCk9bSb2tcY++spdT",
+   "createdOn": "2026-12-27T00:56:34.071Z",
+   "version": "1.0.4"
+  },
+  {
+   "id": "reportagemlivros",
+   "canCopy": true,
+   "displayName": "reportagemlivros",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/livros/reportagem-livros-1.0.4.js",
+   "integrityHash": "sha384-3HdkB/Y0J4wIwWDP2qaOw0BO3R683gfT1ctvvXHTdn22OtrW/9ErxYka4qJyT5H5",
+   "createdOn": "2026-12-27T00:56:33.993Z",
+   "version": "1.0.4"
+  },
+  {
+   "id": "wasmosaicolivros",
+   "canCopy": true,
+   "displayName": "wasmosaicolivros",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/livros/wasmosaicolivros-1.2.51.js",
+   "integrityHash": "sha384-hKhB796UmiJTtOqj4zew6nAQcWV2UTxBoYCnQxxm43eLDS4FjavDl81Dzm3TRmEU",
+   "createdOn": "2026-12-27T00:56:33.915Z",
+   "version": "1.2.51"
+  },
+  {
+   "id": "waslegendas",
+   "canCopy": true,
+   "displayName": "WASlegendas",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/legendas/waslegendas-1.0.27.js",
+   "integrityHash": "sha384-V+DyIY2Dj9RRx/EDqOERtWIdwE55POeJXLmS1iDcgWAK0IVv/KX15roYwJPsMLT7",
+   "createdOn": "2026-12-27T00:56:33.786Z",
+   "version": "1.0.27"
+  },
+  {
+   "id": "wasinfograficos",
+   "canCopy": true,
+   "displayName": "wasinfograficos",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/infograficos/infograficos-1.0.0.js",
+   "integrityHash": "sha384-+I+Q5KCOhqf2lbMUg9ElTrEuYby44aGQLo1V/7sW3Lrnq2NVU/fGK1iUYlbakrEw",
+   "createdOn": "2026-12-26T23:55:03.371Z",
+   "version": "1.0.0"
+  },
+  {
+   "id": "wasdestav",
+   "canCopy": true,
+   "displayName": "wasdestav",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/destinos/wasdestav-1.0.4.js",
+   "integrityHash": "sha384-1/XqUp/uLYpyd+0XHqRDJQUvFe0fz6LrlQHbUlDVbO8dYn8M2oVGIkhXhsUF3tAG",
+   "createdOn": "2026-12-26T23:55:03.292Z",
+   "version": "1.0.4"
+  },
+  {
+   "id": "wascontinue",
+   "canCopy": true,
+   "displayName": "wascontinue",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/sugestoes/wascontinue-1.1.6.js",
+   "integrityHash": "sha384-ilpckH+uPxp4+CVoiczGwYO0M3JPB8y3t+xwK0BXFQ1c5sAlKMNCqojiQ69Ck2Un",
+   "createdOn": "2026-12-26T23:55:03.202Z",
+   "version": "1.1.6"
+  },
+  {
+   "id": "wasmosaicolivros",
+   "canCopy": true,
+   "displayName": "wasmosaicolivros",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/livros/wasmosaicolivros-1.2.50.js",
+   "integrityHash": "sha384-GqUvy86GU4/HGTHIG9MigE+dLOaJaumCvPFB0dghJSmN74VafykDofZ6nL5bLSZ3",
+   "createdOn": "2026-12-26T23:55:03.122Z",
+   "version": "1.2.50"
+  },
+  {
+   "id": "waslegendas",
+   "canCopy": true,
+   "displayName": "WASlegendas",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/legendas/waslegendas-1.0.26.js",
+   "integrityHash": "sha384-Ia6J0bVmqUangLgkIhVZn7nCLZZVx9kEEHlQJ1IjkAY9j0sc4xgNKUAH/7V5w4x4",
+   "createdOn": "2026-12-26T23:55:02.972Z",
+   "version": "1.0.26"
+  },
+  {
+   "id": "wasminimapa",
+   "canCopy": true,
+   "displayName": "wasminimapa",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-reportagens-v6.js",
+   "integrityHash": "sha384-dQQamI8hZdCKKrtdrN4AOuqLrNqhBVu4y6dMDXvdZa0RsZkANWWpCWgFlrl9WsJr",
+   "createdOn": "2026-12-26T21:39:46.416Z",
+   "version": "205.0.0"
+  },
+  {
+   "id": "wasdestav",
+   "canCopy": true,
+   "displayName": "wasdestav",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/destinos/wasdestav-1.0.3.js",
+   "integrityHash": "sha384-32BtEXM6wv1eBpLdcYQSH6HA2Ksj6uP0BTj1oexKIONhHvqUnHx0Pf7AS+MIT7re",
+   "createdOn": "2026-12-26T18:57:25.790Z",
+   "version": "1.0.3"
+  },
+  {
+   "id": "wascontinue",
+   "canCopy": true,
+   "displayName": "wascontinue",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/sugestoes/wascontinue-1.1.5.js",
+   "integrityHash": "sha384-0JDbG4xiMEd2cmvs6WopCqfFkomQdUvxZ/JxVq7FjhwtC4igtd2xN2a1VgKy74ux",
+   "createdOn": "2026-12-26T18:57:25.717Z",
+   "version": "1.1.5"
+  },
+  {
+   "id": "wascontinue",
+   "canCopy": true,
+   "displayName": "wascontinue",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/sugestoes/wascontinue-1.1.4.js",
+   "integrityHash": "sha384-C0mZs/j8xaIPQivhxh0xV23iJLfaWr7KMt2BaMjNsfDJ6dzHvmh0XWy9KI4pyWzn",
+   "createdOn": "2026-12-26T17:57:54.906Z",
+   "version": "1.1.4"
+  },
+  {
+   "id": "wasfilmescapa",
+   "canCopy": false,
+   "displayName": "wasfilmescapa",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/filmes/filmes-capa-1.0.2.js",
+   "integrityHash": "sha384-ZxZ7P5AD3jDBXWPDRBJ0g+sfkLJsiC4KHk+yPJBa7nM5wDAuZ7Nx2TbDbLt68Glq",
+   "createdOn": "2026-12-26T12:06:52.520Z",
+   "version": "1.0.2"
+  },
+  {
+   "id": "seriehome",
+   "canCopy": false,
+   "displayName": "seriehome",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/home/serie-home-1.2.0.js",
+   "integrityHash": "sha384-lWOS32xOkRVl/0z6De1JPtZdjfkffrh/5H6HcYfGSAGhVtEQgJWgbVqhhThzD7wf",
+   "createdOn": "2026-12-26T11:32:07.830Z",
+   "version": "1.2.0"
+  },
+  {
+   "id": "bibcomplemento",
+   "canCopy": false,
+   "displayName": "bibcomplemento",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/biblioteca/bib-complemento-1.0.3.js",
+   "integrityHash": "sha384-I2S6x/2XyYEgFlyy/ym6oh+15LkiE3v02dYLzmKvT/kTSsJaD6+eaCAveaWfCdug",
+   "createdOn": "2026-12-26T10:21:50.403Z",
+   "version": "1.0.3"
+  },
+  {
+   "id": "reportagemlivros",
+   "canCopy": false,
+   "displayName": "reportagemlivros",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/livros/reportagem-livros-1.0.3.js",
+   "integrityHash": "sha384-9aDpGJc9k5Z4rZSa0NdtDd/b31oCtgZ4hs1aWrnADDvv84AXPz+tnODYMkXw28V1",
+   "createdOn": "2026-12-26T10:21:50.322Z",
+   "version": "1.0.3"
+  },
+  {
+   "id": "wasmosaicolivros",
+   "canCopy": false,
+   "displayName": "wasmosaicolivros",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/livros/wasmosaicolivros-1.2.49.js",
+   "integrityHash": "sha384-beRxNsriqrhKgSaAsQ5QWnB3qTHa1EFe0gavErl8rsYKZjNmlligLJwEKFfw1VOG",
+   "createdOn": "2026-12-26T10:21:50.252Z",
+   "version": "1.2.49"
+  },
+  {
+   "id": "siteregistrados",
+   "canCopy": false,
+   "displayName": "siteregistrados",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/site/site-registrados-1.0.2.js",
+   "integrityHash": "sha384-SM3hHwQ5i+QZAuMvffw0oWyvD6lRDIaZ77gUbOfNKGVWrXnZ4FlX02j0dUIJSDTp",
+   "createdOn": "2026-12-26T10:21:50.173Z",
+   "version": "1.0.2"
+  },
+  {
+   "id": "wasminimapa",
+   "canCopy": true,
+   "displayName": "wasminimapa",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-reportagens-v5.js",
+   "integrityHash": "sha384-YZDk1Fs0DTrB7PbR3dHIfkA/vTe2XV9xuCfzoJhnAdCmo2QQ9oKw/30Q/XsuD8Sd",
+   "createdOn": "2026-12-25T22:20:47.196Z",
+   "version": "204.0.0"
+  },
+  {
+   "id": "wasminimapa",
+   "canCopy": true,
+   "displayName": "wasminimapa",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-reportagens-v4.js",
+   "integrityHash": "sha384-OL+5O3/JLlZVN2faM3c9S722qKHd5Gx6I0IrBbzodBuhlh3+A9RndM5b/OhMdicB",
+   "createdOn": "2026-12-25T20:17:59.799Z",
+   "version": "203.0.0"
+  },
+  {
+   "id": "wascatgaleria",
+   "canCopy": true,
+   "displayName": "wascatgaleria",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/catgaleria-1.0.3.js",
+   "integrityHash": "sha384-BLUrVdWBdaJzQGiEsr/f7yy3ciaGxOQToJ/1V5tkIBf7xwwymEhM3RW7CnGJEvjw",
+   "createdOn": "2026-12-25T20:14:24.302Z",
+   "version": "1.0.3"
+  },
+  {
+   "id": "wascatexploradores",
+   "canCopy": true,
+   "displayName": "wascatexploradores",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/categorias-exploradores-1.0.3.js",
+   "integrityHash": "sha384-YKfx/ik4yMkfh59dFe8YNqKfUlXBTQ9Ino/jipeuQIB19yf/6u3YKiQaAX5Ekwnw",
+   "createdOn": "2026-12-25T20:14:24.238Z",
+   "version": "1.0.3"
+  },
+  {
+   "id": "bibcomplemento",
+   "canCopy": true,
+   "displayName": "bibcomplemento",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/biblioteca/bib-complemento-1.0.2.js",
+   "integrityHash": "sha384-Jdvc5tPU3xzU8gfBqDYrEU/T07JuJH56HtAkfsI92G0MDcu0C/uRgcxR9amhPthZ",
+   "createdOn": "2026-12-25T16:37:45.806Z",
+   "version": "1.0.2"
+  },
+  {
+   "id": "reportagemlivros",
+   "canCopy": true,
+   "displayName": "reportagemlivros",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/livros/reportagem-livros-1.0.2.js",
+   "integrityHash": "sha384-N5IYAOCB4HoZkytZdVqnY2Fd0Cp7LAuExqqkaqGijp/dx9Igt28bTvyZ95blY+uU",
+   "createdOn": "2026-12-25T16:04:57.458Z",
+   "version": "1.0.2"
+  },
+  {
+   "id": "siteregistrados",
+   "canCopy": true,
+   "displayName": "siteregistrados",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/site/site-registrados-1.0.1.js",
+   "integrityHash": "sha384-I6yEd8ZnQHKNskjWxC9DZXSD6AFsegifhZdkKir0HHhu0WGPgWF9P9/9K7cPGaLx",
+   "createdOn": "2026-12-25T16:04:57.304Z",
+   "version": "1.0.1"
+  },
+  {
+   "id": "wasplantaohome",
+   "canCopy": true,
+   "displayName": "wasplantaohome",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/plantao/home-plantao-1.0.8.js",
+   "integrityHash": "sha384-uieRsQcl3xpfugUA9JqsTXwxWAzgZAxYN6wbqzPGhzOKU0RghmOVe/YbFcKEFKC7",
+   "createdOn": "2026-12-25T15:43:06.729Z",
+   "version": "1.0.8"
+  },
+  {
+   "id": "wasradarhome9",
+   "canCopy": true,
+   "displayName": "wasradarhome9",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/radar/radar-home-1.0.14.js",
+   "integrityHash": "sha384-Eg+NZjUeMLsYBsaQj4eLCT9ESOUCE44Pu/yDBa8nwcuebGZJg1nLOkhYtbPNJaDN",
+   "createdOn": "2026-12-25T15:18:40.863Z",
+   "version": "1.0.14"
+  },
+  {
+   "id": "homeregistrados",
+   "canCopy": true,
+   "displayName": "homeregistrados",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/site/home-registrados-1.0.1.js",
+   "integrityHash": "sha384-4eovzcm1JzL9MZTHyGpaFOcagU0vhW8PWk1tuII77a8R+GwvDl5sqNkFic8YyeD4",
+   "createdOn": "2026-12-25T11:37:38.555Z",
+   "version": "1.0.1"
+  },
+  {
+   "id": "wasplantaohome",
+   "canCopy": true,
+   "displayName": "wasplantaohome",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/plantao/home-plantao-1.0.7.js",
+   "integrityHash": "sha384-enzJUc0GPNAhZWJK/iO47RXXlhgWGw96Q4TJO/QaiPNO7J1AnU2UH4EL6zgRw2gW",
+   "createdOn": "2026-12-25T10:55:02.802Z",
+   "version": "1.0.7"
+  },
+  {
+   "id": "alertawas119",
+   "canCopy": true,
+   "displayName": "AlertaWAS119",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/alerta/alerta-was-1.1.9.js",
+   "integrityHash": "sha384-UVVFA2URXDTreGjJo6++QGVH0YnEHGpSIrd4SjL8nuQARjU4KQveuBAByGgo+nVA",
+   "createdOn": "2026-12-25T03:54:43.664Z",
+   "version": "1.1.9"
+  },
+  {
+   "id": "wascatexploradores",
+   "canCopy": true,
+   "displayName": "wascatexploradores",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/categorias-exploradores-1.0.2.js",
+   "integrityHash": "sha384-4UWHKYAXT62EEK/dNsT0jCs39gsDelLZMJKGEnPjcfyUkrTCzWHT484DhkLfdxJd",
+   "createdOn": "2026-12-25T01:53:58.158Z",
+   "version": "1.0.2"
+  },
+  {
+   "id": "wascatgaleria",
+   "canCopy": true,
+   "displayName": "wascatgaleria",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/catgaleria-1.0.2.js",
+   "integrityHash": "sha384-/qTAZ1Ie3N7/vA0f0zBpX2tkEqfNFUYxF5WgpmRN3Lgbtk6sx+Vh8t6+BpJltqx1",
+   "createdOn": "2026-12-25T01:53:58.071Z",
+   "version": "1.0.2"
+  },
+  {
+   "id": "wascatgaleria",
+   "canCopy": true,
+   "displayName": "wascatgaleria",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/catgaleria-1.0.1.js",
+   "integrityHash": "sha384-OtOMdGI1ced9g3vcmD9nk6KR2hHYfEaFV03y0eV7rmiONkWiDdHoeuBX3joEI/wB",
+   "createdOn": "2026-12-25T00:45:02.117Z",
+   "version": "1.0.1"
+  },
+  {
+   "id": "wascatexploradores",
+   "canCopy": true,
+   "displayName": "wascatexploradores",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/categorias-exploradores-1.0.1.js",
+   "integrityHash": "sha384-eVjH+gAas8/+uSCNgKIs8weWmwRnoAGvN390qS+n/yKYXKqk1JnC95Yi00szoD48",
+   "createdOn": "2026-12-25T00:45:02.030Z",
+   "version": "1.0.1"
+  },
+  {
+   "id": "seriehome",
+   "canCopy": true,
+   "displayName": "seriehome",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/home/serie-home-1.1.0.js",
+   "integrityHash": "sha384-Gf2pTayy/ITjgZMnASdpAFaXUgaRUj9pcIJNdsI74VA5Q2Ky2/qpUnXmuLEZilGH",
+   "createdOn": "2026-12-25T00:06:51.184Z",
+   "version": "1.1.0"
+  },
+  {
+   "id": "wasminimapa",
+   "canCopy": true,
+   "displayName": "wasminimapa",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-reportagens-v2.js",
+   "integrityHash": "sha384-NcG7IEs4+OBOwM3Q2zroAn+WrvriOgosgKy/OYXp7dRnYMWSAHqFLzoWkl4OiIWb",
+   "createdOn": "2026-12-24T23:43:43.473Z",
+   "version": "202.0.0"
+  },
+  {
+   "id": "waslegendas",
+   "canCopy": true,
+   "displayName": "WASlegendas",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/legendas/waslegendas-1.0.25.js",
+   "integrityHash": "sha384-GMEttG+ZXzMpeHRnR1xu38RpNzKupN8OmzLdlEF08NJux2km/Jwx5ZNhG0GWKeZH",
+   "createdOn": "2026-12-24T19:47:12.811Z",
+   "version": "1.0.25"
+  },
+  {
+   "id": "wasminimapa",
+   "canCopy": true,
+   "displayName": "wasminimapa",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-reportagens-v1.js",
+   "integrityHash": "sha384-Fr/cz/jVOfjVBq0eB/fyr4Br9v8FxTCpPS/nf32LoHQ65zE/VJcGd3Muj8JOfM10",
+   "createdOn": "2026-12-24T19:47:12.500Z",
+   "version": "201.0.0"
+  },
+  {
+   "id": "wascontinue",
+   "canCopy": true,
+   "displayName": "wascontinue",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/sugestoes/wascontinue-1.1.3.js",
+   "integrityHash": "sha384-SVPRTN4Z2fFVP2nqDiWX81zW8povVxKkH/2dJtGpz0wCJcv02+FYOK8DdP2AnS8A",
+   "createdOn": "2026-12-24T17:56:09.618Z",
+   "version": "1.1.3"
+  },
+  {
+   "id": "exploradorfoto",
+   "canCopy": true,
+   "displayName": "exploradorfoto",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/explorador-foto-1.0.0.js",
+   "integrityHash": "sha384-Zdf4tlWRjH6xuL2tSXZRFpxgnRcsm+BHYQSnertP7JpYGJvn+DMhHBBzqD9rgjJH",
+   "createdOn": "2026-12-24T16:59:17.821Z",
+   "version": "1.0.0"
+  },
+  {
+   "id": "gpcomplemento",
+   "canCopy": true,
+   "displayName": "gpcomplemento",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/gp-complemento-1.0.2.js",
+   "integrityHash": "sha384-BVV9QLaLUSEBaOce/riBd4XxlPGJi+d2rB5I3gKvNilbW4N+CnADPx9rZ+mHHfoG",
+   "createdOn": "2026-12-24T16:59:17.541Z",
+   "version": "1.0.2"
+  },
+  {
+   "id": "livrosfoto",
+   "canCopy": true,
+   "displayName": "livrosfoto",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/livros/livros-foto-1.0.0.js",
+   "integrityHash": "sha384-RavbweKXQFdgr+2G4Uqyu3D+jipVCswQQ1SPSFKAd+M++ysNZvw4RZ5Jv9GmdCdf",
+   "createdOn": "2026-12-24T15:41:34.113Z",
+   "version": "1.0.0"
+  },
+  {
+   "id": "wascontinue",
+   "canCopy": true,
+   "displayName": "wascontinue",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/sugestoes/wascontinue-1.1.2.js",
+   "integrityHash": "sha384-4749PfFSH6ixVL1djIYHBzvX4BZzFnw2xRjwb7Jy0Ovqc4E4P2uswhmo1mzzZ+af",
+   "createdOn": "2026-12-23T11:38:38.370Z",
+   "version": "1.1.2"
+  },
+  {
+   "id": "wasdestav",
+   "canCopy": true,
+   "displayName": "wasdestav",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/destinos/wasdestav-1.0.2.js",
+   "integrityHash": "sha384-H9etaP9UZT35BoNpzzoOuhsBZAHDwDXRSMHqL/zuhDITrCKSpIWv0YuYX9/08OjE",
+   "createdOn": "2026-12-23T11:38:38.068Z",
+   "version": "1.0.2"
+  },
+  {
+   "id": "waslivrobotoes1212w",
+   "canCopy": true,
+   "displayName": "waslivrobotoes1212w",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/site/waslivrobotoes-1.2.12.js",
+   "integrityHash": "sha384-sPeiUyDrEgNwryP8kGkNbBMJcBDBT1rpTKi6qUg3XACHittS54SkVzg1pIJ3jbh7",
+   "createdOn": "2026-12-21T23:40:55.962Z",
+   "version": "1.2.12"
+  },
+  {
+   "id": "wasmapatoquew",
+   "canCopy": true,
+   "displayName": "wasmapatoquew",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/site/wasmapatoque-1.0.12.js",
+   "integrityHash": "sha384-NWv/b8npyYLoQYQztwJAtccWSDznOmHYhsxS16e4ZFRuESZg8JfABJAN10Y1/L5c",
+   "createdOn": "2026-12-21T23:38:06.752Z",
+   "version": "1.0.12"
+  },
+  {
+   "id": "waslivrobotoes101w",
+   "canCopy": true,
+   "displayName": "waslivrobotoes101w",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/site/waslivrobotoes-1.0.1.js",
+   "integrityHash": "sha384-di1SubeGcQrylJos4DBRGeFGBeD/iQNIQDTDQaA9ouSCINeUjMrL+bAvaVyvBn3m",
+   "createdOn": "2026-12-21T23:38:06.644Z",
+   "version": "1.0.1"
+  },
+  {
+   "id": "wasmapasfrw",
+   "canCopy": true,
+   "displayName": "wasmapasfrw",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/site/wasmapasfr-1.0.0.js",
+   "integrityHash": "sha384-yGk57psZVCcxtNmj8gpTVu+NcuSzVsfVY+oXNF+aRgi4+iJ1AyFLT+2g8yVJlxdF",
+   "createdOn": "2026-12-21T23:38:06.541Z",
+   "version": "1.0.0"
+  },
+  {
+   "id": "avfundow",
+   "canCopy": true,
+   "displayName": "avfundow",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/site/avfundo-1.1.0.js",
+   "integrityHash": "sha384-gUpQxOQjCNfHp/SM7+4KGDd3BEMgA24A8iwrYa8teDsSTesGSuyGr0d3ehBmLDcm",
+   "createdOn": "2026-12-21T23:38:06.457Z",
+   "version": "1.1.0"
+  },
+  {
+   "id": "wasparalerfrw",
+   "canCopy": true,
+   "displayName": "wasparalerfrw",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/site/wasparalerfr-1.0.1.js",
+   "integrityHash": "sha384-ibutPvx0yqx1FXiG4a3YQ5PAULM8veMWD0vmiCTk3OWfM0+mwnhLesKzlxdMDCqc",
+   "createdOn": "2026-12-21T23:38:05.872Z",
+   "version": "1.0.1"
+  },
+  {
+   "id": "wasancorasw",
+   "canCopy": true,
+   "displayName": "wasancorasw",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/site/wasancoras-1.0.0.js",
+   "integrityHash": "sha384-qkpoeV7k+BaPl20wdmlPcg5xg5rCpA2WaE7qR2V8EfCoNpDDI41feEi71RkEepWN",
+   "createdOn": "2026-12-21T23:38:05.783Z",
+   "version": "1.0.0"
+  },
+  {
+   "id": "wasaudiosnaspaginasw",
+   "canCopy": true,
+   "displayName": "wasaudiosnaspaginasw",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/site/wasaudiosnaspaginas-1.0.0.js",
+   "integrityHash": "sha384-3CdZQhPNKYZnTYX7kR39NamlMefsc+oiXzPHWlQAOQapagIOKR/zYzX+OmSB/upm",
+   "createdOn": "2026-12-21T23:38:05.701Z",
+   "version": "1.0.0"
+  },
+  {
+   "id": "wasmapatelacheiaw",
+   "canCopy": true,
+   "displayName": "wasmapatelacheiaw",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/site/wasmapatelacheia-1.1.0.js",
+   "integrityHash": "sha384-4MWLEKkIduLAXkLdP0QFjjysz9CBrM5s0DGN4i2irAYVID3E9DJJLZQRmZCxcX1E",
+   "createdOn": "2026-12-21T23:38:05.636Z",
+   "version": "1.1.0"
+  },
+  {
+   "id": "homeregistrados",
+   "canCopy": true,
+   "displayName": "homeregistrados",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/site/home-registrados-1.0.0.js",
+   "integrityHash": "sha384-99b6PQsAnR0Kt+MgK/CpxRoeilOmMA2TI86ZEKDVrImff2eZHRvaVN9lj2rHdMdi",
+   "createdOn": "2026-12-21T23:30:15.104Z",
+   "version": "1.0.0"
+  },
+  {
+   "id": "siteregistrados",
+   "canCopy": true,
+   "displayName": "siteregistrados",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/site/site-registrados-1.0.0.js",
+   "integrityHash": "sha384-vMngGNqFeSPHS4Wr+Q+YvBodqwJdxjWzNNt44EkNJUHQUdAIxLypIKGfZdOmQS2R",
+   "createdOn": "2026-12-21T23:30:14.944Z",
+   "version": "1.0.0"
+  },
+  {
+   "id": "wascontinue",
+   "canCopy": true,
+   "displayName": "wascontinue",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/sugestoes/wascontinue-1.1.1.js",
+   "integrityHash": "sha384-FMcBxpCPzErXPs1aTFtc94/nTLJ63X1nJ5+JIu3L5mfPTpIEPPZghtxRrCywv2Fm",
+   "createdOn": "2026-12-21T21:50:08.004Z",
+   "version": "1.1.1"
+  },
+  {
+   "id": "wasdestav",
+   "canCopy": true,
+   "displayName": "wasdestav",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/destinos/wasdestav-1.0.1.js",
+   "integrityHash": "sha384-wbbrgPoEPfL2j91BWRUi7hgtI2xQ4adDg4SBIqBPoVTEQVuzxTGHZ70vYLSfIscv",
+   "createdOn": "2026-12-21T21:33:38.390Z",
+   "version": "1.0.1"
+  },
+  {
+   "id": "wascapamapaw",
+   "canCopy": true,
+   "displayName": "wascapamapaw",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/home/capa-mapa-1.1.1.js",
+   "integrityHash": "sha384-rmEKbfoHrPVakzAPQnb9oqU7wwesNV/C9PRRE70AgThQCmSd7nZJOi95Hy/Di4x6",
+   "createdOn": "2026-12-21T13:12:41.351Z",
+   "version": "1.1.1"
+  },
+  {
+   "id": "wascapamapaw",
+   "canCopy": true,
+   "displayName": "wascapamapaw",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/home/capa-mapa-1.1.0.js",
+   "integrityHash": "sha384-d0w8y9HBgwatNBoJEChtfwA8FJrIpy7C28o5kC6X58SGzSRyX63P5qZ4NmSEc44g",
+   "createdOn": "2026-12-21T04:57:28.954Z",
+   "version": "1.1.0"
+  },
+  {
+   "id": "wasplantaohome",
+   "canCopy": true,
+   "displayName": "wasplantaohome",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/plantao/home-plantao-1.0.6.js",
+   "integrityHash": "sha384-jHrdQNYm6cuMlsJ0RUJ+QVJDTjm/3+fxq+vUFHCPQp0rSffbCupDI9nG4cYIyhoz",
+   "createdOn": "2026-12-21T04:50:17.543Z",
+   "version": "1.0.6"
+  },
+  {
+   "id": "wasreportagenshome",
+   "canCopy": true,
+   "displayName": "wasreportagenshome",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/home/wasreportagenshome-1.1.8.js",
+   "integrityHash": "sha384-2dtBJoGfNh520lRwZjA3YeOAgo1ZPyW/OMJQYRMuhcG3bq3ArP3Zlcef1kdLvRcx",
+   "createdOn": "2026-12-21T03:33:07.531Z",
+   "version": "1.1.8"
+  },
+  {
+   "id": "wascatgaleria",
+   "canCopy": true,
+   "displayName": "wascatgaleria",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/catgaleria-1.0.0.js",
+   "integrityHash": "sha384-Yg1ZufVcdVLN4h7EPevJpdHOxQ242LS9GrhmdMIygdxVh14JTo8Z9D1483SbzOxU",
+   "createdOn": "2026-12-21T03:26:56.998Z",
+   "version": "1.0.0"
+  },
+  {
+   "id": "wasplantaohome",
+   "canCopy": true,
+   "displayName": "wasplantaohome",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/plantao/home-plantao-1.0.5.js",
+   "integrityHash": "sha384-i+PR9fOpqKB3bAXVvz/hHm43VO4v6ZnFQ/ensitVIJZ3izQACSLrsgszbg9rPxyb",
+   "createdOn": "2026-12-21T01:34:32.692Z",
+   "version": "1.0.5"
+  },
+  {
+   "id": "wasplantaohome",
+   "canCopy": true,
+   "displayName": "wasplantaohome",
+   "hostedLocation": "https://was-mapa-dados.albertoandrich.workers.dev/v1/plantao/home-plantao-1.0.4.js",
+   "integrityHash": "sha384-BylQ+D8kzfKOAytAGnIqshrZqc0MiwFMmdJ3iNb7PqtsTaIY///BEFLvAMx1eVEz",
+   "createdOn": "2026-12-21T00:59:23.125Z",
+   "version": "1.0.4"
+  }
+ ],
+ "pagination": {
+  "limit": 100,
+  "offset": 0,
+  "total": 512
+ }
+}

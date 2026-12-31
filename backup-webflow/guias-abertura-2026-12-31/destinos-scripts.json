@@ -1,0 +1,55 @@
+{
+ "scripts": [
+  {
+   "id": "wasmapatelacheiaw",
+   "displayName": "wasmapatelacheiaw",
+   "version": "1.1.0",
+   "location": "header",
+   "attributes": {}
+  },
+  {
+   "id": "wasmapatoquew",
+   "displayName": "wasmapatoquew",
+   "version": "1.0.12",
+   "location": "footer",
+   "attributes": {}
+  },
+  {
+   "id": "wasaudiosnaspaginasw",
+   "displayName": "wasaudiosnaspaginasw",
+   "version": "1.0.0",
+   "location": "footer",
+   "attributes": {}
+  },
+  {
+   "id": "alertawas119",
+   "displayName": "AlertaWAS119",
+   "version": "1.1.9",
+   "location": "footer",
+   "attributes": {}
+  },
+  {
+   "id": "exploradorfoto",
+   "displayName": "exploradorfoto",
+   "version": "1.0.0",
+   "location": "footer",
+   "attributes": {}
+  },
+  {
+   "id": "wasmosaicolivros",
+   "displayName": "wasmosaicolivros",
+   "version": "1.2.51",
+   "location": "footer",
+   "attributes": {}
+  },
+  {
+   "id": "wasdestav",
+   "displayName": "wasdestav",
+   "version": "1.0.8",
+   "location": "footer",
+   "attributes": {}
+  }
+ ],
+ "lastUpdated": "2026-12-28T22:34:49.578Z",
+ "createdOn": "2026-12-05T17:59:33.815Z"
+}
