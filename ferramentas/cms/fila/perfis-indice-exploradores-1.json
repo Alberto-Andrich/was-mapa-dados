@@ -1,0 +1,270 @@
+{
+ "colecao": "6b0837c0a87db1ef502abe95",
+ "aviso": "Perfis: poe id nas secoes que o indice chama (Humboldt, 4 linguas; Darwin, en e es). So atributo, nenhum texto. Rodar teste antes.",
+ "itens": [
+  {
+   "id": "6b0855f60fa0cfdec16a84a3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alexander-von-humboldt",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "148884358d64a3e1b0fe8230cecdcae17810365caa2328d3c7d7eb5d46526f8e"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>Uma fortuna gasta em ciência</h2>",
+     "depois": "<div class='dw-alt' id='viagem'><div class='dw-wrap'><h2 class='dw-h2'>Uma fortuna gasta em ciência</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>O Orinoco e o canal do Casiquiare</h2>",
+     "depois": "<div class='dw-section' id='orinoco'><div class='dw-wrap'><h2 class='dw-h2'>O Orinoco e o canal do Casiquiare</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>No alto do Chimborazo</h2>",
+     "depois": "<div class='dw-alt' id='chimborazo'><div class='dw-wrap'><h2 class='dw-h2'>No alto do Chimborazo</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>A teia da vida</h2>",
+     "depois": "<div class='dw-section' id='teia'><div class='dw-wrap'><h2 class='dw-h2'>A teia da vida</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>No mapa: a viagem às Américas</h2>",
+     "depois": "<div class='dw-alt' id='mapa'><div class='dw-wrap'><h2 class='dw-h2'>No mapa: a viagem às Américas</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>Os maiores feitos de Alexander von Humboldt</h2>",
+     "depois": "<div class='dw-section' id='feitos'><div class='dw-wrap'><h2 class='dw-h2'>Os maiores feitos de Alexander von Humboldt</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>Linha do tempo</h2>",
+     "depois": "<div class='dw-alt' id='linha-do-tempo'><div class='dw-wrap'><h2 class='dw-h2'>Linha do tempo</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>O legado de Alexander von Humboldt</h2>",
+     "depois": "<div class='dw-section' id='legado'><div class='dw-wrap'><h2 class='dw-h2'>O legado de Alexander von Humboldt</h2>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855f60fa0cfdec16a84a3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "alexander-von-humboldt",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "0b2faa8f2be359dbbb102853311f386567fb87cea80fd1bd41f37f625928e41c"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>A fortune spent on science</h2>",
+     "depois": "<div class='dw-alt' id='viagem'><div class='dw-wrap'><h2 class='dw-h2'>A fortune spent on science</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>The Orinoco and the Casiquiare canal</h2>",
+     "depois": "<div class='dw-section' id='orinoco'><div class='dw-wrap'><h2 class='dw-h2'>The Orinoco and the Casiquiare canal</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>High on Chimborazo</h2>",
+     "depois": "<div class='dw-alt' id='chimborazo'><div class='dw-wrap'><h2 class='dw-h2'>High on Chimborazo</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>The web of life</h2>",
+     "depois": "<div class='dw-section' id='teia'><div class='dw-wrap'><h2 class='dw-h2'>The web of life</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>On the map: the journey to the Americas</h2>",
+     "depois": "<div class='dw-alt' id='mapa'><div class='dw-wrap'><h2 class='dw-h2'>On the map: the journey to the Americas</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>Alexander von Humboldt's greatest achievements</h2>",
+     "depois": "<div class='dw-section' id='feitos'><div class='dw-wrap'><h2 class='dw-h2'>Alexander von Humboldt's greatest achievements</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>Timeline</h2>",
+     "depois": "<div class='dw-alt' id='linha-do-tempo'><div class='dw-wrap'><h2 class='dw-h2'>Timeline</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>The legacy of Alexander von Humboldt</h2>",
+     "depois": "<div class='dw-section' id='legado'><div class='dw-wrap'><h2 class='dw-h2'>The legacy of Alexander von Humboldt</h2>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855f60fa0cfdec16a84a3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "alexander-von-humboldt",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "c08b558d8568d5f8e881b5f4093efee851ba6a49b043f9678482d2dc0fd2ee1c"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>Una fortuna gastada en ciencia</h2>",
+     "depois": "<div class='dw-alt' id='viagem'><div class='dw-wrap'><h2 class='dw-h2'>Una fortuna gastada en ciencia</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>El Orinoco y el canal del Casiquiare</h2>",
+     "depois": "<div class='dw-section' id='orinoco'><div class='dw-wrap'><h2 class='dw-h2'>El Orinoco y el canal del Casiquiare</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>En lo alto del Chimborazo</h2>",
+     "depois": "<div class='dw-alt' id='chimborazo'><div class='dw-wrap'><h2 class='dw-h2'>En lo alto del Chimborazo</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>La red de la vida</h2>",
+     "depois": "<div class='dw-section' id='teia'><div class='dw-wrap'><h2 class='dw-h2'>La red de la vida</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>En el mapa: el viaje a América</h2>",
+     "depois": "<div class='dw-alt' id='mapa'><div class='dw-wrap'><h2 class='dw-h2'>En el mapa: el viaje a América</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>Las grandes hazañas de Alexander von Humboldt</h2>",
+     "depois": "<div class='dw-section' id='feitos'><div class='dw-wrap'><h2 class='dw-h2'>Las grandes hazañas de Alexander von Humboldt</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>Cronología</h2>",
+     "depois": "<div class='dw-alt' id='linha-do-tempo'><div class='dw-wrap'><h2 class='dw-h2'>Cronología</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>El legado de Alexander von Humboldt</h2>",
+     "depois": "<div class='dw-section' id='legado'><div class='dw-wrap'><h2 class='dw-h2'>El legado de Alexander von Humboldt</h2>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855f60fa0cfdec16a84a3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "alexander-von-humboldt",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "26cb2182f6d95defba644afa1b810e816db9743aaea8f3ae2f5d3808ee4e8732"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>Une fortune dépensée pour la science</h2>",
+     "depois": "<div class='dw-alt' id='viagem'><div class='dw-wrap'><h2 class='dw-h2'>Une fortune dépensée pour la science</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>L’Orénoque et le canal du Casiquiare</h2>",
+     "depois": "<div class='dw-section' id='orinoco'><div class='dw-wrap'><h2 class='dw-h2'>L’Orénoque et le canal du Casiquiare</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>Au sommet du Chimborazo</h2>",
+     "depois": "<div class='dw-alt' id='chimborazo'><div class='dw-wrap'><h2 class='dw-h2'>Au sommet du Chimborazo</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>La toile du vivant</h2>",
+     "depois": "<div class='dw-section' id='teia'><div class='dw-wrap'><h2 class='dw-h2'>La toile du vivant</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>Sur la carte : le voyage aux Amériques</h2>",
+     "depois": "<div class='dw-alt' id='mapa'><div class='dw-wrap'><h2 class='dw-h2'>Sur la carte : le voyage aux Amériques</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>Les plus grands exploits d’Alexander von Humboldt</h2>",
+     "depois": "<div class='dw-section' id='feitos'><div class='dw-wrap'><h2 class='dw-h2'>Les plus grands exploits d’Alexander von Humboldt</h2>"
+    },
+    {
+     "antes": "<div class='dw-alt'><div class='dw-wrap'><h2 class='dw-h2'>Chronologie</h2>",
+     "depois": "<div class='dw-alt' id='linha-do-tempo'><div class='dw-wrap'><h2 class='dw-h2'>Chronologie</h2>"
+    },
+    {
+     "antes": "<div class='dw-section'><div class='dw-wrap'><h2 class='dw-h2'>L’héritage d’Alexander von Humboldt</h2>",
+     "depois": "<div class='dw-section' id='legado'><div class='dw-wrap'><h2 class='dw-h2'>L’héritage d’Alexander von Humboldt</h2>"
+    }
+   ]
+  },
+  {
+   "id": "6b08393a94b1cb38e19c613f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "charles-darwin",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "6567e506b0354ee218678e87c99faa3bbbc65bc2cabb96fcd5d4ef3ed71b1556"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-wrap'><h2 class='dw-h2'>A 22-year-old on board</h2>",
+     "depois": "<div class='dw-wrap' id='jovem'><h2 class='dw-h2'>A 22-year-old on board</h2>"
+    },
+    {
+     "antes": "<div class='dw-wrap'><h2 class='dw-h2'>Around the world on HMS Beagle (1831–1836)</h2>",
+     "depois": "<div class='dw-wrap' id='viagem'><h2 class='dw-h2'>Around the world on HMS Beagle (1831–1836)</h2>"
+    },
+    {
+     "antes": "<div class='dw-wrap'><h2 class='dw-h2'>Three and a half years in South America</h2>",
+     "depois": "<div class='dw-wrap' id='america-do-sul'><h2 class='dw-h2'>Three and a half years in South America</h2>"
+    },
+    {
+     "antes": "<div class='dw-wrap'><h2 class='dw-h2'>Galápagos: five weeks that changed science</h2>",
+     "depois": "<div class='dw-wrap' id='galapagos'><h2 class='dw-h2'>Galápagos: five weeks that changed science</h2>"
+    },
+    {
+     "antes": "<div class='dw-wrap'><h2 class='dw-h2'>Darwin's greatest achievements</h2>",
+     "depois": "<div class='dw-wrap' id='feitos'><h2 class='dw-h2'>Darwin's greatest achievements</h2>"
+    },
+    {
+     "antes": "<div class='dw-wrap'><h2 class='dw-h2'>Timeline</h2>",
+     "depois": "<div class='dw-wrap' id='linha-do-tempo'><h2 class='dw-h2'>Timeline</h2>"
+    },
+    {
+     "antes": "<div class='dw-wrap'><h2 class='dw-h2'>Controversy and legacy</h2>",
+     "depois": "<div class='dw-wrap' id='legado'><h2 class='dw-h2'>Controversy and legacy</h2>"
+    },
+    {
+     "antes": "<div class='dw-wrap'><h2 class='dw-h2'>Image credits and further reading</h2>",
+     "depois": "<div class='dw-wrap' id='creditos'><h2 class='dw-h2'>Image credits and further reading</h2>"
+    }
+   ]
+  },
+  {
+   "id": "6b08393a94b1cb38e19c613f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "charles-darwin",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "f2729699fb4606766c989011c36d5702b6524954bda79c86a49337881f6b9b5a"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-wrap'><h2 class='dw-h2'>Un joven de 22 años a bordo</h2>",
+     "depois": "<div class='dw-wrap' id='jovem'><h2 class='dw-h2'>Un joven de 22 años a bordo</h2>"
+    },
+    {
+     "antes": "<div class='dw-wrap'><h2 class='dw-h2'>La vuelta al mundo en el HMS Beagle (1831–1836)</h2>",
+     "depois": "<div class='dw-wrap' id='viagem'><h2 class='dw-h2'>La vuelta al mundo en el HMS Beagle (1831–1836)</h2>"
+    },
+    {
+     "antes": "<div class='dw-wrap'><h2 class='dw-h2'>Tres años y medio en Sudamérica</h2>",
+     "depois": "<div class='dw-wrap' id='america-do-sul'><h2 class='dw-h2'>Tres años y medio en Sudamérica</h2>"
+    },
+    {
+     "antes": "<div class='dw-wrap'><h2 class='dw-h2'>Galápagos: cinco semanas que cambiaron la ciencia</h2>",
+     "depois": "<div class='dw-wrap' id='galapagos'><h2 class='dw-h2'>Galápagos: cinco semanas que cambiaron la ciencia</h2>"
+    },
+    {
+     "antes": "<div class='dw-wrap'><h2 class='dw-h2'>Los mayores logros de Darwin</h2>",
+     "depois": "<div class='dw-wrap' id='feitos'><h2 class='dw-h2'>Los mayores logros de Darwin</h2>"
+    },
+    {
+     "antes": "<div class='dw-wrap'><h2 class='dw-h2'>Cronología</h2>",
+     "depois": "<div class='dw-wrap' id='linha-do-tempo'><h2 class='dw-h2'>Cronología</h2>"
+    },
+    {
+     "antes": "<div class='dw-wrap'><h2 class='dw-h2'>Polémica y legado</h2>",
+     "depois": "<div class='dw-wrap' id='legado'><h2 class='dw-h2'>Polémica y legado</h2>"
+    },
+    {
+     "antes": "<div class='dw-wrap'><h2 class='dw-h2'>Créditos de las imágenes y lecturas</h2>",
+     "depois": "<div class='dw-wrap' id='creditos'><h2 class='dw-h2'>Créditos de las imágenes y lecturas</h2>"
+    }
+   ]
+  }
+ ]
+}

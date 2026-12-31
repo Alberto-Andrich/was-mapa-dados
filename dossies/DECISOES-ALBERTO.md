@@ -1084,3 +1084,7 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 30/12, 21h20: EXPLORADORES são a primeira página a corrigir: nome grande, foto com o quadro de resumo, depois o texto introdutório.
 - 30/12, 21h21: AUTORIZADO aplicar o modelo novo nas duas coleções: exploradores (375) e aventureiros e exploradores da WAS (25). Backup antes. Primeiro no espelho; oficial depois de ele ver.
 - 30/12, 21h40: modelo novo dos perfis (foto e quadro antes do texto) gravado nas duas páginas-modelo e publicado SÓ NO ESPELHO. ATENÇÃO: publicar no oficial leva junto; esperar o ok dele. Desfazer: ferramentas/perfis-abertura-2026-12-30/LEIA.md. Retratos muito altos limitados a 760 px, sem corte.
+- 30/12, 22h08: MODELO NOVO DOS PERFIS APROVADO por ele (foto e quadro antes do texto): pode ir ao oficial.
+- 30/12, 22h08: autorizado aplicar no espelho as correções dos Laços e dos índices; preparar as de Bartolomeu Dias, Matthew Henson, Robert Peary e dos links para perfis fora do ar.
+- 30/12, 22h08: perfil dele: tirar o botão "Vídeos" por enquanto. LEMBRAR EM 31/12: ele quer pôr vídeos ali.
+- 30/12, 22h08: foto do Beto Pandiani: crédito "acervo pessoal" em todo o site. LEMBRAR EM 31/12: ele vai conferir se a foto é dele.
