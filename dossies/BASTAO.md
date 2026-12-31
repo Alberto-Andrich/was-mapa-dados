@@ -17,7 +17,7 @@ SÓ PREPARAR:
 - [ ] Guias (512) e expedições históricas (40): foto antes do texto, com backup, verificação de todos e imagens de antes e depois
 - [ ] Ligações do relato do Aconcágua (perfil dele, Celso, guia, galeria, Silvio)
 - [ ] Prompt curto da Conta 1 para a noite de 31/12
-- [ ] Política de Privacidade (com cookies) e Termos de Uso (com aviso de risco): textos e um PDF para o Eduardo; proposta visual do rodapé (Privacidade, Termos, Ética, Acompanhe). Pedido dele, 30/12, 23h38. NÃO publicar: falta Eduardo, razão social, CNPJ
+- [x] Política de Privacidade (com cookies), Termos de Uso (com aviso de risco), PDF para o Eduardo e proposta visual do rodapé: PREPARADOS, nada aplicado; arquivos fora do repositório. Falta: leitura do Eduardo, razão social, CNPJ, prazos, foro; ok do Alberto para as frases que são compromisso; en, es e fr depois disso. Passar com ele de manhã a pergunta dos formulários de colaboradores (antes das 14h)
 CONFERIR:
 - [x] Correções dos perfis no espelho: conferidas, sem defeito; busca funciona
 - [ ] Passada geral no espelho, amostra nas 4 línguas
