@@ -1,7 +1,11 @@
 # Bastão: qual conta publica agora
 Só UMA conta mexe no Webflow, em `v1/`, em `worker/` e publica. É a que está nesta linha:
 
-**COM O BASTÃO: Conta 2 (chat WAS Inicial 83), por ordem do Alberto em 30/12/2026, 0h24. A Conta 1 parou.**
+**COM O BASTÃO: CONTA 1, por ordem do Alberto em 31/12/2026, 13h40. Só ela grava no Webflow, dispara fila, envia v1/ e worker/ e publica.**
+**A Conta 2 (WAS Inicial 83) PAROU DE PUBLICAR em 31/12/2026, 14h05: última publicação no oficial às 14h, contagem certa nas 4 línguas às 14h01, nada gravado sem publicar. Fica com tarefas auxiliares, entregues por prompt de retorno.**
+**Conta 1: escreva aqui a hora em que assumiu.**
+
+Histórico: a Conta 2 teve o bastão de 30/12, 0h24, a 31/12, 14h05.
 **A Conta 2 (WAS Inicial 83) ASSUMIU em 30/12/2026, 00h47, de Brasília: cópia nova clonada, histórico conferido, nenhum "CMS gravar" rodando.**
 **Limpeza do histórico já feita? SIM, em 29/12/2026, às 8h41. Toda cópia do repositório anterior a esse horário tem de ser APAGADA e CLONADA de novo. Nunca `git pull` nem `--force` nela.**
 
@@ -44,3 +48,4 @@ A Conta 1 só volta a mexer se o Alberto pedir lá; antes, a Conta 2 termina o q
 Ensaio da abertura: não rodou nesta conta, porque o miniflare não está instalado e a rede daqui não permite instalar. Nada mudou em `worker/` desde o último, 29/12, 23h10.
 **30/12, 11h16 (Conta 2):** NO OFICIAL (2 publicações): relato do Aconcágua com a foto da conversa em Horcones, Hunza, K'gari e o francês do Contato. Ensaio pelo robô "Ensaio da abertura" (GitHub): 0 falhas. SUBSTITUI a nota das 9h24. Falta do Aconcágua: ligações no perfil dele, no do Celso, no guia `/destinations/aconcagua`, na galeria `/galerias/monte-aconcagua-aereo` e no "Veja também" do Silvio.
 - 31/12, 13h40 (Conta 2): oficial publicado 2x às 13h23/13h25 com tudo o que estava no espelho; foto antes do texto aplicada nas páginas-modelo Destinos e Expedições (espelho, conferida em 5 páginas; falta oficial); ligações do Aconcágua gravadas (8+4+4, conferido igual; falta publicar); Fish River, Skeleton Coast, Sossusvlei e Cabo Polonio em gravação; Fish River com 2 itens à espera do PDF da NWR (o endereço leva à página inicial): saídas de emergência e idade mínima. Telefones da Namíbia e do Uruguai na página de emergência: em preparo. Marrakech: legendas com o Alberto.
+- 31/12, 14h05 (Conta 2, fim): NO OFICIAL às 13h58 e 14h: foto antes do texto (512 guias, 40 expedições), ligações do Aconcágua, Fish River, Skeleton Coast, Sossusvlei, Cabo Polonio, Colonia del Sacramento, emergencia 1.0.5, plano 1.0.3, frase de Segurança e Código de Conduta escondido em Conhecendo a WAS. FALTA dos programas: ligar WAS Bases em O que fazemos. Conferido no espelho: Namíbia em /emergency-numbers (en), Cabo Polonio (fr), Fish River (es), /trip-plan carregando os países.
