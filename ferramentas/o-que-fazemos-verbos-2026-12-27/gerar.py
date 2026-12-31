@@ -13,9 +13,9 @@ CSS = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/site/o-que-fazemos-1
 LIGADOS = json.load(open(os.path.join(AQUI, 'programas-ligados.json'), encoding='utf-8'))
 falta = set(T.PROGRAMAS) - set(LIGADOS)
 if falta: sys.exit('programas-ligados.json: falta ' + ', '.join(sorted(falta)))
-VERSAO = '1.1.1'
-MOLDE = """/* WAS o-que-fazemos %V% (27/12/2026): a página /about/what-we-do em cinco verbos, 4 línguas. O texto mora aqui, e não no Webflow. Nomes dos programas separados (WAS Lives, WAS Culture, WAS Conservation) e o programa de segurança com o nome WAS Sentinel.
-   Usa a mesma folha o-que-fazemos-1.0.0.css. Gerado por ferramentas/o-que-fazemos-verbos-2026-12-27/gerar.py. Nunca editar: versão nova. Desfazer: voltar a linha do rodapé da página para a versão anterior. */
+VERSAO = '1.1.2'
+MOLDE = """/* WAS o-que-fazemos %V% (31/12/2026, com WAS Bases ligado): a página /about/what-we-do em cinco verbos, 4 línguas. O texto mora aqui, e não no Webflow. Nomes dos programas separados (WAS Lives, WAS Culture, WAS Conservation) e o programa de segurança com o nome WAS Sentinel.
+   Usa a mesma folha o-que-fazemos-1.0.0.css. Gerado por ferramentas/o-que-fazemos-verbos-2026-12-27/gerar.py. Nunca editar: versão nova. Desfazer: voltar a linha do rodapé da página para a 1.1.1. */
 (function(){if(document.getElementById('was-verbos'))return;var H=%H%,
 l=(location.pathname.match(/^\\/(en|es|fr)(?=\\/|$)/)||[0,'pt'])[1],m=document.querySelector('.sobre-bottom-menu-div');if(!m)return;
 m.insertAdjacentHTML('beforebegin',H[l]);var s=m.closest('.pgs-sobre');if(s)s.classList.add('wv-pronto');

@@ -157,10 +157,10 @@ PROGRAMAS = {
          'Meeting places for people who live for adventure.',
          'Lugares de encuentro para quienes viven la aventura.',
          'Des lieux de rencontre pour celles et ceux qui vivent l’aventure.'],
-  fato=['A primeira foi inaugurada em outubro de 2016, em Socorro, no interior de São Paulo. Por enquanto, não há uma rede de bases aberta a visitantes.',
-        'The first one opened in October 2016 in Socorro, in the state of São Paulo, Brazil. For now, there is no network of bases open to visitors.',
-        'La primera se inauguró en octubre de 2016 en Socorro, en el estado de São Paulo, Brasil. Por ahora, no hay una red de bases abierta a visitantes.',
-        'La première a été inaugurée en octobre 2016 à Socorro, dans l’État de São Paulo, au Brésil. Pour l’instant, il n’existe pas de réseau de bases ouvert aux visiteurs.'],
+  fato=['A primeira é a Pedra Bela Vista, em Socorro, no interior de São Paulo, inaugurada em 29 de outubro de 2016. É ponto de encontro de aventureiros e um lugar para ver o pôr do sol. Antes de ir, confirme se está aberta. Por enquanto, não há uma rede de bases.',
+        'The first is Pedra Bela Vista, in Socorro, in the state of São Paulo, Brazil, which opened on 29 October 2016. Adventurers meet there, and it is a place to watch the sunset. Before you go, check that it is open. For now, there is no network of bases.',
+        'La primera es la Pedra Bela Vista, en Socorro, en el estado de São Paulo, Brasil, inaugurada el 29 de octubre de 2016. Es punto de encuentro de aventureros y un lugar para ver la puesta de sol. Antes de ir, confirma que esté abierta. Por ahora, no hay una red de bases.',
+        'La première est la Pedra Bela Vista, à Socorro, dans l’État de São Paulo, au Brésil, inaugurée le 29 octobre 2016. Les aventuriers s’y retrouvent et l’on vient y voir le coucher du soleil. Avant de vous y rendre, vérifiez qu’elle est ouverte. Pour l’instant, il n’existe pas de réseau de bases.'],
   links=[(H + 'was-lanca-primeira-base-em-socorro-sp-e-realiza-vi-adventure-crossroads', ['A base de Socorro, em 2016', 'The Socorro base, in 2016', 'La base de Socorro, en 2016', 'La base de Socorro, en 2016'])]),
 
  'history': dict(

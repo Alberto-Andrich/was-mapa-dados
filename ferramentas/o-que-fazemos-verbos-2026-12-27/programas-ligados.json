@@ -5,7 +5,7 @@
   "embaixadores": true,
   "expedicoes-oficiais": true,
   "expedicoes-parceiras": true,
-  "bases": false,
+  "bases": true,
   "history": true,
   "culture": true,
   "escola": true,
