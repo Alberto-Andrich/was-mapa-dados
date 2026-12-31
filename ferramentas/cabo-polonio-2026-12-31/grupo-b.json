@@ -1,0 +1,45 @@
+{
+ "aviso": "Fora da fila. Só entra se a fonte oficial mostrar.",
+ "itens": [
+  {
+   "ponto": 10,
+   "o_que": "Telefones dos guarda-parques",
+   "situacao": "Não confirmado. +598 98 108 370 não apareceu em nenhuma página aberta. 095 643 217 aparece na tabela de horários do Turismo Rocha como telefone da Puerta del Polonio, não como guarda-parques.",
+   "lido": [
+    "https://www.gub.uy/ministerio-ambiente/politicas-y-gestion/parque-nacional-cabo-polonio-rocha",
+    "https://turismorocha.gub.uy/horarios-cabo-polonio",
+    "https://turismorocha.gub.uy/en/attractions/protected-areas/cabo-polonio-national-park-protected-area-in-rocha-uruguay"
+   ],
+   "abrir": "ambiente.gub.uy/oan/snap/cabo-polonio (não foi tentado: o endereço não veio de busca)",
+   "procurar": "guardaparques, 098 108 370, 095 643 217",
+   "texto_se_confirmar": {
+    "pt": "Guarda-parques: [telefone].",
+    "en": "Park rangers: [phone].",
+    "es": "Guardaparques: [teléfono].",
+    "fr": "Gardes du parc : [téléphone]."
+   },
+   "alternativa_ja_confirmada": {
+    "pt": "Puerta del Polonio: +598 95 643 217.",
+    "en": "Puerta del Polonio: +598 95 643 217.",
+    "es": "Puerta del Polonio: +598 95 643 217.",
+    "fr": "Puerta del Polonio : +598 95 643 217."
+   }
+  },
+  {
+   "ponto": 10,
+   "o_que": "Bombeiros 104",
+   "situacao": "Não confirmado. A nota da Polícia de Rocha (17/8/2026) não traz o 104.",
+   "lido": [
+    "https://www.gub.uy/ministerio-interior/comunicacion/noticias/policia-rocha-informa-sus-telefonos-contacto"
+   ],
+   "abrir": "página da Dirección Nacional de Bomberos em gub.uy/ministerio-interior",
+   "procurar": "104, emergencias bomberos",
+   "texto_se_confirmar": {
+    "pt": "Bombeiros: 104.",
+    "en": "Fire brigade: 104.",
+    "es": "Bomberos: 104.",
+    "fr": "Pompiers : 104."
+   }
+  }
+ ]
+}

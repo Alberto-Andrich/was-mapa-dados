@@ -1,0 +1,306 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "DESFAZ cabo-polonio-revisao-1. Só depois de ela ter sido gravada.",
+ "itens": [
+  {
+   "id": "6b26a4d5148ae582fbce499d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "cabo-polonio",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "8db5034dbaf19f757a01fd0be9774a3eb32e76817011eb1e23ccd0bee696aba3",
+    "atualizado-em": "3a2d27cc44bff8dedf177c965c485871b5f017f16d4ce76827ee9aac1a22c6c9"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-24T15:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gub.uy/ministerio-interior/comunicacion/noticias/policia-rocha-informa-sus-telefonos-contacto\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Polícia de Rocha: emergência 911, sem prefixo (17/8/2026)</a></p><p class=\"dw-small\"><a href=\"https://turismorocha.gub.uy/atractivos/aventuras/caminata-al-cerro-de-la-buena-vista-desde-barra-de-valizas\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo Rocha: a travessia do arroio Valizas</a></p><p class=\"dw-small\"><a href=\"https://turismorocha.gub.uy/horarios-cabo-polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo Rocha: horários e preços do caminhão e do estacionamento</a></p><p class=\"dw-small\"><a href=\"https://turismorocha.gub.uy/atractivos/faros/faro-de-cabo-polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo Rocha: visita ao farol</a></p><p class=\"dw-small\"><a href=\"https://turismorocha.gub.uy/destinos/cabo-polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo Rocha: Cabo Polonio (sem água encanada)</a></p><p class=\"dw-small\"><a href=\"https://impo.com.uy/bases/resoluciones-mvotma/SN20190220001-2019/8\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">IMPO: plano de manejo, art. 8.3 (zona de proteção dos lobos-marinhos)</a></p><p class=\"dw-small\"><a href=\"https://www.gub.uy/ministerio-ambiente/politicas-y-gestion/hacer-frente-animal-enfermo\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Ministério do Ambiente do Uruguai: animal silvestre doente ou morto (14/9/2023)</a></p><p class=\"dw-small\"><a href=\"https://www.gub.uy/sistema-nacional-emergencias/comunicacion/publicaciones/preguntas-frecuentes-sobre-ahogamientos\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Sistema Nacional de Emergências do Uruguai: as bandeiras das praias</a></p><p class=\"dw-small\"><a href=\"https://www.citypopulation.de/en/uruguay/towns/rocha/14928__cabo_polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">City Population, com dados do INE: 128 moradores em 2023, 95 em 2011</a></p><p class=\"dw-small\"><a href=\"https://szu.org.uy/lista-de-especies-reptiles/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Sociedade Zoológica do Uruguai: lista de répteis (tortuga de canaleta)</a></p><p class=\"dw-small\">Foto: Wikimedia Commons, com autor",
+     "depois": "<p class=\"dw-small\">Foto: Wikimedia Commons, com autor"
+    },
+    {
+     "antes": "(espécies)",
+     "depois": "(espécies, cerca de 70 moradores)"
+    },
+    {
+     "antes": "Avisos e regras de segurança conferidos em 24 de dezembro de 2026. Emergência, travessia do arroio, caminhão, farol, moradores, bandeiras, água e fauna revistos em 31 de dezembro de 2026.",
+     "depois": "Avisos e regras de segurança conferidos em 24 de dezembro de 2026."
+    },
+    {
+     "antes": "como o sapinho-de-Darwin e o cágado Acanthochelys spixii, de água doce, chamado ali de tortuga de canaleta, e passam",
+     "depois": "como o sapinho-de-Darwin e a tartaruga-de-couro, e passam"
+    },
+    {
+     "antes": "Ligue direto, sem prefixo, ou use o aplicativo 911.",
+     "depois": "Se não completar, tente 02911."
+    },
+    {
+     "antes": "leve água potável, chapéu e protetor solar e não ande perdido na neblina. A vila não tem água encanada, segundo o turismo de Rocha.",
+     "depois": "leve água, chapéu e protetor solar e não ande perdido na neblina."
+    },
+    {
+     "antes": "amarela pede cuidado e verde libera, mas não elimina o risco. Preta com raio branco: saia da praia, há tempestade elétrica. Vermelha com cruz verde: banho proibido por risco sanitário. Bandeirinha vermelha na beira: pedras submersas ou corrente de retorno, não entre ali. Sem salva-vidas, fique fora da água.",
+     "depois": "amarela pede cuidado e verde libera. Sem salva-vidas, fique fora da água."
+    },
+    {
+     "antes": "defendem os filhotes. É proibido entrar na zona de proteção dos lobos, para visitantes e animais de estimação. Não toque, não alimente nem tente socorrer animal silvestre, nem doente ou morto.",
+     "depois": "defendem os filhotes. Não os alimente."
+    },
+    {
+     "antes": "por pessoa, e o estacionamento, 350 pesos por dia para carros. Crianças de até 5 anos, inclusive, não pagam a passagem.",
+     "depois": "por pessoa, grátis para menores de 5 anos, e o estacionamento, 350 pesos por dia para carros."
+    },
+    {
+     "antes": ", em horários fixos. A viagem leva de 20 a 30 minutos (<a href=\"https://turismorocha.gub.uy/horarios-cabo-polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">veja a tabela de horários</a>).",
+     "depois": " em cerca de 30 minutos, em horários fixos."
+    },
+    {
+     "antes": "cruzar o arroio Valizas. Não atravesse a nado: pode ser muito perigoso. Use um dos barcos do lugar e pergunte na vila como atravessar naquele dia.",
+     "depois": "cruzar o arroio Valizas: pergunte na vila como atravessar naquele dia."
+    },
+    {
+     "antes": "Vá com água potável e de",
+     "depois": "Vá com água e de"
+    },
+    {
+     "antes": "Observe de longe, sem descer até eles: é proibido entrar na zona de proteção dos lobos.",
+     "depois": "Observe de longe, sem descer até eles."
+    },
+    {
+     "antes": "o farol pode ser visitado. Segundo o turismo de Rocha, abre de quinta a domingo, das 10h às 13h e das 14h às 17h; não é permitido a menores de 8 anos (<a href=\"https://turismorocha.gub.uy/atractivos/faros/faro-de-cabo-polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">veja os horários do farol</a>).",
+     "depois": "o farol pode ser visitado de dia."
+    },
+    {
+     "antes": "128 moradores no censo de 2023; 95 no de 2011",
+     "depois": "cerca de 70 (Ministério do Ambiente); 95 no censo de 2011"
+    }
+   ]
+  },
+  {
+   "id": "6b26a4d5148ae582fbce499d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "cabo-polonio",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "acbed514d5564e511553c469fcda6a93125c2c21086b86d72b165ec5a8a4dd30",
+    "atualizado-em": "3a2d27cc44bff8dedf177c965c485871b5f017f16d4ce76827ee9aac1a22c6c9"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-24T15:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gub.uy/ministerio-interior/comunicacion/noticias/policia-rocha-informa-sus-telefonos-contacto\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Rocha Police: emergency number 911, no prefix (17/8/2026)</a></p><p class=\"dw-small\"><a href=\"https://turismorocha.gub.uy/atractivos/aventuras/caminata-al-cerro-de-la-buena-vista-desde-barra-de-valizas\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo Rocha: crossing the Valizas stream</a></p><p class=\"dw-small\"><a href=\"https://turismorocha.gub.uy/horarios-cabo-polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo Rocha: truck and parking timetable and prices</a></p><p class=\"dw-small\"><a href=\"https://turismorocha.gub.uy/atractivos/faros/faro-de-cabo-polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo Rocha: visiting the lighthouse</a></p><p class=\"dw-small\"><a href=\"https://turismorocha.gub.uy/destinos/cabo-polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo Rocha: Cabo Polonio (no running water)</a></p><p class=\"dw-small\"><a href=\"https://impo.com.uy/bases/resoluciones-mvotma/SN20190220001-2019/8\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">IMPO: management plan, art. 8.3 (sea lion protection zone)</a></p><p class=\"dw-small\"><a href=\"https://www.gub.uy/ministerio-ambiente/politicas-y-gestion/hacer-frente-animal-enfermo\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Uruguay Ministry of the Environment: sick or dead wild animals (14/9/2023)</a></p><p class=\"dw-small\"><a href=\"https://www.gub.uy/sistema-nacional-emergencias/comunicacion/publicaciones/preguntas-frecuentes-sobre-ahogamientos\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Uruguay National Emergency System: beach flags</a></p><p class=\"dw-small\"><a href=\"https://www.citypopulation.de/en/uruguay/towns/rocha/14928__cabo_polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">City Population, with INE data: 128 residents in 2023, 95 in 2011</a></p><p class=\"dw-small\"><a href=\"https://szu.org.uy/lista-de-especies-reptiles/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Zoological Society of Uruguay: list of reptiles (tortuga de canaleta)</a></p><p class=\"dw-small\">Photo: Wikimedia Commons, with author",
+     "depois": "<p class=\"dw-small\">Photo: Wikimedia Commons, with author"
+    },
+    {
+     "antes": "(species)",
+     "depois": "(species, about 70 residents)"
+    },
+    {
+     "antes": "Safety advice and rules checked on 24 December 2026. Emergency number, stream crossing, truck, lighthouse, residents, flags, water and wildlife revised on 31 December 2026.",
+     "depois": "Safety advice and rules checked on 24 December 2026."
+    },
+    {
+     "antes": "such as Darwin’s toad and the freshwater turtle Acanthochelys spixii, known there as tortuga de canaleta, and migratory",
+     "depois": "such as Darwin’s toad and the leatherback turtle, and migratory"
+    },
+    {
+     "antes": "Dial it directly, with no prefix, or use the 911 app.",
+     "depois": "If it does not connect, try 02911."
+    },
+    {
+     "antes": "carry drinking water, a hat and sunscreen, and do not wander off in fog. The village has no running water, according to Rocha tourism.",
+     "depois": "carry water, a hat and sunscreen, and do not wander off in fog."
+    },
+    {
+     "antes": "yellow means caution and green means you can swim, but it does not remove the risk. Black with a white lightning bolt: leave the beach, there is an electrical storm. Red with a green cross: no swimming because of a health risk. A small red flag at the water’s edge: submerged rocks or a rip current, do not go in there. With no lifeguard, stay out of the water.",
+     "depois": "yellow means caution and green means you can swim. With no lifeguard, stay out of the water."
+    },
+    {
+     "antes": "defend their pups. Entering the sea lion protection zone is prohibited, for visitors and pets. Do not touch, feed or try to rescue any wild animal, not even a sick or dead one.",
+     "depois": "defend their pups. Do not feed them."
+    },
+    {
+     "antes": "per person, and parking cost 350 pesos a day for cars. Children up to and including 5 do not pay the fare.",
+     "depois": "per person, free for children under 5, and parking cost 350 pesos a day for cars."
+    },
+    {
+     "antes": "in 20 to 30 minutes, on a timetable (<a href=\"https://turismorocha.gub.uy/horarios-cabo-polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">see the timetable</a>).",
+     "depois": "in about 30 minutes, on a timetable."
+    },
+    {
+     "antes": "cross the Valizas stream. Do not swim across: it can be very dangerous. Use one of the local boats and ask in the village how to cross that day.",
+     "depois": "cross the Valizas stream: ask in the village how to cross that day."
+    },
+    {
+     "antes": "Take drinking water and, ideally,",
+     "depois": "Take water and, ideally,"
+    },
+    {
+     "antes": "Watch from a distance, without climbing down to them: entering the sea lion protection zone is prohibited.",
+     "depois": "Watch from a distance, without climbing down to them."
+    },
+    {
+     "antes": "the lighthouse can be visited. According to Rocha tourism, it opens Thursday to Sunday, 10 am to 1 pm and 2 pm to 5 pm; children under 8 are not allowed (<a href=\"https://turismorocha.gub.uy/atractivos/faros/faro-de-cabo-polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">see the lighthouse hours</a>).",
+     "depois": "the lighthouse can be visited by day."
+    },
+    {
+     "antes": "128 residents in the 2023 census; 95 in the 2011 one",
+     "depois": "about 70 (Ministry of the Environment); 95 in the 2011 census"
+    }
+   ]
+  },
+  {
+   "id": "6b26a4d5148ae582fbce499d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "cabo-polonio",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "9bfb5eaf503a4e0f8a5a34cb62db06971698225c5cbae34cec19ec73f1a5e176",
+    "atualizado-em": "3a2d27cc44bff8dedf177c965c485871b5f017f16d4ce76827ee9aac1a22c6c9"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-24T15:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gub.uy/ministerio-interior/comunicacion/noticias/policia-rocha-informa-sus-telefonos-contacto\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Policía de Rocha: emergencias 911, sin prefijo (17/8/2026)</a></p><p class=\"dw-small\"><a href=\"https://turismorocha.gub.uy/atractivos/aventuras/caminata-al-cerro-de-la-buena-vista-desde-barra-de-valizas\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo Rocha: el cruce del arroyo Valizas</a></p><p class=\"dw-small\"><a href=\"https://turismorocha.gub.uy/horarios-cabo-polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo Rocha: horarios y precios del camión y del estacionamiento</a></p><p class=\"dw-small\"><a href=\"https://turismorocha.gub.uy/atractivos/faros/faro-de-cabo-polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo Rocha: visita al faro</a></p><p class=\"dw-small\"><a href=\"https://turismorocha.gub.uy/destinos/cabo-polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo Rocha: Cabo Polonio (sin agua corriente)</a></p><p class=\"dw-small\"><a href=\"https://impo.com.uy/bases/resoluciones-mvotma/SN20190220001-2019/8\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">IMPO: plan de manejo, art. 8.3 (zona de protección de los lobos marinos)</a></p><p class=\"dw-small\"><a href=\"https://www.gub.uy/ministerio-ambiente/politicas-y-gestion/hacer-frente-animal-enfermo\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Ministerio de Ambiente de Uruguay: animal silvestre enfermo o muerto (14/9/2023)</a></p><p class=\"dw-small\"><a href=\"https://www.gub.uy/sistema-nacional-emergencias/comunicacion/publicaciones/preguntas-frecuentes-sobre-ahogamientos\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Sistema Nacional de Emergencias de Uruguay: las banderas de las playas</a></p><p class=\"dw-small\"><a href=\"https://www.citypopulation.de/en/uruguay/towns/rocha/14928__cabo_polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">City Population, con datos del INE: 128 habitantes en 2023, 95 en 2011</a></p><p class=\"dw-small\"><a href=\"https://szu.org.uy/lista-de-especies-reptiles/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Sociedad Zoológica del Uruguay: lista de reptiles (tortuga de canaleta)</a></p><p class=\"dw-small\">Foto: Wikimedia Commons, con autor",
+     "depois": "<p class=\"dw-small\">Foto: Wikimedia Commons, con autor"
+    },
+    {
+     "antes": "(especies)",
+     "depois": "(especies, unos 70 habitantes)"
+    },
+    {
+     "antes": "Avisos y reglas de seguridad verificados el 24 de diciembre de 2026. Emergencias, cruce del arroyo, camión, faro, habitantes, banderas, agua y fauna revisados el 31 de diciembre de 2026.",
+     "depois": "Avisos y reglas de seguridad verificados el 24 de diciembre de 2026."
+    },
+    {
+     "antes": "como el sapito de Darwin y la tortuga de canaleta (Acanthochelys spixii), de agua dulce, y pasan",
+     "depois": "como el sapito de Darwin y la tortuga laúd, y pasan"
+    },
+    {
+     "antes": "Llama directo, sin prefijo, o usa la aplicación 911.",
+     "depois": "Si no conecta, prueba con 02911."
+    },
+    {
+     "antes": "lleva agua potable, sombrero y protector solar, y no te pierdas en la niebla. El pueblo no tiene agua corriente, según el turismo de Rocha.",
+     "depois": "lleva agua, sombrero y protector solar, y no se pierda en la niebla."
+    },
+    {
+     "antes": "amarilla pide cuidado y verde lo permite, pero no elimina el riesgo. Negra con rayo blanco: sal de la playa, hay tormenta eléctrica. Roja con cruz verde: baño prohibido por riesgo sanitario. Banderín rojo en la orilla: rocas sumergidas o corriente de retorno, no entres ahí. Sin guardavidas, quédate fuera del agua.",
+     "depois": "amarilla pide cuidado y verde lo permite. Sin guardavidas, quédate fuera del agua."
+    },
+    {
+     "antes": "defienden a sus crías. Está prohibido entrar en la zona de protección de los lobos, para visitantes y mascotas. No toques, no alimentes ni intentes socorrer a ningún animal silvestre, tampoco si está enfermo o muerto.",
+     "depois": "defienden a sus crías. No les dé de comer."
+    },
+    {
+     "antes": "por persona, y el estacionamiento, 350 pesos por día para autos. Los niños de hasta 5 años, inclusive, no pagan el pasaje.",
+     "depois": "por persona, gratis para menores de 5 años, y el estacionamiento, 350 pesos por día para autos."
+    },
+    {
+     "antes": ", con horarios fijos. El viaje lleva de 20 a 30 minutos (<a href=\"https://turismorocha.gub.uy/horarios-cabo-polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">mira la tabla de horarios</a>).",
+     "depois": " en unos 30 minutos, con horarios fijos."
+    },
+    {
+     "antes": "cruzar el arroyo Valizas. No lo cruces a nado: puede ser muy peligroso. Usa uno de los botes del lugar y pregunta en el pueblo cómo cruzarlo ese día.",
+     "depois": "cruzar el arroyo Valizas: pregunta en el pueblo cómo cruzarlo ese día."
+    },
+    {
+     "antes": "Ve con agua potable y, mejor,",
+     "depois": "Ve con agua y, mejor,"
+    },
+    {
+     "antes": "Obsérvalos de lejos, sin bajar hasta ellos: está prohibido entrar en la zona de protección de los lobos.",
+     "depois": "Obsérvalos de lejos, sin bajar hasta ellos."
+    },
+    {
+     "antes": "el faro se puede visitar. Según el turismo de Rocha, abre de jueves a domingo, de 10 a 13 h y de 14 a 17 h; no se permite el acceso a menores de 8 años (<a href=\"https://turismorocha.gub.uy/atractivos/faros/faro-de-cabo-polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">mira los horarios del faro</a>).",
+     "depois": "el faro se puede visitar de día."
+    },
+    {
+     "antes": "128 habitantes en el censo de 2023; 95 en el de 2011",
+     "depois": "unos 70 (Ministerio de Ambiente); 95 en el censo de 2011"
+    }
+   ]
+  },
+  {
+   "id": "6b26a4d5148ae582fbce499d",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "cabo-polonio",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "9e7f1256f8f6035a0267e6675a87fc41ed50c8346f693d97e55013b36ee30c57",
+    "atualizado-em": "3a2d27cc44bff8dedf177c965c485871b5f017f16d4ce76827ee9aac1a22c6c9"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-24T15:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gub.uy/ministerio-interior/comunicacion/noticias/policia-rocha-informa-sus-telefonos-contacto\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Police de Rocha : urgences 911, sans préfixe (17/8/2026)</a></p><p class=\"dw-small\"><a href=\"https://turismorocha.gub.uy/atractivos/aventuras/caminata-al-cerro-de-la-buena-vista-desde-barra-de-valizas\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo Rocha : la traversée du ruisseau Valizas</a></p><p class=\"dw-small\"><a href=\"https://turismorocha.gub.uy/horarios-cabo-polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo Rocha : horaires et prix du camion et du parking</a></p><p class=\"dw-small\"><a href=\"https://turismorocha.gub.uy/atractivos/faros/faro-de-cabo-polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo Rocha : visite du phare</a></p><p class=\"dw-small\"><a href=\"https://turismorocha.gub.uy/destinos/cabo-polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo Rocha : Cabo Polonio (sans eau courante)</a></p><p class=\"dw-small\"><a href=\"https://impo.com.uy/bases/resoluciones-mvotma/SN20190220001-2019/8\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">IMPO : plan de gestion, art. 8.3 (zone de protection des lions de mer)</a></p><p class=\"dw-small\"><a href=\"https://www.gub.uy/ministerio-ambiente/politicas-y-gestion/hacer-frente-animal-enfermo\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Ministère de l’Environnement de l’Uruguay : animal sauvage malade ou mort (14/9/2023)</a></p><p class=\"dw-small\"><a href=\"https://www.gub.uy/sistema-nacional-emergencias/comunicacion/publicaciones/preguntas-frecuentes-sobre-ahogamientos\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Système national d’urgence de l’Uruguay : les drapeaux des plages</a></p><p class=\"dw-small\"><a href=\"https://www.citypopulation.de/en/uruguay/towns/rocha/14928__cabo_polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">City Population, d’après l’INE : 128 habitants en 2023, 95 en 2011</a></p><p class=\"dw-small\"><a href=\"https://szu.org.uy/lista-de-especies-reptiles/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Société zoologique de l’Uruguay : liste des reptiles (tortuga de canaleta)</a></p><p class=\"dw-small\">Photo : Wikimedia Commons, avec auteur",
+     "depois": "<p class=\"dw-small\">Photo : Wikimedia Commons, avec auteur"
+    },
+    {
+     "antes": "(espèces)",
+     "depois": "(espèces, environ 70 habitants)"
+    },
+    {
+     "antes": "Avis et règles de sécurité vérifiés le 24 décembre 2026. Urgences, traversée du ruisseau, camion, phare, habitants, drapeaux, eau et faune revus le 31 décembre 2026.",
+     "depois": "Avis et règles de sécurité vérifiés le 24 décembre 2026."
+    },
+    {
+     "antes": "comme le crapaud de Darwin et la tortue d’eau douce Acanthochelys spixii, appelée sur place tortuga de canaleta, et des",
+     "depois": "comme le crapaud de Darwin et la tortue luth, et des"
+    },
+    {
+     "antes": "Appelez directement, sans préfixe, ou utilisez l’application 911.",
+     "depois": "Si l’appel ne passe pas, essayez le 02911."
+    },
+    {
+     "antes": "emportez eau potable, chapeau et crème solaire, et ne vous égarez pas dans le brouillard. Le village n’a pas d’eau courante, selon l’office de tourisme de Rocha.",
+     "depois": "emportez eau, chapeau et crème solaire, et ne vous égarez pas dans le brouillard."
+    },
+    {
+     "antes": "vert, baignade possible, mais le risque ne disparaît pas. Noir avec un éclair blanc : quittez la plage, il y a un orage. Rouge avec une croix verte : baignade interdite pour risque sanitaire. Petit drapeau rouge au bord de l’eau : rochers immergés ou courant de retour, n’entrez pas là. Sans sauveteur, restez hors de l’eau.",
+     "depois": "vert, baignade possible. Sans sauveteur, restez hors de l’eau."
+    },
+    {
+     "antes": "défendent leurs petits. Il est interdit d’entrer dans leur zone de protection, pour les visiteurs comme pour les animaux de compagnie. Ne touchez pas, ne nourrissez pas et n’essayez pas de secourir un animal sauvage, même malade ou mort.",
+     "depois": "défendent leurs petits. Ne les nourrissez pas."
+    },
+    {
+     "antes": "par personne, et le parking 350 pesos par jour pour une voiture. Les enfants jusqu’à 5 ans inclus ne paient pas le trajet.",
+     "depois": "par personne, gratuit pour les moins de 5 ans, et le parking 350 pesos par jour pour une voiture."
+    },
+    {
+     "antes": "en 20 à 30 minutes, à heures fixes (<a href=\"https://turismorocha.gub.uy/horarios-cabo-polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">voir le tableau des horaires</a>).",
+     "depois": "en une trentaine de minutes, à heures fixes."
+    },
+    {
+     "antes": "traverser le ruisseau Valizas. Ne le traversez pas à la nage : cela peut être très dangereux. Prenez une des barques sur place et demandez au village comment passer ce jour-là.",
+     "depois": "traverser le ruisseau Valizas : demandez au village comment passer ce jour-là."
+    },
+    {
+     "antes": "Emportez de l’eau potable et partez, idéalement, avec quelqu’un qui connaît le chemin.",
+     "depois": "Emportez de l’eau et, idéalement, quelqu’un qui connaît le chemin."
+    },
+    {
+     "antes": "Observez-les de loin, sans descendre jusqu’à eux : il est interdit d’entrer dans leur zone de protection.",
+     "depois": "Observez-les de loin, sans descendre jusqu’à eux."
+    },
+    {
+     "antes": "le phare se visite. Selon l’office de tourisme de Rocha, il ouvre du jeudi au dimanche, de 10 h à 13 h et de 14 h à 17 h ; il est interdit aux moins de 8 ans (<a href=\"https://turismorocha.gub.uy/atractivos/faros/faro-de-cabo-polonio\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">voir les horaires du phare</a>).",
+     "depois": "le phare se visite de jour."
+    },
+    {
+     "antes": "128 habitants au recensement de 2023 ; 95 à celui de 2011",
+     "depois": "environ 70 (ministère de l’Environnement) ; 95 au recensement de 2011"
+    }
+   ]
+  }
+ ]
+}
