@@ -1,0 +1,242 @@
+[
+{
+"slug": "alexander-von-humboldt",
+"lingua": "fr",
+"de": "https://pt.wikipedia.org/wiki/Alexander_von_Humboldt",
+"para": "https://fr.wikipedia.org/wiki/Alexander_von_Humboldt",
+"texto": "Alexander von Humboldt sur Wikipédia",
+"prova": "site: expedicoes/humboldt-bonpland-americas"
+},
+{
+"slug": "adrien-de-gerlache",
+"lingua": "fr",
+"de": "https://pt.wikipedia.org/wiki/Adrien_de_Gerlache",
+"para": "https://fr.wikipedia.org/wiki/Adrien_de_Gerlache",
+"texto": "Adrien de Gerlache sur Wikipédia",
+"prova": "site: expedicoes/belgica-expedition"
+},
+{
+"slug": "christopher-columbus",
+"lingua": "es",
+"de": "https://pt.wikipedia.org/wiki/Cristóvão_Colombo",
+"para": "https://es.wikipedia.org/wiki/Crist%C3%B3bal_Col%C3%B3n",
+"texto": "Cristóbal Colón en Wikipedia",
+"prova": "site: expedicoes/columbus-first-voyage"
+},
+{
+"slug": "christopher-columbus",
+"lingua": "en",
+"de": "https://pt.wikipedia.org/wiki/Cristóvão_Colombo",
+"para": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+"texto": "Christopher Columbus on Wikipedia",
+"prova": "site: expedicoes/columbus-first-voyage"
+},
+{
+"slug": "john-franklin",
+"lingua": "en",
+"de": "https://pt.wikipedia.org/wiki/John_Franklin",
+"para": "https://en.wikipedia.org/wiki/John_Franklin",
+"texto": "John Franklin on Wikipedia",
+"prova": "site: expedicoes/franklin-lost-expedition"
+},
+{
+"slug": "john-franklin",
+"lingua": "es",
+"de": "https://pt.wikipedia.org/wiki/John_Franklin",
+"para": "https://es.wikipedia.org/wiki/John_Franklin",
+"texto": "John Franklin en Wikipedia",
+"prova": "site: expedicoes/franklin-lost-expedition"
+},
+{
+"slug": "marco-polo",
+"lingua": "en",
+"de": "https://pt.wikipedia.org/wiki/Marco_Polo",
+"para": "https://en.wikipedia.org/wiki/Marco_Polo",
+"texto": "Marco Polo on Wikipedia",
+"prova": "site: destinos/venice, expedicoes/marco-polo-travels"
+},
+{
+"slug": "marco-polo",
+"lingua": "es",
+"de": "https://pt.wikipedia.org/wiki/Marco_Polo",
+"para": "https://es.wikipedia.org/wiki/Marco_Polo",
+"texto": "Marco Polo en Wikipedia",
+"prova": "site: expedicoes/marco-polo-travels"
+},
+{
+"slug": "henry-walter-bates",
+"lingua": "en",
+"de": "https://pt.wikipedia.org/wiki/Henry_Walter_Bates",
+"para": "https://en.wikipedia.org/wiki/Henry_Walter_Bates",
+"texto": "Henry Walter Bates on Wikipedia",
+"prova": "site: destinos/manaus-meeting-of-waters"
+},
+{
+"slug": "villas-boas-brothers",
+"lingua": "es",
+"de": "https://pt.wikipedia.org/wiki/Irm%C3%A3os_Villas-B%C3%B4as",
+"para": "https://es.wikipedia.org/wiki/Hermanos_Villas-B%C3%B4as",
+"texto": "Hermanos Villas-Bôas en Wikipedia",
+"prova": "site: expedicoes/roncador-xingu-expedition"
+},
+{
+"slug": "villas-boas-brothers",
+"lingua": "en",
+"de": "https://pt.wikipedia.org/wiki/Irm%C3%A3os_Villas-B%C3%B4as",
+"para": "https://en.wikipedia.org/wiki/Villas-B%C3%B4as_brothers",
+"texto": "Villas-Bôas brothers on Wikipedia",
+"prova": "site: expedicoes/roncador-xingu-expedition"
+},
+{
+"slug": "alexander-von-humboldt",
+"lingua": "en",
+"de": "https://pt.wikipedia.org/wiki/Alexander_von_Humboldt",
+"para": "https://en.wikipedia.org/wiki/Alexander_von_Humboldt",
+"texto": "Alexander von Humboldt on Wikipedia",
+"prova": "site: expedicoes/humboldt-bonpland-americas"
+},
+{
+"slug": "alexander-von-humboldt",
+"lingua": "es",
+"de": "https://pt.wikipedia.org/wiki/Alexander_von_Humboldt",
+"para": "https://es.wikipedia.org/wiki/Alexander_von_Humboldt",
+"texto": "Alexander von Humboldt en Wikipedia",
+"prova": "site: expedicoes/humboldt-bonpland-americas"
+},
+{
+"slug": "francisco-de-orellana",
+"lingua": "en",
+"de": "https://pt.wikipedia.org/wiki/Francisco_de_Orellana",
+"para": "https://en.wikipedia.org/wiki/Francisco_de_Orellana",
+"texto": "Francisco de Orellana on Wikipedia",
+"prova": "site: expedicoes/orellana-amazon-expedition"
+},
+{
+"slug": "francisco-de-orellana",
+"lingua": "es",
+"de": "https://pt.wikipedia.org/wiki/Francisco_de_Orellana",
+"para": "https://es.wikipedia.org/wiki/Francisco_de_Orellana",
+"texto": "Francisco de Orellana en Wikipedia",
+"prova": "site: expedicoes/orellana-amazon-expedition"
+},
+{
+"slug": "robert-peary",
+"lingua": "en",
+"de": "https://pt.wikipedia.org/wiki/Robert_Peary",
+"para": "https://en.wikipedia.org/wiki/Robert_Peary",
+"texto": "Robert Peary on Wikipedia",
+"prova": "busca 31/12/2026"
+},
+{
+"slug": "pedro-teixeira",
+"lingua": "en",
+"de": "https://pt.wikipedia.org/wiki/Pedro_Teixeira_(explorador)",
+"para": "https://en.wikipedia.org/wiki/Pedro_Teixeira",
+"texto": "Pedro Teixeira on Wikipedia",
+"prova": "site: expedicoes/pedro-teixeira-amazon-expedition"
+},
+{
+"slug": "pedro-teixeira",
+"lingua": "es",
+"de": "https://pt.wikipedia.org/wiki/Pedro_Teixeira_(explorador)",
+"para": "https://es.wikipedia.org/wiki/Pedro_Teixeira",
+"texto": "Pedro Teixeira en Wikipedia",
+"prova": "site: expedicoes/pedro-teixeira-amazon-expedition"
+},
+{
+"slug": "ibn-battuta",
+"lingua": "en",
+"de": "https://pt.wikipedia.org/wiki/Ibn_Battuta",
+"para": "https://en.wikipedia.org/wiki/Ibn_Battuta",
+"texto": "Ibn Battuta on Wikipedia",
+"prova": "site: expedicoes/ibn-battuta-travels"
+},
+{
+"slug": "ibn-battuta",
+"lingua": "es",
+"de": "https://pt.wikipedia.org/wiki/Ibn_Battuta",
+"para": "https://es.wikipedia.org/wiki/Ibn_Battuta",
+"texto": "Ibn Battuta en Wikipedia",
+"prova": "site: expedicoes/ibn-battuta-travels"
+},
+{
+"slug": "pedro-alvares-cabral",
+"lingua": "en",
+"de": "https://pt.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral",
+"para": "https://en.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral",
+"texto": "Pedro Álvares Cabral on Wikipedia",
+"prova": "site: expedicoes/cabral-armada-1500"
+},
+{
+"slug": "pedro-alvares-cabral",
+"lingua": "es",
+"de": "https://pt.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral",
+"para": "https://es.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral",
+"texto": "Pedro Álvares Cabral en Wikipedia",
+"prova": "site: expedicoes/cabral-armada-1500"
+},
+{
+"slug": "james-cook",
+"lingua": "es",
+"de": "https://pt.wikipedia.org/wiki/James_Cook",
+"para": "https://es.wikipedia.org/wiki/James_Cook",
+"texto": "James Cook en Wikipedia",
+"prova": "site: expedicoes/cook-endeavour-voyage"
+},
+{
+"slug": "douglas-mawson",
+"lingua": "es",
+"de": "https://pt.wikipedia.org/wiki/Douglas_Mawson",
+"para": "https://es.wikipedia.org/wiki/Douglas_Mawson",
+"texto": "Douglas Mawson en Wikipedia",
+"prova": "site: expedicoes/australasian-antarctic-expedition"
+},
+{
+"slug": "douglas-mawson",
+"lingua": "en",
+"de": "https://pt.wikipedia.org/wiki/Douglas_Mawson",
+"para": "https://en.wikipedia.org/wiki/Douglas_Mawson",
+"texto": "Douglas Mawson on Wikipedia",
+"prova": "site: expedicoes/australasian-antarctic-expedition"
+},
+{
+"slug": "stephen-bishop",
+"lingua": "en",
+"de": "https://pt.wikipedia.org/wiki/Parque_Nacional_de_Mammoth_Cave",
+"para": "https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park",
+"texto": "Mammoth Cave National Park on Wikipedia",
+"prova": "site: destinos/mammoth-cave"
+},
+{
+"slug": "robert-falcon-scott",
+"lingua": "en",
+"de": "https://pt.wikipedia.org/wiki/Robert_Falcon_Scott",
+"para": "https://en.wikipedia.org/wiki/Robert_Falcon_Scott",
+"texto": "Robert Falcon Scott on Wikipedia",
+"prova": "site: destinos/scott-shackleton-huts-ross-island, expedicoes/terra-nova-expedition"
+},
+{
+"slug": "knud-rasmussen",
+"lingua": "en",
+"de": "https://pt.wikipedia.org/wiki/Knud_Rasmussen",
+"para": "https://en.wikipedia.org/wiki/Knud_Rasmussen",
+"texto": "Knud Rasmussen on Wikipedia",
+"prova": "site: expedicoes/fifth-thule-expedition"
+},
+{
+"slug": "knud-rasmussen",
+"lingua": "es",
+"de": "https://pt.wikipedia.org/wiki/Knud_Rasmussen",
+"para": "https://es.wikipedia.org/wiki/Knud_Rasmussen",
+"texto": "Knud Rasmussen en Wikipedia",
+"prova": "site: expedicoes/fifth-thule-expedition"
+},
+{
+"slug": "matthew-henson",
+"lingua": "en",
+"de": "https://pt.wikipedia.org/wiki/Matthew_Henson",
+"para": "https://en.wikipedia.org/wiki/Matthew_Henson",
+"texto": "Matthew Henson on Wikipedia",
+"prova": "busca 31/12/2026"
+}
+]

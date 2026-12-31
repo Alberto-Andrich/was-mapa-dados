@@ -1,0 +1,926 @@
+[
+{
+"colecao": "exploradores",
+"slug": "alberto-santos-dumont",
+"lingua": "fr",
+"texto": "Alberto Santos-Dumont sur Wikipédia",
+"link_atual": "https://pt.wikipedia.org/wiki/Alberto_Santos_Dumont"
+},
+{
+"colecao": "exploradores",
+"slug": "amelia-earhart",
+"lingua": "fr",
+"texto": "Amelia Earhart sur Wikipédia",
+"link_atual": "https://pt.wikipedia.org/wiki/Amelia_Earhart"
+},
+{
+"colecao": "exploradores",
+"slug": "alfred-russel-wallace",
+"lingua": "fr",
+"texto": "Alfred Russel Wallace sur Wikipédia",
+"link_atual": "https://pt.wikipedia.org/wiki/Alfred_Russel_Wallace"
+},
+{
+"colecao": "exploradores",
+"slug": "abel-tasman",
+"lingua": "fr",
+"texto": "Abel Tasman sur Wikipédia",
+"link_atual": "https://pt.wikipedia.org/wiki/Abel_Tasman"
+},
+{
+"colecao": "exploradores",
+"slug": "francisco-moreno",
+"lingua": "pt",
+"texto": "Francisco Pascasio Moreno na Wikipédia",
+"link_atual": "https://es.wikipedia.org/wiki/Francisco_Pascasio_Moreno"
+},
+{
+"colecao": "exploradores",
+"slug": "ella-maillart",
+"lingua": "es",
+"texto": "Ella Maillart en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Ella_Maillart"
+},
+{
+"colecao": "exploradores",
+"slug": "ella-maillart",
+"lingua": "en",
+"texto": "Ella Maillart on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Ella_Maillart"
+},
+{
+"colecao": "exploradores",
+"slug": "alberto-santos-dumont",
+"lingua": "en",
+"texto": "Alberto Santos-Dumont on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Alberto_Santos_Dumont"
+},
+{
+"colecao": "exploradores",
+"slug": "alberto-santos-dumont",
+"lingua": "es",
+"texto": "Alberto Santos-Dumont en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Alberto_Santos_Dumont"
+},
+{
+"colecao": "exploradores",
+"slug": "candido-rondon",
+"lingua": "en",
+"texto": "Cândido Rondon on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/C%C3%A2ndido_Rondon"
+},
+{
+"colecao": "exploradores",
+"slug": "candido-rondon",
+"lingua": "es",
+"texto": "Cândido Rondon en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/C%C3%A2ndido_Rondon"
+},
+{
+"colecao": "exploradores",
+"slug": "vasco-nunez-de-balboa",
+"lingua": "es",
+"texto": "Vasco Núñez de Balboa en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Vasco_Núñez_de_Balboa"
+},
+{
+"colecao": "exploradores",
+"slug": "vasco-nunez-de-balboa",
+"lingua": "en",
+"texto": "Vasco Núñez de Balboa on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Vasco_Núñez_de_Balboa"
+},
+{
+"colecao": "exploradores",
+"slug": "charles-lindbergh",
+"lingua": "es",
+"texto": "Charles Lindbergh en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Charles_Lindbergh"
+},
+{
+"colecao": "exploradores",
+"slug": "charles-lindbergh",
+"lingua": "en",
+"texto": "Charles Lindbergh on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Charles_Lindbergh"
+},
+{
+"colecao": "exploradores",
+"slug": "juan-rodriguez-cabrillo",
+"lingua": "es",
+"texto": "Juan Rodríguez Cabrillo en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/João_Rodrigues_Cabrilho"
+},
+{
+"colecao": "exploradores",
+"slug": "juan-rodriguez-cabrillo",
+"lingua": "en",
+"texto": "Juan Rodríguez Cabrillo on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/João_Rodrigues_Cabrilho"
+},
+{
+"colecao": "exploradores",
+"slug": "thor-heyerdahl",
+"lingua": "es",
+"texto": "Thor Heyerdahl en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Thor_Heyerdahl"
+},
+{
+"colecao": "exploradores",
+"slug": "thor-heyerdahl",
+"lingua": "en",
+"texto": "Thor Heyerdahl on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Thor_Heyerdahl"
+},
+{
+"colecao": "exploradores",
+"slug": "junko-tabei",
+"lingua": "es",
+"texto": "Junko Tabei en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Junko_Tabei"
+},
+{
+"colecao": "exploradores",
+"slug": "junko-tabei",
+"lingua": "en",
+"texto": "Junko Tabei on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Junko_Tabei"
+},
+{
+"colecao": "exploradores",
+"slug": "abel-tasman",
+"lingua": "en",
+"texto": "Abel Tasman on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Abel_Tasman"
+},
+{
+"colecao": "exploradores",
+"slug": "abel-tasman",
+"lingua": "es",
+"texto": "Abel Tasman en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Abel_Tasman"
+},
+{
+"colecao": "exploradores",
+"slug": "wanda-rutkiewicz",
+"lingua": "en",
+"texto": "Wanda Rutkiewicz on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Wanda_Rutkiewicz"
+},
+{
+"colecao": "exploradores",
+"slug": "wanda-rutkiewicz",
+"lingua": "es",
+"texto": "Wanda Rutkiewicz en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Wanda_Rutkiewicz"
+},
+{
+"colecao": "exploradores",
+"slug": "henri-coudreau",
+"lingua": "es",
+"texto": "Henri Coudreau en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Henri_Coudreau"
+},
+{
+"colecao": "exploradores",
+"slug": "henri-coudreau",
+"lingua": "en",
+"texto": "Henri Coudreau on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Henri_Coudreau"
+},
+{
+"colecao": "exploradores",
+"slug": "sydney-possuelo",
+"lingua": "es",
+"texto": "Sydney Possuelo en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Sydney_Possuelo"
+},
+{
+"colecao": "exploradores",
+"slug": "sydney-possuelo",
+"lingua": "en",
+"texto": "Sydney Possuelo on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Sydney_Possuelo"
+},
+{
+"colecao": "exploradores",
+"slug": "francis-drake",
+"lingua": "en",
+"texto": "Francis Drake on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Francis_Drake"
+},
+{
+"colecao": "exploradores",
+"slug": "francis-drake",
+"lingua": "es",
+"texto": "Francis Drake en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Francis_Drake"
+},
+{
+"colecao": "exploradores",
+"slug": "reinhold-messner",
+"lingua": "en",
+"texto": "Reinhold Messner on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Reinhold_Messner"
+},
+{
+"colecao": "exploradores",
+"slug": "reinhold-messner",
+"lingua": "es",
+"texto": "Reinhold Messner en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Reinhold_Messner"
+},
+{
+"colecao": "exploradores",
+"slug": "henry-walter-bates",
+"lingua": "es",
+"texto": "Henry Walter Bates en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Henry_Walter_Bates"
+},
+{
+"colecao": "exploradores",
+"slug": "walter-bonatti",
+"lingua": "en",
+"texto": "Walter Bonatti on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Walter_Bonatti"
+},
+{
+"colecao": "exploradores",
+"slug": "walter-bonatti",
+"lingua": "es",
+"texto": "Walter Bonatti en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Walter_Bonatti"
+},
+{
+"colecao": "exploradores",
+"slug": "willem-barentsz",
+"lingua": "en",
+"texto": "Willem Barentsz on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Willem_Barentsz"
+},
+{
+"colecao": "exploradores",
+"slug": "willem-barentsz",
+"lingua": "es",
+"texto": "Willem Barentsz en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Willem_Barentsz"
+},
+{
+"colecao": "exploradores",
+"slug": "wilfred-thesiger",
+"lingua": "es",
+"texto": "Wilfred Thesiger en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Wilfred_Thesiger"
+},
+{
+"colecao": "exploradores",
+"slug": "wilfred-thesiger",
+"lingua": "en",
+"texto": "Wilfred Thesiger on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Wilfred_Thesiger"
+},
+{
+"colecao": "exploradores",
+"slug": "richard-spruce",
+"lingua": "en",
+"texto": "Richard Spruce on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Richard_Spruce"
+},
+{
+"colecao": "exploradores",
+"slug": "richard-spruce",
+"lingua": "es",
+"texto": "Richard Spruce en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Richard_Spruce"
+},
+{
+"colecao": "exploradores",
+"slug": "jane-goodall",
+"lingua": "en",
+"texto": "Jane Goodall on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Jane_Goodall"
+},
+{
+"colecao": "exploradores",
+"slug": "jane-goodall",
+"lingua": "es",
+"texto": "Jane Goodall en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Jane_Goodall"
+},
+{
+"colecao": "exploradores",
+"slug": "alfred-russel-wallace",
+"lingua": "es",
+"texto": "Alfred Russel Wallace en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Alfred_Russel_Wallace"
+},
+{
+"colecao": "exploradores",
+"slug": "alfred-russel-wallace",
+"lingua": "en",
+"texto": "Alfred Russel Wallace on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Alfred_Russel_Wallace"
+},
+{
+"colecao": "exploradores",
+"slug": "ferdinand-magellan",
+"lingua": "es",
+"texto": "Fernando de Magallanes en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Fern%C3%A3o_de_Magalh%C3%A3es"
+},
+{
+"colecao": "exploradores",
+"slug": "ferdinand-magellan",
+"lingua": "en",
+"texto": "Ferdinand Magellan on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Fern%C3%A3o_de_Magalh%C3%A3es"
+},
+{
+"colecao": "exploradores",
+"slug": "auguste-piccard",
+"lingua": "en",
+"texto": "Auguste Piccard on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Auguste_Piccard"
+},
+{
+"colecao": "exploradores",
+"slug": "auguste-piccard",
+"lingua": "es",
+"texto": "Auguste Piccard en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Auguste_Piccard"
+},
+{
+"colecao": "exploradores",
+"slug": "amyr-klink",
+"lingua": "en",
+"texto": "Amyr Klink on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Amyr_Klink"
+},
+{
+"colecao": "exploradores",
+"slug": "amyr-klink",
+"lingua": "es",
+"texto": "Amyr Klink en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Amyr_Klink"
+},
+{
+"colecao": "exploradores",
+"slug": "mary-kingsley",
+"lingua": "es",
+"texto": "Mary Kingsley en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Mary_Kingsley"
+},
+{
+"colecao": "exploradores",
+"slug": "mary-kingsley",
+"lingua": "en",
+"texto": "Mary Kingsley on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Mary_Kingsley"
+},
+{
+"colecao": "exploradores",
+"slug": "john-hanning-speke",
+"lingua": "en",
+"texto": "John Hanning Speke on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/John_Hanning_Speke"
+},
+{
+"colecao": "exploradores",
+"slug": "john-hanning-speke",
+"lingua": "es",
+"texto": "John Hanning Speke en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/John_Hanning_Speke"
+},
+{
+"colecao": "exploradores",
+"slug": "robert-peary",
+"lingua": "es",
+"texto": "Robert Peary en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Robert_Peary"
+},
+{
+"colecao": "exploradores",
+"slug": "carl-von-martius",
+"lingua": "en",
+"texto": "Martius on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Carl_Friedrich_Philipp_von_Martius"
+},
+{
+"colecao": "exploradores",
+"slug": "carl-von-martius",
+"lingua": "es",
+"texto": "Martius en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Carl_Friedrich_Philipp_von_Martius"
+},
+{
+"colecao": "exploradores",
+"slug": "isabelle-eberhardt",
+"lingua": "en",
+"texto": "Isabelle Eberhardt on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Isabelle_Eberhardt"
+},
+{
+"colecao": "exploradores",
+"slug": "isabelle-eberhardt",
+"lingua": "es",
+"texto": "Isabelle Eberhardt en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Isabelle_Eberhardt"
+},
+{
+"colecao": "exploradores",
+"slug": "hernando-de-soto",
+"lingua": "es",
+"texto": "Hernando de Soto en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Hernando_de_Soto"
+},
+{
+"colecao": "exploradores",
+"slug": "hernando-de-soto",
+"lingua": "en",
+"texto": "Hernando de Soto on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Hernando_de_Soto"
+},
+{
+"colecao": "exploradores",
+"slug": "yuri-gagarin",
+"lingua": "es",
+"texto": "Yuri Gagarin en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Iuri_Gagarin"
+},
+{
+"colecao": "exploradores",
+"slug": "yuri-gagarin",
+"lingua": "en",
+"texto": "Yuri Gagarin on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Iuri_Gagarin"
+},
+{
+"colecao": "exploradores",
+"slug": "amerigo-vespucci",
+"lingua": "en",
+"texto": "Amerigo Vespucci on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Américo_Vespúcio"
+},
+{
+"colecao": "exploradores",
+"slug": "amerigo-vespucci",
+"lingua": "es",
+"texto": "Américo Vespucio en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Américo_Vespúcio"
+},
+{
+"colecao": "exploradores",
+"slug": "percy-fawcett",
+"lingua": "es",
+"texto": "Percy Fawcett en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Percy_Fawcett"
+},
+{
+"colecao": "exploradores",
+"slug": "percy-fawcett",
+"lingua": "en",
+"texto": "Percy Fawcett on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Percy_Fawcett"
+},
+{
+"colecao": "exploradores",
+"slug": "gaspar-corte-real",
+"lingua": "en",
+"texto": "Gaspar Corte-Real on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Gaspar_Corte-Real"
+},
+{
+"colecao": "exploradores",
+"slug": "gaspar-corte-real",
+"lingua": "es",
+"texto": "Gaspar Corte-Real en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Gaspar_Corte-Real"
+},
+{
+"colecao": "exploradores",
+"slug": "sylvia-earle",
+"lingua": "en",
+"texto": "Sylvia Earle on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Sylvia_Earle"
+},
+{
+"colecao": "exploradores",
+"slug": "sylvia-earle",
+"lingua": "es",
+"texto": "Sylvia Earle en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Sylvia_Earle"
+},
+{
+"colecao": "exploradores",
+"slug": "augusto-ruschi",
+"lingua": "es",
+"texto": "Augusto Ruschi en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Augusto_Ruschi"
+},
+{
+"colecao": "exploradores",
+"slug": "augusto-ruschi",
+"lingua": "en",
+"texto": "Augusto Ruschi on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Augusto_Ruschi"
+},
+{
+"colecao": "exploradores",
+"slug": "gertrude-bell",
+"lingua": "en",
+"texto": "Gertrude Bell on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Gertrude_Bell"
+},
+{
+"colecao": "exploradores",
+"slug": "gertrude-bell",
+"lingua": "es",
+"texto": "Gertrude Bell en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Gertrude_Bell"
+},
+{
+"colecao": "exploradores",
+"slug": "john-cabot",
+"lingua": "en",
+"texto": "John Cabot on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/João_Caboto"
+},
+{
+"colecao": "exploradores",
+"slug": "john-cabot",
+"lingua": "es",
+"texto": "Juan Caboto en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/João_Caboto"
+},
+{
+"colecao": "exploradores",
+"slug": "amelia-earhart",
+"lingua": "en",
+"texto": "Amelia Earhart on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Amelia_Earhart"
+},
+{
+"colecao": "exploradores",
+"slug": "amelia-earhart",
+"lingua": "es",
+"texto": "Amelia Earhart en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Amelia_Earhart"
+},
+{
+"colecao": "exploradores",
+"slug": "zheng-he",
+"lingua": "en",
+"texto": "Zheng He on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Zheng_He"
+},
+{
+"colecao": "exploradores",
+"slug": "zheng-he",
+"lingua": "es",
+"texto": "Zheng He en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Zheng_He"
+},
+{
+"colecao": "exploradores",
+"slug": "juan-sebastian-elcano",
+"lingua": "es",
+"texto": "Juan Sebastián Elcano en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Juan_Sebastián_Elcano"
+},
+{
+"colecao": "exploradores",
+"slug": "juan-sebastian-elcano",
+"lingua": "en",
+"texto": "Juan Sebastián Elcano on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Juan_Sebastián_Elcano"
+},
+{
+"colecao": "exploradores",
+"slug": "richard-byrd",
+"lingua": "en",
+"texto": "Richard Byrd on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Richard_E._Byrd"
+},
+{
+"colecao": "exploradores",
+"slug": "richard-byrd",
+"lingua": "es",
+"texto": "Richard Byrd en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Richard_E._Byrd"
+},
+{
+"colecao": "exploradores",
+"slug": "james-cook",
+"lingua": "en",
+"texto": "James Cook on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/James_Cook"
+},
+{
+"colecao": "exploradores",
+"slug": "fernao-mendes-pinto",
+"lingua": "en",
+"texto": "Fernão Mendes Pinto on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Fernão_Mendes_Pinto"
+},
+{
+"colecao": "exploradores",
+"slug": "fernao-mendes-pinto",
+"lingua": "es",
+"texto": "Fernão Mendes Pinto en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Fernão_Mendes_Pinto"
+},
+{
+"colecao": "exploradores",
+"slug": "pero-da-covilha",
+"lingua": "en",
+"texto": "Pero da Covilhã on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Pero_da_Covilhã"
+},
+{
+"colecao": "exploradores",
+"slug": "pero-da-covilha",
+"lingua": "es",
+"texto": "Pero da Covilhã en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Pero_da_Covilhã"
+},
+{
+"colecao": "exploradores",
+"slug": "richard-burton",
+"lingua": "es",
+"texto": "Richard Francis Burton en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Richard_Francis_Burton"
+},
+{
+"colecao": "exploradores",
+"slug": "richard-burton",
+"lingua": "en",
+"texto": "Richard Francis Burton on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Richard_Francis_Burton"
+},
+{
+"colecao": "exploradores",
+"slug": "ernest-shackleton",
+"lingua": "en",
+"texto": "Ernest Shackleton on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Ernest_Shackleton"
+},
+{
+"colecao": "exploradores",
+"slug": "ernest-shackleton",
+"lingua": "es",
+"texto": "Ernest Shackleton en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Ernest_Shackleton"
+},
+{
+"colecao": "exploradores",
+"slug": "bartolomeu-dias",
+"lingua": "es",
+"texto": "Bartolomé Díaz en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Bartolomeu_Dias"
+},
+{
+"colecao": "exploradores",
+"slug": "bartolomeu-dias",
+"lingua": "en",
+"texto": "Bartolomeu Dias on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Bartolomeu_Dias"
+},
+{
+"colecao": "exploradores",
+"slug": "vasco-da-gama",
+"lingua": "es",
+"texto": "Vasco da Gama en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Vasco_da_Gama"
+},
+{
+"colecao": "exploradores",
+"slug": "vasco-da-gama",
+"lingua": "en",
+"texto": "Vasco da Gama on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Vasco_da_Gama"
+},
+{
+"colecao": "exploradores",
+"slug": "neil-armstrong",
+"lingua": "en",
+"texto": "Neil Armstrong on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Neil_Armstrong"
+},
+{
+"colecao": "exploradores",
+"slug": "neil-armstrong",
+"lingua": "es",
+"texto": "Neil Armstrong en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Neil_Armstrong"
+},
+{
+"colecao": "exploradores",
+"slug": "jacques-cartier",
+"lingua": "en",
+"texto": "Jacques Cartier on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Jacques_Cartier"
+},
+{
+"colecao": "exploradores",
+"slug": "jacques-cartier",
+"lingua": "es",
+"texto": "Jacques Cartier en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Jacques_Cartier"
+},
+{
+"colecao": "exploradores",
+"slug": "stephen-bishop",
+"lingua": "es",
+"texto": "Parque Nacional de Mammoth Cave en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Parque_Nacional_de_Mammoth_Cave"
+},
+{
+"colecao": "exploradores",
+"slug": "robert-falcon-scott",
+"lingua": "es",
+"texto": "Robert Falcon Scott en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Robert_Falcon_Scott"
+},
+{
+"colecao": "exploradores",
+"slug": "prince-henry-the-navigator",
+"lingua": "es",
+"texto": "Enrique el Navegante en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Infante_D._Henrique"
+},
+{
+"colecao": "exploradores",
+"slug": "prince-henry-the-navigator",
+"lingua": "en",
+"texto": "Prince Henry the Navigator on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Infante_D._Henrique"
+},
+{
+"colecao": "exploradores",
+"slug": "henry-morton-stanley",
+"lingua": "es",
+"texto": "Henry Morton Stanley en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Henry_Morton_Stanley"
+},
+{
+"colecao": "exploradores",
+"slug": "henry-morton-stanley",
+"lingua": "en",
+"texto": "Henry Morton Stanley on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Henry_Morton_Stanley"
+},
+{
+"colecao": "exploradores",
+"slug": "jacques-cousteau",
+"lingua": "en",
+"texto": "Jacques-Yves Cousteau on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Jacques-Yves_Cousteau"
+},
+{
+"colecao": "exploradores",
+"slug": "jacques-cousteau",
+"lingua": "es",
+"texto": "Jacques-Yves Cousteau en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Jacques-Yves_Cousteau"
+},
+{
+"colecao": "exploradores",
+"slug": "borge-ousland",
+"lingua": "en",
+"texto": "Børge Ousland on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/B%C3%B8rge_Ousland"
+},
+{
+"colecao": "exploradores",
+"slug": "borge-ousland",
+"lingua": "es",
+"texto": "Børge Ousland en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/B%C3%B8rge_Ousland"
+},
+{
+"colecao": "exploradores",
+"slug": "matthew-henson",
+"lingua": "es",
+"texto": "Matthew Henson en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Matthew_Henson"
+},
+{
+"colecao": "exploradores",
+"slug": "edouard-alfred-martel",
+"lingua": "en",
+"texto": "Édouard-Alfred Martel on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Édouard-Alfred_Martel"
+},
+{
+"colecao": "exploradores",
+"slug": "edouard-alfred-martel",
+"lingua": "es",
+"texto": "Édouard-Alfred Martel en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Édouard-Alfred_Martel"
+},
+{
+"colecao": "exploradores",
+"slug": "marcos-pontes",
+"lingua": "es",
+"texto": "Marcos Pontes en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Marcos_Pontes"
+},
+{
+"colecao": "exploradores",
+"slug": "marcos-pontes",
+"lingua": "en",
+"texto": "Marcos Pontes on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Marcos_Pontes"
+},
+{
+"colecao": "exploradores",
+"slug": "leif-erikson",
+"lingua": "en",
+"texto": "Leif Erikson on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Leif_Erikson"
+},
+{
+"colecao": "exploradores",
+"slug": "leif-erikson",
+"lingua": "es",
+"texto": "Leif Erikson en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Leif_Erikson"
+},
+{
+"colecao": "exploradores",
+"slug": "umberto-nobile",
+"lingua": "es",
+"texto": "Umberto Nobile en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Umberto_Nobile"
+},
+{
+"colecao": "exploradores",
+"slug": "umberto-nobile",
+"lingua": "en",
+"texto": "Umberto Nobile on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Umberto_Nobile"
+},
+{
+"colecao": "exploradores",
+"slug": "fridtjof-nansen",
+"lingua": "es",
+"texto": "Fridtjof Nansen en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Fridtjof_Nansen"
+},
+{
+"colecao": "exploradores",
+"slug": "fridtjof-nansen",
+"lingua": "en",
+"texto": "Fridtjof Nansen on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Fridtjof_Nansen"
+},
+{
+"colecao": "exploradores",
+"slug": "valentina-tereshkova",
+"lingua": "es",
+"texto": "Valentina Tereshkova en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Valentina_Tereshkova"
+},
+{
+"colecao": "exploradores",
+"slug": "valentina-tereshkova",
+"lingua": "en",
+"texto": "Valentina Tereshkova on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Valentina_Tereshkova"
+},
+{
+"colecao": "exploradores",
+"slug": "david-livingstone",
+"lingua": "es",
+"texto": "David Livingstone en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/David_Livingstone"
+},
+{
+"colecao": "exploradores",
+"slug": "david-livingstone",
+"lingua": "en",
+"texto": "David Livingstone on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/David_Livingstone"
+},
+{
+"colecao": "exploradores",
+"slug": "roald-amundsen",
+"lingua": "en",
+"texto": "Roald Amundsen on Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Roald_Amundsen"
+},
+{
+"colecao": "exploradores",
+"slug": "roald-amundsen",
+"lingua": "es",
+"texto": "Roald Amundsen en Wikipedia",
+"link_atual": "https://pt.wikipedia.org/wiki/Roald_Amundsen"
+},
+{
+"colecao": "expedicoes",
+"slug": "endurance",
+"lingua": "pt",
+"texto": "Expedição Imperial Transantártica na Wikipédia",
+"link_atual": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition"
+}
+]

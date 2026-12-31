@@ -24,6 +24,8 @@ SÓ PREPARAR:
 CONFERIR:
 - [x] Correções dos perfis no espelho: conferidas, sem defeito; busca funciona
 - [x] Passada geral no espelho, cerca de 30 páginas nas 4 línguas (topo em imagem, resto pela estrutura). Pequenos, não mexidos: link "Wikipedia" em português nos exploradores Henson (en) e Peary (es); 2 créditos com texto cru em /news-now; travessão nos títulos de muitos guias; detalhes de pontuação em es e fr
+- [x] Links da Wikipédia em outra língua: 162 perfis (en 77, es 77, fr 6, pt 2). PREPARADO e deixado para JANEIRO: pôr "(in Portuguese)" / "(en portugués)" no texto, como 66 perfis em francês já fazem. Ver `ferramentas/links-wikipedia-2026-12-31/LEIA.md`
+- [ ] Porteiro, fechar 5 formulários antigos: assistente prepara e ensaia numa cópia; só com o sim do Alberto
 - [ ] 6h10: releituras de segurança
 - [ ] Relatório da manhã
 ESPERA O ALBERTO: oficial dos diagramas (aprovados) junto com as correções dos perfis; cartões de perfis fora do ar; Ética (Eduardo); botão de RSS do rodapé.

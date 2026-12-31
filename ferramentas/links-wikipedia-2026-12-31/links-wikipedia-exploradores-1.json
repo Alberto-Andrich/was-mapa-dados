@@ -1,0 +1,486 @@
+{
+"colecao": "6b0837c0a87db1ef502abe95",
+"aviso": "PREPARADA em 31/12/2026, nada gravado. Guia: ferramentas/links-wikipedia-2026-12-31/LEIA.md",
+"itens": [
+{
+"id": "6b0855f60fa0cfdec16a84a3",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "alexander-von-humboldt",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "ad302b2b60e341b6b6c3fd128653cb3d81237cc9e01b1d90c4283c2df7b665b5"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Alexander_von_Humboldt' class='dw-link'>Alexander von Humboldt sur Wikipédia</a>",
+"depois": "<a href='https://fr.wikipedia.org/wiki/Alexander_von_Humboldt' class='dw-link'>Alexander von Humboldt sur Wikipédia</a>"
+}
+]
+},
+{
+"id": "6b08c44d860cb5a9c0afcb6c",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "adrien-de-gerlache",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "9cbbf86089267c0f8eeca251d7b579a67a1d0e793e1a1f71e037b65017bf19c3"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Adrien_de_Gerlache' class='dw-link'>Adrien de Gerlache sur Wikipédia</a>",
+"depois": "<a href='https://fr.wikipedia.org/wiki/Adrien_de_Gerlache' class='dw-link'>Adrien de Gerlache sur Wikipédia</a>"
+}
+]
+},
+{
+"id": "6b0856235f93b80c34cee04c",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "christopher-columbus",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "91a8784187c45a806c7d61990f7d86c8678ee6c4447a22c5336c46766e8d605c"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Cristóvão_Colombo' class='dw-link'>Cristóbal Colón en Wikipedia</a>",
+"depois": "<a href='https://es.wikipedia.org/wiki/Crist%C3%B3bal_Col%C3%B3n' class='dw-link'>Cristóbal Colón en Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0856235f93b80c34cee04c",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "christopher-columbus",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "e99a5679693f537cdf08693323da54a8f3aa9227e6e5a48f40178b4a1863738b"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Cristóvão_Colombo' class='dw-link'>Christopher Columbus on Wikipedia</a>",
+"depois": "<a href='https://en.wikipedia.org/wiki/Christopher_Columbus' class='dw-link'>Christopher Columbus on Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b08561d1fb69a41a2f0ea0e",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "john-franklin",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "fd504fc9f2a1dfa742a86329e283404d677d93bb2304863d6ed4750219d9d7c4"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/John_Franklin' class='dw-link'>John Franklin on Wikipedia</a>",
+"depois": "<a href='https://en.wikipedia.org/wiki/John_Franklin' class='dw-link'>John Franklin on Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b08561d1fb69a41a2f0ea0e",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "john-franklin",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "340b0efef6d1e4d489271b69254c86f9772a98d4bd7484d1262e07f24cac9966"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/John_Franklin' class='dw-link'>John Franklin en Wikipedia</a>",
+"depois": "<a href='https://es.wikipedia.org/wiki/John_Franklin' class='dw-link'>John Franklin en Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b08561b99382421451ec12b",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "marco-polo",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "ee4719a5b9656c053ed8efca75af0c79b693c49d3be77e04702e4079e5e62e4c"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Marco_Polo' class='dw-link'>Marco Polo on Wikipedia</a>",
+"depois": "<a href='https://en.wikipedia.org/wiki/Marco_Polo' class='dw-link'>Marco Polo on Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b08561b99382421451ec12b",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "marco-polo",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "8e5a3cca77e2d275470d4181fc398dbe58e7d3b82f28a801254a660edf352b21"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Marco_Polo' class='dw-link'>Marco Polo en Wikipedia</a>",
+"depois": "<a href='https://es.wikipedia.org/wiki/Marco_Polo' class='dw-link'>Marco Polo en Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0856179a0d28e18dcc1d9a",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "henry-walter-bates",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "14502a10d670853f2382fcebc99f7c1d1fcbdcb0ebb5453bb9fd9aff085b6d30"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Henry_Walter_Bates' class='dw-link'>Henry Walter Bates on Wikipedia</a>",
+"depois": "<a href='https://en.wikipedia.org/wiki/Henry_Walter_Bates' class='dw-link'>Henry Walter Bates on Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0856144c1028f6b1f603d2",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "villas-boas-brothers",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "51d895701fb55c34cf59742fcc9cefd663c350115f73c6c31aa5d391056848f1"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Irm%C3%A3os_Villas-B%C3%B4as' class='dw-link'>Hermanos Villas-Bôas en Wikipedia</a>",
+"depois": "<a href='https://es.wikipedia.org/wiki/Hermanos_Villas-B%C3%B4as' class='dw-link'>Hermanos Villas-Bôas en Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0856144c1028f6b1f603d2",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "villas-boas-brothers",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "e3a4f556def8903f27a5f59cf933e739378bea9aca2228aa23732fb2623f6a4e"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Irm%C3%A3os_Villas-B%C3%B4as' class='dw-link'>Villas-Bôas brothers on Wikipedia</a>",
+"depois": "<a href='https://en.wikipedia.org/wiki/Villas-B%C3%B4as_brothers' class='dw-link'>Villas-Bôas brothers on Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0855f60fa0cfdec16a84a3",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "alexander-von-humboldt",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "45874b0b361d4434291105d16671da4ef5989725e0a62ae64cfe8268390f0985"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Alexander_von_Humboldt' class='dw-link'>Alexander von Humboldt on Wikipedia</a>",
+"depois": "<a href='https://en.wikipedia.org/wiki/Alexander_von_Humboldt' class='dw-link'>Alexander von Humboldt on Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0855f60fa0cfdec16a84a3",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "alexander-von-humboldt",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "5ca45916ab6aa2f280791ecaf9b982c7634f392bfe4bb26f3ba1f61dea8c1e4c"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Alexander_von_Humboldt' class='dw-link'>Alexander von Humboldt en Wikipedia</a>",
+"depois": "<a href='https://es.wikipedia.org/wiki/Alexander_von_Humboldt' class='dw-link'>Alexander von Humboldt en Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0855f340e1435bab0146a9",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "francisco-de-orellana",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "68433ee0220750c8b6f6be617575ae83a70ef2a5940b7e9b767ce6e863e4bcc7"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Francisco_de_Orellana' class='dw-link'>Francisco de Orellana on Wikipedia</a>",
+"depois": "<a href='https://en.wikipedia.org/wiki/Francisco_de_Orellana' class='dw-link'>Francisco de Orellana on Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0855f340e1435bab0146a9",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "francisco-de-orellana",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "1a46c774334819808ac7eaebdcc993ebb5f0b2abd4e3c6ee4efbb930f0e9dfdd"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Francisco_de_Orellana' class='dw-link'>Francisco de Orellana en Wikipedia</a>",
+"depois": "<a href='https://es.wikipedia.org/wiki/Francisco_de_Orellana' class='dw-link'>Francisco de Orellana en Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0855f0b8a196e78ce1593a",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "robert-peary",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "3855011047da86d32746b497d63a03a8f7583634c54b52967b6af7e79c4704f9"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Robert_Peary' class='dw-link'>Robert Peary on Wikipedia</a>",
+"depois": "<a href='https://en.wikipedia.org/wiki/Robert_Peary' class='dw-link'>Robert Peary on Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0855ed0fa0cfdec16a743e",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "pedro-teixeira",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "9a6b630e7dea3ae5c90afa5c5e3e96594311d419723ea74dd16ae722b8e215b4"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Pedro_Teixeira_(explorador)' class='dw-link'>Pedro Teixeira on Wikipedia</a>",
+"depois": "<a href='https://en.wikipedia.org/wiki/Pedro_Teixeira' class='dw-link'>Pedro Teixeira on Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0855ed0fa0cfdec16a743e",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "pedro-teixeira",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "543f07565fdbb281215295359a465860ac6e51e2788d611c3241046638496683"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Pedro_Teixeira_(explorador)' class='dw-link'>Pedro Teixeira en Wikipedia</a>",
+"depois": "<a href='https://es.wikipedia.org/wiki/Pedro_Teixeira' class='dw-link'>Pedro Teixeira en Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0855e8c6602cfa10575f8b",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "ibn-battuta",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "1f9146d93a14b7214d09be514ed9555f13839cc6b82c5d47937d2cc11d04a6c5"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Ibn_Battuta' class='dw-link'>Ibn Battuta on Wikipedia</a>",
+"depois": "<a href='https://en.wikipedia.org/wiki/Ibn_Battuta' class='dw-link'>Ibn Battuta on Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0855e8c6602cfa10575f8b",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "ibn-battuta",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "fbcb7fd511d9b8cf56d81925622228f5fe3f2f38bb9e1868b5799075e85ab9f5"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Ibn_Battuta' class='dw-link'>Ibn Battuta en Wikipedia</a>",
+"depois": "<a href='https://es.wikipedia.org/wiki/Ibn_Battuta' class='dw-link'>Ibn Battuta en Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0855e607fa9bf44837230a",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "pedro-alvares-cabral",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "6b3a182ba1ebcdb0ab2a8df7036d20a13898ddd4c433d14b74f911e9a9284d36"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral' class='dw-link'>Pedro Álvares Cabral on Wikipedia</a>",
+"depois": "<a href='https://en.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral' class='dw-link'>Pedro Álvares Cabral on Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0855e607fa9bf44837230a",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "pedro-alvares-cabral",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "7dd60b9b10194ebac1491fc98225385244b99bc094b7b0e49b42cb44eb8ba728"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral' class='dw-link'>Pedro Álvares Cabral en Wikipedia</a>",
+"depois": "<a href='https://es.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral' class='dw-link'>Pedro Álvares Cabral en Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0855e19168ea87208b4f5e",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "james-cook",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "ffc71c8f80be15593bb1a0b47c1239b5958595c05275fa78538d92a126cb526c"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/James_Cook' class='dw-link'>James Cook en Wikipedia</a>",
+"depois": "<a href='https://es.wikipedia.org/wiki/James_Cook' class='dw-link'>James Cook en Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0855de3bc97bf13e5cf19c",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "douglas-mawson",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "97c61f2848a47b7f9ac751af5612f22dd9b1f156964982d7822f2c1351b7a5b8"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Douglas_Mawson' class='dw-link'>Douglas Mawson en Wikipedia</a>",
+"depois": "<a href='https://es.wikipedia.org/wiki/Douglas_Mawson' class='dw-link'>Douglas Mawson en Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0855de3bc97bf13e5cf19c",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "douglas-mawson",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "13034cf444468a06c541a96fc27a7aadb5db1a62be3db2c49adc2cfa0607cc55"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Douglas_Mawson' class='dw-link'>Douglas Mawson on Wikipedia</a>",
+"depois": "<a href='https://en.wikipedia.org/wiki/Douglas_Mawson' class='dw-link'>Douglas Mawson on Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0855dcfc248ec0ebc2cfee",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "stephen-bishop",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "7ef2c59801fc838249cd1b2971ff796b1888121d9ec1abb5f1b44510302f14a5"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Parque_Nacional_de_Mammoth_Cave' class='dw-link'>Mammoth Cave National Park on Wikipedia</a>",
+"depois": "<a href='https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park' class='dw-link'>Mammoth Cave National Park on Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0855db16d65d07bf30ddad",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "robert-falcon-scott",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "4b19f221cf193c96ea96fc632f04d16aedeb13cdfdcb71aaf215fe86281449f6"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Robert_Falcon_Scott' class='dw-link'>Robert Falcon Scott on Wikipedia</a>",
+"depois": "<a href='https://en.wikipedia.org/wiki/Robert_Falcon_Scott' class='dw-link'>Robert Falcon Scott on Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0855d7ee972e8c3d5d9dd3",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "knud-rasmussen",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "7bb2e9cbfae758f9bdd5f1536368520909e13abefc731ab7eb765ee260e81914"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Knud_Rasmussen' class='dw-link'>Knud Rasmussen on Wikipedia</a>",
+"depois": "<a href='https://en.wikipedia.org/wiki/Knud_Rasmussen' class='dw-link'>Knud Rasmussen on Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0855d7ee972e8c3d5d9dd3",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "knud-rasmussen",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "5cc31c3c21857e9443a99199330004e8da0f06aaa95729cc108253474d82a54b"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Knud_Rasmussen' class='dw-link'>Knud Rasmussen en Wikipedia</a>",
+"depois": "<a href='https://es.wikipedia.org/wiki/Knud_Rasmussen' class='dw-link'>Knud Rasmussen en Wikipedia</a>"
+}
+]
+},
+{
+"id": "6b0855d627c6d7df4021d92c",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "matthew-henson",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "6650d44173e965f3c1e1797c0874623ff3e2afaed63a2321c5caa1511cf1b9d9"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "<a href='https://pt.wikipedia.org/wiki/Matthew_Henson' class='dw-link'>Matthew Henson on Wikipedia</a>",
+"depois": "<a href='https://en.wikipedia.org/wiki/Matthew_Henson' class='dw-link'>Matthew Henson on Wikipedia</a>"
+}
+]
+}
+]
+}
