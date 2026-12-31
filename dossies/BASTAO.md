@@ -18,7 +18,7 @@ NO ESPELHO:
 - [x] Acompanhe a WAS vista também em inglês, no claro: certa
 - [x] Página das galerias: título legível no claro e sem rolagem lateral, no espelho (vista em 1040 e 1440; bloco was-galerias-1 no head da página; guia ferramentas/galerias-2026-12-31/LEIA.md)
 - [ ] Crédito da foto do Beto: PRONTO, NÃO APLICADO. O perfil dele credita o retrato a "Alberto Andrich / WAS", com data e lugar da viagem que a WAS acompanhou; a decisão de 22h08 pede "acervo pessoal". Alberto confirma em 31/12 de quem é a foto. Se for "acervo pessoal": mudar também o perfil nas 4 línguas
-SÓ PREPARAR (situação conferida em 31/12, 14h50):
+SÓ PREPARAR (situação conferida em 31/12, 14h41):
 - [x] Guias (512) e expedições (40), foto antes do texto: APLICADO e NO OFICIAL em 31/12, 14h. Dois blocos de CSS para o fim do head das duas páginas-modelo; passos em `ferramentas/guias-abertura-2026-12-31/LEIA.md`. Avisos de segurança continuam antes da foto. Ok do Alberto às 13h21
 - [x] Índice de 58 guias: ALARME FALSO, tudo funciona (`ferramentas/guias-indice-2026-12-31/LEIA.md`)
 - [x] Links dos parques: 248 links de 35 páginas (30 guias, 1 explorador, 4 aventureiros, 4 línguas) caíam em "página não encontrada"; corrigidos, 140 itens conferidos iguais, no espelho. Guia e desfazer: `ferramentas/links-parques-2026-12-31/LEIA.md`
@@ -32,7 +32,7 @@ CONFERIR:
 - [x] Porteiro, fechar 5 formulários antigos: PREPARADO, NÃO APLICADO (1 linha). `ferramentas/formularios-fechar-2026-12-31/LEIA.md`. Só com o sim do Alberto: em 26/12 ele disse que não fecham (13h13) e vão só para quem combinou (22h10); em 29/12, travados até o jurídico. Perguntar se alguém já recebeu o endereço. Ensaio no GitHub com o remendo, 1h23: 2539, 5285 e 55 certos, 0 falhas (execução 52900482624)
 - [x] 6h10, 31/12: releituras de segurança. Nenhum guia precisou mudar. Reino Unido lido na página oficial (Cuba 30/12, Jordânia 18/11, Emirados 18/11, Paquistão 23/12, Malvinas 10/8); USGS, Kilauea 30/12: pausa, nível Advisory; OVPF, Piton: vigilância (boletins de 2/12 e 13/12); Stromboli: boletim do INGV de 29/12, regras de 290 e 400 m valendo; Etna: pré-alerta e crateras fechadas em 4/12, por fonte de turismo, sem achar aviso oficial de reabertura. Reler Cuba e Kilauea às 17h
 - [x] Relatório da manhã, 6h20
-ESPERA O ALBERTO (31/12, 14h50; os diagramas e as correções dos perfis já estão no oficial): cartões de perfis fora do ar; Ética (Eduardo); botão de RSS do rodapé.
+ESPERA O ALBERTO (31/12, 14h41; os diagramas e as correções dos perfis já estão no oficial): cartões de perfis fora do ar; Ética (Eduardo); botão de RSS do rodapé.
 
 ## Regras
 1. A outra conta só assume quando o Alberto escrever, no chat dela: "A Conta 1 parou, pode assumir".
@@ -49,4 +49,4 @@ Ensaio da abertura: não rodou nesta conta, porque o miniflare não está instal
 **30/12, 11h16 (Conta 2):** NO OFICIAL (2 publicações): relato do Aconcágua com a foto da conversa em Horcones, Hunza, K'gari e o francês do Contato. Ensaio pelo robô "Ensaio da abertura" (GitHub): 0 falhas. SUBSTITUI a nota das 9h24. Falta do Aconcágua: ligações no perfil dele, no do Celso, no guia `/destinations/aconcagua`, na galeria `/galerias/monte-aconcagua-aereo` e no "Veja também" do Silvio.
 - 31/12, 13h40 (Conta 2): oficial publicado 2x às 13h23/13h25 com tudo o que estava no espelho; foto antes do texto aplicada nas páginas-modelo Destinos e Expedições (espelho, conferida em 5 páginas; falta oficial); ligações do Aconcágua gravadas (8+4+4, conferido igual; falta publicar); Fish River, Skeleton Coast, Sossusvlei e Cabo Polonio em gravação; Fish River com 2 itens à espera do PDF da NWR (o endereço leva à página inicial): saídas de emergência e idade mínima. Telefones da Namíbia e do Uruguai na página de emergência: em preparo. Marrakech: legendas com o Alberto.
 - 31/12, 14h05 (Conta 2, fim): NO OFICIAL às 13h58 e 14h: foto antes do texto (512 guias, 40 expedições), ligações do Aconcágua, Fish River, Skeleton Coast, Sossusvlei, Cabo Polonio, Colonia del Sacramento, emergencia 1.0.5, plano 1.0.3, frase de Segurança e Código de Conduta escondido em Conhecendo a WAS. FALTA dos programas: ligar WAS Bases em O que fazemos. Conferido no espelho: Namíbia em /emergency-numbers (en), Cabo Polonio (fr), Fish River (es), /trip-plan carregando os países.
-- 31/12, 14h50 (Conta 2): prompt de retorno conferido contra as fontes: `dossies/RETORNO-WAS-INICIAL-83.md`. ELE VALE no lugar de qualquer nota mais antiga deste arquivo.
+- 31/12, 14h41 (Conta 2): prompt de retorno conferido contra as fontes: `dossies/RETORNO-WAS-INICIAL-83.md`. ELE VALE no lugar de qualquer nota mais antiga deste arquivo.
