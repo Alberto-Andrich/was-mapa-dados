@@ -12,8 +12,8 @@ NO ESPELHO:
 - [x] Item 3 dos perfis (publicado no espelho à 0h): índices de Bartolomeu Dias, Matthew Henson e Robert Peary; link do Vicente Albanez para perfil fora do ar
 - [x] Dois textos publicados no espelho e conferidos (Saúde em francês, /when-to-go em inglês): oito guias; 400+ lugares. Desfazer: "sete" e "370"
 - [x] Acompanhe a WAS vista também em inglês, no claro: certa
-- [ ] Página das galerias (/conteudo/galerias-de-fotos): no claro, título branco sobre bege; em 1040 px, grade sai pelos dois lados e rola para o lado. Próximo assistente
-- [ ] Crédito "acervo pessoal" na foto do Beto nos cartões de sugestão
+- [x] Página das galerias: título legível no claro e sem rolagem lateral, no espelho (vista em 1040 e 1440; bloco was-galerias-1 no head da página; guia ferramentas/galerias-2026-12-31/LEIA.md)
+- [ ] Crédito da foto do Beto: PRONTO, NÃO APLICADO. O perfil dele credita o retrato a "Alberto Andrich / WAS", com data e lugar da viagem que a WAS acompanhou; a decisão de 22h08 pede "acervo pessoal". Alberto confirma em 31/12 de quem é a foto. Se for "acervo pessoal": mudar também o perfil nas 4 línguas
 SÓ PREPARAR:
 - [ ] Guias (512) e expedições históricas (40): foto antes do texto, com backup, verificação de todos e imagens de antes e depois
 - [ ] Ligações do relato do Aconcágua (perfil dele, Celso, guia, galeria, Silvio)

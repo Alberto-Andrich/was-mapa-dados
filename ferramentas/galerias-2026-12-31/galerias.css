@@ -1,0 +1,5 @@
+<style id="was-galerias-1">
+/* WAS galerias 1.0.1 (31/12/2026): só a página Galerias de Fotos. Guia: ferramentas/galerias-2026-12-31/LEIA.md. Desfazer: apagar este bloco. */
+html[data-tema="claro"] .pg-galeria-titlediv,html[data-tema="claro"] .pg-galeria-titlediv *{color:#1a1d21!important}
+@media (min-width:992px){.w-dyn-list:has(.pg-galeria-item){box-sizing:border-box;margin-inline:0!important;width:100%;max-width:100%;padding-inline:8px;overflow-x:clip}body{overflow-x:clip}}
+</style>
