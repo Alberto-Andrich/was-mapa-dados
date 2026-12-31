@@ -1,0 +1,286 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Volta da fila fish-river-revisao-1. Guia: ferramentas/fish-river-2026-12-31/LEIA.md",
+ "itens": [
+  {
+   "id": "6b2c2d71c8e43fc49456282b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "fish-river-canyon",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "c2060cf647e37bb62cdbeeaf32d42434c45871ae60716b7727721a4a4e1bcb55"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "ficha da trilha, com o calor do verão e a proibição de fogueira</a>",
+     "depois": "ficha da trilha, com o calor do verão</a>"
+    },
+    {
+     "antes": "Ministério do Ambiente da Namíbia: o parque Ai-Ais e o nome</a>",
+     "depois": "Ministério do Ambiente da Namíbia: o parque Ai-Ais</a>"
+    },
+    {
+     "antes": "caminhada com guia do Fish River Lodge, preço de 2026</a></p><p class=\"dw-small\"><a href=\"https://fishriverlodge.wa.profitroom.com/hotel/quick-facts\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Fish River Lodge: margem oeste e acesso por estrada, consultado em 31/12/2026</a></p>",
+     "depois": "caminhada com guia do Fish River Lodge, preço de 2026</a></p>"
+    },
+    {
+     "antes": "quem paga visto, quem é isento e postos de entrada (28/05/2025)</a></p><p class=\"dw-small\"><a href=\"https://visitnamibia.com.na/plan/before-you-go/visa-information/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo oficial da Namíbia: postos com visto na chegada (16/11/2026), consultado em 31/12/2026</a></p>",
+     "depois": "quem paga visto e quem é isento (28/05/2025)</a></p>"
+    },
+    {
+     "antes": "segurança na Namíbia (10/12/2025), consultado em 23/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/namibia/health\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: saúde e ambulância na Namíbia (10/12/2025), consultado em 31/12/2026</a></p>",
+     "depois": "segurança na Namíbia (10/12/2025), consultado em 23/12/2026</a></p>"
+    },
+    {
+     "antes": "Perigos naturais e de saúde conferidos em 26 de dezembro de 2026. Emergência, taxas do parque e postos de visto conferidos em 31 de dezembro de 2026.",
+     "depois": "Perigos naturais e de saúde conferidos em 26 de dezembro de 2026."
+    },
+    {
+     "antes": "quer dizer água ardente, segundo o Ministério do Ambiente da Namíbia.",
+     "depois": "quer dizer quente como fogo."
+    },
+    {
+     "antes": "Em emergência, ligue 10111 e peça uma ambulância. Em Windhoek, ligue 211111. A orientação é do governo britânico, consultada em 31 de dezembro de 2026. A polícia também atende no 10111, e o 112 funciona no celular. No cânion não há sinal. Leve telefone por satélite e faça um seguro que cubra resgate.",
+     "depois": "A emergência é 112 no celular, a polícia é 10111 e a ambulância, 10177. No cânion não há sinal."
+    },
+    {
+     "antes": "atestado médico recente, exigido pela NWR; confirme a validade ao reservar.",
+     "depois": "atestado médico feito no máximo 40 dias antes da trilha."
+    },
+    {
+     "antes": "pela internet ou na chegada. Na chegada, só em postos autorizados, como o aeroporto internacional de Windhoek e a fronteira de Noordoewer. Veja a <a href=\"https://visitnamibia.com.na/plan/before-you-go/visa-information/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">lista do turismo oficial</a> antes de viajar. De 6 a 11",
+     "depois": "pela internet ou na chegada. De 6 a 11"
+    },
+    {
+     "antes": "280 dólares namibianos por adulto de fora da SADC, o bloco de países do sul da África. São uns 16 dólares americanos. A criança de 9 a 15 anos paga 180. Estrangeiros de países da SADC pagam 180, e as crianças, 100. Até 8 anos não paga.",
+     "depois": "280 dólares namibianos por adulto estrangeiro, uns 16 dólares americanos, e 180 por criança de 9 a 15 anos. Até 8 anos não paga."
+    },
+    {
+     "antes": "tratamento para a água. Fogueira é proibida. Quem prefere guia tem outro roteiro, com outro acesso. O Fish River Lodge fica na margem oeste do cânion. A trilha clássica sai de Hobas, na margem leste, e vai até Ai-Ais. No lodge, a caminhada de 2 noites custava 12.190 dólares namibianos em 2026, a partir de 16 anos.",
+     "depois": "tratamento para a água. Quem prefere guia pode ir com o Fish River Lodge: 2 noites por 12.190 dólares namibianos em 2026, a partir de 16 anos."
+    },
+    {
+     "antes": "Cruza-se o rio cerca de 20 vezes, conforme o nível da água.",
+     "depois": "Cruza-se o rio mais de 20 vezes."
+    },
+    {
+     "antes": "280 dólares namibianos por dia, adulto de fora da SADC; 180, da SADC (desde abr. 2026)",
+     "depois": "280 dólares namibianos por dia, adulto estrangeiro (desde abr. 2026)"
+    }
+   ]
+  },
+  {
+   "id": "6b2c2d71c8e43fc49456282b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "fish-river-canyon",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "082d3936e49837d9dfc464f96456f36c5123c3944186ef3ea92afa71be162490"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "trail fact sheet, with summer heat and the campfire ban</a>",
+     "depois": "trail fact sheet, with summer heat</a>"
+    },
+    {
+     "antes": "Namibian Ministry of Environment: Ai-Ais park and its name</a>",
+     "depois": "Namibian Ministry of Environment: Ai-Ais park</a>"
+    },
+    {
+     "antes": "guided walk from Fish River Lodge, 2026 price</a></p><p class=\"dw-small\"><a href=\"https://fishriverlodge.wa.profitroom.com/hotel/quick-facts\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Fish River Lodge: western rim and road access, checked on 31/12/2026</a></p>",
+     "depois": "guided walk from Fish River Lodge, 2026 price</a></p>"
+    },
+    {
+     "antes": "who pays for a visa, who is exempt and entry points (28/05/2025)</a></p><p class=\"dw-small\"><a href=\"https://visitnamibia.com.na/plan/before-you-go/visa-information/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Namibia’s official tourism site: entry points with visa on arrival (16/11/2026), checked on 31/12/2026</a></p>",
+     "depois": "who pays for a visa and who is exempt (28/05/2025)</a></p>"
+    },
+    {
+     "antes": "safety and security in Namibia (10/12/2025), checked on 23/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/namibia/health\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: health and ambulances in Namibia (10/12/2025), checked on 31/12/2026</a></p>",
+     "depois": "safety and security in Namibia (10/12/2025), checked on 23/12/2026</a></p>"
+    },
+    {
+     "antes": "Natural and health hazards checked on 26 December 2026. Emergency numbers, park fees and visa entry points checked on 31 December 2026.",
+     "depois": "Natural and health hazards checked on 26 December 2026."
+    },
+    {
+     "antes": "means burning water, according to Namibia’s Ministry of Environment.",
+     "depois": "means hot as fire."
+    },
+    {
+     "antes": "In an emergency, call 10111 and ask for an ambulance. In Windhoek, call 211111. This is UK Government advice, checked on 31 December 2026. Police also answer on 10111, and 112 works from a mobile. There is no signal in the canyon. Carry a satellite phone and take out insurance that covers rescue.",
+     "depois": "The emergency number is 112 from a mobile, police are on 10111 and ambulances on 10177. There is no signal in the canyon."
+    },
+    {
+     "antes": "a recent medical certificate, required by NWR; confirm how long it is valid when you book.",
+     "depois": "a medical certificate issued no more than 40 days before the hike."
+    },
+    {
+     "antes": "online or on arrival. On arrival, only at authorised entry points, such as Windhoek’s international airport and the Noordoewer border post. See the <a href=\"https://visitnamibia.com.na/plan/before-you-go/visa-information/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">official tourism list</a> before you travel. Ages 6 to 11",
+     "depois": "online or on arrival. Ages 6 to 11"
+    },
+    {
+     "antes": "280 Namibian dollars for an adult from outside SADC, the bloc of southern African countries. That is about 16 US dollars. A child aged 9 to 15 pays 180. Foreigners from SADC countries pay 180, and their children 100. Children up to 8 go free.",
+     "depois": "280 Namibian dollars for a foreign adult, about 16 US dollars, and 180 for a child aged 9 to 15. Children up to 8 go free."
+    },
+    {
+     "antes": "something to treat water. Campfires are not allowed. If you prefer a guide, there is a different route, with different access. Fish River Lodge is on the western rim of the canyon. The classic trail starts at Hobas, on the eastern side, and ends at Ai-Ais. At the lodge, the 2-night walk cost 12,190 Namibian dollars in 2026, from age 16.",
+     "depois": "something to treat water. If you prefer a guide, Fish River Lodge runs walks: 2 nights for 12,190 Namibian dollars in 2026, from age 16."
+    },
+    {
+     "antes": "You cross the river about 20 times, depending on the water level.",
+     "depois": "You cross the river more than 20 times."
+    },
+    {
+     "antes": "280 Namibian dollars a day, adult from outside SADC; 180 from SADC (since Apr 2026)",
+     "depois": "280 Namibian dollars a day, foreign adult (since Apr 2026)"
+    }
+   ]
+  },
+  {
+   "id": "6b2c2d71c8e43fc49456282b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "fish-river-canyon",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "de32aa61248ea31bd7e1704f3be6804464c412dcdc9e7b46f46fa40e18004410"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "ficha de la ruta, con el calor del verano y la prohibición de hogueras</a>",
+     "depois": "ficha de la ruta, con el calor del verano</a>"
+    },
+    {
+     "antes": "Ministerio de Medio Ambiente de Namibia: el parque Ai-Ais y su nombre</a>",
+     "depois": "Ministerio de Medio Ambiente de Namibia: el parque Ai-Ais</a>"
+    },
+    {
+     "antes": "caminata con guía del Fish River Lodge, precio de 2026</a></p><p class=\"dw-small\"><a href=\"https://fishriverlodge.wa.profitroom.com/hotel/quick-facts\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Fish River Lodge: borde oeste y acceso por carretera, consultado el 31/12/2026</a></p>",
+     "depois": "caminata con guía del Fish River Lodge, precio de 2026</a></p>"
+    },
+    {
+     "antes": "quién paga visado, quién está exento y puestos de entrada (28/05/2025)</a></p><p class=\"dw-small\"><a href=\"https://visitnamibia.com.na/plan/before-you-go/visa-information/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo oficial de Namibia: puestos con visado al llegar (16/11/2026), consultado el 31/12/2026</a></p>",
+     "depois": "quién paga visado y quién está exento (28/05/2025)</a></p>"
+    },
+    {
+     "antes": "seguridad en Namibia (10/12/2025), consultado el 23/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/namibia/health\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: salud y ambulancias en Namibia (10/12/2025), consultado el 31/12/2026</a></p>",
+     "depois": "seguridad en Namibia (10/12/2025), consultado el 23/12/2026</a></p>"
+    },
+    {
+     "antes": "Peligros naturales y de salud verificados el 26 de diciembre de 2026. Emergencias, tasas del parque y puestos de visado verificados el 31 de diciembre de 2026.",
+     "depois": "Peligros naturales y de salud verificados el 26 de diciembre de 2026."
+    },
+    {
+     "antes": "significa agua ardiente, según el Ministerio de Medio Ambiente de Namibia.",
+     "depois": "significa caliente como el fuego."
+    },
+    {
+     "antes": "En una emergencia, llama al 10111 y pide una ambulancia. En Windhoek, llama al 211111. Es la indicación del gobierno británico, consultada el 31 de diciembre de 2026. La policía también atiende en el 10111, y el 112 funciona desde el móvil. En el cañón no hay cobertura. Lleva un teléfono por satélite y contrata un seguro que cubra el rescate.",
+     "depois": "La emergencia es el 112 desde el móvil, la policía el 10111 y la ambulancia el 10177. En el cañón no hay cobertura."
+    },
+    {
+     "antes": "certificado médico reciente, exigido por la NWR; confirma su validez al reservar.",
+     "depois": "certificado médico hecho como máximo 40 días antes de la ruta."
+    },
+    {
+     "antes": "por internet o al llegar. Al llegar, solo en puestos autorizados, como el aeropuerto internacional de Windhoek y la frontera de Noordoewer. Mira la <a href=\"https://visitnamibia.com.na/plan/before-you-go/visa-information/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">lista del turismo oficial</a> antes de viajar. De 6 a 11",
+     "depois": "por internet o al llegar. De 6 a 11"
+    },
+    {
+     "antes": "280 dólares namibios por adulto de fuera de la SADC, el bloque de países del sur de África. Son unos 16 dólares estadounidenses. Los niños de 9 a 15 años pagan 180. Los extranjeros de países de la SADC pagan 180, y sus niños, 100. Hasta los 8 años no se paga.",
+     "depois": "280 dólares namibios por adulto extranjero, unos 16 dólares estadounidenses, y 180 por niño de 9 a 15 años. Hasta los 8 años no se paga."
+    },
+    {
+     "antes": "algo para tratar el agua. Las hogueras están prohibidas. Si prefieres guía, hay otro recorrido, con otro acceso. El Fish River Lodge está en el borde oeste del cañón. La ruta clásica sale de Hobas, en el lado este, y llega a Ai-Ais. En el lodge, la caminata de 2 noches costaba 12.190 dólares namibios en 2026, desde los 16 años.",
+     "depois": "algo para tratar el agua. Si prefieres guía, puedes ir con el Fish River Lodge: 2 noches por 12.190 dólares namibios en 2026, desde los 16 años."
+    },
+    {
+     "antes": "Se cruza el río cerca de 20 veces, según el nivel del agua.",
+     "depois": "Se cruza el río más de 20 veces."
+    },
+    {
+     "antes": "280 dólares namibios al día, adulto de fuera de la SADC; 180, de la SADC (desde abr. 2026)",
+     "depois": "280 dólares namibios al día, adulto extranjero (desde abr. 2026)"
+    }
+   ]
+  },
+  {
+   "id": "6b2c2d71c8e43fc49456282b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "fish-river-canyon",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "24a59e13a96d486103a82a5a454be01bbbb03ab15a5cd9486c6dc4e64e392fe2"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "fiche du sentier, avec la chaleur de l’été et l’interdiction des feux</a>",
+     "depois": "fiche du sentier, avec la chaleur de l’été</a>"
+    },
+    {
+     "antes": "Ministère de l’Environnement de Namibie : le parc Ai-Ais et son nom</a>",
+     "depois": "Ministère de l’Environnement de Namibie : le parc Ai-Ais</a>"
+    },
+    {
+     "antes": "marche guidée du Fish River Lodge, tarif 2026</a></p><p class=\"dw-small\"><a href=\"https://fishriverlodge.wa.profitroom.com/hotel/quick-facts\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Fish River Lodge : bord ouest et accès par la route, consulté le 31/12/2026</a></p>",
+     "depois": "marche guidée du Fish River Lodge, tarif 2026</a></p>"
+    },
+    {
+     "antes": "qui paie le visa, qui en est exempté et postes d’entrée (28/05/2025)</a></p><p class=\"dw-small\"><a href=\"https://visitnamibia.com.na/plan/before-you-go/visa-information/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Tourisme officiel de Namibie : postes avec visa à l’arrivée (16/11/2026), consulté le 31/12/2026</a></p>",
+     "depois": "qui paie le visa et qui en est exempté (28/05/2025)</a></p>"
+    },
+    {
+     "antes": "sécurité en Namibie (10/12/2025), consulté le 23/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/namibia/health\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : santé et ambulances en Namibie (10/12/2025), consulté le 31/12/2026</a></p>",
+     "depois": "sécurité en Namibie (10/12/2025), consulté le 23/12/2026</a></p>"
+    },
+    {
+     "antes": "Dangers naturels et sanitaires vérifiés le 26 décembre 2026. Urgences, droits d’entrée du parc et postes de visa vérifiés le 31 décembre 2026.",
+     "depois": "Dangers naturels et sanitaires vérifiés le 26 décembre 2026."
+    },
+    {
+     "antes": "veut dire eau brûlante, selon le ministère de l’Environnement de Namibie.",
+     "depois": "veut dire chaud comme le feu."
+    },
+    {
+     "antes": "En cas d’urgence, appelez le 10111 et demandez une ambulance. À Windhoek, appelez le 211111. C’est la consigne du gouvernement britannique, consultée le 31 décembre 2026. La police répond aussi au 10111, et le 112 fonctionne depuis un portable. Dans le canyon, il n’y a pas de réseau. Emportez un téléphone satellite et prenez une assurance qui couvre les secours.",
+     "depois": "L’urgence est le 112 depuis un portable, la police le 10111 et l’ambulance le 10177. Dans le canyon, il n’y a pas de réseau."
+    },
+    {
+     "antes": "certificat médical récent, exigé par la NWR ; confirmez sa durée de validité en réservant.",
+     "depois": "certificat médical datant de 40 jours au plus le jour du départ."
+    },
+    {
+     "antes": "en ligne ou à l’arrivée. À l’arrivée, seulement aux postes autorisés, comme l’aéroport international de Windhoek et la frontière de Noordoewer. Consultez la <a href=\"https://visitnamibia.com.na/plan/before-you-go/visa-information/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">liste du tourisme officiel</a> avant de partir. De 6 à 11",
+     "depois": "en ligne ou à l’arrivée. De 6 à 11"
+    },
+    {
+     "antes": "280 dollars namibiens par adulte hors SADC, le bloc des pays d’Afrique australe. Cela fait environ 16 dollars américains. Un enfant de 9 à 15 ans paie 180. Les étrangers des pays de la SADC paient 180, et leurs enfants, 100. Jusqu’à 8 ans, c’est gratuit.",
+     "depois": "280 dollars namibiens par adulte étranger, environ 16 dollars américains, et 180 par enfant de 9 à 15 ans. Jusqu’à 8 ans, c’est gratuit."
+    },
+    {
+     "antes": "de quoi traiter l’eau. Les feux de camp sont interdits. Si vous préférez un guide, il existe un autre parcours, avec un autre accès. Le Fish River Lodge se trouve sur le bord ouest du canyon. Le sentier classique part de Hobas, côté est, et va jusqu’à Ai-Ais. Au lodge, la marche de 2 nuits coûtait 12 190 dollars namibiens en 2026, dès 16 ans.",
+     "depois": "de quoi traiter l’eau. Si vous préférez un guide, le Fish River Lodge organise des marches : 2 nuits pour 12 190 dollars namibiens en 2026, dès 16 ans."
+    },
+    {
+     "antes": "On traverse la rivière environ 20 fois, selon le niveau de l’eau.",
+     "depois": "On traverse la rivière plus de 20 fois."
+    },
+    {
+     "antes": "280 dollars namibiens par jour, adulte hors SADC ; 180 pour la SADC (depuis avr. 2026)",
+     "depois": "280 dollars namibiens par jour, adulte étranger (depuis avr. 2026)"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "aviso": "FORA DA FILA. Trocas redigidas sobre o texto da fila 1. Só aplicar com a fonte vista: monta.py 4,5",
+ "trocar_se_confirmar": {
+  "4": {
+   "item": "saídas de emergência",
+   "endereco": "https://www.nwr.com.na/icheephu/2021/06/Hiking-Precautions.pdf",
+   "procurar": "A lista de saídas de emergência (\"emergency exits\"/\"escape routes\"): contar quantas são e em que quilômetro. Se forem quatro, aplicar. A ficha do Ministério, sem data, na Embaixada na França, fala em só duas (km 14 e km 70, aproximadamente): há conflito, vale a mais nova da NWR.",
+   "trocas": {
+    "pt": [
+     "só duas saídas de emergência",
+     "só quatro saídas de emergência"
+    ],
+    "en": [
+     "only two emergency exits",
+     "only four emergency exits"
+    ],
+    "es": [
+     "solo dos salidas de emergencia",
+     "solo cuatro salidas de emergencia"
+    ],
+    "fr": [
+     "seulement deux sorties d’urgence",
+     "seulement quatre sorties d’urgence"
+    ]
+   }
+  },
+  "5": {
+   "item": "idade mínima",
+   "endereco": "https://www.nwr.com.na/icheephu/2021/06/Hiking-Precautions.pdf",
+   "procurar": "A linha da idade (\"children under ...\"). Se disser que menores de 12 não podem, aplicar. A ficha do Ministério, sem data, diz menores de 13.",
+   "trocas": {
+    "pt": [
+     "mais de 12 anos",
+     "idade mínima de 12 anos"
+    ],
+    "en": [
+     "over 12 years old",
+     "a minimum age of 12"
+    ],
+    "es": [
+     "más de 12 años",
+     "edad mínima de 12 años"
+    ],
+    "fr": [
+     "plus de 12 ans",
+     "âge minimum de 12 ans"
+    ]
+   }
+  }
+ },
+ "so_confirmar": [
+  {
+   "item": "atestado: validade",
+   "endereco": "https://www.nwr.com.na/icheephu/2021/06/Hiking-Precautions.pdf",
+   "procurar": "Se a NWR escreve um prazo do atestado (os 40 dias). O texto novo não depende disso."
+  },
+  {
+   "item": "fogueira",
+   "endereco": "https://www.nwr.com.na/icheephu/2021/06/Hiking-Precautions.pdf",
+   "procurar": "A linha que proíbe fogo. Já aplicado na fila 1 pela ficha do Ministério (https://www.embassyofnamibia.fr/perch/resources/pdf/ai-ais-fact-sheet-fishriver-2.pdf)."
+  },
+  {
+   "item": "taxas",
+   "endereco": "https://www.nwr.com.na/park-entrance-and-conservation-fees-2/",
+   "procurar": "O PDF \"Namibia Park Entrance Fees April 2026\", linha Ai-Ais: 280/180 fora da SADC, 180/100 SADC. Já aplicado na fila 1 pelo diário oficial (https://www.lac.org.na/laws/2026/8877.pdf)."
+  }
+ ]
+}
