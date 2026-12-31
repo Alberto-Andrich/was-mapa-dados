@@ -1,0 +1,86 @@
+{
+"colecao": "6b0837c0a87db1ef502abe95",
+"aviso": "31/12/2026: links dos parques, de /world/ (apagada) para /destinations/. Guia: ferramentas/links-parques-2026-12-31/LEIA.md",
+"itens": [
+{
+"id": "6b089650954df1a49d165303",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "john-muir",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "76a992e1f617d45e1df4b32de17a81538b7b05b5b3a6f08b1068417b016a82ca"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/yosemite-national-park",
+"depois": "/destinations/yosemite-national-park"
+},
+{
+"antes": "/world/grand-canyon-national-park",
+"depois": "/destinations/grand-canyon-national-park"
+}
+]
+},
+{
+"id": "6b089650954df1a49d165303",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "john-muir",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "361116fd0efd11ce8e1811ee47f3a7051ef5e48f2e6c1062620d821a730efb99"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/yosemite-national-park",
+"depois": "/destinations/yosemite-national-park"
+},
+{
+"antes": "/world/grand-canyon-national-park",
+"depois": "/destinations/grand-canyon-national-park"
+}
+]
+},
+{
+"id": "6b089650954df1a49d165303",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "john-muir",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "fda2afb40eeba7b14acbe09ea68db7abef4fa6fbc79f1cf36d0decb8cb1fc901"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/yosemite-national-park",
+"depois": "/destinations/yosemite-national-park"
+},
+{
+"antes": "/world/grand-canyon-national-park",
+"depois": "/destinations/grand-canyon-national-park"
+}
+]
+},
+{
+"id": "6b089650954df1a49d165303",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "john-muir",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "48bba3dc5507bc3c35550887e3e3b4cea179619d34ca780e3714544b619870ee"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/yosemite-national-park",
+"depois": "/destinations/yosemite-national-park"
+},
+{
+"antes": "/world/grand-canyon-national-park",
+"depois": "/destinations/grand-canyon-national-park"
+}
+]
+}
+]
+}

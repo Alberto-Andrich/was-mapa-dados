@@ -1,0 +1,2278 @@
+{
+"colecao": "6b0837c81c01a8c7356ac72e",
+"aviso": "31/12/2026: links dos parques, de /world/ (apagada) para /destinations/. Guia: ferramentas/links-parques-2026-12-31/LEIA.md",
+"itens": [
+{
+"id": "6b08534b6a462c6b86fb4629",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "aconcagua",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "339fe581d517d03662e07778ae793f7e9103a80e5033c4734be4e8fefef5902f"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/kilimanjaro-national-park",
+"depois": "/destinations/kilimanjaro-national-park"
+},
+{
+"antes": "/world/denali-national-park-and-preserve",
+"depois": "/destinations/denali-national-park-and-preserve"
+},
+{
+"antes": "/world/sagarmatha-national-park",
+"depois": "/destinations/sagarmatha-national-park"
+}
+]
+},
+{
+"id": "6b09cb9b4f924d794a3a33ef",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "alaska",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "09c7d56846691b4ca9173b325af1951b4c8b35f75f0982fb8e7e065a7281a402"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "6b09b2f93727a24864ca7886",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "aleutian-islands",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "3999243e350dce1ec875a5cd7f5d4129b89904d4f8ac2ab05e0089c513d65567"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/denali-national-park-and-preserve",
+"depois": "/destinations/denali-national-park-and-preserve"
+},
+{
+"antes": "/world/galapagos-national-park",
+"depois": "/destinations/galapagos-national-park"
+}
+]
+},
+{
+"id": "6b09550ed6b092df4b98e011",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "antarctic-peninsula",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "a9b913d27670298b7228d5a204324343fbdc59d606a8d5f5d859a2ee60a95561"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "6b09b77c43430a9928f77a63",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "bering-strait",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "ba1ef8ff7d60a51abf6720ae609f31c2ea1997de181d8d85cbba3fdfdc17c2ac"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/denali-national-park-and-preserve",
+"depois": "/destinations/denali-national-park-and-preserve"
+}
+]
+},
+{
+"id": "6b0855176a23d1a0bcf7e118",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "bwindi-mountain-gorillas",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "c406fa56f4527f885da0735d12677c146d17ab7062a2949cdb5fcf9ed1c118a8"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/manu-national-park",
+"depois": "/destinations/manu-national-park"
+}
+]
+},
+{
+"id": "6b09c5b160f2e2fa476e6aae",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "cape-chelyuskin",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "bb9f5e2840206dda3ab502b84c0ceda6ec294ef5da90d39ce1e63e22367e6b00"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "6b099cf755ba3577a606fa5e",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "cape-town",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "641c181f5c4834894a9ea838750a29d143701a2147691d1f11f7a18a5340c6f5"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/kruger-national-park",
+"depois": "/destinations/kruger-national-park"
+}
+]
+},
+{
+"id": "6b08559c6a23d1a0bcf804af",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "cappadocia-hot-air-balloons",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "d5c1123b0c029f2bb523a032c3814287a0d7cb103c47a9b54b312d71d3e19b73"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/serengeti-national-park",
+"depois": "/destinations/serengeti-national-park"
+}
+]
+},
+{
+"id": "6b08575b2df0756aead97b10",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "churchill-manitoba",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "7b772100077128f44dc5647a30f72635445bf9d714e05ba490c42349ed5fa27b"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "6b0973f6fe29de6b4e8a06bb",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "fiordland-national-park",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "c7ee6ce54584e071cfa31eb8a9d58c9f383b6987f7979b5c3f1167d3e4a8d49d"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/torres-del-paine-national-park",
+"depois": "/destinations/torres-del-paine-national-park"
+},
+{
+"antes": "/world/los-glaciares-national-park",
+"depois": "/destinations/los-glaciares-national-park"
+},
+{
+"antes": "/world/banff-national-park",
+"depois": "/destinations/banff-national-park"
+},
+{
+"antes": "/world/vatnajokull-national-park",
+"depois": "/destinations/vatnajokull-national-park"
+}
+]
+},
+{
+"id": "6b096e6869a5bfb65556ead0",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "great-barrier-reef-marine-park",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "e4ed839f014bbf0626cfa147a74b6e5f0292536c71e4774342f40244500d8315"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/fernando-de-noronha-marine-national-park",
+"depois": "/destinations/fernando-de-noronha-marine-national-park"
+},
+{
+"antes": "/world/galapagos-national-park",
+"depois": "/destinations/galapagos-national-park"
+}
+]
+},
+{
+"id": "6b096b86f327423792537996",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "gunung-mulu-national-park",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "1b83ec37f35d001abbf5c0023a98ea048912eb79c740193c7fd9591e80a6b3cc"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+}
+]
+},
+{
+"id": "6b0857e07e2d348701b11b4d",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "jalapao-state-park",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "6edc3a4ce91d12c1370174af1f561238105bcd6de978cda6b080f843e0a37ba3"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/lencois-maranhenses-national-park",
+"depois": "/destinations/lencois-maranhenses-national-park"
+},
+{
+"antes": "/world/chapada-dos-veadeiros-national-park",
+"depois": "/destinations/chapada-dos-veadeiros-national-park"
+},
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+}
+]
+},
+{
+"id": "6b0965223dd0ed999433caf4",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "salvador",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "19354534df86984229acda95483cf905a65a33da223fc83509643543e3b513cd"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+}
+]
+},
+{
+"id": "6b09894e05f96e428b8de995",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "tahiti",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "652fa62ea0912a6e2629277f100aa28ee6dcc6fa2ed78496fb036a22e43d3e5e"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/fernando-de-noronha-marine-national-park",
+"depois": "/destinations/fernando-de-noronha-marine-national-park"
+}
+]
+},
+{
+"id": "6b0971426a643af47d3b2cd1",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "uluru-kata-tjuta-national-park",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "94aa3d318f69738837e70bc6bdf3042098cb2f7ff0f8f77a9a152549481479c7"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/grand-canyon-national-park",
+"depois": "/destinations/grand-canyon-national-park"
+},
+{
+"antes": "/world/serra-da-capivara-national-park",
+"depois": "/destinations/serra-da-capivara-national-park"
+},
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+}
+]
+},
+{
+"id": "6b097a5205f96e428b8a2476",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "wadi-rum-protected-area",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "935e0f54edf93e514ed12d5916002824d11de86cfe3e1a366d2479509be759a5"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/serra-da-capivara-national-park",
+"depois": "/destinations/serra-da-capivara-national-park"
+}
+]
+},
+{
+"id": "6b13ee38f60a8893715ea827",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "wrangel-island",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "362fc97f999a8d88f5d72cb83e4a3082717ff60c6d8f2d87d93fff9ccf8c9478"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "6b0967e49d0dcd073b8528c8",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "zhangjiajie-national-forest-park",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "40dd820fc32954fecaf1c69b4ba19eca137ce96a57a1648ebd220e0232e49cc3"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+},
+{
+"antes": "/world/torres-del-paine-national-park",
+"depois": "/destinations/torres-del-paine-national-park"
+}
+]
+},
+{
+"id": "6b08534b6a462c6b86fb4629",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "aconcagua",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "71667d26330e98a843bd61697bbbdfa7894b7576107cb60dce9f4ef2d291cc89"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/kilimanjaro-national-park",
+"depois": "/destinations/kilimanjaro-national-park"
+},
+{
+"antes": "/world/denali-national-park-and-preserve",
+"depois": "/destinations/denali-national-park-and-preserve"
+},
+{
+"antes": "/world/sagarmatha-national-park",
+"depois": "/destinations/sagarmatha-national-park"
+}
+]
+},
+{
+"id": "6b09cb9b4f924d794a3a33ef",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "alaska",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "1e2e7669d13d86b7d0522ed2095cfc259a5e56ece2370564e781b7f3c399f105"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "6b09b2f93727a24864ca7886",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "aleutian-islands",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "7c6d3bf0686068202ffd63f5de37bc32d0111cf6cc4214f0cb5c8859a518a73b"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/denali-national-park-and-preserve",
+"depois": "/destinations/denali-national-park-and-preserve"
+},
+{
+"antes": "/world/galapagos-national-park",
+"depois": "/destinations/galapagos-national-park"
+}
+]
+},
+{
+"id": "6b09550ed6b092df4b98e011",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "antarctic-peninsula",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "6e0f7d53a416d41be06bd753f7e64107f8f308c8d9f8b1b3def610af98a62c9c"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "6b09b77c43430a9928f77a63",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "bering-strait",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "786edbd298b4f44448d18aba478b165b3fa27265ff3c1129c937c2f25fc17703"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/denali-national-park-and-preserve",
+"depois": "/destinations/denali-national-park-and-preserve"
+}
+]
+},
+{
+"id": "6b0855176a23d1a0bcf7e118",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "bwindi-mountain-gorillas",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "b2fcc103215bc5ad2875238427652f2b4a95a123e27924ce08c1b69e4cb4019b"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/manu-national-park",
+"depois": "/destinations/manu-national-park"
+}
+]
+},
+{
+"id": "6b09c5b160f2e2fa476e6aae",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "cape-chelyuskin",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "bea37e3caec673d6424fe98327eaeda608334b95dd4437d0269ad724e3b8e8d1"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "6b099cf755ba3577a606fa5e",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "cape-town",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "249f2d7a53471a9c2e8bda7b98be7d1299e368762b6aa40a7b3078d3cd6b95e2"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/kruger-national-park",
+"depois": "/destinations/kruger-national-park"
+}
+]
+},
+{
+"id": "6b08559c6a23d1a0bcf804af",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "cappadocia-hot-air-balloons",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "3d805f81b0a20200482fecb0b2fafd069d69a6dab38c3edf422cd07bc1b80d27"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/serengeti-national-park",
+"depois": "/destinations/serengeti-national-park"
+}
+]
+},
+{
+"id": "6b08575b2df0756aead97b10",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "churchill-manitoba",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "f8701799f8b99c5fb9624346aa1a4c8da5c553feb733a0244b5a603b0417648e"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "6b0973f6fe29de6b4e8a06bb",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "fiordland-national-park",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "260dcf1e752673dc5463c21211af53dca465eab67c5b83931d056b5c16b56513"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/torres-del-paine-national-park",
+"depois": "/destinations/torres-del-paine-national-park"
+},
+{
+"antes": "/world/los-glaciares-national-park",
+"depois": "/destinations/los-glaciares-national-park"
+},
+{
+"antes": "/world/banff-national-park",
+"depois": "/destinations/banff-national-park"
+},
+{
+"antes": "/world/vatnajokull-national-park",
+"depois": "/destinations/vatnajokull-national-park"
+}
+]
+},
+{
+"id": "6b096e6869a5bfb65556ead0",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "great-barrier-reef-marine-park",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "3ff1f4426dd20e8b7f336b58ad61afdac7f3d184e3c30f1d53b746a681e13d78"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/fernando-de-noronha-marine-national-park",
+"depois": "/destinations/fernando-de-noronha-marine-national-park"
+},
+{
+"antes": "/world/galapagos-national-park",
+"depois": "/destinations/galapagos-national-park"
+}
+]
+},
+{
+"id": "6b096b86f327423792537996",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "gunung-mulu-national-park",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "c93a23f10efdb813220cf8b1f20befc86801f023a4eebde8160f4ba337e1b63e"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+}
+]
+},
+{
+"id": "6b0857e07e2d348701b11b4d",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "jalapao-state-park",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "825512e6f378535201e7ff4fbdf67019b4c7703faf4a7dc402a2d4ba1dbc9e49"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/lencois-maranhenses-national-park",
+"depois": "/destinations/lencois-maranhenses-national-park"
+},
+{
+"antes": "/world/chapada-dos-veadeiros-national-park",
+"depois": "/destinations/chapada-dos-veadeiros-national-park"
+},
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+}
+]
+},
+{
+"id": "6b08534b6a462c6b86fb4629",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "aconcagua",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "f0b99d9d498804cf3714ffa568b356e6f5c9f5e981d9aec74d8f0bd6041320ef"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/kilimanjaro-national-park",
+"depois": "/destinations/kilimanjaro-national-park"
+},
+{
+"antes": "/world/denali-national-park-and-preserve",
+"depois": "/destinations/denali-national-park-and-preserve"
+},
+{
+"antes": "/world/sagarmatha-national-park",
+"depois": "/destinations/sagarmatha-national-park"
+}
+]
+},
+{
+"id": "6b09cb9b4f924d794a3a33ef",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "alaska",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "1e98ca7ec00c12317c8ebcc0ab604ab469133bc5c8c6cb81eb753056ad48ed28"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "6b09b2f93727a24864ca7886",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "aleutian-islands",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "31e567abb5c2e78d112f6df39218c9907fb04078a7d1b1b5b15051237f2f61d2"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/denali-national-park-and-preserve",
+"depois": "/destinations/denali-national-park-and-preserve"
+},
+{
+"antes": "/world/galapagos-national-park",
+"depois": "/destinations/galapagos-national-park"
+}
+]
+},
+{
+"id": "6b09550ed6b092df4b98e011",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "antarctic-peninsula",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "ee197d5f5008afb1cbd9a155ba8eafae1dd6d94aee63cebba7ab076e8a65bee8"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "6b09b77c43430a9928f77a63",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "bering-strait",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "989898c39f66fb384ff2bc55afeaabed84b97e1ab152076bd4e804222746fdd7"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/denali-national-park-and-preserve",
+"depois": "/destinations/denali-national-park-and-preserve"
+}
+]
+},
+{
+"id": "6b0855176a23d1a0bcf7e118",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "bwindi-mountain-gorillas",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "2824978e0d8d05f41a4baebe5501ff21b6bef204e9d84f260d1db8d6e87f3f86"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/manu-national-park",
+"depois": "/destinations/manu-national-park"
+}
+]
+},
+{
+"id": "6b09c5b160f2e2fa476e6aae",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "cape-chelyuskin",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "1315f4481c7b2ecd75daa6b85067af21c5a77e977fe9d63cf26c15a9e6ed944e"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "6b099cf755ba3577a606fa5e",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "cape-town",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "63927c2685c9ee63fddf2506186aaf47805af656b03da017d5f609df69453444"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/kruger-national-park",
+"depois": "/destinations/kruger-national-park"
+}
+]
+},
+{
+"id": "6b08559c6a23d1a0bcf804af",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "cappadocia-hot-air-balloons",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "470f1e863690f4b853940cce73ef5c6fa499c291d0c9498ebad390916d809b8e"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/serengeti-national-park",
+"depois": "/destinations/serengeti-national-park"
+}
+]
+},
+{
+"id": "6b08575b2df0756aead97b10",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "churchill-manitoba",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "da6a8c38ef8771634d6c04395e7f068be8da915d9e280b7b7bdec5994275ac2f"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "6b0973f6fe29de6b4e8a06bb",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "fiordland-national-park",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "e7c8c056f81b4518e3e0dbada078fc17d28ab837c9afd527eddc6bd1da61e5e1"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/torres-del-paine-national-park",
+"depois": "/destinations/torres-del-paine-national-park"
+},
+{
+"antes": "/world/los-glaciares-national-park",
+"depois": "/destinations/los-glaciares-national-park"
+},
+{
+"antes": "/world/banff-national-park",
+"depois": "/destinations/banff-national-park"
+},
+{
+"antes": "/world/vatnajokull-national-park",
+"depois": "/destinations/vatnajokull-national-park"
+}
+]
+},
+{
+"id": "6b096e6869a5bfb65556ead0",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "great-barrier-reef-marine-park",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "418f27490a6b6e9837cdfa762a4fa203b81ad5d9c8d27a6219baff6f36b2c2fd"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/fernando-de-noronha-marine-national-park",
+"depois": "/destinations/fernando-de-noronha-marine-national-park"
+},
+{
+"antes": "/world/galapagos-national-park",
+"depois": "/destinations/galapagos-national-park"
+}
+]
+},
+{
+"id": "6b096b86f327423792537996",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "gunung-mulu-national-park",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "7a9f3d66a75414f0fe9ad741bac5078eb6ace568e911a42908b03b0a1923928d"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+}
+]
+},
+{
+"id": "6b0857e07e2d348701b11b4d",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "jalapao-state-park",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "97c156078c44ea80530b6dea80f2f00a5e64a989e0f01e64565c21fe11347f9e"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/lencois-maranhenses-national-park",
+"depois": "/destinations/lencois-maranhenses-national-park"
+},
+{
+"antes": "/world/chapada-dos-veadeiros-national-park",
+"depois": "/destinations/chapada-dos-veadeiros-national-park"
+},
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+}
+]
+},
+{
+"id": "6b08534b6a462c6b86fb4629",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "aconcagua",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "27c78376adeea2bcd9cbbca2d19eef6c55a05f72a11f79df538ed41fb4049cc4"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/kilimanjaro-national-park",
+"depois": "/destinations/kilimanjaro-national-park"
+},
+{
+"antes": "/world/denali-national-park-and-preserve",
+"depois": "/destinations/denali-national-park-and-preserve"
+},
+{
+"antes": "/world/sagarmatha-national-park",
+"depois": "/destinations/sagarmatha-national-park"
+}
+]
+},
+{
+"id": "6b09cb9b4f924d794a3a33ef",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "alaska",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "9811326c601bd115a4d51e73e81f66ddef5a8f591aa0b58106128cad53529164"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "6b09b2f93727a24864ca7886",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "aleutian-islands",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "0ce194dfcc8ad736f38c2f4e89ed1497fb7d194ee607fa2e3ef67b6f25a18f8c"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/denali-national-park-and-preserve",
+"depois": "/destinations/denali-national-park-and-preserve"
+},
+{
+"antes": "/world/galapagos-national-park",
+"depois": "/destinations/galapagos-national-park"
+}
+]
+},
+{
+"id": "6b09550ed6b092df4b98e011",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "antarctic-peninsula",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "b89139070654adcac620deef24223a39017f1847424e27aef7d7d4f579e9613b"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "6b09b77c43430a9928f77a63",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "bering-strait",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "4c10a71e039ebdf90002d372e8ba54271f607f38dd144e66b28bcb622590671c"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/denali-national-park-and-preserve",
+"depois": "/destinations/denali-national-park-and-preserve"
+}
+]
+},
+{
+"id": "6b0855176a23d1a0bcf7e118",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "bwindi-mountain-gorillas",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "a96616a45c655cbaed69dec0ee33134d58eafe52ce83fdfb7aa1782f90aa73f1"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/manu-national-park",
+"depois": "/destinations/manu-national-park"
+}
+]
+},
+{
+"id": "6b09c5b160f2e2fa476e6aae",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "cape-chelyuskin",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "9b5afa354ee937a4ad79929913804b5dbaf056c1db032a82fa1547cbdc9c6df4"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "6b099cf755ba3577a606fa5e",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "cape-town",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "7f189edc88fea7fa9a1ffc6af4e998cd715599a478364e0496ac8f0d4aeb0350"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/kruger-national-park",
+"depois": "/destinations/kruger-national-park"
+}
+]
+},
+{
+"id": "6b08559c6a23d1a0bcf804af",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "cappadocia-hot-air-balloons",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "659b81b5c6c188f03b16e036a3a88dd5bbb880f10a85a178c475c3ff04f25c2f"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/serengeti-national-park",
+"depois": "/destinations/serengeti-national-park"
+}
+]
+},
+{
+"id": "6b08575b2df0756aead97b10",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "churchill-manitoba",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "8b5674e4fb71bd0d595d95e0cab78c46c3ca8267d93681f1efa5ef5fba72c3b5"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "6b0973f6fe29de6b4e8a06bb",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "fiordland-national-park",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "bf9000f0579186704dfe914666b656ca505e0b632202b775e107fc4a94abbfcc"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/torres-del-paine-national-park",
+"depois": "/destinations/torres-del-paine-national-park"
+},
+{
+"antes": "/world/los-glaciares-national-park",
+"depois": "/destinations/los-glaciares-national-park"
+},
+{
+"antes": "/world/banff-national-park",
+"depois": "/destinations/banff-national-park"
+},
+{
+"antes": "/world/vatnajokull-national-park",
+"depois": "/destinations/vatnajokull-national-park"
+}
+]
+},
+{
+"id": "6b096e6869a5bfb65556ead0",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "great-barrier-reef-marine-park",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "ade7189f07688be8ad4cf4a0e09d09b67a6f2dad0876d36def4c8ee128f9112b"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/fernando-de-noronha-marine-national-park",
+"depois": "/destinations/fernando-de-noronha-marine-national-park"
+},
+{
+"antes": "/world/galapagos-national-park",
+"depois": "/destinations/galapagos-national-park"
+}
+]
+},
+{
+"id": "6b096b86f327423792537996",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "gunung-mulu-national-park",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "76d8953426852cef5e4a77a8a8ce02164e973fad808717c2da8bbb4dde57c1a6"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+}
+]
+},
+{
+"id": "6b0857e07e2d348701b11b4d",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "jalapao-state-park",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "7ee3a1cdde0d9b05fea2655ecab7508fd2e8647b0e28ed5bf59ddd5b6b65b093"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/lencois-maranhenses-national-park",
+"depois": "/destinations/lencois-maranhenses-national-park"
+},
+{
+"antes": "/world/chapada-dos-veadeiros-national-park",
+"depois": "/destinations/chapada-dos-veadeiros-national-park"
+},
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+}
+]
+},
+{
+"id": "6b0976ec0f8b2bde85f5c1b3",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "kakadu-national-park",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "9e16cdec5461caeb89b26c13244c890653457d229d4b714e389be60170b2f8bc"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/pantanal-matogrossense-national-park",
+"depois": "/destinations/pantanal-matogrossense-national-park"
+},
+{
+"antes": "/world/serra-da-capivara-national-park",
+"depois": "/destinations/serra-da-capivara-national-park"
+},
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+}
+]
+},
+{
+"id": "6b0965396a1c550f1319471c",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "kaziranga-national-park",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "fdeebc849603a1b7aa25a3ab4a364e9b72b433d6e3f0bc4e97331a2cd9cec10b"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/sagarmatha-national-park",
+"depois": "/destinations/sagarmatha-national-park"
+},
+{
+"antes": "/world/pantanal-matogrossense-national-park",
+"depois": "/destinations/pantanal-matogrossense-national-park"
+},
+{
+"antes": "/world/moremi-game-reserve",
+"depois": "/destinations/moremi-game-reserve"
+},
+{
+"antes": "/world/serengeti-national-park",
+"depois": "/destinations/serengeti-national-park"
+},
+{
+"antes": "/world/kruger-national-park",
+"depois": "/destinations/kruger-national-park"
+}
+]
+},
+{
+"id": "6b08662b776e3accbcc45cce",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "kilauea",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "cb38b66c84906094e29a42dbd1c4a280894b98903e07ed7bce196f225d1198d1"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/vatnajokull-national-park",
+"depois": "/destinations/vatnajokull-national-park"
+}
+]
+},
+{
+"id": "6b09845c80209a0a35f3dee2",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "marquesas-islands",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "f3cd2046446f226238c7987e91b7352bcbc9e3300d01994cd0a192ac8546de9c"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/fernando-de-noronha-marine-national-park",
+"depois": "/destinations/fernando-de-noronha-marine-national-park"
+}
+]
+},
+{
+"id": "6b08548cafda6097e1b713a7",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "milford-track",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "b71293e998e5c82736c51f446fa4533102ff6561213ff08185017d760759ee98"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/torres-del-paine-national-park",
+"depois": "/destinations/torres-del-paine-national-park"
+},
+{
+"antes": "/world/sarek-national-park",
+"depois": "/destinations/sarek-national-park"
+}
+]
+},
+{
+"id": "6b084e750aa0a9f7aab51d4b",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "mount-etna",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "87efb978e0b7d8b80af0f21c5d8d926d0d4447ff6f0de49c7c5456762861aa8d"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/vatnajokull-national-park",
+"depois": "/destinations/vatnajokull-national-park"
+},
+{
+"antes": "/world/kilimanjaro-national-park",
+"depois": "/destinations/kilimanjaro-national-park"
+}
+]
+},
+{
+"id": "6b098113de100dd4fdedcf01",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "mount-everest",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "5345bf8650a7cf14c5525a0e3a926bba80542fc7f1b76c7f150fb2f942b6c37b"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": " <a href=\"/world/sagarmatha-national-park\" class=\"d",
+"depois": " <a href=\"/destinations/sagarmatha-national-park\" class=\"d"
+},
+{
+"antes": "><a href=\"/world/sagarmatha-national-park\" class=\"d",
+"depois": "><a href=\"/destinations/sagarmatha-national-park\" class=\"d"
+}
+]
+},
+{
+"id": "6b08657cb212b4f6a934c20e",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "mount-teide",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "4aab1fe822db915caccbf5d9d9b9ff56abee430d1aefe48b0a83f0ec09d64784"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/kilimanjaro-national-park",
+"depois": "/destinations/kilimanjaro-national-park"
+}
+]
+},
+{
+"id": "6b098e0d0af32c1ac6296cd7",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "new-caledonia",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "a9268f59ff6fa549cce8a946abe595ecceda2ddb8a2463f01fbc485274d53a26"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/fernando-de-noronha-marine-national-park",
+"depois": "/destinations/fernando-de-noronha-marine-national-park"
+}
+]
+},
+{
+"id": "6b0853d09bf59dab5747d11c",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "raja-ampat",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "82a49ff34a5bc2a9931c963eab306c6554e272930ad9e715d0fdbcbd737d0774"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/galapagos-national-park",
+"depois": "/destinations/galapagos-national-park"
+},
+{
+"antes": "/world/fernando-de-noronha-marine-national-park",
+"depois": "/destinations/fernando-de-noronha-marine-national-park"
+}
+]
+},
+{
+"id": "6b0965223dd0ed999433caf4",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "salvador",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "a2bad689d78e32a04f43b73f68f88fc4a64d8ab0cbe150929781dd12858b7cbc"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+}
+]
+},
+{
+"id": "6b09894e05f96e428b8de995",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "tahiti",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "37d595c9fcbfa7244fba3adc086ff088d22aae3c8989e69d985d5288951e8359"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/fernando-de-noronha-marine-national-park",
+"depois": "/destinations/fernando-de-noronha-marine-national-park"
+}
+]
+},
+{
+"id": "6b0971426a643af47d3b2cd1",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "uluru-kata-tjuta-national-park",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "6baee73e950763d436711fe6319807d96e61c70fb9aca68666f0b692497a4384"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/grand-canyon-national-park",
+"depois": "/destinations/grand-canyon-national-park"
+},
+{
+"antes": "/world/serra-da-capivara-national-park",
+"depois": "/destinations/serra-da-capivara-national-park"
+},
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+}
+]
+},
+{
+"id": "6b097a5205f96e428b8a2476",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "wadi-rum-protected-area",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "88a9fbabe590bd7832e44abb070bc29a3e26ccd29015037da878195f54d17ae1"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/serra-da-capivara-national-park",
+"depois": "/destinations/serra-da-capivara-national-park"
+}
+]
+},
+{
+"id": "6b13ee38f60a8893715ea827",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "wrangel-island",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "5e0dadc1d13af4de6ae74155b0444922cfd66f43d21529b91edcb1827b7bb6af"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "6b0967e49d0dcd073b8528c8",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "zhangjiajie-national-forest-park",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "020c260bc22bf2f553e46b6ced99ee473b7ae2bce26f3b5f289107f88cb10e82"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+},
+{
+"antes": "/world/torres-del-paine-national-park",
+"depois": "/destinations/torres-del-paine-national-park"
+}
+]
+},
+{
+"id": "6b0965223dd0ed999433caf4",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "salvador",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "b938517c5542a5d7997b101bfdd42184e89399152326cf131225082fc9827fce"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+}
+]
+},
+{
+"id": "6b09894e05f96e428b8de995",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "tahiti",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "bb980221018d262105bbf0d921b789c03937736f0d8e193f855df033fd5cf585"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/fernando-de-noronha-marine-national-park",
+"depois": "/destinations/fernando-de-noronha-marine-national-park"
+}
+]
+},
+{
+"id": "6b0971426a643af47d3b2cd1",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "uluru-kata-tjuta-national-park",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "5bc9f9e15890763a78dac350c75d258627fbba42e36dee6f7377bbe11dae65a4"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/grand-canyon-national-park",
+"depois": "/destinations/grand-canyon-national-park"
+},
+{
+"antes": "/world/serra-da-capivara-national-park",
+"depois": "/destinations/serra-da-capivara-national-park"
+},
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+}
+]
+},
+{
+"id": "6b097a5205f96e428b8a2476",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "wadi-rum-protected-area",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "90a4937659fc0cbfd6611bcacb1a9ccc0c526237ab2b873191dbdfe6435677bf"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/serra-da-capivara-national-park",
+"depois": "/destinations/serra-da-capivara-national-park"
+}
+]
+},
+{
+"id": "6b13ee38f60a8893715ea827",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "wrangel-island",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "e3c7fa3bc50014b4325583863b82ab342271a48c007eb8938b680d97e0f8e44a"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "6b0967e49d0dcd073b8528c8",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "zhangjiajie-national-forest-park",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "b9dfe9545f69501da5ebf7549adc9f714f3d58267a4524920de313e2c6b3eb4e"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+},
+{
+"antes": "/world/torres-del-paine-national-park",
+"depois": "/destinations/torres-del-paine-national-park"
+}
+]
+},
+{
+"id": "6b0965223dd0ed999433caf4",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "salvador",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "f14fff5b754a55e55016badb2bd1ca9391e221ee4e426629783f2261ce3ec7b8"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+}
+]
+},
+{
+"id": "6b09894e05f96e428b8de995",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "tahiti",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "6408890066c4ee3aefa839db23e388b11a61b7ae38fffab5b01dbca1d91de293"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/fernando-de-noronha-marine-national-park",
+"depois": "/destinations/fernando-de-noronha-marine-national-park"
+}
+]
+},
+{
+"id": "6b0971426a643af47d3b2cd1",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "uluru-kata-tjuta-national-park",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "90d564f8b7a1a56c861ad1eb44284fd1c94d10c7e3b3dc9d80fbe816cfb13a02"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/grand-canyon-national-park",
+"depois": "/destinations/grand-canyon-national-park"
+},
+{
+"antes": "/world/serra-da-capivara-national-park",
+"depois": "/destinations/serra-da-capivara-national-park"
+},
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+}
+]
+},
+{
+"id": "6b097a5205f96e428b8a2476",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "wadi-rum-protected-area",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "1a48df5f69f256ccfecfba4a803381c658e907e175d7395117e67f4ad3b4be5f"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/serra-da-capivara-national-park",
+"depois": "/destinations/serra-da-capivara-national-park"
+}
+]
+},
+{
+"id": "6b13ee38f60a8893715ea827",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "wrangel-island",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "55990d14fe7b76df7a7932600cff998f51a0fefc6bdff3df4bd30f4b3c0a115f"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "6b0967e49d0dcd073b8528c8",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "zhangjiajie-national-forest-park",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "774f2733f6628fc66f6cfb66634383deea708d2b1f5407e8adc8d1ca092c304c"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+},
+{
+"antes": "/world/torres-del-paine-national-park",
+"depois": "/destinations/torres-del-paine-national-park"
+}
+]
+},
+{
+"id": "6b0976ec0f8b2bde85f5c1b3",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "kakadu-national-park",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "d83c96ff4520338818429eeafe53681e7879b6e4b7051edcc05430394bc706f3"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/pantanal-matogrossense-national-park",
+"depois": "/destinations/pantanal-matogrossense-national-park"
+},
+{
+"antes": "/world/serra-da-capivara-national-park",
+"depois": "/destinations/serra-da-capivara-national-park"
+},
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+}
+]
+},
+{
+"id": "6b0965396a1c550f1319471c",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "kaziranga-national-park",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "cce690001d5e52ba3b40664a39824d207b4f45678defa5e9e9711f1270657a5e"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/sagarmatha-national-park",
+"depois": "/destinations/sagarmatha-national-park"
+},
+{
+"antes": "/world/pantanal-matogrossense-national-park",
+"depois": "/destinations/pantanal-matogrossense-national-park"
+},
+{
+"antes": "/world/moremi-game-reserve",
+"depois": "/destinations/moremi-game-reserve"
+},
+{
+"antes": "/world/serengeti-national-park",
+"depois": "/destinations/serengeti-national-park"
+},
+{
+"antes": "/world/kruger-national-park",
+"depois": "/destinations/kruger-national-park"
+}
+]
+},
+{
+"id": "6b08662b776e3accbcc45cce",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "kilauea",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "c416adc9c2438094bb8baa6d49d59a36d2d95777228de0d03e0db02e8b4b8bb5"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/vatnajokull-national-park",
+"depois": "/destinations/vatnajokull-national-park"
+}
+]
+},
+{
+"id": "6b09845c80209a0a35f3dee2",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "marquesas-islands",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "a0cb7a996c821f0ddb6e4edb83465288ed56021f35bdba21641e125c1c2355c9"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/fernando-de-noronha-marine-national-park",
+"depois": "/destinations/fernando-de-noronha-marine-national-park"
+}
+]
+},
+{
+"id": "6b08548cafda6097e1b713a7",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "milford-track",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "92d1e378a4ef13e65329cc1adce2d3b5dfc829b3ea8aafc6917e227d62c05b7d"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/torres-del-paine-national-park",
+"depois": "/destinations/torres-del-paine-national-park"
+},
+{
+"antes": "/world/sarek-national-park",
+"depois": "/destinations/sarek-national-park"
+}
+]
+},
+{
+"id": "6b084e750aa0a9f7aab51d4b",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "mount-etna",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "2f6f3b743df84ef432fd0eca8a109d9044ed9bdc1c07d0fd6f570109612ac49b"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/vatnajokull-national-park",
+"depois": "/destinations/vatnajokull-national-park"
+},
+{
+"antes": "/world/kilimanjaro-national-park",
+"depois": "/destinations/kilimanjaro-national-park"
+}
+]
+},
+{
+"id": "6b098113de100dd4fdedcf01",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "mount-everest",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "91bc5e8d2caab93a96ebc85896ab810d8f36e9711db3ee3d45e6f829a84994de"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": " <a href=\"/world/sagarmatha-national-park\" class=\"d",
+"depois": " <a href=\"/destinations/sagarmatha-national-park\" class=\"d"
+},
+{
+"antes": "><a href=\"/world/sagarmatha-national-park\" class=\"d",
+"depois": "><a href=\"/destinations/sagarmatha-national-park\" class=\"d"
+}
+]
+},
+{
+"id": "6b08657cb212b4f6a934c20e",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "mount-teide",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "891b107cf3af9d9ed972415ca3a7554b05e4e49ff751a7013f093ec1ccb8a469"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/kilimanjaro-national-park",
+"depois": "/destinations/kilimanjaro-national-park"
+}
+]
+},
+{
+"id": "6b098e0d0af32c1ac6296cd7",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "new-caledonia",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "eb30a48db8d64afd4633cf734d8c99309866cbe7e59e32ec59d9a770fe811232"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/fernando-de-noronha-marine-national-park",
+"depois": "/destinations/fernando-de-noronha-marine-national-park"
+}
+]
+},
+{
+"id": "6b0853d09bf59dab5747d11c",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "raja-ampat",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "88cce8fdf983b057a6c0ff09c340e3492e2c94e596e47f0439ae66433403183d"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/galapagos-national-park",
+"depois": "/destinations/galapagos-national-park"
+},
+{
+"antes": "/world/fernando-de-noronha-marine-national-park",
+"depois": "/destinations/fernando-de-noronha-marine-national-park"
+}
+]
+},
+{
+"id": "6b0976ec0f8b2bde85f5c1b3",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "kakadu-national-park",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "7ed167162e6181c649f9c634ea14326ddd8177fe71318852b53e78ab5ce535aa"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/pantanal-matogrossense-national-park",
+"depois": "/destinations/pantanal-matogrossense-national-park"
+},
+{
+"antes": "/world/serra-da-capivara-national-park",
+"depois": "/destinations/serra-da-capivara-national-park"
+},
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+}
+]
+},
+{
+"id": "6b0965396a1c550f1319471c",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "kaziranga-national-park",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "e2bb0a13526c9874b0fafd2e44cb2adc21d3dc1c993402e6d316606ea63451aa"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/sagarmatha-national-park",
+"depois": "/destinations/sagarmatha-national-park"
+},
+{
+"antes": "/world/pantanal-matogrossense-national-park",
+"depois": "/destinations/pantanal-matogrossense-national-park"
+},
+{
+"antes": "/world/moremi-game-reserve",
+"depois": "/destinations/moremi-game-reserve"
+},
+{
+"antes": "/world/serengeti-national-park",
+"depois": "/destinations/serengeti-national-park"
+},
+{
+"antes": "/world/kruger-national-park",
+"depois": "/destinations/kruger-national-park"
+}
+]
+},
+{
+"id": "6b08662b776e3accbcc45cce",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "kilauea",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "b5f12d75b400e9d946024f9e44e4603678f7cd4754c58a31263afb002291c490"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/vatnajokull-national-park",
+"depois": "/destinations/vatnajokull-national-park"
+}
+]
+},
+{
+"id": "6b09845c80209a0a35f3dee2",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "marquesas-islands",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "89d9b035f717d58e83d627e974bbede3985b777ecb05faf5d2c50cdfd8b42e1d"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/fernando-de-noronha-marine-national-park",
+"depois": "/destinations/fernando-de-noronha-marine-national-park"
+}
+]
+},
+{
+"id": "6b08548cafda6097e1b713a7",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "milford-track",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "efcd9b583c99c23debe1eefaa5f657003a8e20a53a6f4245ffc5b6069e45ec92"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/torres-del-paine-national-park",
+"depois": "/destinations/torres-del-paine-national-park"
+},
+{
+"antes": "/world/sarek-national-park",
+"depois": "/destinations/sarek-national-park"
+}
+]
+},
+{
+"id": "6b084e750aa0a9f7aab51d4b",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "mount-etna",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "469e4478dcfd4201d797832835879f26df3203ba6e2e98d5a73563d2274daeba"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/vatnajokull-national-park",
+"depois": "/destinations/vatnajokull-national-park"
+},
+{
+"antes": "/world/kilimanjaro-national-park",
+"depois": "/destinations/kilimanjaro-national-park"
+}
+]
+},
+{
+"id": "6b098113de100dd4fdedcf01",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "mount-everest",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "a27f435c0f1c48dbd5f1fb2ba2a5698fe0241a49257096e2522d9c561ce7da7d"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": " <a href=\"/world/sagarmatha-national-park\" class=\"d",
+"depois": " <a href=\"/destinations/sagarmatha-national-park\" class=\"d"
+},
+{
+"antes": "><a href=\"/world/sagarmatha-national-park\" class=\"d",
+"depois": "><a href=\"/destinations/sagarmatha-national-park\" class=\"d"
+}
+]
+},
+{
+"id": "6b08657cb212b4f6a934c20e",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "mount-teide",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "9cff8f7ffd22f446ec87e8972aad9d9aeba8a736527770abe44f0ee4b358780d"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/kilimanjaro-national-park",
+"depois": "/destinations/kilimanjaro-national-park"
+}
+]
+},
+{
+"id": "6b098e0d0af32c1ac6296cd7",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "new-caledonia",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "92366bd8c70dc1c1de201cc9d904492fee14ce63d807f4b86251a6472b73401c"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/fernando-de-noronha-marine-national-park",
+"depois": "/destinations/fernando-de-noronha-marine-national-park"
+}
+]
+},
+{
+"id": "6b0853d09bf59dab5747d11c",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "raja-ampat",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "b0fbbc2bab354af2dc19b54b0f406a25b9a30e602c433cba939ef1f22a9d7451"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/galapagos-national-park",
+"depois": "/destinations/galapagos-national-park"
+},
+{
+"antes": "/world/fernando-de-noronha-marine-national-park",
+"depois": "/destinations/fernando-de-noronha-marine-national-park"
+}
+]
+},
+{
+"id": "6b0976ec0f8b2bde85f5c1b3",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "kakadu-national-park",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "9d8d2c1e1c6c4d7ff0312897efe3f93bc1ed9ea51b9d5a7af64ff6f8dd9d48c5"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/pantanal-matogrossense-national-park",
+"depois": "/destinations/pantanal-matogrossense-national-park"
+},
+{
+"antes": "/world/serra-da-capivara-national-park",
+"depois": "/destinations/serra-da-capivara-national-park"
+},
+{
+"antes": "/world/chapada-diamantina-national-park",
+"depois": "/destinations/chapada-diamantina-national-park"
+}
+]
+},
+{
+"id": "6b0965396a1c550f1319471c",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "kaziranga-national-park",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "2279855a1763105b36fdfe607cbcc7cb0b5c7b4409496e9b58752ff01d686039"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/sagarmatha-national-park",
+"depois": "/destinations/sagarmatha-national-park"
+},
+{
+"antes": "/world/pantanal-matogrossense-national-park",
+"depois": "/destinations/pantanal-matogrossense-national-park"
+},
+{
+"antes": "/world/moremi-game-reserve",
+"depois": "/destinations/moremi-game-reserve"
+},
+{
+"antes": "/world/serengeti-national-park",
+"depois": "/destinations/serengeti-national-park"
+},
+{
+"antes": "/world/kruger-national-park",
+"depois": "/destinations/kruger-national-park"
+}
+]
+},
+{
+"id": "6b08662b776e3accbcc45cce",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "kilauea",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "fc9b67ce7cf9315f60c4e741377a283871bd5ffd2851ec4d08ab1bf4c5fb4789"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/vatnajokull-national-park",
+"depois": "/destinations/vatnajokull-national-park"
+}
+]
+},
+{
+"id": "6b09845c80209a0a35f3dee2",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "marquesas-islands",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "4f2a54bc9528893580667710cb3a221f923bb4530e5f191edffce39408eba6ab"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/fernando-de-noronha-marine-national-park",
+"depois": "/destinations/fernando-de-noronha-marine-national-park"
+}
+]
+},
+{
+"id": "6b08548cafda6097e1b713a7",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "milford-track",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "15e6522881a1c550162512a172948d8785fa081bf7751dd934a36188044be7d1"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/torres-del-paine-national-park",
+"depois": "/destinations/torres-del-paine-national-park"
+},
+{
+"antes": "/world/sarek-national-park",
+"depois": "/destinations/sarek-national-park"
+}
+]
+},
+{
+"id": "6b084e750aa0a9f7aab51d4b",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "mount-etna",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "1a0e3b8cb822648b17f2f3e49f43899fd1a98de497c8ef1baa0552e476260d00"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/vatnajokull-national-park",
+"depois": "/destinations/vatnajokull-national-park"
+},
+{
+"antes": "/world/kilimanjaro-national-park",
+"depois": "/destinations/kilimanjaro-national-park"
+}
+]
+},
+{
+"id": "6b098113de100dd4fdedcf01",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "mount-everest",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "e8a3788f1fd194a746d9331757a499c76a04e02fe8756c78818b870888ee7af2"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": " href=\"/fr/world/sagarmatha-national-park\" class=\"dw",
+"depois": " href=\"/fr/destinations/sagarmatha-national-park\" class=\"dw"
+},
+{
+"antes": " href=\"/fr/world/sagarmatha-national-park\" class=\"ds",
+"depois": " href=\"/fr/destinations/sagarmatha-national-park\" class=\"ds"
+}
+]
+},
+{
+"id": "6b08657cb212b4f6a934c20e",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "mount-teide",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "2b703fadd2d2927085c8d33f3c5b801f0be75acae862270346939e4c588d8e2e"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/kilimanjaro-national-park",
+"depois": "/destinations/kilimanjaro-national-park"
+}
+]
+},
+{
+"id": "6b098e0d0af32c1ac6296cd7",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "new-caledonia",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "bebafd61a98a39ad299d40479abea7ec1bb350f91783ab0952311fd704717e38"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/fernando-de-noronha-marine-national-park",
+"depois": "/destinations/fernando-de-noronha-marine-national-park"
+}
+]
+},
+{
+"id": "6b0853d09bf59dab5747d11c",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "raja-ampat",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "ad6856d826a2fae526cb67b9266e9d9fc8c88096758dd9911ee99132f9234e6e"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/galapagos-national-park",
+"depois": "/destinations/galapagos-national-park"
+},
+{
+"antes": "/world/fernando-de-noronha-marine-national-park",
+"depois": "/destinations/fernando-de-noronha-marine-national-park"
+}
+]
+}
+]
+}

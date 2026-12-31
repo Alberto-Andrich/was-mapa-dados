@@ -1,0 +1,326 @@
+{
+"colecao": "64deae254b5dc28b3180428d",
+"aviso": "31/12/2026: links dos parques, de /world/ (apagada) para /destinations/. Guia: ferramentas/links-parques-2026-12-31/LEIA.md",
+"itens": [
+{
+"id": "64deae264b5dc28b3180471b",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "arthur-simoes",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "5216de4f515abc09625a89ce31ec90d8b3fc66f73d15bf993f6285c967aab407"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/torres-del-paine-national-park",
+"depois": "/destinations/torres-del-paine-national-park"
+}
+]
+},
+{
+"id": "64deae264b5dc28b318046f0",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "marco-brotto",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "238262d4be621805c7736f46aabe874561203631d8655943aaad3f60b201ac4f"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/denali-national-park-and-preserve",
+"depois": "/destinations/denali-national-park-and-preserve"
+}
+]
+},
+{
+"id": "64deae264b5dc28b31804744",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "mike-oshea",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "53294aee9c18805f424e89730f7e5f737a11eff20e0495cad7df672dff274c26"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/kilimanjaro-national-park",
+"depois": "/destinations/kilimanjaro-national-park"
+},
+{
+"antes": "/world/sagarmatha-national-park",
+"depois": "/destinations/sagarmatha-national-park"
+},
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "64deae264b5dc28b318046fc",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"slug": "marcio-lisa",
+"lingua": "fr",
+"antes_sha256": {
+"corpo": "82e70c993ce3f197cf54af13797b4a691878e77f47a77866b9b15cbb612b2ae2"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/galapagos-national-park",
+"depois": "/destinations/galapagos-national-park"
+},
+{
+"antes": "/world/moremi-game-reserve",
+"depois": "/destinations/moremi-game-reserve"
+},
+{
+"antes": "/world/etosha-national-park",
+"depois": "/destinations/etosha-national-park"
+}
+]
+},
+{
+"id": "64deae264b5dc28b3180471b",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "arthur-simoes",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "eb996f040b4cd2e744ee881a350f4d57e880e138bcc9556cabdbba069680e6c8"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/torres-del-paine-national-park",
+"depois": "/destinations/torres-del-paine-national-park"
+}
+]
+},
+{
+"id": "64deae264b5dc28b3180471b",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "arthur-simoes",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "716be458026bf708d95659fb714abdddb8ab6333b36400ee47f927058cefccfd"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/torres-del-paine-national-park",
+"depois": "/destinations/torres-del-paine-national-park"
+}
+]
+},
+{
+"id": "64deae264b5dc28b31804744",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "mike-oshea",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "da00b53a063c4b64d2d831984d48955c1f1c4f30f7d2b224313a1f715554a025"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/kilimanjaro-national-park",
+"depois": "/destinations/kilimanjaro-national-park"
+},
+{
+"antes": "/world/sagarmatha-national-park",
+"depois": "/destinations/sagarmatha-national-park"
+},
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "64deae264b5dc28b31804744",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "mike-oshea",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "57e7bf0f4e7767e41e3a5c682f40206211fbeb3c3595f3de1d1362d4f997ca42"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/kilimanjaro-national-park",
+"depois": "/destinations/kilimanjaro-national-park"
+},
+{
+"antes": "/world/sagarmatha-national-park",
+"depois": "/destinations/sagarmatha-national-park"
+},
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "64deae264b5dc28b318046fc",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "marcio-lisa",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "ad05b9e88e5fcbc69bab186bd2f5dbddbc6961bf3575a40b630939e95ef5f47e"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/galapagos-national-park",
+"depois": "/destinations/galapagos-national-park"
+},
+{
+"antes": "/world/moremi-game-reserve",
+"depois": "/destinations/moremi-game-reserve"
+},
+{
+"antes": "/world/etosha-national-park",
+"depois": "/destinations/etosha-national-park"
+}
+]
+},
+{
+"id": "64deae264b5dc28b318046fc",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "marcio-lisa",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "4ca8c19c0552d9857a4ee6c8b7dc0db96acc21b82a911719a7fac72c59884fab"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/galapagos-national-park",
+"depois": "/destinations/galapagos-national-park"
+},
+{
+"antes": "/world/moremi-game-reserve",
+"depois": "/destinations/moremi-game-reserve"
+},
+{
+"antes": "/world/etosha-national-park",
+"depois": "/destinations/etosha-national-park"
+}
+]
+},
+{
+"id": "64deae264b5dc28b318046f0",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"slug": "marco-brotto",
+"lingua": "en",
+"antes_sha256": {
+"corpo": "e7464867479eb98582daf143dfb5904b156fee808d9f982971b957f98a831113"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/denali-national-park-and-preserve",
+"depois": "/destinations/denali-national-park-and-preserve"
+}
+]
+},
+{
+"id": "64deae264b5dc28b318046f0",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"slug": "marco-brotto",
+"lingua": "es",
+"antes_sha256": {
+"corpo": "e31a315987b872720cf6015e487dc0597a17a70463ccf736b213962d1f2f862d"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/denali-national-park-and-preserve",
+"depois": "/destinations/denali-national-park-and-preserve"
+}
+]
+},
+{
+"id": "64deae264b5dc28b3180471b",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "arthur-simoes",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "433c80bed1a8eaa4614e49e3fe542db9c06001a83e1368a1605ff3aaf10f3eec"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/torres-del-paine-national-park",
+"depois": "/destinations/torres-del-paine-national-park"
+}
+]
+},
+{
+"id": "64deae264b5dc28b31804744",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "mike-oshea",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "694aad88049988ef01dcf14a07480641fab463da83299f12618c03292b75f162"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/kilimanjaro-national-park",
+"depois": "/destinations/kilimanjaro-national-park"
+},
+{
+"antes": "/world/sagarmatha-national-park",
+"depois": "/destinations/sagarmatha-national-park"
+},
+{
+"antes": "/world/northeast-greenland-national-park",
+"depois": "/destinations/northeast-greenland-national-park"
+}
+]
+},
+{
+"id": "64deae264b5dc28b318046f0",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "marco-brotto",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "0ae43c4edd1d7c41809c9c77d0e30e621be69d5318bbbd5bd6e53905ee2f6814"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/denali-national-park-and-preserve",
+"depois": "/destinations/denali-national-park-and-preserve"
+}
+]
+},
+{
+"id": "64deae264b5dc28b318046fc",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"slug": "marcio-lisa",
+"lingua": "pt",
+"antes_sha256": {
+"corpo": "aaa1a7c3cf65e1c646b7e17617c0814a68663b0ee639dfcceb78d7adf509725b"
+},
+"fieldData": {},
+"trocas": [
+{
+"antes": "/world/galapagos-national-park",
+"depois": "/destinations/galapagos-national-park"
+},
+{
+"antes": "/world/moremi-game-reserve",
+"depois": "/destinations/moremi-game-reserve"
+},
+{
+"antes": "/world/etosha-national-park",
+"depois": "/destinations/etosha-national-park"
+}
+]
+}
+]
+}
