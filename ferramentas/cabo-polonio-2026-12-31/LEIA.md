@@ -1,4 +1,5 @@
 # Guia Cabo Polonio: revisão de 31/12/2026 (preparada, nada gravado)
+**APLICADA e no OFICIAL em 31/12/2026, 13h58 e 14h (Conta 2). O que segue foi escrito antes.**
 **Fila:** `ferramentas/cms/fila/cabo-polonio-revisao-1.json` (4 línguas, 15 trocas em cada, mais o campo `atualizado-em`). **Desfazer:** `desfaz-cabo-polonio-revisao-1.json`, nesta pasta (copiar para a fila), ou a cópia do teste.
 **Base:** cópia de 31/12/2026, que já traz as filas de 24/12 e 26/12 e a galeria. Nenhuma fila posterior tocou neste guia.
 **Passos:** `gravar.py` em teste; `ferramentas/uma-foto/confere_trava.py`; gravar só com PODE GRAVAR; publicar o espelho e conferir as 4 línguas.

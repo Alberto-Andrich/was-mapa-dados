@@ -1,4 +1,5 @@
 # Telefones de emergência: Namíbia e Uruguai (31/12/2026)
+**APLICADA e no OFICIAL em 31/12/2026, 13h58 e 14h (Conta 2). O que segue foi escrito antes.**
 **Nada foi aplicado.** Tudo pronto para a conversa principal enviar, gravar e publicar.
 
 ## O que muda

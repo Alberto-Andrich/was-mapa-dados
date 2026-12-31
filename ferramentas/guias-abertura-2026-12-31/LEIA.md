@@ -1,4 +1,5 @@
 # Abertura dos guias e das expedições históricas: foto antes do texto (31/12/2026)
+**APLICADA e no OFICIAL em 31/12/2026, 13h58 e 14h (Conta 2). O que segue foi escrito antes.**
 **Nada foi aplicado.** Só CSS, no fim do código **head** de duas páginas-modelo. HTML, textos, scripts, v1/ e Worker não mudam. Vale nas 4 línguas.
 
 | Página-modelo | page_id | Antes | Depois |

@@ -1,4 +1,5 @@
 # Fish River Canyon: revisão aprovada (31/12/2026)
+**APLICADA e no OFICIAL em 31/12/2026, 13h58 e 14h (Conta 2). O que segue foi escrito antes.**
 **Estado:** PREPARADA, nada gravado. Fila: `ferramentas/cms/fila/fish-river-revisao-1.json` (4 línguas, 14 trocas em cada, com trava; muda também `atualizado-em` para 31/12/2026).
 **Base:** cópia particular dos destinos de 31/12. As gravações dos links dos parques e do Aconcágua não mexeram neste guia. Se o texto do CMS mudou depois, a gravação para sozinha.
 **Desfazer:** gravar `desfaz-fish-river-revisao-1.json` (desta pasta), ou a cópia feita pelo `gravar.py`.
