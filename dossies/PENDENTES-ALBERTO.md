@@ -30,7 +30,6 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 80 | Média | 25/12 09h57 | **A FAZER: texto dos 13 programas da WAS**, escondidos em "O que fazemos" por ordem dele até terem descrição: Ambassadors Program, Mais Verde Que Nunca, WASbases, WAScamp, WAScampus, WASconservation, WASculture, WASchampions, WASbrothers, WASlives, WAS Official Expeditions, WASrescue, WASscience | Uma ou duas frases de cada um, quando puder |
 | 81 | Média | 25/12 09h57 | **Reportagem Huni Kuin fora do ar por ordem dele**: precisa ser mais bem trabalhada. A galeria (26 quadros) também espera. Sobre o direito das imagens: "acho que temos" (confirmar antes de voltar) | Dizer o que quer melhorar; confirmar o direito das imagens |
 | 82 | Depois do lançamento (**COBRAR** em janeiro) | 25/12 11h41 | **29 textos do blog antigo FORA DO SITE por ordem dele**: "todos vão ficar fora por enquanto; anote para me cobrar depois, ver quais vão entrar e onde; textos antigos não nos interessam agora". Inclui a matéria antiga de Marrakech. Nada apagado: backup-webflow/textos-gerais-fora-2026-12-25/LEIA.md | Em janeiro: escolher quais entram e onde |
-| 83 | **Alta** | 25/12 09h57 | Migrações humanas: proposta mostrada na tela em 25/12 (15 temas; dossiês em ESTUDO-MIGRACOES) | Dizer quais aprova |
 | 88 | Média | 25/12 11h | West Coast Trail: guia pronto, falta ler um boletim do parque que recusa o nosso leitor: https://parks.canada.ca/pn-np/bc/pacificrim/bulletins/6F9E8E5E-90C4-46AA-8AED-64C5FADCBD45 | Abrir e mandar a captura |
 | 96 | **Alta** | 26/12 22h21 | Léo Papini: prévia enviada; ele responde amanhã, 27/12 | Trazer as respostas |
 | 99 | Média | 26/12 19h44 | Valter Patrial e o Instituto Passo da Panthera | Trazer a resposta dele |
@@ -56,6 +55,9 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
 
 ## Resolvidas
+
+- 31/12 15h29: 83 resolvida: migrações humanas APROVADAS; vão para a Conta 2 (chat "WAS Conta 2 J"), prompt em ferramentas/conta2-j/PROMPT-2-MIGRACOES.md.
+- 31/12 15h26: as 5 notas do Plantão de 31/12 foram aprovadas no chat do Plantão e estão em v1/plantao/notas.json.
 
 - 31/12 13h: 122 resolvida (programas): 5a Pedra Bela Vista, em Socorro, CONTINUA base da WAS; 5b pode citar o lugar no site; 14a trocar por "Estamos comprometidos em oferecer informação e orientação para que as aventuras sejam mais seguras": PODE; 2b Código de Conduta não existe (virou item 187); 3a WAS Culture: Alberto e Fred Furtado; 3b povos tradicionais ENTRAM no WAS Culture (direitos: item 188); 4b só a diretoria aprova "expedição oficial", na prática o Alberto.
 - 31/12 12h: 181 resolvida: Silvio Martins já viu e aprovou o relato da Antártica.

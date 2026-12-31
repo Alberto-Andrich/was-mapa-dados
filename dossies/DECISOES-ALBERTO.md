@@ -1115,3 +1115,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 31/12, 15h29: **Marrakech:** as fotos 3 e 11 são a estação de trem; fica SÓ a 11 (sai a 3). A foto 1 é do Les Jardins de l'Agdal. Foto 8: ele acha que são sais e vai se certificar. Ele quer ver as legendas uma a uma na tela.
 - 31/12, 15h29 e 15h30: **MIGRAÇÕES HUMANAS APROVADAS para fazer** (pendência 83). O trabalho pesado de produção vai para a Conta 2, em conversa nova: "WAS Conta 2 J". A Conta 2 não publica.
 - 31/12, 15h30: REFORÇO: trabalho com assistentes; a conversa principal fica sempre livre para ele.
+- 31/12, 15h40: REGRA PERMANENTE: toda vez que publicar alguma coisa, mandar o LINK para ele na conversa.
