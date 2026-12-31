@@ -1,0 +1,53 @@
+RESULTADO DOS TESTES, 31/12/2026. Motor: Bun 1.4.5 com um substituto do miniflare (substituto/), sem rede. NÃO é o simulador da Cloudflare.
+
+===== antes =====
+1_virada: virada: 2539 certos, 0 falhas
+2_cache_e_teaser_aberto: cache e teaser aberto: 82 certos, 0 falhas
+3_webflow_ruim: Webflow ruim: 14 certos, 0 falhas
+4_escondidas_e_desvios: escondidas e desvios: 5285 certos, 0 falhas
+5_remendos: remendos: 55 certos, 0 falhas
+6_espera: página de espera: 978 certos, 0 falhas
+7_hoje_x_novo: hoje x novo: 23800 pedidos, mudaram {"erro do Webflow vira página de espera":517}; 0 mudanças não previstas
+copia_teste: ok 14 falhas 0
+decisoes_teste: ok 174 falhas 0
+porteiro_teste: passou 44 falhou 0
+seo_teste: ok 2610 falhas 2
+
+===== depois =====
+1_virada: virada: 2539 certos, 0 falhas
+2_cache_e_teaser_aberto: cache e teaser aberto: 82 certos, 0 falhas
+3_webflow_ruim: Webflow ruim: 14 certos, 0 falhas
+4_escondidas_e_desvios: escondidas e desvios: 5285 certos, 0 falhas
+5_remendos: remendos: 55 certos, 0 falhas
+6_espera: página de espera: 978 certos, 0 falhas
+7_hoje_x_novo: hoje x novo: 23800 pedidos, mudaram {"erro do Webflow vira página de espera":520}; 0 mudanças não previstas
+copia_teste: ok 14 falhas 0
+decisoes_teste: ok 174 falhas 0
+porteiro_teste: passou 44 falhou 0
+seo_teste: ok 2610 falhas 2
+
+seo_teste, as mesmas 2 falhas antes e depois:
+FALHOU 52 endereços antigos 51
+FALHOU do índice, só as fichas da equipe sem texto saem do mapa do site []
+
+===== 8_formularios: hoje x remendado =====
+mapa do site (de mentira): 8260 antes, 8140 depois; saíram 88
+escritas esquisitas que ainda chegam ao Webflow: /Contact/Members-Area/Register-Live /contact/members-area//register-live //contact/members-area/register-live /contact/members-area/register%2Dlive /EN/contact/members-area/register-live
+comparações por grupo: {
+ "antes da abertura": 3328,
+ "depois da abertura": 1408,
+ "depois, link secreto falso": 1408,
+ "depois, não pode mudar": 1664,
+ "endereço do link secreto, valor falso": 18,
+ "ensaio com chave aceita, antes da hora": 88,
+ "ensaio com chave aceita, não muda": 104,
+ "todas as páginas do índice": 8088,
+ "HEAD no destino": 4,
+ "POST no destino": 4,
+ "RSS": 4,
+ "robots": 1
+}
+formulários: 19046 certos, 0 falhas
+
+telas (só na cópia remendada): 241 certos, 0 falhas
+Obs.: 517 e 520 em 7_hoje_x_novo é sorteio: a página de espera sorteia o tempo de nova tentativa; hoje contra hoje dá 517 e 523. O '8260 antes' do mapa do site inclui 32 repetidos da lista de teste.
