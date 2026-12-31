@@ -1124,3 +1124,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 31/12, 17h32: a Conta 2 pode subir entregas em ramificação `conta2-j/<tarefa>`, nunca na main; a Conta 1 confere e publica. Nada particular no GitHub.
 - 31/12, 17h35: fluxo com ele de UMA coisa por vez.
 - 31/12, 18h06: **Menu Exploradores: "Exploradores da História", "Exploradores de hoje" e "Nosso time" (em breve).** A página da lista sai do ar; nada apagado. As subdivisões por ofício ficam para janeiro, e ele vai corrigir a proposta. Guia: ferramentas/nosso-time-em-breve-2026-12-31/LEIA.md.
+- 31/12, 18h26: **"Nosso time" no menu, lista dele:** Aeronáutica e espaço, Biólogos, Canionistas, Cinematógrafos (no ar como "Cinegrafistas", avisado a ele), Documentaristas, Educadores, Espeleólogos, Expedicionários, Exploradores, Fotógrafos, Historiadores, Jornalistas, Mergulhadores, Montanhistas, Pesquisadores, Resgate e sobrevivência. ESPERAM: Arqueólogos, Geólogos, Museólogos, Paleontólogos.
