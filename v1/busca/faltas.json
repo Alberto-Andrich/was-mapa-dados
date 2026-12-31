@@ -1,5 +1,6 @@
 {
  "sem_imagem": [
+  "/about/follow-the-was",
   "/historico-de-atividades/diretoria-da-world-adventure-society-assina-ata-constitutiva",
   "/historico-de-atividades/ii-adventure-crossroads-uma-celebracao-inesquecivel-da-aventura-e-exploracao",
   "/historico-de-atividades/iii-adventure-crossroads-um-marco-de-conhecimento-e-experiencia",
@@ -118,7 +119,6 @@
   "/destinations/inle-lake",
   "/destinations/istanbul",
   "/destinations/klondike-chilkoot-trail",
-  "/destinations/knossos-minoan-crete",
   "/destinations/kumano-kodo",
   "/destinations/manaus-meeting-of-waters",
   "/destinations/ouro-preto-estrada-real",
@@ -177,8 +177,7 @@
   "/indicacoes-de-literatura/passagem-noroeste-2022",
   "/indicacoes-de-literatura/uma-vida-inteira-de-amor-ao-mar",
   "/radar/coral-bleaching-forecast-2027",
-  "/radar/portugal-rei-dom-carlos-marine-reserve",
-  "/survivors/six-tongans-ata-island"
+  "/radar/portugal-rei-dom-carlos-marine-reserve"
  ],
  "seo_sem_meta_description": []
 }
