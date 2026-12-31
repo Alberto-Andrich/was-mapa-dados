@@ -1098,3 +1098,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 30/12, 23h35: "Acompanhe a WAS" pode ser criada NO ESPELHO; texto da Ética aprovado para ele mandar ao Eduardo.
 - 30/12, 23h36: ele foi dormir e pediu para trabalhar o máximo possível durante a noite, sem ele. Lista e limites no BASTAO.md: nada no oficial.
 - 30/12, 23h58: "Acompanhe a WAS" criada e publicada só no espelho, com o ícone de ondas de sinal (ele ainda não confirmou o ícone).
+- 31/12, 1h (turno da noite, REGISTRO DO QUE A CONTA 2 FEZ, não decisão dele): só no espelho: Saúde "oito guias"; /when-to-go "400+"; galerias com título legível e sem rolagem; 248 links de parques corrigidos. Preparados, à espera dele: foto antes do texto em 512 guias e 40 expedições; ligações do Aconcágua; Privacidade, Termos e rodapé (Eduardo); prompt da Conta 1. Crédito da foto do Beto parado: o perfil diz "Alberto Andrich / WAS".
