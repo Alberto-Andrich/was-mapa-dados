@@ -9,3 +9,4 @@ O espelho continua mostrando tudo.
 Ao gerar de novo o índice da busca, conferir as imagens de `/world/adventure-in-education` e do treinamento no Nepal.
 4. **Radar (19h38):** radar-home-1.0.15 põe "Atualizado há X dias" no fim de cada assunto; a data é o campo `atu` de radar-dados.json.
 5. **Menu 3.89 (19h50):** Programas só com os nomes; foto do Fitz Roy em "Para onde ir em cada mês" (Masa Sakano, CC BY-SA 2.0). Entra pelo porteiro; no Webflow o rodapé continua em 3.88: trocar lá depois da abertura.
+6. **Filme "Lisboa, Outras Formas de Vida" (19h52):** fora da lista pelo porteiro (`FILME_FORA`); tirar do corpo no Webflow depois da abertura. **Porto Jofre:** 20 minutos "segundo as notícias", no CMS.
