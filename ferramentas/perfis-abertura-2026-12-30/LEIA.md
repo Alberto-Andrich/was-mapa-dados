@@ -1,4 +1,5 @@
 # Abertura dos perfis: foto e quadro antes do texto (30/12/2026)
+**APLICADA e no OFICIAL desde 31/12/2026, 13h23 (Conta 2). O que segue foi escrito antes.**
 **Nada foi aplicado.** Preparado para a conversa principal gravar e publicar, primeiro só no espelho.
 
 ## O que muda

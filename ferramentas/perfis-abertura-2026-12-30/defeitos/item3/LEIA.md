@@ -1,4 +1,5 @@
 # Item 3: índice que leva à seção vizinha e link para rascunho (30/12/2026)
+**APLICADO em parte: índices de Bartolomeu Dias, Matthew Henson e Robert Peary e o link do Vicente, no OFICIAL desde 31/12/2026, 13h23. NÃO aplicado: os cinco cartões que levam a perfis fora do ar (espera o Alberto).**
 **Nada foi aplicado.** Preparado sobre a cópia dos corpos lida do Webflow em 30/12. Não foi visto em navegador.
 
 | Fila | Itens | Trocas | Perfis |

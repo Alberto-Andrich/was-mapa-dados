@@ -1,4 +1,5 @@
 # Galerias de Fotos: título no claro e grade larga demais (31/12/2026)
+**APLICADA e no OFICIAL desde 31/12/2026, 13h23 (Conta 2). O que segue foi escrito antes.**
 
 Página 64deae254b5dc28b31804266: /content/photo-galleries (pt, en, es, fr). PREPARADO, nada aplicado.
 

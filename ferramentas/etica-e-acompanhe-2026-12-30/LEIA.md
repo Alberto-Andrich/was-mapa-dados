@@ -1,4 +1,5 @@
 # Ética e Transparência, e Acompanhe a WAS (30/12/2026)
+**Acompanhe a WAS: APLICADA e no OFICIAL desde 31/12/2026, 13h23. Ética e Transparência: NÃO aplicada, espera o advogado. O que segue foi escrito antes.**
 
 PROPOSTA. Nada foi aplicado no Webflow, no menu, no rodapé, em `v1/` nem em `worker/`.
 **Ética: não publicar antes de o advogado responder** e de sumirem as 2 marcas [A CONFIRMAR]. Só depois se traduz para en, es e fr.

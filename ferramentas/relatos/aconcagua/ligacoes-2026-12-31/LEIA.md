@@ -1,4 +1,5 @@
 # Ligações internas do relato do Aconcágua (preparadas em 31/12/2026)
+**APLICADAS e no OFICIAL desde 31/12/2026, 13h58 e 14h: as 3 filas (perfis, guia, galeria). NÃO aplicada: a ligação no relato do Silvio, que exige ensaio com 0 falhas. O que segue foi escrito antes.**
 
 Nada foi gravado nem publicado. Destino: `/world/hanging-over-aconcagua` (en, es e fr com `/en`, `/es`, `/fr`).
 **O relato está liberado:** não está em `EM_LEITURA` em `worker/porteiro.js` (cópia local), e o BASTAO diz que foi para o oficial em 30/12, 11h16. O oficial não foi aberto para conferir.
