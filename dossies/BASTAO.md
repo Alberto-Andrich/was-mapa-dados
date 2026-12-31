@@ -17,6 +17,7 @@ SÓ PREPARAR:
 - [ ] Guias (512) e expedições históricas (40): foto antes do texto, com backup, verificação de todos e imagens de antes e depois
 - [ ] Ligações do relato do Aconcágua (perfil dele, Celso, guia, galeria, Silvio)
 - [ ] Prompt curto da Conta 1 para a noite de 31/12
+- [ ] Política de Privacidade (com cookies) e Termos de Uso (com aviso de risco): textos e um PDF para o Eduardo; proposta visual do rodapé (Privacidade, Termos, Ética, Acompanhe). Pedido dele, 30/12, 23h38. NÃO publicar: falta Eduardo, razão social, CNPJ
 CONFERIR:
 - [ ] Correções dos perfis no espelho (assistente lançado às 23h35)
 - [ ] Passada geral no espelho, amostra nas 4 línguas
