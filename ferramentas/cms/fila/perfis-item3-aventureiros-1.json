@@ -1,0 +1,70 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "Perfis, item 3: tira o link de texto para perfil em rascunho e deixa o nome (Vicente Albanez, 4 linguas). Rodar teste antes.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b318046c5",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "vicente-albanez",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "259951025bc37748135066511ed6e02055a05211b8efbc8a24d8d08d07fc9ae8"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<a class='dw-link' href='/aventureiros-e-exploradores/alcides-falanghe-e-tatiana-zanardi'>Alcides Falanghe e Tatiana Zanardi</a>",
+     "depois": "Alcides Falanghe e Tatiana Zanardi"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046c5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "vicente-albanez",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "348bde98153c73baa795c5adb0a7b9cb61c7dff8e7449b881f5ec8b69b6bcf7c"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<a class='dw-link' href='/en/aventureiros-e-exploradores/alcides-falanghe-e-tatiana-zanardi'>Alcides Falanghe and Tatiana Zanardi</a>",
+     "depois": "Alcides Falanghe and Tatiana Zanardi"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046c5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "vicente-albanez",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "cea264086178caca01d72fd819aae7117b166058f03b818cc10dc4180cae73d2"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<a class='dw-link' href='/es/aventureiros-e-exploradores/alcides-falanghe-e-tatiana-zanardi'>Alcides Falanghe y Tatiana Zanardi</a>",
+     "depois": "Alcides Falanghe y Tatiana Zanardi"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046c5",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "vicente-albanez",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "ce533ce34e27ca73bd626ed2fc9128a5bd49e382572221ec6aee49efc79137ce"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<a class='dw-link' href='/fr/aventureiros-e-exploradores/alcides-falanghe-e-tatiana-zanardi'>Alcides Falanghe et Tatiana Zanardi</a>",
+     "depois": "Alcides Falanghe et Tatiana Zanardi"
+    }
+   ]
+  }
+ ]
+}
