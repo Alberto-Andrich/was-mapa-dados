@@ -14,3 +14,9 @@
 ## Como desfazer
 - JSON: `git revert` do commit desta rotina (o Worker republica em 2–5 min).
 - CMS: o estado anterior das 4 línguas está em `super-el-nino-2026-antes.json` e `portugal-rei-dom-carlos-marine-reserve-antes.json` (aqui) e no backup do workflow em `backup-webflow/cms-gravar/`. Grave de volta o `corpo` e o `atualizado-em` (El Niño 2026-12-23T12:00:00.000Z; Portugal 2026-12-27T12:00:00.000Z) e publique só o espelho (`publish_site` com `customDomains: []`, `publishToWebflowSubdomain: true`).
+
+## Depois da rotina: data e hora na Home (31/12/2026, pedido do Alberto)
+- Novo `v1/radar/radar-home-1.0.15.js` (base 1.0.14): abaixo da legenda do bloco do Radar aparece "Atualizado em 31 de dezembro de 2026, às 19h22 (horário de Brasília)" nas 4 línguas. Lê o campo novo `hora` de `radar-dados.json` (hora de Brasília, como foi escrita); sem `hora`, mostra só a data de `versao`. Não aparece na Memória.
+- `radar-dados.json` ganhou `hora` = 2026-12-31T19:22:00-03:00 (hora do push da rotina).
+- Script registrado wasradarhome9 passa para 1.0.15 na Home e no Radar; publicado só no espelho.
+- Desfazer: aplicar de novo a versão 1.0.14 do wasradarhome9 nas duas páginas e publicar só o espelho; o campo `hora` pode ficar (a 1.0.14 o ignora).
