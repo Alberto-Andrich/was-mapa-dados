@@ -1132,3 +1132,12 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 31/12, 18h51: **Ordem do menu:** à esquerda, Histórias, Conhecimento, Destinos, Exploradores; à direita, Serviços, Acervo, A WAS. Menu 3.88.
 - 31/12, 19h05: **Rota Polar: fora as outras travessias** (bloco das expedições do Beto e outras rotas no mapa). Guia: ferramentas/rota-polar-e-plantao-2026-12-31/LEIA.md.
 - 31/12, 19h08: **Plantão na Home: "Em volta de Baffin" fixo à esquerda;** o outro destaque à direita.
+- 31/12, 19h21: Mapa da aventura só no modo geográfico (globo e plano); o cronológico fica escondido e precisa de MUITO trabalho a partir de agora.
+- 31/12, 19h22 e 19h26: esconder todas as fotos de crianças (orientação do jurídico); "só para esconder, não é para apagar; vamos precisar delas depois". 18 + 8 fora do site oficial. LEIA: ferramentas/fotos-reserva-2026-12-31/.
+- 31/12, 19h24: painel "Outros exploradores e aventureiros" desligado nos perfis; "Laços de aventura" fica. Lembrar em 4/1.
+- 31/12, 19h26: Marrakech só vai ao ar com a autorização dele, em 1/1.
+- 31/12, 19h38: Radar com "Atualizado há X dias" no fim de cada assunto.
+- 31/12, 19h45: Radar: aprovados os 2 assuntos novos (Yosemite/Vale da Morte e Indonésia); publicar depois da abertura, sem pressa. Pendências 4 a 16 da lista das 19h42: a partir de 4/1.
+- 31/12, 19h47: IDEIA GRANDE: modo cósmico no Mapa da aventura (Sistema Solar inteiro e uma visão maior do Universo, com missões espaciais e eventos dos telescópios novos). Levar proposta em 4/1.
+- 31/12, 19h50 e 19h51: menu 3.89: Programas só com os nomes; Fitz Roy ao amanhecer em "Para onde ir em cada mês".
+- 31/12, 19h52: Porto Jofre, 20 minutos "segundo as notícias" (sim); filme "Lisboa, Outras Formas de Vida" fora da lista (sim).

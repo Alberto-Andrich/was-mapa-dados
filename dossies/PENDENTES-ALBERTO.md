@@ -45,7 +45,7 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 182 | **Alta** (30/12) | 29/12 17h30 | Relato do Aconcágua no espelho: https://was-mirror.webflow.io/world/hanging-over-aconcagua | Ler, dizer se libera e mandar a foto na porta ou com a câmera |
 | 183 | **Alta** (30/12) | 29/12 17h30 | Uyuni: texto da versão 4, foto 8 e a das barracas com o carro (no Mac, pasta "WAS Inicial 80") | Mandar no chat 83 |
 | 184 | Média (30/12) | 29/12 | Flávio Leão (material do perfil). Fotos de Marrakech: enviadas na outra conta em 31/12 | Mandar o material do Flávio no chat 83 |
-| 185 | Média | 29/12 18h32 | Porto Jofre: 20 minutos "segundo as notícias"? E tirar o filme "Lisboa, Outras Formas de Vida"? | Sim ou não para cada um |
+| 185 | Resolvida 31/12 19h52 | 29/12 18h32 | Porto Jofre: "segundo as notícias"; filme de Lisboa fora da lista | Nada |
 | 186 | Média | 29/12 | Esperando outros: Marcos Palhares (duas reportagens e a foto das ruínas), Eduardo Nery (revisão jurídica), Beto Pavani, suporte do GitHub (resposta no Gmail) | Trazer as respostas; mostrar a do GitHub antes de clicar em algo |
 | 187 | Janeiro | 31/12 13h | Código de Conduta da Aventura: NÃO existe. Começar a escrever em janeiro; até lá, a menção sai do site (Conhecendo a WAS) | Em janeiro: trabalhar no texto com o Claude |
 | 188 | Média (lembrar depois) | 31/12 13h | Povos tradicionais no WAS Culture: ele tem autorização de alguns indígenas para publicar imagens; o direito de imagem é complexo. Pediu: "me lembra isso depois" | Dizer de quais povos/pessoas tem autorização e como ela está registrada |
