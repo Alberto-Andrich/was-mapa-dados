@@ -1,25 +1,181 @@
 {
- "gerado": "2026-12-31T09:41+00:00",
+ "gerado": "2026-12-31T18:01+00:00",
  "status": {
-  "sd-sci": "ok 30 de 60",
-  "sd-env": "ok 22 de 60",
+  "sd-sci": "ok 33 de 60",
+  "sd-env": "ok 24 de 60",
   "conv": "ok 2 de 25",
-  "mongabay": "ok 22 de 32",
+  "mongabay": "ok 23 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 16 de 30",
+  "deeperblue": "ok 14 de 30",
   "divemag": "ok 10 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 10 de 10",
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
-  "nasa-iotd": "ok 6 de 60",
+  "nasa-iotd": "ok 7 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 2 de 15",
-  "explorersweb": "ok 20 de 63",
+  "explorersweb": "ok 21 de 63",
   "gripped": "ok 10 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "9075c9ecbb",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Nepal’s high-tech solutions to human-wildlife conflict struggled to scale up in 2026",
+   "link": "https://news.mongabay.com/2026/12/nepals-high-tech-solutions-to-human-wildlife-conflict-struggled-to-scale-up-in-2026/",
+   "data": "2026-12-31T15:54:23+00:00",
+   "desc": "KATHMANDU — Human-wildlife conflict has become a day-to-day reality for many in Nepal as the country confronts challenges posed by mass migration, natural disasters, and a changing climate. Throughout 2026, reports rolled in of conflicts involving a wide range of wildlife: from monkeys and antelopes and boars, to leopards, tigers, and even snow leopards. The […]",
+   "img": ""
+  },
+  {
+   "id": "a3c4d5794f",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
+   "data": "2026-12-31T15:38:52+00:00",
+   "desc": "NASA’s James Webb Space Telescope has uncovered evidence that a massive star underwent a dramatic internal transformation possibly just hours before exploding. Chemical fingerprints hidden in its scattered remains are allowing astronomers to reconstruct the star’s final moments centuries after its destruction.",
+   "img": ""
+  },
+  {
+   "id": "5b424e8697",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "Artemis III SLS Short Stack Rolls Out",
+   "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+   "data": "2026-12-31T15:38:20+00:00",
+   "desc": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, […]",
+   "img": ""
+  },
+  {
+   "id": "5c270a80ec",
+   "feed": "nasa-iotd",
+   "fonte": "NASA Image of the Day",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "Artemis III SLS Short Stack Rolls Out",
+   "link": "https://www.nasa.gov/image-detail/artemis-iii-space-launch-system-short-stack-rollout/",
+   "data": "2026-12-31T15:38:00+00:00",
+   "desc": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B, Monday, Dec. 28, 2026, at NASA’s Kennedy Space Center in Florida.",
+   "img": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg"
+  },
+  {
+   "id": "425227da03",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "This mysterious “blind snake” has been hiding in plain sight for over 120 years",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm",
+   "data": "2026-12-31T14:48:01+00:00",
+   "desc": "A mysterious snake-like amphibian that spends most of its life underground has been identified as a new species in Brazil. Scientists discovered that the creature had been hiding in plain sight for more than a century, with specimens mistakenly classified as another species as early as 1902.",
+   "img": ""
+  },
+  {
+   "id": "817ed3e35b",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "The Deadliest Himalayan Avalanches Since 2020",
+   "link": "https://gripped.com/news/the-deadliest-himalayan-avalanches-since-2020/",
+   "data": "2026-12-31T14:05:11+00:00",
+   "desc": "Over 60 people have died after an avalanche struck a village in Indian-administered Kashmir today The post The Deadliest Himalayan Avalanches Since 2020 appeared first on Gripped Magazine .",
+   "img": ""
+  },
+  {
+   "id": "8bf2ff9713",
+   "feed": "explorersweb",
+   "fonte": "ExplorersWeb",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Why China Is Closing Its Mountains: A Special Report",
+   "link": "https://explorersweb.com/why-china-is-closing-its-mountains/",
+   "data": "2026-12-31T13:55:29+00:00",
+   "desc": "In 2026, China restricted mountaineering, especially independent alpinism, more than it has in decades. We investigate why, and what is still open.",
+   "img": ""
+  },
+  {
+   "id": "aae03bab21",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "‘This is Indigenous sovereignty at work’: A new model for conservation in Canada’s North",
+   "link": "https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north/",
+   "data": "2026-12-31T12:28:31+00:00",
+   "desc": "Around the world, the “project finance for permanence” model has begun to catch on in support of conservation projects. The PFP model, as it’s known, aims to pull together long-term public and private funding to support community- and Indigenous-led conservation, instead of relying on a collection of small grants that expire every few years. But […]",
+   "img": ""
+  },
+  {
+   "id": "abffa8873b",
+   "feed": "divemag",
+   "fonte": "DIVE Magazine",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "Ten of the best – some of our 2026 print issue favourites",
+   "link": "https://divemagazine.com/print-issues/ten-of-the-best-some-of-our-2026-print-issue-favourites",
+   "data": "2026-12-31T12:17:28+00:00",
+   "desc": "Rounding out the old year and ushering in the new, here’s ten of our favourite features from our print issues […] The post Ten of the best – some of our 2026 print issue favourites appeared first on DIVE Magazine .",
+   "img": ""
+  },
+  {
+   "id": "b349205c7e",
+   "feed": "divemag",
+   "fonte": "DIVE Magazine",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "2026 – DIVE’s year in review",
+   "link": "https://divemagazine.com/scuba-diving-news/2026-dives-year-in-review",
+   "data": "2026-12-31T12:17:01+00:00",
+   "desc": "It’s been an eventful year in the underwater world. From new discoveries and dramatic rescues to some of the most […] The post 2026 – DIVE’s year in review appeared first on DIVE Magazine .",
+   "img": ""
+  },
+  {
+   "id": "824fc9722f",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Climate change puts migratory animals, ecosystems and local economies at risk",
+   "link": "https://news.mongabay.com/2026/12/climate-change-puts-migratory-animals-ecosystems-and-local-economies-at-risk/",
+   "data": "2026-12-31T11:23:42+00:00",
+   "desc": "Every winter, the oyamel fir forests of Central Mexico undergo a surreal transformation. Brilliant orange monarch butterflies fly south and envelop the trunks of towering trees, creating an illusion of living leaves. Scientists observed eight such migratory colonies in the mountainous region during the winter of 2024-2025, with three noted inside the Monarch Butterfly Biosphere […]",
+   "img": ""
+  },
+  {
+   "id": "17b1e1f185",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+   "data": "2026-12-31T10:27:35+00:00",
+   "desc": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been difficult to obtain.",
+   "img": ""
+  },
+  {
+   "id": "695000c0a3",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+   "data": "2026-12-31T09:07:41+00:00",
+   "desc": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the last survivors of this ancient lineage.",
+   "img": ""
+  },
   {
    "id": "5111b8a0e9",
    "feed": "explorersweb",
@@ -42,6 +198,18 @@
    "link": "https://news.mongabay.com/short-article/2026/12/officially-declared-extinct-in-2026-a-look-back-at-some-of-the-species-we-lost/",
    "data": "2026-12-31T07:46:24+00:00",
    "desc": "Across the world, species are disappearing. Some may have been long gone. However, it takes decades of surveys and detailed assessments before researchers can officially label a species “extinct” on the IUCN Red List, considered the global authority on species’ conservation status. Below are some species formally categorized as extinct following assessments in 2026. Javan […]",
+   "img": ""
+  },
+  {
+   "id": "5560c6d9f9",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Explosive cosmic winds could solve one of James Webb’s biggest mysteries",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214215238.htm",
+   "data": "2026-12-31T07:19:32+00:00",
+   "desc": "Powerful ultraviolet radiation from young stars may explain why the James Webb Space Telescope has discovered so many unexpectedly bright galaxies in the early universe. The radiation generates explosive winds that sweep away obscuring gas and dust, revealing stars that would otherwise be hidden from view.",
    "img": ""
   },
   {
@@ -90,6 +258,18 @@
    "link": "https://news.mongabay.com/short-article/2026/12/the-year-in-insects-new-species-described-and-emerging-conservation-challenges/",
    "data": "2026-12-31T04:29:16+00:00",
    "desc": "Mongabay reported on the global ecological and cultural importance of insects in 2026. New-to-science species were described while scientists emphasized the need for more research. 80% of all insects are tropical but rarely studied: Why are they so ignored? Roughly 80% of the world’s insects (between 13 million and 40 million species) live in the […]",
+   "img": ""
+  },
+  {
+   "id": "96b73c2568",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
+   "data": "2026-12-31T04:05:50+00:00",
+   "desc": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic cells in humans.",
    "img": ""
   },
   {
@@ -573,30 +753,6 @@
    "img": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg"
   },
   {
-   "id": "7f944f5ff2",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Dramatic, Colorful Scene in Orion A",
-   "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-   "data": "2026-12-29T15:23:02+00:00",
-   "desc": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]",
-   "img": ""
-  },
-  {
-   "id": "f463e53b1b",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "US firm’s copper ambitions put Zambian farmers in the path of a major new mine",
-   "link": "https://news.mongabay.com/2026/12/us-firms-copper-ambitions-put-zambian-farmers-in-the-path-of-a-major-new-mine/",
-   "data": "2026-12-29T15:15:12+00:00",
-   "desc": "MINGOMBA, Zambia — Kasumbalesa, a town on Zambia’s border with the Democratic Republic of Congo, is one of Africa’s busiest and most economically strategic crossing points. A few hundred meters from the town’s bustling market, William Lloyd has built a life growing crops on fertile farmland spanning 8 hectares (20 acres) and naturally irrigated by […]",
-   "img": ""
-  },
-  {
    "id": "c4bed470bb",
    "feed": "sd-sci",
    "fonte": "ScienceDaily",
@@ -618,18 +774,6 @@
    "link": "https://gripped.com/news/open-air-likely-the-worlds-first-5-15-has-only-been-repeated-once-in-32-years/",
    "data": "2026-12-29T14:54:25+00:00",
    "desc": "30 years after its first ascent and Open Air has only been repeated once. It's considered by many to be the world's first 5.15 The post Open Air, Likely the World’s First 5.15, Has Only Been Repeated Once in 30 Years appeared first on Gripped Magazine .",
-   "img": ""
-  },
-  {
-   "id": "77e0f30c5b",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Europe is closing its doors to deforestation. Whether the world can catch up remains unclear",
-   "link": "https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear/",
-   "data": "2026-12-29T14:27:34+00:00",
-   "desc": "When world leaders took the stage at the U.N. climate summit in Glasgow, Scotland, in 2021, their bold promise sounded straightforward: To halt and reverse deforestation by 2030. “Let’s end this great global chainsaw massacre,” said Boris Johnson, then British prime minister. He was enthusiastic as he celebrated the event and pledged billions in funding […]",
    "img": ""
   },
   {
@@ -897,18 +1041,6 @@
    "img": ""
   },
   {
-   "id": "0e5293cb17",
-   "feed": "gripped",
-   "fonte": "Gripped",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "New 740-metre Ice Climb Adventure in Greece",
-   "link": "https://gripped.com/news/new-740-metre-ice-climb-adventure-in-greece/",
-   "data": "2026-12-26T14:52:10+00:00",
-   "desc": "The multi-pitch WI5 M3+ is the first of its kind in the area. The climbers waited years for conditions to line up just right The post New 740-metre Ice Climb Adventure in Greece appeared first on Gripped Magazine .",
-   "img": ""
-  },
-  {
    "id": "c17a49148f",
    "feed": "sd-sci",
    "fonte": "ScienceDaily",
@@ -918,18 +1050,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
    "data": "2026-12-26T13:54:53+00:00",
    "desc": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
-   "img": ""
-  },
-  {
-   "id": "9061e6ea95",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Scientists discover a surprising reason why your heart can’t heal itself",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
-   "data": "2026-12-26T12:50:01+00:00",
-   "desc": "Scientists have discovered that the machinery responsible for keeping the heart beating also actively prevents its muscle cells from regenerating. Unlocking this suppressed ability could eventually lead to new ways of repairing damaged hearts.",
    "img": ""
   },
   {
@@ -1521,18 +1641,6 @@
    "img": ""
   },
   {
-   "id": "b035a7d1ea",
-   "feed": "divemag",
-   "fonte": "DIVE Magazine",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "PADI celebrates 60th anniversary with inaugural AmbassaDiver Summit",
-   "link": "https://divemagazine.com/scuba-diving-news/padi-celebrates-60th-anniversary-with-inaugural-ambassadiver-summit",
-   "data": "2026-12-21T14:24:16+00:00",
-   "desc": "PADI has rounded off its 60th anniversary year with its inaugural AmbassaDiver Summit on Australia’s Great Barrier Reef, bringing together […] The post PADI celebrates 60th anniversary with inaugural AmbassaDiver Summit appeared first on DIVE Magazine .",
-   "img": ""
-  },
-  {
    "id": "53219799b9",
    "feed": "sd-sci",
    "fonte": "ScienceDaily",
@@ -1566,18 +1674,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
    "data": "2026-12-21T10:18:40+00:00",
    "desc": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
-   "img": ""
-  },
-  {
-   "id": "dbc7d3dfff",
-   "feed": "divemag",
-   "fonte": "DIVE Magazine",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "French Navy diver dies during training exercise off Corsica",
-   "link": "https://divemagazine.com/scuba-diving-news/french-navy-diver-dies-during-training-exercise-off-corsica",
-   "data": "2026-12-21T10:18:00+00:00",
-   "desc": "A French Navy diver has died and a second has been hospitalised following a diving accident off the southern coast […] The post French Navy diver dies during training exercise off Corsica appeared first on DIVE Magazine .",
    "img": ""
   },
   {
@@ -1638,54 +1734,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
    "data": "2026-12-21T04:01:18+00:00",
    "desc": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.",
-   "img": ""
-  },
-  {
-   "id": "63e08ac614",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "Chilean Hospital Seeks To Repair Hyperbaric Chamber In The Wake Of Diver’s Death",
-   "link": "https://www.deeperblue.com/chilean-hospital-seeks-to-repair-hyperbaric-chamber-in-the-wake-of-divers-death/",
-   "data": "2026-12-20T18:00:00+00:00",
-   "desc": "A hospital in Chile is completing the paperwork for a contract to repair its hyperbaric chamber folioing the death of a diver who was unable to use it, with work expected to take up to three months.",
-   "img": ""
-  },
-  {
-   "id": "60a6087441",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
-   "data": "2026-12-20T14:22:17+00:00",
-   "desc": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today. The discovery suggests that sustained warming could have profound consequences for the future of Greenland’s ice sheet.",
-   "img": ""
-  },
-  {
-   "id": "37c059789e",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "Seeing the Ocean Through Animal-Mounted Cameras – A BBC Earth Oceans Film",
-   "link": "https://www.deeperblue.com/seeing-the-ocean-through-animal-mounted-cameras-a-bbc-earth-oceans-film/",
-   "data": "2026-12-20T14:00:00+00:00",
-   "desc": "BBC Earth Oceans shows marine life behavior from the animal's own point of view, using specially designed animal-mounted cameras, in a 9-minute film.",
-   "img": ""
-  },
-  {
-   "id": "1c40985d05",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Scientists discover a hidden weakness in “forever chemicals”",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
-   "data": "2026-12-20T12:30:54+00:00",
-   "desc": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy consumption, and treatment costs.",
    "img": ""
   },
   {
