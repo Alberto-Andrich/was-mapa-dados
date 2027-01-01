@@ -7,6 +7,17 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Widget de atualizações (19/12/2026):** cada linha daqui vira um item de `atualizacoes/atualizacoes.json`, lido pelo widget "Atualizações WAS" no iPhone do Alberto (workflow "Registro de atualizações", sozinho a cada push deste arquivo). Para sair bem no widget: comece a linha com `- DD/MM HHhMM · Seção · `, ponha logo depois uma frase curta e clara sobre o que mudou, diga "espelho publicado" quando publicar e inclua o endereço da página (/explorers/slug).
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 01/01 · Perrengues · O homem que esqueceu a pá do lado de fora · /mishaps/courtauld-spade-left-outside · alimenta: série, menu, home
+- 01/01 · Perrengues · O poeta que procurava o caminho mais fácil · /mishaps/petrarch-ventoux-easy-way · alimenta: série, menu, home
+- 01/01 · Perrengues · A caixa que fazia barulho à noite · /mishaps/merian-box-of-lanterns · alimenta: série, menu, home
+- 01/01 · Perrengues · Um cochilo a cada vinte passos · /mishaps/angeville-nap-every-twenty-steps · alimenta: série, menu, home
+- 01/01 · Perrengues · As formigas que levaram a farinha · /mishaps/bates-ants-stole-the-flour · alimenta: série, menu, home
+- 01/01 · Perrengues · Jogaram tudo fora, até o cesto · /mishaps/pampero-hanging-from-the-net · alimenta: série, menu, home
+- 01/01 · Perrengues · Os espiões que moravam no parque · /mishaps/shirase-spies-in-the-garden · alimenta: série, menu, home
+- 01/01 · Perrengues · Um pouso ruim atrás do outro, até a Austrália · /mishaps/amy-johnson-wrong-field · alimenta: série, menu, home
+- 01/01 · Perrengues · Onze quilômetros para ver uma tigela de leite · /mishaps/trieste-bang-and-bowl-of-milk · alimenta: série, menu, home
+- 01/01 · Perrengues · O sanduíche que foi parar no Congresso · /mishaps/gemini-3-smuggled-sandwich · alimenta: série, menu, home
+- 01/01 · Perrengues · A coisa branca que saiu da bola de fogo · /mishaps/yi-so-yeon-steppe-landing · alimenta: série, menu, home
 - 01/01 · Grandes exploradores · Gil Eanes · /explorers/gil-eanes · perfil novo, 4 línguas; já em: mini-mapa v155, guias, categorias (cat-12), mapa dos exploradores, linha do tempo, Neste dia, ligador
 - 01/01 · Grandes exploradores · René Caillié · /explorers/rene-caillie · perfil novo, 4 línguas; já em: mini-mapa v155, guias, categorias (cat-12), mapa dos exploradores, linha do tempo, Neste dia, ligador
 - 01/01 · Grandes exploradores · Ludwig Leichhardt · /explorers/ludwig-leichhardt · perfil novo, 4 línguas; já em: mini-mapa v155, guias, categorias (cat-12), mapa dos exploradores, linha do tempo, Neste dia, ligador
