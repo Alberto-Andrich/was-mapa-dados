@@ -1,10 +1,28 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 4210 erros: 0
-lista: 2216; faltam: 4
+novas: 0 prontas: 4212 erros: 0
+lista: 2236; faltam: 22
+ok A_view_of_Endless_Wall_in_winter__4241e7e9-1779-4333-86b9-6a-18376a2 (1920, 1440)
+ok Bald_Cypress_Forest_in_Congaree_National_Park__52781884863_-7e4b2d0 (1920, 1280)
+ok Bear_Gulch_Reservoir__Pinnacles_National_Park__California__1-14b4049 (1920, 1440)
+ok Bison_in_yellow_sweetclover__Wind_Cave_National_Park__2009-21f64e85 (1920, 1277)
+ok Boxwork_in_the_Eastern_Star_Room__9472010a-e28a-4d99-be3f-d2-7b934a93 (1920, 1275)
+ok Cedar_Creek__5746273179_-abcb6e95 (1920, 1440)
+ok Condor_18_at_Pinnacles_014__19131865633_-969f9d4d (1920, 1440)
+ok Congaree_National_Park_-_52110721646-424c6d8c (1920, 1280)
+ok Cynomys_ludovicianus__black-tailed_prairie_dogs___Wind_Cave_-f382832b (1920, 1440)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Entre_Mar_s-4c29e765 (1920, 1280)
+ok Flooded_forest_-_Flickr_-_pellaea-5edf42b6 (1920, 1440)
+ok Guadalupe_Mountains_west-ee7021 (1883, 953)
+ok Guadalupe_Mtns_El_Capitan_2006-625058e5 (1920, 1280)
+ok Guadalupe_Peak_from_Hunter_Peak-be7ba04a (1920, 987)
+ok High_Peaks_of_Pinnacles-85e6b023 (1920, 1440)
+ok In_addition_to_spectacular_scenery__the_overlook_at_Diamond_-d4897f2c (1920, 1440)
+ok Inside_Balconies_Cave_2-3d7a71a4 (1920, 1280)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Parque_Nacional_do_Viru__por_Rodrigo_Tetsuo_Argenton__046_-9d8c1fdd (1920, 1280)
-novas: 2 prontas: 4212 erros: 2
+ok New_River_Gorge_Bridge-38de8248 (1920, 910)
+ok Nuttallburg_Coal_Tipple_-_55242494473-82d545cb (1920, 1208)
+ok Pine_Creek_Canyon_Fall_1-f3615dfc (1920, 1275)
+ok Wind_Cave_National_Park__South_Dakota_-_49545117773-1b7149a7 (1920, 1440)
+novas: 20 prontas: 4232 erros: 2
