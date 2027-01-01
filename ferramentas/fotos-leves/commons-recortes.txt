@@ -167,3 +167,7 @@ The Author's first ride in Perak LCCN93509597.jpg | 0.04,0.13,0.94,0.82 | bird-p
 USMC-111214-M-SP892-060.jpg | 0.465,0.36,1,0.895 | fim-do-mundo-supai-mulas
 St Kilda - Hirta - panorama of Dùn and Village Bay (52093829772).jpg | 0,0,0.45,1 | fim-do-mundo-st-kilda-baia
 Balaenoptera_borealis_620729484.jpg | 0,0,1,1 | baleia-sei-argentina
+# 1/1/2027: exploradores 11 a 33, bustos tirados do original em alta
+India, genre portret van Jacob Wainwright, zwarte jongen in atelier, omzoomd door tekening palmen, RP-F-F01160-CE.jpg | 0.4495,0.5628,0.5385,0.7335 | jacob-wainwright-retrato-rijksmuseum
+Scott1.jpg | 0.5315,0.072,0.8382,0.5043 | cherry-garrard-busto-1911
+Mary Anning painting.jpg | 0.1473,0.0769,0.5912,0.4202 | mary-anning-busto
