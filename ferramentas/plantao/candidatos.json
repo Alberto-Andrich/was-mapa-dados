@@ -1,5 +1,5 @@
 {
- "gerado": "2027-01-01T21:07+00:00",
+ "gerado": "2027-01-01T21:46+00:00",
  "status": {
   "sd-sci": "ok 28 de 60",
   "sd-env": "ok 22 de 60",
@@ -16,10 +16,22 @@
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 2 de 15",
   "explorersweb": "ok 20 de 63",
-  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
+  "gripped": "ok 10 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "cd9af7584c",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Apollo 13 is New Eight-Pitch M6 WI4+ in Italy",
+   "link": "https://gripped.com/news/apollo-13-is-new-eight-pitch-m6-wi4-in-italy/",
+   "data": "2027-01-01T17:21:34+00:00",
+   "desc": "Three climbers complete a new 250-metre mixed route to finish off 2026 The post Apollo 13 is New Eight-Pitch M6 WI4+ in Italy appeared first on Gripped Magazine .",
+   "img": ""
+  },
   {
    "id": "4f8a60e641",
    "feed": "sd-sci",
@@ -895,18 +907,6 @@
    "data": "2026-12-28T15:33:00+00:00",
    "desc": "This year’s final NASA/ESA/CSA James Webb Space Telescope Picture of the Month features a glowing cloudscape from 200,000 light-years away.",
    "img": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg"
-  },
-  {
-   "id": "6cd406074f",
-   "feed": "gripped",
-   "fonte": "Gripped",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Cuba’s Hidden Rock Climbing Paradise",
-   "link": "https://gripped.com/profiles/cubas-hidden-rock-climbing-paradise/",
-   "data": "2026-12-28T15:00:27+00:00",
-   "desc": "The following story appeared in Gripped magazine in April 2025 The post Cuba’s Hidden Rock Climbing Paradise appeared first on Gripped Magazine .",
-   "img": ""
   },
   {
    "id": "f228ba2f64",
