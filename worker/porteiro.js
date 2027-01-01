@@ -358,7 +358,7 @@ export const tiraFotos = (t, lingua) => {
   return t.replace('</head>', '<style>.dw-grid2>:only-child,.dw-grid2r>:only-child{grid-column:1/-1;max-width:760px}</style></head>');
 };
 // 31/12/2026, 23h: nomes de script que o embed da home carrega de dentro do texto (o TROCA_SCRIPT só vê src=). Linha do tempo com foto em todos os marcos.
-const EMBUTIDOS = [["F='linha-do-tempo-1.10.4.js'", "F='linha-do-tempo-1.10.6.js'"]];
+const EMBUTIDOS = [["F='linha-do-tempo-1.10.4.js'", "F='linha-do-tempo-1.10.7.js'"]];
 export async function semFotos(r, url) {
   if (r.status !== 200 || !/^text\/html/i.test(r.headers.get('content-type') || '')) return r;
   const copia = r.clone();
@@ -464,14 +464,14 @@ const SCRIPTS_NOVOS = [['mini-mapa-reportagens-v8.js', 'mini-mapa-reportagens-v9
   // 31/12/2026, 19h21 e 19h22: Mapa só no modo geográfico; fotos em reserva fora dos mosaicos
   ['globo-tempo-1.8.8.js', 'globo-tempo-1.8.9.js', 'sha384-40TvIgtkHrRV5s4wwHZYazz45Oyv1VjPDr5iNq0e4fXQdS3+Pw2eFxEJprwtUMi4'],
   ['mapa-tutorial-2.0.1.js', 'mapa-tutorial-2.0.2.js', 'sha384-PxV2G1/BZacCzcFqGIV1N6gh2N/qkqMbLcg61ZOWkaBQTgNzg6T2dm/CVaJB9sGI'],
-  ['linha-do-tempo-1.10.4.js', 'linha-do-tempo-1.10.6.js', 'sha384-cYKpoeR/xPe/UGLAE3irK0weJlL7bo1tKOxWhiVJg/9dsQa0ZmgOAA7zr0Whg7CZ'],
+  ['linha-do-tempo-1.10.4.js', 'linha-do-tempo-1.10.7.js', 'sha384-L36EW5nbk+fmN6MBDtUCHpZbTe86JGsvXsOuoNDznucEeeo+RN9v5uRnZV14yYTM'],
   ['wasmosaico-1.0.9.js', 'wasmosaico-1.0.11.js', 'sha384-A71+Lw3m77S16DclltJgklLrkhJUgSrEFAeVvOy8iCSE6Fyg+uozbv6rzlH4eeOU'],
   ['wasmosaicolivros-1.2.51.js', 'wasmosaicolivros-1.2.52.js', 'sha384-NSVVAl4dNhP1gSsJFZVuQPTcgMKDLuSl5N2GSA1HVAgts1CJH8A4ibjNqSmXMc+4'],
   ['perfil-livros-1.0.9.js', 'perfil-livros-1.0.10.js', 'sha384-aBgzFJEfZlc0WNDV7lLlECyFPju6HWIolC8KXlD1f4SYaMCKtU7vZDXVCMQd4xDR'],
   ['perfil-livros-explorador-1.0.6.js', 'perfil-livros-explorador-1.0.7.js', 'sha384-sAe+oxF//koO7jl03pXUL3mA4e5minRXCyCn5K+Z4TJTPoCfIsOMaAHCh+zqoJw1'],
   ['reportagem-livros-1.0.5.js', 'reportagem-livros-1.0.6.js', 'sha384-EgSgF3pClUhgL+1vsZZPWiQfNmFpme/WgNIjqtwwwQQAK4ptexk+kPAAwKu5fLC6'],
   ['bib-complemento-1.0.5.js', 'bib-complemento-1.0.6.js', 'sha384-mAPBRXole/BVKiyQgWuHb70J6T6SMtYu5WObXUhOTUNo+8wJArAqiSGh3uwIsAfL'],
-  ['menu-3.88.js', 'menu-3.90.js', ''],
+  ['menu-3.88.js', 'menu-3.91.js', ''],
   ['home-registrados-1.0.2.js', 'home-registrados-1.0.3.js', 'sha384-JpqCUcjjnRgua7yiKSgJWr6Y95ufUnVF39ejgPpztUTAeXhy6ZEyBHyEh3+EKMUL'],
   ['destinos-atlas-1.0.44.js', 'destinos-atlas-1.0.45.js', ''],
   ['recordes-1.0.3.js', 'recordes-1.0.5.js', 'sha384-slH+EvTENxCRjHb1SNogbpU2Rx1oVOeSV0hHCTZnUkEI9arYE9EsHdGutwbdF25s'],

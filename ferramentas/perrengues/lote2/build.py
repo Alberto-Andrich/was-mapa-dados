@@ -20,7 +20,7 @@ def corpo(it, l):
     h = '<div data-rt-embed-type="true"><section id="inicio" class="dw-section"><div class="dw-wrap">' + fig(it['img'][0], l, True)
     h += f'<div class="dw-kicker">{KICK[l]} · {esc(quem(it, l))}</div><p class="dw-lead">{it["lead"][l]}</p>'
     for n, p in enumerate(it['ps'][l]):
-        h += f'<p class="dw-p">{p}</p>' + (fig(it['img'][1], l, False) if n == 1 and len(it['img']) > 1 else '')
+        h += f'<p class="dw-p">{p}</p>' + (fig(it['img'][1], l, False) if n == 1 and len(it['img']) > 1 and K[it['img'][1]['file']] else '')
     if it.get('fato'): h += f'<h2 class="dw-h2">{FDT[l]}</h2><p class="dw-p">{it["fato"][l]}</p>'
     h += f'<p class="dw-small">{esc(it["fontes_txt"][l])} ' + ' · '.join(f'<a href="{u}" class="dw-link" target="_blank" rel="noopener">{esc(t if isinstance(t, str) else t[l])}</a>' for t, u in it['fontes']) + '</p>'
     nx = ORD[(ORD.index(it['slug']) + 1) % len(ORD)]
