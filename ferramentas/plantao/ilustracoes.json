@@ -1,4 +1,34 @@
 {
+ "67a1fd49f8": {
+  "termo": "File:Atlas detector CERN feb2007.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Atlas detector CERN feb2007.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Atlas_detector_CERN_feb2007.jpg/1920px-Atlas_detector_CERN_feb2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Atlas_detector_CERN_feb2007.jpg",
+    "lic": "Public domain",
+    "autor": "Sindre Skrede",
+    "w": 2990,
+    "h": 5724
+   }
+  ],
+  "recusadas": []
+ },
+ "319b595261": {
+  "termo": "File:Chogori.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Chogori.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Chogori.jpg/1920px-Chogori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Chogori.jpg",
+    "lic": "CC BY-SA 4.0",
+    "autor": "Zacharie Grossen",
+    "w": 4000,
+    "h": 3000
+   }
+  ],
+  "recusadas": []
+ },
  "h-ceres-1801": {
   "termo": "File:PIA20359 Haulani crater at LAMO crop.jpg",
   "candidatas": [
@@ -89,6 +119,21 @@
   ],
   "recusadas": []
  },
+ "8bf2ff9713": {
+  "termo": "File:Minya Konka West Summit Range.JPG",
+  "candidatas": [
+   {
+    "titulo": "File:Minya Konka West Summit Range.JPG",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Minya_Konka_West_Summit_Range.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Minya_Konka_West_Summit_Range.JPG",
+    "lic": "CC BY-SA 3.0",
+    "autor": "Kogo",
+    "w": 1600,
+    "h": 1063
+   }
+  ],
+  "recusadas": []
+ },
  "h-breton-1849": {
   "termo": "File:Chichen Itza - Templo de los Jaguares 2006-07-01 -Yucatan-Mexico.jpg",
   "candidatas": [
@@ -130,6 +175,21 @@
     "autor": "Alexey Komarov",
     "w": 4902,
     "h": 3268
+   }
+  ],
+  "recusadas": []
+ },
+ "74183ce891": {
+  "termo": "File:Wajah Sousa chinensis.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Wajah Sousa chinensis.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Wajah_Sousa_chinensis.jpg/1920px-Wajah_Sousa_chinensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Wajah_Sousa_chinensis.jpg",
+    "lic": "CC BY-SA 4.0",
+    "autor": "Bpprakoso",
+    "w": 3648,
+    "h": 2432
    }
   ],
   "recusadas": []
@@ -250,6 +310,21 @@
     "autor": "Bjorn G. Altenburg",
     "w": 1987,
     "h": 1315
+   }
+  ],
+  "recusadas": []
+ },
+ "dec64bda7d": {
+  "termo": "File:Aphrocallistes vastus (10.3897-BDJ.10.e76050) Figure 4.jpeg",
+  "candidatas": [
+   {
+    "titulo": "File:Aphrocallistes vastus (10.3897-BDJ.10.e76050) Figure 4.jpeg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Aphrocallistes_vastus_%2810.3897-BDJ.10.e76050%29_Figure_4.jpeg/1920px-Aphrocallistes_vastus_%2810.3897-BDJ.10.e76050%29_Figure_4.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Aphrocallistes_vastus_(10.3897-BDJ.10.e76050)_Figure_4.jpeg",
+    "lic": "CC0",
+    "autor": "Jackson Chu / Fisheries and Oceans Canada",
+    "w": 3264,
+    "h": 2448
    }
   ],
   "recusadas": []
