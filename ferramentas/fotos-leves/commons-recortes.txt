@@ -171,3 +171,12 @@ Balaenoptera_borealis_620729484.jpg | 0,0,1,1 | baleia-sei-argentina
 India, genre portret van Jacob Wainwright, zwarte jongen in atelier, omzoomd door tekening palmen, RP-F-F01160-CE.jpg | 0.4495,0.5628,0.5385,0.7335 | jacob-wainwright-retrato-rijksmuseum
 Scott1.jpg | 0.5315,0.072,0.8382,0.5043 | cherry-garrard-busto-1911
 Mary Anning painting.jpg | 0.1473,0.0769,0.5912,0.4202 | mary-anning-busto
+# 1/1/2027: exploradores dos lotes 4 a 6, bustos em alta
+Vilhjalmur Stefansson.jpg | 0.2724,0.0,0.8804,0.3811 | vilhjalmur-stefansson-busto-alta
+Mme. Delaroche (i.e., de Laroche) LCCN2014700874.jpg | 0.3555,0.1519,0.7134,0.4109 | raymonde-de-laroche-busto-alta
+Ebierbing Smithsonian (uncropped).jpg | 0.226,0.2269,0.7618,0.6452 | ipiirvik-retrato-alta
+John Ross (1777-1856) with an order of chivalry. Photograph by Wellcome V0027579.jpg | 0.1193,0.1715,0.6688,0.5947 | john-ross-busto-alta
+Statue of Nawang Gombu Sherpa 02.jpg | 0.3034,0.0755,0.7277,0.3477 | nawang-gombu-busto-alta
+François Mitterrand & Alain Bombard - 1981.jpg | 0.5223,0.0633,0.9338,0.4748 | alain-bombard-busto-alta
+Raposo Tavares (Luigi Brizzolara).jpg | 0.2047,0.0907,0.658,0.381 | raposo-tavares-busto-alta
+Selenographia 1647 (122459248).jpg | 0.0916,0.4082,0.3348,0.5595 | ibn-al-haytham-busto-1647
