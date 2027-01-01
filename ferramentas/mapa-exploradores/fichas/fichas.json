@@ -391,6 +391,33 @@
    "fr": "Le Livre de Roger et la Tabula Rogeriana (1154)"
   }
  },
+ "alain-bombard": {
+  "nasc_ano": 1924,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2005,
+   "aprox": false,
+   "lugar": {
+    "pt": "Toulon",
+    "en": "Toulon",
+    "es": "Toulon",
+    "fr": "Toulon"
+   },
+   "pais": {
+    "pt": "França",
+    "en": "France",
+    "es": "Francia",
+    "fr": "France"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Cruzou o Atlântico sozinho num bote inflável, em 1952",
+   "en": "Crossed the Atlantic alone in an inflatable boat, in 1952",
+   "es": "Cruzó el Atlántico solo en un bote inflable, en 1952",
+   "fr": "Traversa l’Atlantique seul en canot pneumatique, en 1952"
+  }
+ },
  "alan-eustace": {
   "nasc_ano": 1956,
   "nasc_aprox": false,
@@ -521,6 +548,33 @@
    "en": "Predicted, in 1920, that a person could reach the summit of Everest",
    "es": "Previó, en 1920, que una persona podía llegar a la cumbre del Everest",
    "fr": "Prédit, en 1920, qu’on pouvait atteindre le sommet de l’Everest"
+  }
+ },
+ "alexander-mackenzie": {
+  "nasc_ano": 1764,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1820,
+   "aprox": false,
+   "lugar": {
+    "pt": "Perto de Dunkeld",
+    "en": "Near Dunkeld",
+    "es": "Cerca de Dunkeld",
+    "fr": "Près de Dunkeld"
+   },
+   "pais": {
+    "pt": "Reino Unido",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fr": "Royaume-Uni"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Chegou ao Ártico em 1789 e, por terra, ao Pacífico em 1793",
+   "en": "Reached the Arctic in 1789 and, overland, the Pacific in 1793",
+   "es": "Llegó al Ártico en 1789 y, por tierra, al Pacífico en 1793",
+   "fr": "Atteignit l’Arctique en 1789 et, par terre, le Pacifique en 1793"
   }
  },
  "alexander-von-frantzius": {
@@ -925,6 +979,33 @@
    "fr": "Porta, avec Bonatti, l’oxygène de la première ascension du K2"
   }
  },
+ "amy-johnson": {
+  "nasc_ano": 1903,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1941,
+   "aprox": false,
+   "lugar": {
+    "pt": "Estuário do Tâmisa",
+    "en": "Thames Estuary",
+    "es": "Estuario del Támesis",
+    "fr": "Estuaire de la Tamise"
+   },
+   "pais": {
+    "pt": "Reino Unido",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fr": "Royaume-Uni"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Primeira mulher a voar sozinha da Grã-Bretanha à Austrália, em 1930",
+   "en": "First woman to fly alone from Britain to Australia, in 1930",
+   "es": "Primera mujer en volar sola de Gran Bretaña a Australia, en 1930",
+   "fr": "Première femme à voler seule de la Grande-Bretagne à l’Australie, en 1930"
+  }
+ },
  "amyr-klink": {
   "nasc_ano": 1955,
   "nasc_aprox": false,
@@ -1185,6 +1266,38 @@
    "en": "Wrote the account of the first voyage round the world, 1519 to 1522",
    "es": "Escribió el relato de la primera vuelta al mundo, de 1519 a 1522",
    "fr": "Écrivit le récit du premier tour du monde, de 1519 à 1522"
+  }
+ },
+ "antonio-raposo-tavares": {
+  "nasc_ano": {
+   "pt": "c. 1598",
+   "en": "c. 1598",
+   "es": "c. 1598",
+   "fr": "v. 1598"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1658,
+   "aprox": true,
+   "lugar": {
+    "pt": "São Paulo",
+    "en": "São Paulo",
+    "es": "São Paulo",
+    "fr": "São Paulo"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Atacou missões guaranis e foi de São Paulo ao Amazonas, de 1648 a 1651",
+   "en": "Attacked Guaraní missions and went from São Paulo to the Amazon, 1648 to 1651",
+   "es": "Atacó misiones guaraníes y fue de São Paulo al Amazonas, de 1648 a 1651",
+   "fr": "Attaqua des missions guaranies et alla de São Paulo à l’Amazone, de 1648 à 1651"
   }
  },
  "apsley-cherry-garrard": {
@@ -1553,6 +1666,33 @@
    "en": "Helped to create the canoe Hōkūleʻa and sailed in her from Maui to Tahiti, in 1976",
    "es": "Ayudó a crear la canoa Hōkūleʻa y fue en ella de Maui a Tahití, en 1976",
    "fr": "Aida à créer la pirogue Hōkūleʻa et alla à son bord de Maui à Tahiti, en 1976"
+  }
+ },
+ "bertha-lutz": {
+  "nasc_ano": 1894,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1976,
+   "aprox": false,
+   "lugar": {
+    "pt": "Rio de Janeiro",
+    "en": "Rio de Janeiro",
+    "es": "Río de Janeiro",
+    "fr": "Rio de Janeiro"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Estudou sapos e pererecas do Brasil vivos, no campo, e pelo canto",
+   "en": "Studied Brazil’s frogs alive, in the field, and by their calls",
+   "es": "Estudió las ranas de Brasil vivas, en el campo, y por su canto",
+   "fr": "Étudia les grenouilles du Brésil vivantes, sur le terrain et par leur chant"
   }
  },
  "bertrand-piccard": {
@@ -2230,6 +2370,33 @@
    "fr": "Guida les expéditions d’Arseniev dans le Sikhote-Aline en 1906 et 1907"
   }
  },
+ "dian-fossey": {
+  "nasc_ano": 1932,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1985,
+   "aprox": false,
+   "lugar": {
+    "pt": "Karisoke",
+    "en": "Karisoke",
+    "es": "Karisoke",
+    "fr": "Karisoke"
+   },
+   "pais": {
+    "pt": "Ruanda",
+    "en": "Rwanda",
+    "es": "Ruanda",
+    "fr": "Rwanda"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Estudou de perto os gorilas-das-montanhas e fundou Karisoke, em 1967",
+   "en": "Studied mountain gorillas at close quarters and founded Karisoke, in 1967",
+   "es": "Estudió de cerca a los gorilas de montaña y fundó Karisoke, en 1967",
+   "fr": "Étudia de près les gorilles de montagne et fonda Karisoke, en 1967"
+  }
+ },
  "didier-daurat": {
   "nasc_ano": 1891,
   "nasc_aprox": false,
@@ -2439,6 +2606,33 @@
    "en": "Recorded songs in the Serra do Norte in 1912, wrote Rondônia and helped start radio in Brazil",
    "es": "Grabó cantos en la Serra do Norte en 1912, escribió Rondônia y ayudó a crear la radio en Brasil",
    "fr": "Enregistra des chants dans la Serra do Norte en 1912, écrivit Rondônia et aida à créer la radio au Brésil"
+  }
+ },
+ "edith-ronne": {
+  "nasc_ano": 1919,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2009,
+   "aprox": false,
+   "lugar": {
+    "pt": "Bethesda",
+    "en": "Bethesda",
+    "es": "Bethesda",
+    "fr": "Bethesda"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Uma das duas primeiras mulheres a passar o inverno na Antártica, em 1947",
+   "en": "One of the first two women to winter in Antarctica, in 1947",
+   "es": "Una de las dos primeras mujeres en invernar en la Antártida, en 1947",
+   "fr": "L’une des deux premières femmes à hiverner en Antarctique, en 1947"
   }
  },
  "edmund-hillary": {
@@ -3258,6 +3452,33 @@
    "fr": "Parcourut à pied les quatre chemins de l’Estrada Real, entre 1997 et 2012"
   }
  },
+ "florence-baker": {
+  "nasc_ano": 1841,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1916,
+   "aprox": false,
+   "lugar": {
+    "pt": "Newton Abbot",
+    "en": "Newton Abbot",
+    "es": "Newton Abbot",
+    "fr": "Newton Abbot"
+   },
+   "pais": {
+    "pt": "Reino Unido",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fr": "Royaume-Uni"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Chegou ao lago Albert e às cataratas Murchison, em 1864",
+   "en": "Reached Lake Albert and Murchison Falls, in 1864",
+   "es": "Llegó al lago Alberto y a las cataratas Murchison, en 1864",
+   "fr": "Atteignit le lac Albert et les chutes Murchison, en 1864"
+  }
+ },
  "florence-dixie": {
   "nasc_ano": 1855,
   "nasc_aprox": false,
@@ -3413,6 +3634,33 @@
    "en": "Measured altitude by the temperature at which water boils",
    "es": "Midió la altitud por la temperatura a la que hierve el agua",
    "fr": "Mesura l’altitude par la température à laquelle l’eau bout"
+  }
+ },
+ "francisco-jose-de-lacerda-e-almeida": {
+  "nasc_ano": 1753,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1798,
+   "aprox": false,
+   "lugar": {
+    "pt": "Reino do Cazembe",
+    "en": "Kingdom of Kazembe",
+    "es": "Reino de Kazembe",
+    "fr": "Royaume du Kazembe"
+   },
+   "pais": {
+    "pt": "Zâmbia",
+    "en": "Zambia",
+    "es": "Zambia",
+    "fr": "Zambie"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Mediu rios do Brasil e, em 1798, tentou a travessia da África",
+   "en": "Surveyed rivers in Brazil and, in 1798, tried to cross Africa",
+   "es": "Midió ríos de Brasil y, en 1798, intentó la travesía de África",
+   "fr": "Mesura des rivières du Brésil et tenta, en 1798, la traversée de l’Afrique"
   }
  },
  "francisco-moreno": {
@@ -4006,6 +4254,43 @@
    "fr": "Dessina les plantes du sud de l’Inde pour Robert Wight, de 1845 environ à 1853"
   }
  },
+ "gudrid-thorbjarnardottir": {
+  "nasc_ano": {
+   "pt": "c. 980",
+   "en": "c. 980",
+   "es": "c. 980",
+   "fr": "v. 980"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "c. 1050",
+    "en": "c. 1050",
+    "es": "c. 1050",
+    "fr": "v. 1050"
+   },
+   "aprox": false,
+   "lugar": {
+    "pt": "Glaumbær, segundo uma saga",
+    "en": "Glaumbær, according to one saga",
+    "es": "Glaumbær, según una saga",
+    "fr": "Glaumbær, selon une saga"
+   },
+   "pais": {
+    "pt": "Islândia",
+    "en": "Iceland",
+    "es": "Islandia",
+    "fr": "Islande"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Segundo as sagas, viveu na América e depois foi a Roma",
+   "en": "According to the sagas, lived in America and later went to Rome",
+   "es": "Según las sagas, vivió en América y después fue a Roma",
+   "fr": "Selon les sagas, vécut en Amérique puis alla à Rome"
+  }
+ },
  "hans-hendrik": {
   "nasc_ano": 1834,
   "nasc_aprox": true,
@@ -4058,6 +4343,33 @@
    "en": "First recorded ascent of Kibo, on Kilimanjaro, with Ludwig Purtscheller, on 6 October 1889",
    "es": "Primer ascenso registrado del Kibo, en el Kilimanjaro, con Ludwig Purtscheller, el 6 de octubre de 1889",
    "fr": "Première ascension attestée du Kibo, au Kilimandjaro, avec Ludwig Purtscheller, le 6 octobre 1889"
+  }
+ },
+ "harkhuf": {
+  "nasc_ano": {
+   "pt": "desconhecida",
+   "en": "unknown",
+   "es": "desconocida",
+   "fr": "inconnue"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "desconhecida",
+    "en": "unknown",
+    "es": "desconocida",
+    "fr": "inconnue"
+   },
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Foi quatro vezes à terra de Yam, com caravanas de burros",
+   "en": "Went four times to the land of Yam, with donkey caravans",
+   "es": "Fue cuatro veces a la tierra de Yam, con caravanas de burros",
+   "fr": "Alla quatre fois au pays de Yam, avec des caravanes d’ânes"
   }
  },
  "hasekura-tsunenaga": {
@@ -4516,6 +4828,43 @@
    "fr": "Alla en Inde par mer, revint par terre et laissa un journal du voyage"
   }
  },
+ "ibn-al-haytham": {
+  "nasc_ano": {
+   "pt": "c. 965",
+   "en": "c. 965",
+   "es": "c. 965",
+   "fr": "v. 965"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "c. 1040",
+    "en": "c. 1040",
+    "es": "c. 1040",
+    "fr": "v. 1040"
+   },
+   "aprox": false,
+   "lugar": {
+    "pt": "Cairo",
+    "en": "Cairo",
+    "es": "El Cairo",
+    "fr": "Le Caire"
+   },
+   "pais": {
+    "pt": "Egito",
+    "en": "Egypt",
+    "es": "Egipto",
+    "fr": "Égypte"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Mostrou com experiências que vemos porque a luz entra no olho",
+   "en": "Showed by experiment that we see because light enters the eye",
+   "es": "Mostró con experimentos que vemos porque la luz entra en el ojo",
+   "fr": "Montra par l’expérience que nous voyons parce que la lumière entre dans l’œil"
+  }
+ },
  "ibn-battuta": {
   "nasc_ano": 1304,
   "nasc_aprox": false,
@@ -4656,6 +5005,28 @@
    "en": "Surveyed Japan’s coastline over ten journeys; his team finished the map in 1821",
    "es": "Midió el litoral de Japón en diez viajes; su equipo terminó el mapa en 1821",
    "fr": "Mesura le littoral du Japon en dix voyages ; son équipe acheva la carte en 1821"
+  }
+ },
+ "ipiirvik": {
+  "nasc_ano": 1837,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1881,
+   "aprox": true,
+   "lugar": {
+    "pt": "Ártico",
+    "en": "Arctic",
+    "es": "Ártico",
+    "fr": "Arctique"
+   },
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Com Suersaq, caçou para 19 pessoas à deriva no gelo, em 1872 e 1873",
+   "en": "With Suersaq, hunted for 19 people adrift on the ice, in 1872 and 1873",
+   "es": "Con Suersaq, cazó para 19 personas a la deriva en el hielo, en 1872 y 1873",
+   "fr": "Avec Suersaq, chassa pour 19 personnes à la dérive sur la glace, en 1872 et 1873"
   }
  },
  "isaac-israel-hayes": {
@@ -5161,6 +5532,33 @@
    "fr": "Vit à Gombe, en 1960, que les chimpanzés fabriquent et utilisent des outils"
   }
  },
+ "jean-de-lery": {
+  "nasc_ano": 1534,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1613,
+   "aprox": false,
+   "lugar": {
+    "pt": "L’Isle",
+    "en": "L’Isle",
+    "es": "L’Isle",
+    "fr": "L’Isle"
+   },
+   "pais": {
+    "pt": "Suíça",
+    "en": "Switzerland",
+    "es": "Suiza",
+    "fr": "Suisse"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Viveu perto dos Tupinambá em 1557 e publicou o relato em 1578",
+   "en": "Lived near the Tupinambá in 1557 and published his account in 1578",
+   "es": "Vivió cerca de los tupinambás en 1557 y publicó el relato en 1578",
+   "fr": "Vécut près des Tupinambá en 1557 et publia son récit en 1578"
+  }
+ },
  "jean-francois-de-la-perouse": {
   "nasc_ano": 1741,
   "nasc_aprox": false,
@@ -5389,6 +5787,33 @@
    "fr": "Fit connaître à l’Europe Pétra, en 1812, et Abou Simbel, en 1813"
   }
  },
+ "johanna-dobereiner": {
+  "nasc_ano": 1924,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2000,
+   "aprox": false,
+   "lugar": {
+    "pt": "Seropédica",
+    "en": "Seropédica",
+    "es": "Seropédica",
+    "fr": "Seropédica"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Achou bactérias que dão nitrogênio a gramíneas e defendeu o seu uso na soja",
+   "en": "Found bacteria that give nitrogen to grasses and championed bacteria for soybeans",
+   "es": "Halló bacterias que dan nitrógeno a las gramíneas y defendió su uso en la soja",
+   "fr": "Trouva des bactéries qui fournissent l’azote aux graminées et défendit leur usage pour le soja"
+  }
+ },
  "johannes-rebmann": {
   "nasc_ano": 1820,
   "nasc_aprox": false,
@@ -5571,6 +5996,33 @@
    "en": "Discovering Rae Strait in 1854, the last link of the Northwest Passage, and the fate of the Franklin expedition",
    "es": "Descubrir en 1854 el estrecho de Rae, el último eslabón del Paso del Noroeste, y el destino de la expedición Franklin",
    "fr": "Découvrir en 1854 le détroit de Rae, dernier maillon du passage du Nord-Ouest, et le sort de l’expédition Franklin"
+  }
+ },
+ "john-ross": {
+  "nasc_ano": 1777,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1856,
+   "aprox": false,
+   "lugar": {
+    "pt": "Londres",
+    "en": "London",
+    "es": "Londres",
+    "fr": "Londres"
+   },
+   "pais": {
+    "pt": "Reino Unido",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fr": "Royaume-Uni"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Passou quatro invernos seguidos no gelo do Ártico, de 1829 a 1833",
+   "en": "Spent four winters running in the Arctic ice, from 1829 to 1833",
+   "es": "Pasó cuatro inviernos seguidos en el hielo del Ártico, de 1829 a 1833",
+   "fr": "Passa quatre hivers de suite dans les glaces de l’Arctique, de 1829 à 1833"
   }
  },
  "john-sakeouse": {
@@ -6256,6 +6708,23 @@
    "fr": "Recueillit le Staurikosaurus et réunit une grande collection de dinosaures du Brésil"
   }
  },
+ "lois-jones": {
+  "nasc_ano": 1934,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2000,
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Chefiou a primeira equipe americana só de mulheres na Antártica, em 1969",
+   "en": "Led the first all-women team from the United States in Antarctica, in 1969",
+   "es": "Dirigió el primer equipo estadounidense solo de mujeres en la Antártida, en 1969",
+   "fr": "Dirigea la première équipe américaine entièrement féminine en Antarctique, en 1969"
+  }
+ },
  "louis-agassiz": {
   "nasc_ano": 1807,
   "nasc_aprox": false,
@@ -6362,6 +6831,38 @@
    "en": "Paid for and led seven Arctic expeditions between 1926 and 1941",
    "es": "Pagó y dirigió siete expediciones al Ártico, entre 1926 y 1941",
    "fr": "Finança et dirigea sept expéditions arctiques, entre 1926 et 1941"
+  }
+ },
+ "lucy-walker": {
+  "nasc_ano": {
+   "pt": "c. 1836",
+   "en": "c. 1836",
+   "es": "c. 1836",
+   "fr": "v. 1836"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1916,
+   "aprox": false,
+   "lugar": {
+    "pt": "Liverpool",
+    "en": "Liverpool",
+    "es": "Liverpool",
+    "fr": "Liverpool"
+   },
+   "pais": {
+    "pt": "Reino Unido",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fr": "Royaume-Uni"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Primeira mulher no cume do Matterhorn, em julho de 1871",
+   "en": "First woman on the summit of the Matterhorn, in July 1871",
+   "es": "Primera mujer en la cima del Cervino, en julio de 1871",
+   "fr": "Première femme au sommet du Cervin, en juillet 1871"
   }
  },
  "ludvig-mylius-erichsen": {
@@ -6497,6 +6998,33 @@
    "en": "Built a boat on Staten Island in 1873 and rescued castaways in the far south",
    "es": "Construyó un barco en la isla de los Estados en 1873 y socorrió a náufragos en el extremo sur",
    "fr": "Construisit un bateau sur l’île des États en 1873 et secourut des naufragés dans l’extrême sud"
+  }
+ },
+ "luis-valcarcel": {
+  "nasc_ano": 1891,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1987,
+   "aprox": false,
+   "lugar": {
+    "pt": "Lima",
+    "en": "Lima",
+    "es": "Lima",
+    "fr": "Lima"
+   },
+   "pais": {
+    "pt": "Peru",
+    "en": "Peru",
+    "es": "Perú",
+    "fr": "Pérou"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Dirigiu a escavação de Sacsayhuamán, em 1934",
+   "en": "Led the excavation of Sacsayhuamán, in 1934",
+   "es": "Dirigió la excavación de Sacsayhuamán, en 1934",
+   "fr": "Dirigea la fouille de Sacsayhuamán, en 1934"
   }
  },
  "luis-vaz-de-torres": {
@@ -7092,6 +7620,33 @@
    "fr": "La mappemonde Kunyu Wanguo Quantu, de 1602"
   }
  },
+ "matthew-flinders": {
+  "nasc_ano": 1774,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1814,
+   "aprox": false,
+   "lugar": {
+    "pt": "Londres",
+    "en": "London",
+    "es": "Londres",
+    "fr": "Londres"
+   },
+   "pais": {
+    "pt": "Reino Unido",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fr": "Royaume-Uni"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Contornou a Austrália com Bungaree e fez o primeiro mapa detalhado dela",
+   "en": "Sailed round Australia with Bungaree and made its first detailed map",
+   "es": "Rodeó Australia con Bungaree e hizo su primer mapa detallado",
+   "fr": "Fit le tour de l’Australie avec Bungaree et en dressa la première carte détaillée"
+  }
+ },
  "matthew-henson": {
   "nasc_ano": 1866,
   "nasc_aprox": false,
@@ -7593,6 +8148,33 @@
    "en": "Sighting the Antarctic Peninsula on 17 November 1820",
    "es": "Avistar la Península Antártica el 17 de noviembre de 1820",
    "fr": "Apercevoir la péninsule Antarctique le 17 novembre 1820"
+  }
+ },
+ "nawang-gombu": {
+  "nasc_ano": 1936,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 2011,
+   "aprox": false,
+   "lugar": {
+    "pt": "Darjeeling",
+    "en": "Darjeeling",
+    "es": "Darjeeling",
+    "fr": "Darjeeling"
+   },
+   "pais": {
+    "pt": "Índia",
+    "en": "India",
+    "es": "India",
+    "fr": "Inde"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Primeira pessoa a chegar duas vezes ao cume do Everest, em 1963 e 1965",
+   "en": "First person to reach the summit of Everest twice, in 1963 and 1965",
+   "es": "Primera persona en llegar dos veces a la cima del Everest, en 1963 y 1965",
+   "fr": "Première personne à atteindre deux fois le sommet de l’Everest, en 1963 et 1965"
   }
  },
  "neil-armstrong": {
@@ -8244,6 +8826,33 @@
    "fr": "L’exploration de quelque 200 grottes de la région de Lagoa Santa, de 1835 au milieu des années 1840"
   }
  },
+ "phanthog": {
+  "nasc_ano": 1939,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2014,
+   "aprox": false,
+   "lugar": {
+    "pt": "Wuxi",
+    "en": "Wuxi",
+    "es": "Wuxi",
+    "fr": "Wuxi"
+   },
+   "pais": {
+    "pt": "China",
+    "en": "China",
+    "es": "China",
+    "fr": "Chine"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Primeira mulher no cume do Everest pelo lado norte, em 1975",
+   "en": "First woman on the summit of Everest from the north side, in 1975",
+   "es": "Primera mujer en la cima del Everest por el lado norte, en 1975",
+   "fr": "Première femme au sommet de l’Everest par le versant nord, en 1975"
+  }
+ },
  "pierre-louis-maupertuis": {
   "nasc_ano": 1698,
   "nasc_aprox": false,
@@ -8406,6 +9015,33 @@
    "fr": "Voyagea de la Chine à la France et laissa un récit de l’Europe vue par un Asiatique"
   }
  },
+ "rachel-carson": {
+  "nasc_ano": 1907,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1964,
+   "aprox": false,
+   "lugar": {
+    "pt": "Silver Spring",
+    "en": "Silver Spring",
+    "es": "Silver Spring",
+    "fr": "Silver Spring"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Escreveu Primavera Silenciosa, em 1962, e três livros sobre o mar",
+   "en": "Wrote Silent Spring, in 1962, and three books about the sea",
+   "es": "Escribió Primavera silenciosa, en 1962, y tres libros sobre el mar",
+   "fr": "Écrivit Printemps silencieux, en 1962, et trois livres sur la mer"
+  }
+ },
  "radhanath-sikdar": {
   "nasc_ano": 1813,
   "nasc_aprox": false,
@@ -8458,6 +9094,33 @@
    "en": "Led the first confirmed arrival at the North Pole over the ice, in 1968",
    "es": "Encabezó la primera llegada confirmada al Polo Norte sobre el hielo, en 1968",
    "fr": "Mena la première arrivée confirmée au pôle Nord par la glace, en 1968"
+  }
+ },
+ "raymonde-de-laroche": {
+  "nasc_ano": 1882,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1919,
+   "aprox": false,
+   "lugar": {
+    "pt": "Le Crotoy",
+    "en": "Le Crotoy",
+    "es": "Le Crotoy",
+    "fr": "Le Crotoy"
+   },
+   "pais": {
+    "pt": "França",
+    "en": "France",
+    "es": "Francia",
+    "fr": "France"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Primeira mulher com brevê de piloto de avião, em 1910",
+   "en": "First woman with an aeroplane pilot’s licence, in 1910",
+   "es": "Primera mujer con licencia de piloto de avión, en 1910",
+   "fr": "Première femme titulaire d’un brevet de pilote d’avion, en 1910"
   }
  },
  "reinhold-messner": {
@@ -9639,6 +10302,33 @@
    "fr": "Plongea au point le plus profond des cinq océans, en 2018 et 2019"
   }
  },
+ "vilhjalmur-stefansson": {
+  "nasc_ano": 1879,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1962,
+   "aprox": false,
+   "lugar": {
+    "pt": "Hanover",
+    "en": "Hanover",
+    "es": "Hanover",
+    "fr": "Hanover"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Pôs cinco ilhas do Ártico canadense no mapa, entre 1913 e 1918",
+   "en": "Put five Canadian Arctic islands on the map, between 1913 and 1918",
+   "es": "Puso en el mapa cinco islas del Ártico canadiense, entre 1913 y 1918",
+   "fr": "Porta sur la carte cinq îles de l’Arctique canadien, entre 1913 et 1918"
+  }
+ },
  "villas-boas-brothers": {
   "nasc_ano": null,
   "nasc_aprox": false,
@@ -10037,6 +10727,33 @@
    "en": "Flew with an engine and under control on 17 December 1903 and turned in the air from 1904",
    "es": "Volaron con motor y control el 17 de diciembre de 1903 e hicieron giros en el aire desde 1904",
    "fr": "Volèrent avec moteur et sous contrôle le 17 décembre 1903 et virèrent en l’air dès 1904"
+  }
+ },
+ "wu-lien-teh": {
+  "nasc_ano": 1879,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1960,
+   "aprox": false,
+   "lugar": {
+    "pt": "Penang",
+    "en": "Penang",
+    "es": "Penang",
+    "fr": "Penang"
+   },
+   "pais": {
+    "pt": "Malásia",
+    "en": "Malaysia",
+    "es": "Malasia",
+    "fr": "Malaisie"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Comandou o combate à peste da Manchúria, em 1910 e 1911",
+   "en": "Led the fight against the Manchurian plague, in 1910 and 1911",
+   "es": "Dirigió el combate a la peste de Manchuria, en 1910 y 1911",
+   "fr": "Dirigea la lutte contre la peste de Mandchourie, en 1910 et 1911"
   }
  },
  "xu-xiake": {

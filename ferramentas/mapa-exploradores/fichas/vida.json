@@ -1239,6 +1239,118 @@
    }
   }
  ],
+ "alain-bombard": [
+  {
+   "lon": 7.42,
+   "lat": 43.73,
+   "nome": {
+    "pt": "Mônaco",
+    "en": "Monaco",
+    "es": "Mónaco",
+    "fr": "Monaco"
+   },
+   "data": {
+    "pt": "25 de maio de 1952",
+    "en": "25 May 1952",
+    "es": "25 de mayo de 1952",
+    "fr": "25 mai 1952"
+   },
+   "texto": {
+    "pt": "Depois de estudar naufrágios, peixes e plâncton, saiu daqui com o marinheiro inglês Jack Palmer.",
+    "en": "After studying shipwrecks, fish and plankton, he left here with the English sailor Jack Palmer.",
+    "es": "Tras estudiar naufragios, peces y plancton, salió de aquí con el marinero inglés Jack Palmer.",
+    "fr": "Après avoir étudié naufrages, poissons et plancton, il partit d’ici avec le marin anglais Jack Palmer."
+   }
+  },
+  {
+   "lon": -5.81,
+   "lat": 35.78,
+   "nome": {
+    "pt": "Tânger",
+    "en": "Tangier",
+    "es": "Tánger",
+    "fr": "Tanger"
+   },
+   "data": {
+    "pt": "Agosto de 1952",
+    "en": "August 1952",
+    "es": "Agosto de 1952",
+    "fr": "Août 1952"
+   },
+   "texto": {
+    "pt": "Palmer desistiu. Bombard seguiu sozinho e, dali em diante, teve de achar a posição sem ele.",
+    "en": "Palmer gave up. Bombard went on alone and, from then on, had to find his position without him.",
+    "es": "Palmer desistió. Bombard siguió solo y, desde entonces, tuvo que hallar la posición sin él.",
+    "fr": "Palmer renonça. Bombard continua seul et dut dès lors trouver sa position sans lui."
+   }
+  },
+  {
+   "lon": -15.43,
+   "lat": 28.14,
+   "nome": {
+    "pt": "Las Palmas",
+    "en": "Las Palmas",
+    "es": "Las Palmas",
+    "fr": "Las Palmas"
+   },
+   "data": {
+    "pt": "19 de outubro de 1952",
+    "en": "19 October 1952",
+    "es": "19 de octubre de 1952",
+    "fr": "19 octobre 1952"
+   },
+   "texto": {
+    "pt": "Partiu das Canárias com a comida e a água de emergência lacradas.",
+    "en": "He left the Canaries with the emergency food and water under seal.",
+    "es": "Salió de las Canarias con la comida y el agua de emergencia precintadas.",
+    "fr": "Il quitta les Canaries avec les vivres et l’eau de secours sous scellés."
+   }
+  },
+  {
+   "lon": -59.55,
+   "lat": 13.19,
+   "nome": {
+    "pt": "Barbados",
+    "en": "Barbados",
+    "es": "Barbados",
+    "fr": "Barbade"
+   },
+   "data": {
+    "pt": "23 de dezembro de 1952",
+    "en": "23 December 1952",
+    "es": "23 de diciembre de 1952",
+    "fr": "23 décembre 1952"
+   },
+   "texto": {
+    "pt": "Chegou depois de 65 dias, anêmico e com 25 quilos a menos. A viagem não prova que se vive de água do mar.",
+    "en": "He arrived after 65 days, anaemic and 25 kilos lighter. The voyage does not prove that one can live on seawater.",
+    "es": "Llegó después de 65 días, anémico y con 25 kilos menos. El viaje no prueba que se pueda vivir de agua de mar.",
+    "fr": "Il arriva après 65 jours, anémié et amaigri de 25 kilos. Le voyage ne prouve pas qu’on vive d’eau de mer."
+   }
+  },
+  {
+   "lon": -3.2,
+   "lat": 47.65,
+   "nome": {
+    "pt": "Étel",
+    "en": "Étel",
+    "es": "Étel",
+    "fr": "Étel"
+   },
+   "data": {
+    "pt": "3 de outubro de 1958",
+    "en": "3 October 1958",
+    "es": "3 de octubre de 1958",
+    "fr": "3 octobre 1958"
+   },
+   "texto": {
+    "pt": "Num teste de bote com mar ruim, morreram nove homens: quatro do bote e cinco socorristas. O inquérito o inocentou.",
+    "en": "In a boat test in rough seas nine men died: four from the boat and five rescuers. The inquiry cleared him.",
+    "es": "En una prueba de bote con mar gruesa murieron nueve hombres: cuatro del bote y cinco socorristas. La investigación lo absolvió.",
+    "fr": "Lors d’un essai par grosse mer, neuf hommes moururent : quatre du canot et cinq sauveteurs. L’enquête le mit hors de cause."
+   }
+  }
+ ],
  "alan-eustace": [
   {
    "lon": -104.53,
@@ -1908,6 +2020,118 @@
     "en": "He died on a high pass just short of here. He was buried on a slope with a view of Pauhunri.",
     "es": "Murió en un paso alto antes de llegar aquí. Lo enterraron en una ladera desde la que se ve el Pauhunri.",
     "fr": "Il mourut sur un haut col avant d’arriver ici. Il fut enterré sur un versant d’où l’on voit le Pauhunri."
+   }
+  }
+ ],
+ "alexander-mackenzie": [
+  {
+   "lon": -111.15,
+   "lat": 58.71,
+   "nome": {
+    "pt": "Forte Chipewyan",
+    "en": "Fort Chipewyan",
+    "es": "Fuerte Chipewyan",
+    "fr": "Fort Chipewyan"
+   },
+   "data": {
+    "pt": "3 de junho de 1789",
+    "en": "3 June 1789",
+    "es": "3 de junio de 1789",
+    "fr": "3 juin 1789"
+   },
+   "texto": {
+    "pt": "Saiu daqui com quatro canoeiros, um jovem alemão e Awgeenah, chefe chipewyan, guia e intérprete.",
+    "en": "He left here with four canoemen, a young German and Awgeenah, a Chipewyan chief, guide and interpreter.",
+    "es": "Salió de aquí con cuatro canoeros, un joven alemán y Awgeenah, jefe chipewyan, guía e intérprete.",
+    "fr": "Il partit d’ici avec quatre canotiers, un jeune Allemand et Awgeenah, chef chipewyan, guide et interprète."
+   }
+  },
+  {
+   "lon": -135.7,
+   "lat": 69.49,
+   "nome": {
+    "pt": "Oceano Ártico",
+    "en": "Arctic Ocean",
+    "es": "Océano Ártico",
+    "fr": "Océan Arctique"
+   },
+   "data": {
+    "pt": "Julho de 1789",
+    "en": "July 1789",
+    "es": "Julio de 1789",
+    "fr": "Juillet 1789"
+   },
+   "texto": {
+    "pt": "Viu a maré subir e baixar e baleias-brancas perto de uma ilha. Era o mar errado para quem procurava o Pacífico.",
+    "en": "He saw the tide rise and fall and white whales near an island. It was the wrong sea for a man seeking the Pacific.",
+    "es": "Vio subir y bajar la marea y belugas cerca de una isla. Era el mar equivocado para quien buscaba el Pacífico.",
+    "fr": "Il vit la marée monter et descendre et des bélugas près d’une île. C’était la mauvaise mer pour qui cherchait le Pacifique."
+   }
+  },
+  {
+   "lon": -122.45,
+   "lat": 52.56,
+   "nome": {
+    "pt": "Rio Fraser",
+    "en": "Fraser River",
+    "es": "Río Fraser",
+    "fr": "Fleuve Fraser"
+   },
+   "data": {
+    "pt": "1793",
+    "en": "1793",
+    "es": "1793",
+    "fr": "1793"
+   },
+   "texto": {
+    "pt": "Moradores avisaram que o melhor caminho para o mar era a pé. Ele ouviu, escondeu a canoa e seguiu as trilhas indígenas.",
+    "en": "Local people told him the best way to the sea was on foot. He listened, hid the canoe and followed Indigenous trails.",
+    "es": "Los habitantes le avisaron de que el mejor camino al mar era a pie. Escuchó, escondió la canoa y siguió las sendas indígenas.",
+    "fr": "Des habitants lui dirent que le meilleur chemin vers la mer était à pied. Il écouta, cacha le canot et suivit les sentiers autochtones."
+   }
+  },
+  {
+   "lon": -126.75,
+   "lat": 52.38,
+   "nome": {
+    "pt": "Bella Coola",
+    "en": "Bella Coola",
+    "es": "Bella Coola",
+    "fr": "Bella Coola"
+   },
+   "data": {
+    "pt": "17 de julho de 1793",
+    "en": "17 July 1793",
+    "es": "17 de julio de 1793",
+    "fr": "17 juillet 1793"
+   },
+   "texto": {
+    "pt": "Desceu ao vale dos Nuxalk, que o receberam com comida e o levaram de canoa pelo rio.",
+    "en": "He came down into the valley of the Nuxalk, who received him with food and took him down the river by canoe.",
+    "es": "Bajó al valle de los nuxalk, que lo recibieron con comida y lo llevaron en canoa por el río.",
+    "fr": "Il descendit dans la vallée des Nuxalk, qui l’accueillirent avec de la nourriture et l’emmenèrent en canot sur la rivière."
+   }
+  },
+  {
+   "lon": -127.47,
+   "lat": 52.38,
+   "nome": {
+    "pt": "Canal Dean",
+    "en": "Dean Channel",
+    "es": "Canal Dean",
+    "fr": "Chenal Dean"
+   },
+   "data": {
+    "pt": "22 de julho de 1793",
+    "en": "22 July 1793",
+    "es": "22 de julio de 1793",
+    "fr": "22 juillet 1793"
+   },
+   "texto": {
+    "pt": "Pintou numa rocha o seu nome, a data e as palavras: do Canadá, por terra.",
+    "en": "On a rock he painted his name, the date and the words: from Canada, by land.",
+    "es": "Pintó en una roca su nombre, la fecha y las palabras: desde Canadá, por tierra.",
+    "fr": "Il peignit sur un rocher son nom, la date et les mots : du Canada, par terre."
    }
   }
  ],
@@ -3681,6 +3905,162 @@
    }
   }
  ],
+ "amy-johnson": [
+  {
+   "lon": -0.12,
+   "lat": 51.36,
+   "nome": {
+    "pt": "Croydon",
+    "en": "Croydon",
+    "es": "Croydon",
+    "fr": "Croydon"
+   },
+   "data": {
+    "pt": "5 de maio de 1930",
+    "en": "5 May 1930",
+    "es": "5 de mayo de 1930",
+    "fr": "5 mai 1930"
+   },
+   "texto": {
+    "pt": "Decolou daqui sozinha para a Austrália, com menos de um ano de licença de piloto.",
+    "en": "She took off from here alone for Australia, less than a year after getting her pilot’s licence.",
+    "es": "Despegó de aquí sola hacia Australia, con menos de un año de licencia de piloto.",
+    "fr": "Elle décolla d’ici seule pour l’Australie, moins d’un an après son brevet de pilote."
+   }
+  },
+  {
+   "lon": 78.57,
+   "lat": 25.45,
+   "nome": {
+    "pt": "Jhansi",
+    "en": "Jhansi",
+    "es": "Jhansi",
+    "fr": "Jhansi"
+   },
+   "data": {
+    "pt": "Maio de 1930",
+    "en": "May 1930",
+    "es": "Mayo de 1930",
+    "fr": "Mai 1930"
+   },
+   "texto": {
+    "pt": "Desceu no pátio de um quartel. Até a Índia, estava à frente do recorde de Bert Hinkler.",
+    "en": "She came down on a barracks parade ground. As far as India, she was ahead of Bert Hinkler’s record.",
+    "es": "Aterrizó en el patio de un cuartel. Hasta la India iba por delante del récord de Bert Hinkler.",
+    "fr": "Elle se posa dans la cour d’une caserne. Jusqu’en Inde, elle devançait le record de Bert Hinkler."
+   }
+  },
+  {
+   "lon": 96.08,
+   "lat": 16.89,
+   "nome": {
+    "pt": "Insein",
+    "en": "Insein",
+    "es": "Insein",
+    "fr": "Insein"
+   },
+   "data": {
+    "pt": "Maio de 1930",
+    "en": "May 1930",
+    "es": "Mayo de 1930",
+    "fr": "Mai 1930"
+   },
+   "texto": {
+    "pt": "Na atual Mianmar, quebrou o avião num campo de futebol. Os consertos comeram o tempo.",
+    "en": "In present-day Myanmar she damaged the plane on a football field. The repairs ate up her time.",
+    "es": "En la actual Myanmar rompió el avión en un campo de fútbol. Las reparaciones se comieron el tiempo.",
+    "fr": "Dans l’actuel Myanmar, elle endommagea l’avion sur un terrain de football. Les réparations mangèrent son avance."
+   }
+  },
+  {
+   "lon": 130.84,
+   "lat": -12.46,
+   "nome": {
+    "pt": "Darwin",
+    "en": "Darwin",
+    "es": "Darwin",
+    "fr": "Darwin"
+   },
+   "data": {
+    "pt": "24 de maio de 1930",
+    "en": "24 May 1930",
+    "es": "24 de mayo de 1930",
+    "fr": "24 mai 1930"
+   },
+   "texto": {
+    "pt": "Primeira mulher a voar sozinha da Grã-Bretanha à Austrália.",
+    "en": "The first woman to fly alone from Britain to Australia.",
+    "es": "Primera mujer en volar sola de Gran Bretaña a Australia.",
+    "fr": "Première femme à voler seule de la Grande-Bretagne à l’Australie."
+   }
+  },
+  {
+   "lon": 139.69,
+   "lat": 35.68,
+   "nome": {
+    "pt": "Tóquio",
+    "en": "Tokyo",
+    "es": "Tokio",
+    "fr": "Tokyo"
+   },
+   "data": {
+    "pt": "1931",
+    "en": "1931",
+    "es": "1931",
+    "fr": "1931"
+   },
+   "texto": {
+    "pt": "Chegou em tempo recorde com Jack Humphreys, por Moscou.",
+    "en": "She arrived in record time with Jack Humphreys, by way of Moscow.",
+    "es": "Llegó en tiempo récord con Jack Humphreys, por Moscú.",
+    "fr": "Elle arriva en un temps record avec Jack Humphreys, par Moscou."
+   }
+  },
+  {
+   "lon": 18.42,
+   "lat": -33.92,
+   "nome": {
+    "pt": "Cidade do Cabo",
+    "en": "Cape Town",
+    "es": "Ciudad del Cabo",
+    "fr": "Le Cap"
+   },
+   "data": {
+    "pt": "1932",
+    "en": "1932",
+    "es": "1932",
+    "fr": "1932"
+   },
+   "texto": {
+    "pt": "Bateu, sozinha, a marca do marido, Jim Mollison.",
+    "en": "Flying alone, she beat the mark of her husband, Jim Mollison.",
+    "es": "Batió, sola, la marca de su marido, Jim Mollison.",
+    "fr": "Seule, elle battit la marque de son mari, Jim Mollison."
+   }
+  },
+  {
+   "lon": 0.9,
+   "lat": 51.5,
+   "nome": {
+    "pt": "Estuário do Tâmisa",
+    "en": "Thames Estuary",
+    "es": "Estuario del Támesis",
+    "fr": "Estuaire de la Tamise"
+   },
+   "data": {
+    "pt": "5 de janeiro de 1941",
+    "en": "5 January 1941",
+    "es": "5 de enero de 1941",
+    "fr": "5 janvier 1941"
+   },
+   "texto": {
+    "pt": "Desceu de paraquedas, longe da rota, e não foi achada. Walter Fletcher pulou na água para salvá-la e morreu. Ponto aproximado.",
+    "en": "She came down by parachute, far off course, and was never found. Walter Fletcher jumped in to save her and died. Approximate point.",
+    "es": "Bajó en paracaídas, lejos de la ruta, y no la hallaron. Walter Fletcher se lanzó al agua para salvarla y murió. Punto aproximado.",
+    "fr": "Elle descendit en parachute, loin de sa route, et ne fut pas retrouvée. Walter Fletcher plongea pour la sauver et mourut. Point approximatif."
+   }
+  }
+ ],
  "amyr-klink": [
   {
    "lon": 15.15,
@@ -5130,6 +5510,140 @@
     "en": "He found that his diary was a day behind: the price of going round the world westward.",
     "es": "Descubrió que su diario iba un día atrasado: el precio de dar la vuelta al mundo hacia el oeste.",
     "fr": "Il découvrit que son journal retardait d’un jour : le prix d’un tour du monde vers l’ouest."
+   }
+  }
+ ],
+ "antonio-raposo-tavares": [
+  {
+   "lon": -46.63,
+   "lat": -23.55,
+   "nome": {
+    "pt": "São Paulo",
+    "en": "São Paulo",
+    "es": "São Paulo",
+    "fr": "São Paulo"
+   },
+   "data": {
+    "pt": "1622–1658",
+    "en": "1622–1658",
+    "es": "1622–1658",
+    "fr": "1622–1658"
+   },
+   "texto": {
+    "pt": "Vila que vivia do trabalho de indígenas escravizados. Mais de cem trabalhavam à força na fazenda dele.",
+    "en": "A town that lived off the labour of enslaved Indigenous people. More than a hundred were forced to work on his farm.",
+    "es": "Villa que vivía del trabajo de indígenas esclavizados. Más de cien trabajaban a la fuerza en su hacienda.",
+    "fr": "Bourg qui vivait du travail d’Autochtones réduits en esclavage. Plus de cent travaillaient de force dans sa ferme."
+   }
+  },
+  {
+   "lon": -51.5,
+   "lat": -23.3,
+   "nome": {
+    "pt": "Guairá",
+    "en": "Guairá",
+    "es": "Guairá",
+    "fr": "Guairá"
+   },
+   "data": {
+    "pt": "1628–1629",
+    "en": "1628–1629",
+    "es": "1628–1629",
+    "fr": "1628–1629"
+   },
+   "texto": {
+    "pt": "Os povoados guaranis das missões foram destruídos, e milhares de pessoas, levadas como escravas. Ponto aproximado.",
+    "en": "The Guaraní mission towns were destroyed, and thousands of people were taken as slaves. Approximate point.",
+    "es": "Los pueblos guaraníes de las misiones fueron destruidos, y miles de personas, llevadas como esclavas. Punto aproximado.",
+    "fr": "Les villages guaranis des missions furent détruits, et des milliers de personnes emmenées en esclavage. Point approximatif."
+   }
+  },
+  {
+   "lon": -53.0,
+   "lat": -29.5,
+   "nome": {
+    "pt": "Tape",
+    "en": "Tape",
+    "es": "Tape",
+    "fr": "Tape"
+   },
+   "data": {
+    "pt": "1636",
+    "en": "1636",
+    "es": "1636",
+    "fr": "1636"
+   },
+   "texto": {
+    "pt": "Novo ataque às missões, no atual Rio Grande do Sul. De novo milhares foram capturados. Ponto aproximado.",
+    "en": "Another attack on the missions, in present-day Rio Grande do Sul. Again thousands were captured. Approximate point.",
+    "es": "Nuevo ataque a las misiones, en el actual Rio Grande do Sul. De nuevo miles fueron capturados. Punto aproximado.",
+    "fr": "Nouvelle attaque contre les missions, dans l’actuel Rio Grande do Sul. De nouveau, des milliers de captifs. Point approximatif."
+   }
+  },
+  {
+   "lon": -55.6,
+   "lat": -20.8,
+   "nome": {
+    "pt": "Itatim",
+    "en": "Itatim",
+    "es": "Itatín",
+    "fr": "Itatim"
+   },
+   "data": {
+    "pt": "1648",
+    "en": "1648",
+    "es": "1648",
+    "fr": "1648"
+   },
+   "texto": {
+    "pt": "No começo da última viagem, a tropa destruiu missões guaranis, no atual Mato Grosso do Sul. Ponto aproximado.",
+    "en": "At the start of the last journey, the troop destroyed Guaraní missions in present-day Mato Grosso do Sul. Approximate point.",
+    "es": "Al comienzo del último viaje, la tropa destruyó misiones guaraníes, en el actual Mato Grosso do Sul. Punto aproximado.",
+    "fr": "Au début du dernier voyage, la troupe détruisit des missions guaranies, dans l’actuel Mato Grosso do Sul. Point approximatif."
+   }
+  },
+  {
+   "lon": -63.2,
+   "lat": -17.8,
+   "nome": {
+    "pt": "Pé dos Andes",
+    "en": "Foot of the Andes",
+    "es": "Pie de los Andes",
+    "fr": "Pied des Andes"
+   },
+   "data": {
+    "pt": "Antes de 1650",
+    "en": "Before 1650",
+    "es": "Antes de 1650",
+    "fr": "Avant 1650"
+   },
+   "texto": {
+    "pt": "Procurava prata e novos cativos. Em 1650, começou a descer pelos rios até o Amazonas. Ponto aproximado.",
+    "en": "He was seeking silver and new captives. In 1650 he began to go down the rivers to the Amazon. Approximate point.",
+    "es": "Buscaba plata y nuevos cautivos. En 1650 empezó a bajar por los ríos hasta el Amazonas. Punto aproximado.",
+    "fr": "Il cherchait de l’argent et de nouveaux captifs. En 1650, il commença à descendre les rivières jusqu’à l’Amazone. Point approximatif."
+   }
+  },
+  {
+   "lon": -51.64,
+   "lat": -1.41,
+   "nome": {
+    "pt": "Gurupá",
+    "en": "Gurupá",
+    "es": "Gurupá",
+    "fr": "Gurupá"
+   },
+   "data": {
+    "pt": "Fevereiro de 1651",
+    "en": "February 1651",
+    "es": "Febrero de 1651",
+    "fr": "Février 1651"
+   },
+   "texto": {
+    "pt": "De mais de mil pessoas, chegaram 59 brancos e alguns indígenas. Quase todos os mortos eram indígenas.",
+    "en": "Of more than a thousand people, 59 white men and some Indigenous people arrived. Almost all the dead were Indigenous.",
+    "es": "De más de mil personas llegaron 59 blancos y algunos indígenas. Casi todos los muertos eran indígenas.",
+    "fr": "Sur plus de mille personnes, 59 Blancs et quelques Autochtones arrivèrent. Presque tous les morts étaient autochtones."
    }
   }
  ],
@@ -6610,6 +7124,118 @@
     "en": "End of the leg. The whole voyage ended only in 1987, in Hawaii.",
     "es": "Fin del tramo. El viaje entero no terminó hasta 1987, en Hawái.",
     "fr": "Fin du trajet. Le voyage entier ne s’acheva qu’en 1987, à Hawaï."
+   }
+  }
+ ],
+ "bertha-lutz": [
+  {
+   "lon": -43.23,
+   "lat": -22.91,
+   "nome": {
+    "pt": "Rio de Janeiro",
+    "en": "Rio de Janeiro",
+    "es": "Río de Janeiro",
+    "fr": "Rio de Janeiro"
+   },
+   "data": {
+    "pt": "1919–1976",
+    "en": "1919–1976",
+    "es": "1919–1976",
+    "fr": "1919–1976"
+   },
+   "texto": {
+    "pt": "Trabalhou 45 anos no Museu Nacional. Na floresta da Tijuca, ela e Joaquim Venâncio acharam um sapinho que não conheciam.",
+    "en": "She worked at the National Museum for 45 years. In the Tijuca forest she and Joaquim Venâncio found a little frog they did not know.",
+    "es": "Trabajó 45 años en el Museo Nacional. En el bosque de Tijuca, ella y Joaquim Venâncio hallaron un sapito que no conocían.",
+    "fr": "Elle travailla 45 ans au Musée national. Dans la forêt de Tijuca, Joaquim Venâncio et elle trouvèrent une petite grenouille qu’ils ne connaissaient pas."
+   }
+  },
+  {
+   "lon": -44.6,
+   "lat": -22.75,
+   "nome": {
+    "pt": "Serra da Bocaina",
+    "en": "Serra da Bocaina",
+    "es": "Sierra de Bocaina",
+    "fr": "Serra da Bocaina"
+   },
+   "data": {
+    "pt": "1925",
+    "en": "1925",
+    "es": "1925",
+    "fr": "1925"
+   },
+   "texto": {
+    "pt": "Subiu a serra para estudar as plantas e publicou o resultado nos Estados Unidos.",
+    "en": "She went up into the range to study the plants and published the results in the United States.",
+    "es": "Subió a la sierra para estudiar las plantas y publicó el resultado en Estados Unidos.",
+    "fr": "Elle monta étudier les plantes de la serra et publia le résultat aux États-Unis."
+   }
+  },
+  {
+   "lon": -44.63,
+   "lat": -22.38,
+   "nome": {
+    "pt": "Itatiaia",
+    "en": "Itatiaia",
+    "es": "Itatiaia",
+    "fr": "Itatiaia"
+   },
+   "data": {
+    "pt": "1953–1954",
+    "en": "1953–1954",
+    "es": "1953–1954",
+    "fr": "1953–1954"
+   },
+   "texto": {
+    "pt": "Um dos parques nacionais que foi fiscalizar pessoalmente. No relatório, pediu mais áreas protegidas.",
+    "en": "One of the national parks she inspected in person. In her report she asked for more protected areas.",
+    "es": "Uno de los parques nacionales que fue a inspeccionar en persona. En el informe pidió más áreas protegidas.",
+    "fr": "L’un des parcs nationaux qu’elle alla inspecter elle-même. Dans son rapport, elle demanda davantage d’aires protégées."
+   }
+  },
+  {
+   "lon": -43.03,
+   "lat": -22.46,
+   "nome": {
+    "pt": "Serra dos Órgãos",
+    "en": "Serra dos Órgãos",
+    "es": "Serra dos Órgãos",
+    "fr": "Serra dos Órgãos"
+   },
+   "data": {
+    "pt": "1953–1954",
+    "en": "1953–1954",
+    "es": "1953–1954",
+    "fr": "1953–1954"
+   },
+   "texto": {
+    "pt": "Outro parque da mesma fiscalização. Ali se coletavam sapos havia muito tempo.",
+    "en": "Another park on the same inspection. Frogs had been collected there for a long time.",
+    "es": "Otro parque de la misma inspección. Allí se recolectaban sapos desde hacía mucho tiempo.",
+    "fr": "Un autre parc de la même inspection. On y collectait des grenouilles depuis longtemps."
+   }
+  },
+  {
+   "lon": -55.0,
+   "lat": -16.0,
+   "nome": {
+    "pt": "Mato Grosso",
+    "en": "Mato Grosso",
+    "es": "Mato Grosso",
+    "fr": "Mato Grosso"
+   },
+   "data": {
+    "pt": "Antes de dezembro de 1946",
+    "en": "Before December 1946",
+    "es": "Antes de diciembre de 1946",
+    "fr": "Avant décembre 1946"
+   },
+   "texto": {
+    "pt": "Numa lagoa perto da estação de trem, à noite, ouviu um coro de sapos diferente de tudo o que conhecia. Ponto aproximado.",
+    "en": "At a pond near the railway station, at night, she heard a chorus of frogs unlike anything she knew. Approximate point.",
+    "es": "En una laguna cerca de la estación de tren, de noche, oyó un coro de sapos distinto de todo lo que conocía. Punto aproximado.",
+    "fr": "Dans une mare près de la gare, la nuit, elle entendit un chœur de grenouilles différent de tout ce qu’elle connaissait. Point approximatif."
    }
   }
  ],
@@ -9708,6 +10334,96 @@
    }
   }
  ],
+ "dian-fossey": [
+  {
+   "lon": 35.35,
+   "lat": -2.99,
+   "nome": {
+    "pt": "Olduvai",
+    "en": "Olduvai",
+    "es": "Olduvai",
+    "fr": "Olduvai"
+   },
+   "data": {
+    "pt": "1963",
+    "en": "1963",
+    "es": "1963",
+    "fr": "1963"
+   },
+   "texto": {
+    "pt": "Visitou o paleontólogo Louis Leakey, caiu numa escavação e quebrou o tornozelo. Mesmo assim, foi ver os gorilas no Congo.",
+    "en": "She visited the palaeontologist Louis Leakey, fell into a dig and broke her ankle. She still went on to see gorillas in the Congo.",
+    "es": "Visitó al paleontólogo Louis Leakey, cayó en una excavación y se rompió el tobillo. Aun así, fue a ver gorilas en el Congo.",
+    "fr": "Elle rendit visite au paléontologue Louis Leakey, tomba dans une fouille et se cassa la cheville. Elle alla quand même voir les gorilles au Congo."
+   }
+  },
+  {
+   "lon": 29.63,
+   "lat": -4.67,
+   "nome": {
+    "pt": "Gombe",
+    "en": "Gombe",
+    "es": "Gombe",
+    "fr": "Gombe"
+   },
+   "data": {
+    "pt": "A caminho do Congo",
+    "en": "On the way to the Congo",
+    "es": "Camino del Congo",
+    "fr": "En route vers le Congo"
+   },
+   "texto": {
+    "pt": "Parou aqui para ver como Jane Goodall trabalhava com os chimpanzés.",
+    "en": "She stopped here to see how Jane Goodall worked with the chimpanzees.",
+    "es": "Paró aquí para ver cómo trabajaba Jane Goodall con los chimpancés.",
+    "fr": "Elle s’arrêta ici pour voir comment Jane Goodall travaillait avec les chimpanzés."
+   }
+  },
+  {
+   "lon": 29.37,
+   "lat": -1.47,
+   "nome": {
+    "pt": "Primeiro acampamento, no Congo",
+    "en": "First camp, in the Congo",
+    "es": "Primer campamento, en el Congo",
+    "fr": "Premier camp, au Congo"
+   },
+   "data": {
+    "pt": "1967",
+    "en": "1967",
+    "es": "1967",
+    "fr": "1967"
+   },
+   "texto": {
+    "pt": "Durou seis meses. Com a guerra, soldados a levaram montanha abaixo em julho de 1967. Ela fugiu para Uganda. Ponto aproximado.",
+    "en": "It lasted six months. With the war, soldiers took her down the mountain in July 1967. She escaped to Uganda. Approximate point.",
+    "es": "Duró seis meses. Con la guerra, unos soldados la llevaron montaña abajo en julio de 1967. Ella huyó a Uganda. Punto aproximado.",
+    "fr": "Il dura six mois. Avec la guerre, des soldats la firent descendre en juillet 1967. Elle s’enfuit en Ouganda. Point approximatif."
+   }
+  },
+  {
+   "lon": 29.49,
+   "lat": -1.49,
+   "nome": {
+    "pt": "Karisoke",
+    "en": "Karisoke",
+    "es": "Karisoke",
+    "fr": "Karisoke"
+   },
+   "data": {
+    "pt": "1967–1985",
+    "en": "1967–1985",
+    "es": "1967–1985",
+    "fr": "1967–1985"
+   },
+   "texto": {
+    "pt": "Começou com duas barracas, em 24 de setembro de 1967, entre os vulcões Karisimbi e Bisoke. Está enterrada aqui, ao lado de Digit.",
+    "en": "It began with two tents, on 24 September 1967, between the Karisimbi and Bisoke volcanoes. She is buried here, next to Digit.",
+    "es": "Empezó con dos tiendas, el 24 de septiembre de 1967, entre los volcanes Karisimbi y Bisoke. Está enterrada aquí, junto a Digit.",
+    "fr": "Tout commença avec deux tentes, le 24 septembre 1967, entre les volcans Karisimbi et Bisoke. Elle y est enterrée, près de Digit."
+   }
+  }
+ ],
  "didier-daurat": [
   {
    "lon": -7.6,
@@ -10579,6 +11295,52 @@
     "en": "He stayed among peoples called Nambikwara, recorded songs and measured bodies. The marker shows a region, not an exact place.",
     "es": "Convivió con pueblos llamados Nambikwara, grabó cantos y midió cuerpos. El punto marca una región, no un lugar exacto.",
     "fr": "Il vécut parmi des peuples appelés Nambikwara, enregistra des chants et mesura des corps. Le point indique une région, non un lieu exact."
+   }
+  }
+ ],
+ "edith-ronne": [
+  {
+   "lon": -67.0,
+   "lat": -68.18,
+   "nome": {
+    "pt": "Ilha Stonington",
+    "en": "Stonington Island",
+    "es": "Isla Stonington",
+    "fr": "Île Stonington"
+   },
+   "data": {
+    "pt": "1947–1948",
+    "en": "1947–1948",
+    "es": "1947–1948",
+    "fr": "1947–1948"
+   },
+   "texto": {
+    "pt": "Ela e Jennie Darlington foram as primeiras mulheres a passar um inverno na Antártica. Voltou aqui com a filha em 1995.",
+    "en": "She and Jennie Darlington were the first women to spend a winter in Antarctica. She came back here with her daughter in 1995.",
+    "es": "Ella y Jennie Darlington fueron las primeras mujeres en pasar un invierno en la Antártida. Volvió aquí con su hija en 1995.",
+    "fr": "Jennie Darlington et elle furent les premières femmes à hiverner en Antarctique. Elle y revint avec sa fille en 1995."
+   }
+  },
+  {
+   "lon": 0.0,
+   "lat": -90.0,
+   "nome": {
+    "pt": "Polo Sul",
+    "en": "South Pole",
+    "es": "Polo Sur",
+    "fr": "Pôle Sud"
+   },
+   "data": {
+    "pt": "1971",
+    "en": "1971",
+    "es": "1971",
+    "fr": "1971"
+   },
+   "texto": {
+    "pt": "Pousou aqui com Finn. Foi a sétima mulher a chegar ao polo, segundo o historiador David Wilson.",
+    "en": "She landed here with Finn. She was the seventh woman to reach the Pole, according to the historian David Wilson.",
+    "es": "Aterrizó aquí con Finn. Fue la séptima mujer en llegar al polo, según el historiador David Wilson.",
+    "fr": "Elle s’y posa avec Finn. Elle fut la septième femme à atteindre le pôle, selon l’historien David Wilson."
    }
   }
  ],
@@ -13922,6 +14684,162 @@
    }
   }
  ],
+ "florence-baker": [
+  {
+   "lon": 22.88,
+   "lat": 43.99,
+   "nome": {
+    "pt": "Vidin",
+    "en": "Vidin",
+    "es": "Vidin",
+    "fr": "Vidin"
+   },
+   "data": {
+    "pt": "1859",
+    "en": "1859",
+    "es": "1859",
+    "fr": "1859"
+   },
+   "texto": {
+    "pt": "Estava à venda num leilão de escravos. Saiu da cidade com Samuel Baker.",
+    "en": "She was for sale at a slave auction. She left the town with Samuel Baker.",
+    "es": "Estaba a la venta en una subasta de esclavos. Salió de la ciudad con Samuel Baker.",
+    "fr": "Elle était mise en vente à un marché d’esclaves. Elle quitta la ville avec Samuel Baker."
+   }
+  },
+  {
+   "lon": 31.25,
+   "lat": 30.05,
+   "nome": {
+    "pt": "Cairo",
+    "en": "Cairo",
+    "es": "El Cairo",
+    "fr": "Le Caire"
+   },
+   "data": {
+    "pt": "Abril de 1861",
+    "en": "April 1861",
+    "es": "Abril de 1861",
+    "fr": "Avril 1861"
+   },
+   "texto": {
+    "pt": "Começaram a subir o Nilo. Ele pediu que ela ficasse. Ela foi.",
+    "en": "They began to travel up the Nile. He asked her to stay behind. She went.",
+    "es": "Empezaron a remontar el Nilo. Él le pidió que se quedara. Ella fue.",
+    "fr": "Ils commencèrent à remonter le Nil. Il lui demanda de rester. Elle partit."
+   }
+  },
+  {
+   "lon": 31.67,
+   "lat": 4.9,
+   "nome": {
+    "pt": "Gondokoro",
+    "en": "Gondokoro",
+    "es": "Gondokoro",
+    "fr": "Gondokoro"
+   },
+   "data": {
+    "pt": "1863",
+    "en": "1863",
+    "es": "1863",
+    "fr": "1863"
+   },
+   "texto": {
+    "pt": "Aqui o casal encontrou Speke e Grant e aprendeu com eles o caminho do sul.",
+    "en": "Here the couple met Speke and Grant and learned from them the way south.",
+    "es": "Aquí la pareja encontró a Speke y Grant y aprendió de ellos el camino del sur.",
+    "fr": "Ici, le couple rencontra Speke et Grant et apprit d’eux la route du sud."
+   }
+  },
+  {
+   "lon": 32.45,
+   "lat": 4.45,
+   "nome": {
+    "pt": "Ellyria",
+    "en": "Ellyria",
+    "es": "Ellyria",
+    "fr": "Ellyria"
+   },
+   "data": {
+    "pt": "Março de 1863",
+    "en": "March 1863",
+    "es": "Marzo de 1863",
+    "fr": "Mars 1863"
+   },
+   "texto": {
+    "pt": "Ela chamou Ibrahim, chefe da caravana rival, para conversar. Sem isso, escreveu Samuel, a viagem teria acabado ali. Ponto aproximado.",
+    "en": "She called Ibrahim, head of the rival caravan, over to talk. Without that, Samuel wrote, the journey would have ended there. Approximate point.",
+    "es": "Llamó a Ibrahim, jefe de la caravana rival, para hablar. Sin eso, escribió Samuel, el viaje habría acabado allí. Punto aproximado.",
+    "fr": "Elle appela Ibrahim, chef de la caravane rivale, pour parler. Sans cela, écrivit Samuel, le voyage se serait arrêté là. Point approximatif."
+   }
+  },
+  {
+   "lon": 30.9,
+   "lat": 1.25,
+   "nome": {
+    "pt": "Lago Albert",
+    "en": "Lake Albert",
+    "es": "Lago Alberto",
+    "fr": "Lac Albert"
+   },
+   "data": {
+    "pt": "14 de março de 1864",
+    "en": "14 March 1864",
+    "es": "14 de marzo de 1864",
+    "fr": "14 mars 1864"
+   },
+   "texto": {
+    "pt": "Desceu a encosta apoiada no ombro dele, parando a cada vinte passos. Os Banyoro chamam o lago de Mwitanzige.",
+    "en": "She came down the slope leaning on his shoulder, stopping every twenty paces. The Banyoro call the lake Mwitanzige.",
+    "es": "Bajó la ladera apoyada en el hombro de él, parando cada veinte pasos. Los banyoro llaman al lago Mwitanzige.",
+    "fr": "Elle descendit la pente appuyée sur son épaule, s’arrêtant tous les vingt pas. Les Banyoro appellent le lac Mwitanzige."
+   }
+  },
+  {
+   "lon": 31.69,
+   "lat": 2.28,
+   "nome": {
+    "pt": "Cataratas Murchison",
+    "en": "Murchison Falls",
+    "es": "Cataratas Murchison",
+    "fr": "Chutes Murchison"
+   },
+   "data": {
+    "pt": "1864",
+    "en": "1864",
+    "es": "1864",
+    "fr": "1864"
+   },
+   "texto": {
+    "pt": "Chegaram de canoa. Uma placa com o nome dela foi inaugurada no parque em 2019.",
+    "en": "They arrived by canoe. A plaque with her name was unveiled in the park in 2019.",
+    "es": "Llegaron en canoa. Una placa con su nombre se inauguró en el parque en 2019.",
+    "fr": "Ils arrivèrent en pirogue. Une plaque à son nom fut inaugurée dans le parc en 2019."
+   }
+  },
+  {
+   "lon": 31.71,
+   "lat": 1.68,
+   "nome": {
+    "pt": "Masindi",
+    "en": "Masindi",
+    "es": "Masindi",
+    "fr": "Masindi"
+   },
+   "data": {
+    "pt": "1872",
+    "en": "1872",
+    "es": "1872",
+    "fr": "1872"
+   },
+   "texto": {
+    "pt": "Na segunda viagem, Samuel declarou Bunyoro anexado ao Egito. O rei Kabalega não aceitou, e a tropa recuou.",
+    "en": "On the second journey, Samuel declared Bunyoro annexed to Egypt. King Kabalega refused, and the troops retreated.",
+    "es": "En el segundo viaje, Samuel declaró Bunyoro anexionado a Egipto. El rey Kabalega no aceptó, y la tropa se retiró.",
+    "fr": "Au second voyage, Samuel déclara le Bunyoro annexé à l’Égypte. Le roi Kabalega refusa, et la troupe se replia."
+   }
+  }
+ ],
  "florence-dixie": [
   {
    "lon": -70.91,
@@ -14569,6 +15487,118 @@
     "en": "He opened a school of military engineers, during the war of independence.",
     "es": "Abrió una escuela de ingenieros militares, durante la guerra de independencia.",
     "fr": "Il ouvrit une école d’ingénieurs militaires, pendant la guerre d’indépendance."
+   }
+  }
+ ],
+ "francisco-jose-de-lacerda-e-almeida": [
+  {
+   "lon": -48.5,
+   "lat": -1.45,
+   "nome": {
+    "pt": "Belém",
+    "en": "Belém",
+    "es": "Belém",
+    "fr": "Belém"
+   },
+   "data": {
+    "pt": "1780",
+    "en": "1780",
+    "es": "1780",
+    "fr": "1780"
+   },
+   "texto": {
+    "pt": "Veio para a comissão que devia marcar a fronteira entre Portugal e Espanha.",
+    "en": "He came for the commission that was to mark the border between Portugal and Spain.",
+    "es": "Vino para la comisión que debía marcar la frontera entre Portugal y España.",
+    "fr": "Il vint pour la commission chargée de tracer la frontière entre le Portugal et l’Espagne."
+   }
+  },
+  {
+   "lon": -59.95,
+   "lat": -15.01,
+   "nome": {
+    "pt": "Vila Bela",
+    "en": "Vila Bela",
+    "es": "Vila Bela",
+    "fr": "Vila Bela"
+   },
+   "data": {
+    "pt": "Depois de 1780",
+    "en": "After 1780",
+    "es": "Después de 1780",
+    "fr": "Après 1780"
+   },
+   "texto": {
+    "pt": "Com Antônio Pires da Silva Pontes, mediu latitudes e longitudes nas bacias do Guaporé e do Paraguai.",
+    "en": "With Antônio Pires da Silva Pontes, he measured latitudes and longitudes in the Guaporé and Paraguay basins.",
+    "es": "Con Antônio Pires da Silva Pontes, midió latitudes y longitudes en las cuencas del Guaporé y del Paraguay.",
+    "fr": "Avec Antônio Pires da Silva Pontes, il mesura latitudes et longitudes dans les bassins du Guaporé et du Paraguay."
+   }
+  },
+  {
+   "lon": -9.14,
+   "lat": 38.72,
+   "nome": {
+    "pt": "Lisboa",
+    "en": "Lisbon",
+    "es": "Lisboa",
+    "fr": "Lisbonne"
+   },
+   "data": {
+    "pt": "Depois de 1790",
+    "en": "After 1790",
+    "es": "Después de 1790",
+    "fr": "Après 1790"
+   },
+   "texto": {
+    "pt": "Foi professor da academia da Marinha. Em 1797, a Coroa o nomeou governador dos Rios de Sena.",
+    "en": "He taught at the Navy’s academy. In 1797 the Crown named him governor of the Rios de Sena.",
+    "es": "Fue profesor de la academia de la Marina. En 1797 la Corona lo nombró gobernador de los Ríos de Sena.",
+    "fr": "Il enseigna à l’académie de la Marine. En 1797, la Couronne le nomma gouverneur des Rios de Sena."
+   }
+  },
+  {
+   "lon": 33.59,
+   "lat": -16.16,
+   "nome": {
+    "pt": "Tete",
+    "en": "Tete",
+    "es": "Tete",
+    "fr": "Tete"
+   },
+   "data": {
+    "pt": "3 de julho de 1798",
+    "en": "3 July 1798",
+    "es": "3 de julio de 1798",
+    "fr": "3 juillet 1798"
+   },
+   "texto": {
+    "pt": "Partiu daqui para tentar chegar a Angola. Muitos dos que levavam a carga eram escravizados e iam à força.",
+    "en": "He left here to try to reach Angola. Many of those who carried the loads were enslaved and went by force.",
+    "es": "Salió de aquí para intentar llegar a Angola. Muchos de los que llevaban la carga eran esclavizados e iban a la fuerza.",
+    "fr": "Il partit d’ici pour tenter de gagner l’Angola. Beaucoup de ceux qui portaient les charges étaient esclaves et allaient de force."
+   }
+  },
+  {
+   "lon": 28.75,
+   "lat": -9.8,
+   "nome": {
+    "pt": "Reino do Cazembe",
+    "en": "Kingdom of Kazembe",
+    "es": "Reino de Kazembe",
+    "fr": "Royaume du Kazembe"
+   },
+   "data": {
+    "pt": "Outubro de 1798",
+    "en": "October 1798",
+    "es": "Octubre de 1798",
+    "fr": "Octobre 1798"
+   },
+   "texto": {
+    "pt": "Reino rico em peixe e cobre, com comércio próprio. Ele morreu aqui, de febres, em 17 ou 18 de outubro.",
+    "en": "A kingdom rich in fish and copper, with its own trade. He died here of fevers on 17 or 18 October.",
+    "es": "Reino rico en pescado y cobre, con comercio propio. Él murió aquí, de fiebres, el 17 o 18 de octubre.",
+    "fr": "Royaume riche en poisson et en cuivre, avec son propre commerce. Il y mourut de fièvres, le 17 ou le 18 octobre."
    }
   }
  ],
@@ -16862,6 +17892,96 @@
    }
   }
  ],
+ "gudrid-thorbjarnardottir": [
+  {
+   "lon": -23.63,
+   "lat": 64.77,
+   "nome": {
+    "pt": "Arnarstapi",
+    "en": "Arnarstapi",
+    "es": "Arnarstapi",
+    "fr": "Arnarstapi"
+   },
+   "data": {
+    "pt": "Por volta de 980",
+    "en": "Around 980",
+    "es": "Hacia 980",
+    "fr": "Vers 980"
+   },
+   "texto": {
+    "pt": "A região da infância, segundo a saga. A data é calculada, não registrada.",
+    "en": "The area of her childhood, according to the saga. The date is calculated, not recorded.",
+    "es": "La región de su infancia, según la saga. La fecha es calculada, no registrada.",
+    "fr": "La région de son enfance, selon la saga. La date est calculée, non attestée."
+   }
+  },
+  {
+   "lon": -45.51,
+   "lat": 61.15,
+   "nome": {
+    "pt": "Brattahlíð, Groenlândia",
+    "en": "Brattahlíð, Greenland",
+    "es": "Brattahlíð, Groenlandia",
+    "fr": "Brattahlíð, Groenland"
+   },
+   "data": {
+    "pt": "Segundo as sagas",
+    "en": "According to the sagas",
+    "es": "Según las sagas",
+    "fr": "Selon les sagas"
+   },
+   "texto": {
+    "pt": "Casou-se com Thorstein, irmão de Leif Erikson, que morreu no mesmo inverno. Depois, com Thorfinn Karlsefni.",
+    "en": "She married Thorstein, brother of Leif Erikson, who died the same winter. Later she married Thorfinn Karlsefni.",
+    "es": "Se casó con Thorstein, hermano de Leif Erikson, que murió ese mismo invierno. Después, con Thorfinn Karlsefni.",
+    "fr": "Elle épousa Thorstein, frère de Leif Erikson, mort le même hiver. Puis Thorfinn Karlsefni."
+   }
+  },
+  {
+   "lon": 12.5,
+   "lat": 41.9,
+   "nome": {
+    "pt": "Roma",
+    "en": "Rome",
+    "es": "Roma",
+    "fr": "Rome"
+   },
+   "data": {
+    "pt": "Segundo as sagas",
+    "en": "According to the sagas",
+    "es": "Según las sagas",
+    "fr": "Selon les sagas"
+   },
+   "texto": {
+    "pt": "Só uma das sagas fala da peregrinação ao sul. Entende-se Roma, e boa parte do caminho seria a pé.",
+    "en": "Only one of the sagas mentions the pilgrimage south. It is taken to mean Rome, much of the way on foot.",
+    "es": "Solo una de las sagas habla de la peregrinación al sur. Se entiende Roma, y buena parte del camino sería a pie.",
+    "fr": "Une seule des sagas parle du pèlerinage au sud. On comprend Rome, et une bonne partie du chemin à pied."
+   }
+  },
+  {
+   "lon": -19.5,
+   "lat": 65.61,
+   "nome": {
+    "pt": "Glaumbær",
+    "en": "Glaumbær",
+    "es": "Glaumbær",
+    "fr": "Glaumbær"
+   },
+   "data": {
+    "pt": "Por volta de 1050",
+    "en": "Around 1050",
+    "es": "Hacia 1050",
+    "fr": "Vers 1050"
+   },
+   "texto": {
+    "pt": "Na volta, encontrou a igreja que o filho construiu. Virou freira e viveu aqui até morrer, segundo uma das sagas.",
+    "en": "On her return she found the church her son had built. She became a nun and lived here until she died, according to one saga.",
+    "es": "A la vuelta encontró la iglesia que había construido su hijo. Se hizo monja y vivió aquí hasta morir, según una de las sagas.",
+    "fr": "Au retour, elle trouva l’église bâtie par son fils. Elle se fit religieuse et vécut ici jusqu’à sa mort, selon une des sagas."
+   }
+  }
+ ],
  "hans-hendrik": [
   {
    "lon": -72.6,
@@ -17061,6 +18181,30 @@
     "en": "Meyer dies in Leipzig, on 5 July.",
     "es": "Meyer muere en Leipzig, el 5 de julio.",
     "fr": "Meyer meurt à Leipzig, le 5 juillet."
+   }
+  }
+ ],
+ "harkhuf": [
+  {
+   "lon": 32.89,
+   "lat": 24.09,
+   "nome": {
+    "pt": "Elefantina, hoje Assuã",
+    "en": "Elephantine, now Aswan",
+    "es": "Elefantina, hoy Asuán",
+    "fr": "Éléphantine, aujourd’hui Assouan"
+   },
+   "data": {
+    "pt": "Ponto de partida",
+    "en": "Starting point",
+    "es": "Punto de partida",
+    "fr": "Point de départ"
+   },
+   "texto": {
+    "pt": "Ali acabava o Egito. Dali ele foi quatro vezes à terra de Yam. O túmulo fica em frente, em Qubbet el-Hawa.",
+    "en": "Egypt ended there. From there he went four times to the land of Yam. His tomb is opposite, at Qubbet el-Hawa.",
+    "es": "Allí acababa Egipto. Desde allí fue cuatro veces a la tierra de Yam. La tumba está enfrente, en Qubbet el-Hawa.",
+    "fr": "L’Égypte finissait là. De là, il alla quatre fois au pays de Yam. Son tombeau est en face, à Qubbet el-Hawa."
    }
   }
  ],
@@ -19012,6 +20156,52 @@
    }
   }
  ],
+ "ibn-al-haytham": [
+  {
+   "lon": 47.8,
+   "lat": 30.5,
+   "nome": {
+    "pt": "Basra",
+    "en": "Basra",
+    "es": "Basora",
+    "fr": "Bassora"
+   },
+   "data": {
+    "pt": "Por volta de 965",
+    "en": "Around 965",
+    "es": "Hacia 965",
+    "fr": "Vers 965"
+   },
+   "texto": {
+    "pt": "Provavelmente nasceu aqui e aqui cresceu, entre grupos religiosos em disputa. Duvidou de todos.",
+    "en": "He was probably born here and grew up here, among rival religious groups. He doubted them all.",
+    "es": "Probablemente nació aquí y aquí creció, entre grupos religiosos en disputa. Dudó de todos.",
+    "fr": "Il y naquit probablement et y grandit, parmi des groupes religieux rivaux. Il douta de tous."
+   }
+  },
+  {
+   "lon": 31.25,
+   "lat": 30.05,
+   "nome": {
+    "pt": "Cairo",
+    "en": "Cairo",
+    "es": "El Cairo",
+    "fr": "Le Caire"
+   },
+   "data": {
+    "pt": "Até por volta de 1040",
+    "en": "Until around 1040",
+    "es": "Hasta hacia 1040",
+    "fr": "Jusque vers 1040"
+   },
+   "texto": {
+    "pt": "Viveu perto da mesquita de al-Azhar, dando aulas e copiando os clássicos gregos. Escreveu o Livro da Óptica.",
+    "en": "He lived near the al-Azhar mosque, teaching and copying the Greek classics. He wrote the Book of Optics.",
+    "es": "Vivió cerca de la mezquita de al-Azhar, dando clases y copiando los clásicos griegos. Escribió el Libro de la Óptica.",
+    "fr": "Il vécut près de la mosquée al-Azhar, enseignant et copiant les classiques grecs. Il écrivit le Livre d’optique."
+   }
+  }
+ ],
  "ibn-battuta": [
   {
    "lon": 39.83,
@@ -19637,6 +20827,162 @@
     "en": "Dies in Edo, with the map unfinished.",
     "es": "Muere en Edo, con el mapa inacabado.",
     "fr": "Meurt à Edo, la carte inachevée."
+   }
+  }
+ ],
+ "ipiirvik": [
+  {
+   "lon": -66.0,
+   "lat": 65.6,
+   "nome": {
+    "pt": "Baía de Cumberland",
+    "en": "Cumberland Sound",
+    "es": "Bahía de Cumberland",
+    "fr": "Baie de Cumberland"
+   },
+   "data": {
+    "pt": "Por volta de 1837",
+    "en": "Around 1837",
+    "es": "Hacia 1837",
+    "fr": "Vers 1837"
+   },
+   "texto": {
+    "pt": "A terra dele. Trabalhou como piloto de baleeiros. Em 1860, conheceu Charles Francis Hall.",
+    "en": "His homeland. He worked as a pilot for whalers. In 1860 he met Charles Francis Hall.",
+    "es": "Su tierra. Trabajó como piloto de balleneros. En 1860 conoció a Charles Francis Hall.",
+    "fr": "Son pays. Il servit de pilote aux baleiniers. En 1860, il rencontra Charles Francis Hall."
+   }
+  },
+  {
+   "lon": -0.13,
+   "lat": 51.51,
+   "nome": {
+    "pt": "Londres",
+    "en": "London",
+    "es": "Londres",
+    "fr": "Londres"
+   },
+   "data": {
+    "pt": "1853–1855",
+    "en": "1853–1855",
+    "es": "1853–1855",
+    "fr": "1853–1855"
+   },
+   "texto": {
+    "pt": "Foi levado à Inglaterra com Taqulittuq e um menino, Akulukjuk. Foram exibidos ao público como se fossem uma família.",
+    "en": "He was taken to England with Taqulittuq and a boy, Akulukjuk. They were shown to the public as if they were a family.",
+    "es": "Lo llevaron a Inglaterra con Taqulittuq y un niño, Akulukjuk. Los exhibieron al público como si fueran una familia.",
+    "fr": "On l’emmena en Angleterre avec Taqulittuq et un garçon, Akulukjuk. Ils furent exhibés comme s’ils formaient une famille."
+   }
+  },
+  {
+   "lon": -72.07,
+   "lat": 41.35,
+   "nome": {
+    "pt": "Groton",
+    "en": "Groton",
+    "es": "Groton",
+    "fr": "Groton"
+   },
+   "data": {
+    "pt": "1869",
+    "en": "1869",
+    "es": "1869",
+    "fr": "1869"
+   },
+   "texto": {
+    "pt": "Comprou uma casa por 300 dólares e trabalhou como carpinteiro. Taqulittuq está enterrada aqui.",
+    "en": "He bought a house for 300 dollars and worked as a carpenter. Taqulittuq is buried here.",
+    "es": "Compró una casa por 300 dólares y trabajó de carpintero. Taqulittuq está enterrada aquí.",
+    "fr": "Il acheta une maison pour 300 dollars et travailla comme charpentier. Taqulittuq est enterrée ici."
+   }
+  },
+  {
+   "lon": -97.2,
+   "lat": 69.0,
+   "nome": {
+    "pt": "Ilha King William",
+    "en": "King William Island",
+    "es": "Isla del Rey Guillermo",
+    "fr": "Île du Roi-Guillaume"
+   },
+   "data": {
+    "pt": "1869",
+    "en": "1869",
+    "es": "1869",
+    "fr": "1869"
+   },
+   "texto": {
+    "pt": "Guiou Hall na busca por sinais da expedição de Franklin. A viagem inteira durou cinco anos.",
+    "en": "He guided Hall in the search for traces of the Franklin expedition. The whole journey lasted five years.",
+    "es": "Guió a Hall en la búsqueda de rastros de la expedición de Franklin. El viaje entero duró cinco años.",
+    "fr": "Il guida Hall à la recherche de traces de l’expédition de Franklin. Le voyage entier dura cinq ans."
+   }
+  },
+  {
+   "lon": -61.7,
+   "lat": 81.6,
+   "nome": {
+    "pt": "Inverno do Polaris",
+    "en": "The Polaris winter",
+    "es": "Invierno del Polaris",
+    "fr": "L’hiver du Polaris"
+   },
+   "data": {
+    "pt": "1871–1872",
+    "en": "1871–1872",
+    "es": "1871–1872",
+    "fr": "1871–1872"
+   },
+   "texto": {
+    "pt": "Com Hall, rumo ao Polo Norte. Hall morreu em novembro de 1871.",
+    "en": "With Hall, bound for the North Pole. Hall died in November 1871.",
+    "es": "Con Hall, rumbo al Polo Norte. Hall murió en noviembre de 1871.",
+    "fr": "Avec Hall, en route vers le pôle Nord. Hall mourut en novembre 1871."
+   }
+  },
+  {
+   "lon": -54.5,
+   "lat": 53.6,
+   "nome": {
+    "pt": "O resgate",
+    "en": "The rescue",
+    "es": "El rescate",
+    "fr": "Le sauvetage"
+   },
+   "data": {
+    "pt": "30 de abril de 1873",
+    "en": "30 April 1873",
+    "es": "30 de abril de 1873",
+    "fr": "30 avril 1873"
+   },
+   "texto": {
+    "pt": "Fim da deriva que começou em 15 de outubro de 1872. Ele e Suersaq caçaram para 19 pessoas no gelo.",
+    "en": "The end of the drift that began on 15 October 1872. He and Suersaq hunted for 19 people on the ice.",
+    "es": "Fin de la deriva que empezó el 15 de octubre de 1872. Él y Suersaq cazaron para 19 personas en el hielo.",
+    "fr": "Fin de la dérive commencée le 15 octobre 1872. Suersaq et lui chassèrent pour 19 personnes sur la glace."
+   }
+  },
+  {
+   "lon": -89.6,
+   "lat": 63.9,
+   "nome": {
+    "pt": "Camp Daly",
+    "en": "Camp Daly",
+    "es": "Camp Daly",
+    "fr": "Camp Daly"
+   },
+   "data": {
+    "pt": "1878–1880",
+    "en": "1878–1880",
+    "es": "1878–1880",
+    "fr": "1878–1880"
+   },
+   "texto": {
+    "pt": "Veio com Frederick Schwatka, fez amigos entre os Aivilingmiut e casou outra vez. Quando os outros foram embora, ficou.",
+    "en": "He came with Frederick Schwatka, made friends among the Aivilingmiut and married again. When the others left, he stayed.",
+    "es": "Vino con Frederick Schwatka, hizo amigos entre los aivilingmiut y se casó de nuevo. Cuando los demás se fueron, se quedó.",
+    "fr": "Il vint avec Frederick Schwatka, se fit des amis chez les Aivilingmiut et se remaria. Quand les autres partirent, il resta."
    }
   }
  ],
@@ -21658,6 +23004,118 @@
    }
   }
  ],
+ "jean-de-lery": [
+  {
+   "lon": -43.16,
+   "lat": -22.93,
+   "nome": {
+    "pt": "Baía de Guanabara",
+    "en": "Guanabara Bay",
+    "es": "Bahía de Guanabara",
+    "fr": "Baie de Guanabara"
+   },
+   "data": {
+    "pt": "1557–1558",
+    "en": "1557–1558",
+    "es": "1557–1558",
+    "fr": "1557–1558"
+   },
+   "texto": {
+    "pt": "Viveu oito meses na ilha dos franceses e dois perto das aldeias dos Tupinambá, que o chamaram de Ostra Grande.",
+    "en": "He lived eight months on the French island and two near the villages of the Tupinambá, who called him Big Oyster.",
+    "es": "Vivió ocho meses en la isla de los franceses y dos cerca de las aldeas de los tupinambás, que lo llamaron Ostra Grande.",
+    "fr": "Il vécut huit mois sur l’île des Français et deux près des villages des Tupinambá, qui l’appelèrent Grande Huître."
+   }
+  },
+  {
+   "lon": -3.35,
+   "lat": 47.72,
+   "nome": {
+    "pt": "Blavet, na Bretanha",
+    "en": "Blavet, in Brittany",
+    "es": "Blavet, en Bretaña",
+    "fr": "Blavet, en Bretagne"
+   },
+   "data": {
+    "pt": "Maio de 1558",
+    "en": "May 1558",
+    "es": "Mayo de 1558",
+    "fr": "Mai 1558"
+   },
+   "texto": {
+    "pt": "Chegou depois de quase cinco meses de mar. A fome foi tanta que comeram sapatos e pagaram caro por um rato.",
+    "en": "He arrived after almost five months at sea. Hunger was such that they ate shoes and paid dearly for a rat.",
+    "es": "Llegó tras casi cinco meses de mar. El hambre fue tal que comieron zapatos y pagaron caro por una rata.",
+    "fr": "Il arriva après presque cinq mois de mer. La faim fut telle qu’on mangea des souliers et paya cher un rat."
+   }
+  },
+  {
+   "lon": 6.15,
+   "lat": 46.2,
+   "nome": {
+    "pt": "Genebra",
+    "en": "Geneva",
+    "es": "Ginebra",
+    "fr": "Genève"
+   },
+   "data": {
+    "pt": "1560",
+    "en": "1560",
+    "es": "1560",
+    "fr": "1560"
+   },
+   "texto": {
+    "pt": "Daqui Calvino tinha mandado o grupo ao Brasil. Em 1560, Léry tornou-se cidadão da cidade.",
+    "en": "From here Calvin had sent the group to Brazil. In 1560 Léry became a citizen of the city.",
+    "es": "De aquí Calvino había enviado al grupo a Brasil. En 1560 Léry se hizo ciudadano de la ciudad.",
+    "fr": "D’ici, Calvin avait envoyé le groupe au Brésil. En 1560, Léry devint citoyen de la ville."
+   }
+  },
+  {
+   "lon": 2.84,
+   "lat": 47.33,
+   "nome": {
+    "pt": "Sancerre",
+    "en": "Sancerre",
+    "es": "Sancerre",
+    "fr": "Sancerre"
+   },
+   "data": {
+    "pt": "1573",
+    "en": "1573",
+    "es": "1573",
+    "fr": "1573"
+   },
+   "texto": {
+    "pt": "Sobreviveu à fome no cerco da cidade e escreveu sobre ele.",
+    "en": "He survived the famine during the siege of the town and wrote about it.",
+    "es": "Sobrevivió al hambre en el asedio de la ciudad y escribió sobre él.",
+    "fr": "Il survécut à la famine pendant le siège de la ville et en fit le récit."
+   }
+  },
+  {
+   "lon": 6.41,
+   "lat": 46.62,
+   "nome": {
+    "pt": "L’Isle, Suíça",
+    "en": "L’Isle, Switzerland",
+    "es": "L’Isle, Suiza",
+    "fr": "L’Isle, Suisse"
+   },
+   "data": {
+    "pt": "1595–1613",
+    "en": "1595–1613",
+    "es": "1595–1613",
+    "fr": "1595–1613"
+   },
+   "texto": {
+    "pt": "Foi pastor aqui e aqui morreu, entre fevereiro e maio de 1613.",
+    "en": "He was a pastor here and died here, between February and May 1613.",
+    "es": "Fue pastor aquí y aquí murió, entre febrero y mayo de 1613.",
+    "fr": "Il y fut pasteur et y mourut, entre février et mai 1613."
+   }
+  }
+ ],
  "jean-francois-de-la-perouse": [
   {
    "lon": -4.5,
@@ -22886,6 +24344,74 @@
    }
   }
  ],
+ "johanna-dobereiner": [
+  {
+   "lon": 14.42,
+   "lat": 50.08,
+   "nome": {
+    "pt": "Praga",
+    "en": "Prague",
+    "es": "Praga",
+    "fr": "Prague"
+   },
+   "data": {
+    "pt": "Até 1945",
+    "en": "Until 1945",
+    "es": "Hasta 1945",
+    "fr": "Jusqu’en 1945"
+   },
+   "texto": {
+    "pt": "Cresceu aqui, numa família de língua alemã. No fim da guerra, os pais foram internados por engano, e a mãe morreu no campo.",
+    "en": "She grew up here in a German-speaking family. At the end of the war her parents were interned by mistake, and her mother died in the camp.",
+    "es": "Creció aquí, en una familia de lengua alemana. Al final de la guerra internaron a sus padres por error, y la madre murió en el campo.",
+    "fr": "Elle y grandit dans une famille germanophone. À la fin de la guerre, ses parents furent internés par erreur, et sa mère mourut au camp."
+   }
+  },
+  {
+   "lon": 11.58,
+   "lat": 48.14,
+   "nome": {
+    "pt": "Munique",
+    "en": "Munich",
+    "es": "Múnich",
+    "fr": "Munich"
+   },
+   "data": {
+    "pt": "1950",
+    "en": "1950",
+    "es": "1950",
+    "fr": "1950"
+   },
+   "texto": {
+    "pt": "Formou-se em agronomia, pagando o curso com trabalho de fazenda, e embarcou para o Brasil.",
+    "en": "She graduated in agronomy, paying for the course with farm work, and sailed for Brazil.",
+    "es": "Se graduó en agronomía, pagando la carrera con trabajo en granjas, y embarcó hacia Brasil.",
+    "fr": "Elle obtint son diplôme d’agronomie, payé par des travaux de ferme, et embarqua pour le Brésil."
+   }
+  },
+  {
+   "lon": -43.71,
+   "lat": -22.74,
+   "nome": {
+    "pt": "Seropédica",
+    "en": "Seropédica",
+    "es": "Seropédica",
+    "fr": "Seropédica"
+   },
+   "data": {
+    "pt": "1951–2000",
+    "en": "1951–2000",
+    "es": "1951–2000",
+    "fr": "1951–2000"
+   },
+   "texto": {
+    "pt": "Achou aqui bactérias que dão nitrogênio a gramíneas e orientou dezenas de estudantes.",
+    "en": "Here she found bacteria that give nitrogen to grasses, and she supervised dozens of students.",
+    "es": "Aquí halló bacterias que dan nitrógeno a las gramíneas y dirigió a decenas de estudiantes.",
+    "fr": "Elle y trouva des bactéries qui fournissent de l’azote aux graminées et y dirigea des dizaines d’étudiants."
+   }
+  }
+ ],
  "johannes-rebmann": [
   {
    "lon": 39.668,
@@ -23601,6 +25127,96 @@
     "en": "Rae found that King William Island was an island. The strait was the last navigable link of the Northwest Passage.",
     "es": "Rae descubrió que la isla del Rey Guillermo era una isla. El estrecho era el último eslabón navegable del Paso del Noroeste.",
     "fr": "Rae découvrit que la terre du Roi-Guillaume était une île. Le détroit était le dernier maillon navigable du passage du Nord-Ouest."
+   }
+  }
+ ],
+ "john-ross": [
+  {
+   "lon": -83.0,
+   "lat": 74.2,
+   "nome": {
+    "pt": "Estreito de Lancaster",
+    "en": "Lancaster Sound",
+    "es": "Estrecho de Lancaster",
+    "fr": "Détroit de Lancaster"
+   },
+   "data": {
+    "pt": "31 de agosto de 1818",
+    "en": "31 August 1818",
+    "es": "31 de agosto de 1818",
+    "fr": "31 août 1818"
+   },
+   "texto": {
+    "pt": "Viu uma cadeia de montanhas e deu meia-volta. Era uma miragem, na entrada da Passagem do Noroeste.",
+    "en": "He saw a mountain range and turned back. It was a mirage, at the entrance to the Northwest Passage.",
+    "es": "Vio una cadena de montañas y dio media vuelta. Era un espejismo, a la entrada del Paso del Noroeste.",
+    "fr": "Il vit une chaîne de montagnes et fit demi-tour. C’était un mirage, à l’entrée du passage du Nord-Ouest."
+   }
+  },
+  {
+   "lon": -91.85,
+   "lat": 69.98,
+   "nome": {
+    "pt": "Felix Harbour",
+    "en": "Felix Harbour",
+    "es": "Felix Harbour",
+    "fr": "Felix Harbour"
+   },
+   "data": {
+    "pt": "1829–1830",
+    "en": "1829–1830",
+    "es": "1829–1830",
+    "fr": "1829–1830"
+   },
+   "texto": {
+    "pt": "Primeiro inverno do Victory. Os netsilik se instalaram perto, e o carpinteiro fez uma perna de madeira para Tulluahiu.",
+    "en": "The Victory’s first winter. The Netsilik settled nearby, and the carpenter made a wooden leg for Tulluahiu.",
+    "es": "Primer invierno del Victory. Los netsilik se instalaron cerca, y el carpintero hizo una pierna de madera para Tulluahiu.",
+    "fr": "Premier hivernage du Victory. Les Netsilik s’installèrent tout près, et le charpentier fit une jambe de bois à Tulluahiu."
+   }
+  },
+  {
+   "lon": -91.9,
+   "lat": 72.77,
+   "nome": {
+    "pt": "Fury Beach",
+    "en": "Fury Beach",
+    "es": "Fury Beach",
+    "fr": "Fury Beach"
+   },
+   "data": {
+    "pt": "1832–1833",
+    "en": "1832–1833",
+    "es": "1832–1833",
+    "fr": "1832–1833"
+   },
+   "texto": {
+    "pt": "Abandonado o navio, vieram a pé até aqui, onde havia comida de um naufrágio antigo. Passaram o quarto inverno numa cabana.",
+    "en": "After leaving the ship they walked here, where there was food from an old wreck. They spent the fourth winter in a hut.",
+    "es": "Abandonado el barco, vinieron a pie hasta aquí, donde había comida de un naufragio antiguo. Pasaron el cuarto invierno en una cabaña.",
+    "fr": "Le navire abandonné, ils vinrent à pied jusqu’ici, où restaient les vivres d’un ancien naufrage. Ils passèrent le quatrième hiver dans une cabane."
+   }
+  },
+  {
+   "lon": -80.5,
+   "lat": 73.7,
+   "nome": {
+    "pt": "O resgate",
+    "en": "The rescue",
+    "es": "El rescate",
+    "fr": "Le sauvetage"
+   },
+   "data": {
+    "pt": "Agosto de 1833",
+    "en": "August 1833",
+    "es": "Agosto de 1833",
+    "fr": "Août 1833"
+   },
+   "texto": {
+    "pt": "Remando em botes, avistaram um baleeiro. Três homens tinham morrido em mais de quatro anos. Ponto aproximado.",
+    "en": "Rowing in open boats, they sighted a whaler. Three men had died in more than four years. Approximate point.",
+    "es": "Remando en botes, avistaron un ballenero. Tres hombres habían muerto en más de cuatro años. Punto aproximado.",
+    "fr": "Ramant dans des canots, ils aperçurent un baleinier. Trois hommes étaient morts en plus de quatre ans. Point approximatif."
    }
   }
  ],
@@ -26320,6 +27936,74 @@
    }
   }
  ],
+ "lois-jones": [
+  {
+   "lon": 166.67,
+   "lat": -77.85,
+   "nome": {
+    "pt": "McMurdo",
+    "en": "McMurdo",
+    "es": "McMurdo",
+    "fr": "McMurdo"
+   },
+   "data": {
+    "pt": "1969",
+    "en": "1969",
+    "es": "1969",
+    "fr": "1969"
+   },
+   "texto": {
+    "pt": "Chegou aos 35 anos com uma equipe de quatro mulheres, a primeira só de mulheres dos Estados Unidos.",
+    "en": "She arrived aged 35 with a team of four women, the first all-women team from the United States.",
+    "es": "Llegó a los 35 años con un equipo de cuatro mujeres, el primero solo de mujeres de Estados Unidos.",
+    "fr": "Elle arriva à 35 ans avec une équipe de quatre femmes, la première équipe américaine entièrement féminine."
+   }
+  },
+  {
+   "lon": 161.6,
+   "lat": -77.52,
+   "nome": {
+    "pt": "Lago Vanda",
+    "en": "Lake Vanda",
+    "es": "Lago Vanda",
+    "fr": "Lac Vanda"
+   },
+   "data": {
+    "pt": "1969–1970",
+    "en": "1969–1970",
+    "es": "1969–1970",
+    "fr": "1969–1970"
+   },
+   "texto": {
+    "pt": "Acamparam na margem. Recolhiam rochas e água. Os números dela já apontavam para as rochas do vale como origem do estrôncio do lago.",
+    "en": "They camped on the shore. They collected rocks and water. Her figures already pointed to the valley’s rocks as the source of the lake’s strontium.",
+    "es": "Acamparon en la orilla. Recogían rocas y agua. Sus números ya apuntaban a las rocas del valle como origen del estroncio del lago.",
+    "fr": "Elles campèrent sur la rive. Elles prélevaient roches et eau. Ses chiffres désignaient déjà les roches de la vallée comme source du strontium du lac."
+   }
+  },
+  {
+   "lon": 0.0,
+   "lat": -90.0,
+   "nome": {
+    "pt": "Polo Sul",
+    "en": "South Pole",
+    "es": "Polo Sur",
+    "fr": "Pôle Sud"
+   },
+   "data": {
+    "pt": "12 de novembro de 1969",
+    "en": "12 November 1969",
+    "es": "12 de noviembre de 1969",
+    "fr": "12 novembre 1969"
+   },
+   "texto": {
+    "pt": "Seis mulheres desceram a rampa de braços dados, todas ao mesmo tempo, para que nenhuma fosse a primeira.",
+    "en": "Six women walked down the ramp arm in arm, all at the same time, so that none would be the first.",
+    "es": "Seis mujeres bajaron la rampa del brazo, todas a la vez, para que ninguna fuera la primera.",
+    "fr": "Six femmes descendirent la rampe bras dessus bras dessous, toutes en même temps, pour qu’aucune ne soit la première."
+   }
+  }
+ ],
  "louis-agassiz": [
   {
    "lon": 8.2,
@@ -26809,6 +28493,140 @@
     "en": "From here, aged 67, she took off to fly over the North Pole in a DC-4 she had chartered.",
     "es": "De aquí partió, a los 67 años, para sobrevolar el polo Norte en un DC-4 que ella fletó.",
     "fr": "À 67 ans, elle partit d’ici survoler le pôle Nord dans un DC-4 qu’elle avait affrété."
+   }
+  }
+ ],
+ "lucy-walker": [
+  {
+   "lon": 7.66,
+   "lat": 45.98,
+   "nome": {
+    "pt": "Matterhorn",
+    "en": "Matterhorn",
+    "es": "Cervino",
+    "fr": "Cervin"
+   },
+   "data": {
+    "pt": "20 e 21 de julho de 1871",
+    "en": "20 and 21 July 1871",
+    "es": "20 y 21 de julio de 1871",
+    "fr": "20 et 21 juillet 1871"
+   },
+   "texto": {
+    "pt": "Foi a primeira mulher no cume, na 19ª subida da montanha, com o pai e Frederick Gardiner.",
+    "en": "She was the first woman on the summit, on the 19th ascent of the mountain, with her father and Frederick Gardiner.",
+    "es": "Fue la primera mujer en la cima, en la 19.ª ascensión de la montaña, con su padre y Frederick Gardiner.",
+    "fr": "Première femme au sommet, lors de la 19e ascension de la montagne, avec son père et Frederick Gardiner."
+   }
+  },
+  {
+   "lon": 7.69,
+   "lat": 46.42,
+   "nome": {
+    "pt": "Balmhorn",
+    "en": "Balmhorn",
+    "es": "Balmhorn",
+    "fr": "Balmhorn"
+   },
+   "data": {
+    "pt": "21 de julho de 1864",
+    "en": "21 July 1864",
+    "es": "21 de julio de 1864",
+    "fr": "21 juillet 1864"
+   },
+   "texto": {
+    "pt": "Chegou ao topo com o pai e o irmão. Ninguém tinha subido aquela montanha.",
+    "en": "She reached the top with her father and brother. No one had climbed that mountain before.",
+    "es": "Llegó a la cima con su padre y su hermano. Nadie había subido esa montaña.",
+    "fr": "Elle atteignit le sommet avec son père et son frère. Personne n’avait gravi cette montagne."
+   }
+  },
+  {
+   "lon": 8.01,
+   "lat": 46.58,
+   "nome": {
+    "pt": "Eiger",
+    "en": "Eiger",
+    "es": "Eiger",
+    "fr": "Eiger"
+   },
+   "data": {
+    "pt": "25 de julho de 1864",
+    "en": "25 July 1864",
+    "es": "25 de julio de 1864",
+    "fr": "25 juillet 1864"
+   },
+   "texto": {
+    "pt": "Quatro dias depois do Balmhorn, foi a primeira mulher no Eiger, com Melchior Anderegg e Christian Almer.",
+    "en": "Four days after the Balmhorn, she was the first woman on the Eiger, with Melchior Anderegg and Christian Almer.",
+    "es": "Cuatro días después del Balmhorn, fue la primera mujer en el Eiger, con Melchior Anderegg y Christian Almer.",
+    "fr": "Quatre jours après le Balmhorn, elle fut la première femme à l’Eiger, avec Melchior Anderegg et Christian Almer."
+   }
+  },
+  {
+   "lon": 6.86,
+   "lat": 45.83,
+   "nome": {
+    "pt": "Mont Blanc",
+    "en": "Mont Blanc",
+    "es": "Mont Blanc",
+    "fr": "Mont Blanc"
+   },
+   "data": {
+    "pt": "1862",
+    "en": "1862",
+    "es": "1862",
+    "fr": "1862"
+   },
+   "texto": {
+    "pt": "Subiu no mesmo verão em que fez o Finsteraarhorn e o Monte Rosa.",
+    "en": "She climbed it in the same summer as the Finsteraarhorn and Monte Rosa.",
+    "es": "Lo subió el mismo verano que el Finsteraarhorn y el Monte Rosa.",
+    "fr": "Elle le gravit le même été que le Finsteraarhorn et le mont Rose."
+   }
+  },
+  {
+   "lon": 9.91,
+   "lat": 46.38,
+   "nome": {
+    "pt": "Piz Bernina",
+    "en": "Piz Bernina",
+    "es": "Piz Bernina",
+    "fr": "Piz Bernina"
+   },
+   "data": {
+    "pt": "1869",
+    "en": "1869",
+    "es": "1869",
+    "fr": "1869"
+   },
+   "texto": {
+    "pt": "Um dos cumes da lista que ela mesma revisou em 1911: 95 expedições e 3 tentativas.",
+    "en": "One of the summits on the list she revised herself in 1911: 95 expeditions and 3 attempts.",
+    "es": "Una de las cumbres de la lista que ella misma revisó en 1911: 95 expediciones y 3 intentos.",
+    "fr": "L’un des sommets de la liste qu’elle révisa elle-même en 1911 : 95 expéditions et 3 tentatives."
+   }
+  },
+  {
+   "lon": -2.98,
+   "lat": 53.41,
+   "nome": {
+    "pt": "Liverpool",
+    "en": "Liverpool",
+    "es": "Liverpool",
+    "fr": "Liverpool"
+   },
+   "data": {
+    "pt": "Até 1916",
+    "en": "Until 1916",
+    "es": "Hasta 1916",
+    "fr": "Jusqu’en 1916"
+   },
+   "texto": {
+    "pt": "A cidade da família. Pela casa dos Walker passaram quase todos os pioneiros do alpinismo. Morreu aqui.",
+    "en": "The family’s city. Nearly all the pioneers of mountaineering passed through the Walkers’ house. She died here.",
+    "es": "La ciudad de la familia. Por la casa de los Walker pasaron casi todos los pioneros del alpinismo. Murió aquí.",
+    "fr": "La ville de la famille. Presque tous les pionniers de l’alpinisme passèrent chez les Walker. Elle y mourut."
    }
   }
  ],
@@ -27303,6 +29121,118 @@
     "en": "The Luisito arrived here with everyone aboard. His family lived in this Chilean colony, where he had a shop.",
     "es": "El Luisito llegó aquí con todos. Su familia vivía en esta colonia chilena, donde él tenía una tienda.",
     "fr": "Le Luisito arriva ici avec tout le monde. Sa famille vivait dans cette colonie chilienne, où il tenait un magasin."
+   }
+  }
+ ],
+ "luis-valcarcel": [
+  {
+   "lon": -71.98,
+   "lat": -13.53,
+   "nome": {
+    "pt": "Cusco",
+    "en": "Cusco",
+    "es": "Cusco",
+    "fr": "Cusco"
+   },
+   "data": {
+    "pt": "Quatro décadas",
+    "en": "Four decades",
+    "es": "Cuatro décadas",
+    "fr": "Quatre décennies"
+   },
+   "texto": {
+    "pt": "Cresceu entre muros incas e gente que falava quéchua. Em 1913, fundou com colegas um instituto para proteger as ruínas.",
+    "en": "He grew up among Inca walls and people who spoke Quechua. In 1913 he and colleagues founded an institute to protect the ruins.",
+    "es": "Creció entre muros incas y gente que hablaba quechua. En 1913 fundó con colegas un instituto para proteger las ruinas.",
+    "fr": "Il grandit entre des murs incas et des gens qui parlaient quechua. En 1913, il fonda avec des collègues un institut pour protéger les ruines."
+   }
+  },
+  {
+   "lon": -72.26,
+   "lat": -13.26,
+   "nome": {
+    "pt": "Ollantaytambo",
+    "en": "Ollantaytambo",
+    "es": "Ollantaytambo",
+    "fr": "Ollantaytambo"
+   },
+   "data": {
+    "pt": "15 de junho de 1915",
+    "en": "15 June 1915",
+    "es": "15 de junio de 1915",
+    "fr": "15 juin 1915"
+   },
+   "texto": {
+    "pt": "Cobrou explicações de Hiram Bingham. As caixas foram abertas: havia ossos e cerâmica, nenhum ouro.",
+    "en": "He demanded explanations from Hiram Bingham. The boxes were opened: there were bones and pottery, no gold.",
+    "es": "Pidió explicaciones a Hiram Bingham. Se abrieron las cajas: había huesos y cerámica, nada de oro.",
+    "fr": "Il demanda des comptes à Hiram Bingham. On ouvrit les caisses : des os et de la céramique, pas d’or."
+   }
+  },
+  {
+   "lon": -71.98,
+   "lat": -13.507,
+   "nome": {
+    "pt": "Sacsayhuamán",
+    "en": "Sacsayhuamán",
+    "es": "Sacsayhuamán",
+    "fr": "Sacsayhuamán"
+   },
+   "data": {
+    "pt": "1934",
+    "en": "1934",
+    "es": "1934",
+    "fr": "1934"
+   },
+   "texto": {
+    "pt": "A equipe dele achou os alicerces de duas torres que os espanhóis tinham derrubado: Muyuqmarka e Sallaqmarka.",
+    "en": "His team found the foundations of two towers the Spanish had pulled down: Muyuqmarka and Sallaqmarka.",
+    "es": "Su equipo halló los cimientos de dos torres que los españoles habían derribado: Muyuqmarka y Sallaqmarka.",
+    "fr": "Son équipe trouva les fondations de deux tours abattues par les Espagnols : Muyuqmarka et Sallaqmarka."
+   }
+  },
+  {
+   "lon": -70.37,
+   "lat": -15.05,
+   "nome": {
+    "pt": "Pucará",
+    "en": "Pucará",
+    "es": "Pucará",
+    "fr": "Pucará"
+   },
+   "data": {
+    "pt": "1925",
+    "en": "1925",
+    "es": "1925",
+    "fr": "1925"
+   },
+   "texto": {
+    "pt": "No altiplano, identificou a cultura Pukara, mais antiga que os incas.",
+    "en": "On the altiplano he identified the Pukara culture, older than the Incas.",
+    "es": "En el altiplano identificó la cultura Pukara, más antigua que los incas.",
+    "fr": "Sur l’altiplano, il identifia la culture Pukara, plus ancienne que les Incas."
+   }
+  },
+  {
+   "lon": -77.04,
+   "lat": -12.05,
+   "nome": {
+    "pt": "Lima",
+    "en": "Lima",
+    "es": "Lima",
+    "fr": "Lima"
+   },
+   "data": {
+    "pt": "Até 1987",
+    "en": "Until 1987",
+    "es": "Hasta 1987",
+    "fr": "Jusqu’en 1987"
+   },
+   "texto": {
+    "pt": "Dirigiu o Museu Nacional, ensinou em San Marcos e foi ministro da Educação de 1945 a 1947. Morreu aos 96 anos.",
+    "en": "He ran the National Museum, taught at San Marcos and was minister of education from 1945 to 1947. He died aged 96.",
+    "es": "Dirigió el Museo Nacional, enseñó en San Marcos y fue ministro de Educación de 1945 a 1947. Murió a los 96 años.",
+    "fr": "Il dirigea le Musée national, enseigna à San Marcos et fut ministre de l’Éducation de 1945 à 1947. Il mourut à 96 ans."
    }
   }
  ],
@@ -29664,6 +31594,140 @@
    }
   }
  ],
+ "matthew-flinders": [
+  {
+   "lon": 146.0,
+   "lat": -40.0,
+   "nome": {
+    "pt": "Estreito de Bass",
+    "en": "Bass Strait",
+    "es": "Estrecho de Bass",
+    "fr": "Détroit de Bass"
+   },
+   "data": {
+    "pt": "1798",
+    "en": "1798",
+    "es": "1798",
+    "fr": "1798"
+   },
+   "texto": {
+    "pt": "Com George Bass, num pequeno barco, deu a volta na Tasmânia e provou que era uma ilha.",
+    "en": "With George Bass, in a small vessel, he sailed round Tasmania and proved it was an island.",
+    "es": "Con George Bass, en un barco pequeño, rodeó Tasmania y demostró que era una isla.",
+    "fr": "Avec George Bass, sur un petit bateau, il fit le tour de la Tasmanie et prouva que c’était une île."
+   }
+  },
+  {
+   "lon": 115.1,
+   "lat": -34.4,
+   "nome": {
+    "pt": "Cabo Leeuwin",
+    "en": "Cape Leeuwin",
+    "es": "Cabo Leeuwin",
+    "fr": "Cap Leeuwin"
+   },
+   "data": {
+    "pt": "1801",
+    "en": "1801",
+    "es": "1801",
+    "fr": "1801"
+   },
+   "texto": {
+    "pt": "Chegou no Investigator e começou a medir a costa sul.",
+    "en": "He arrived in the Investigator and began to survey the south coast.",
+    "es": "Llegó en el Investigator y empezó a medir la costa sur.",
+    "fr": "Il arriva sur l’Investigator et commença à lever la côte sud."
+   }
+  },
+  {
+   "lon": 138.7,
+   "lat": -35.6,
+   "nome": {
+    "pt": "Encounter Bay",
+    "en": "Encounter Bay",
+    "es": "Encounter Bay",
+    "fr": "Encounter Bay"
+   },
+   "data": {
+    "pt": "Abril de 1802",
+    "en": "April 1802",
+    "es": "Abril de 1802",
+    "fr": "Avril 1802"
+   },
+   "texto": {
+    "pt": "Cruzou com o francês Nicolas Baudin, que media a mesma costa.",
+    "en": "He met the Frenchman Nicolas Baudin, who was surveying the same coast.",
+    "es": "Se cruzó con el francés Nicolas Baudin, que medía la misma costa.",
+    "fr": "Il croisa le Français Nicolas Baudin, qui levait la même côte."
+   }
+  },
+  {
+   "lon": 151.2,
+   "lat": -33.9,
+   "nome": {
+    "pt": "Sydney",
+    "en": "Sydney",
+    "es": "Sídney",
+    "fr": "Sydney"
+   },
+   "data": {
+    "pt": "1802–1803",
+    "en": "1802–1803",
+    "es": "1802–1803",
+    "fr": "1802–1803"
+   },
+   "texto": {
+    "pt": "Bungaree embarcou aqui. A volta à Austrália terminou no mesmo porto, em 9 de junho de 1803, com o navio podre.",
+    "en": "Bungaree came aboard here. The voyage round Australia ended in the same port on 9 June 1803, with the ship rotten.",
+    "es": "Bungaree embarcó aquí. La vuelta a Australia terminó en el mismo puerto, el 9 de junio de 1803, con el barco podrido.",
+    "fr": "Bungaree embarqua ici. Le tour de l’Australie s’acheva dans le même port, le 9 juin 1803, sur un navire pourri."
+   }
+  },
+  {
+   "lon": 136.0,
+   "lat": -13.4,
+   "nome": {
+    "pt": "Blue Mud Bay",
+    "en": "Blue Mud Bay",
+    "es": "Blue Mud Bay",
+    "fr": "Blue Mud Bay"
+   },
+   "data": {
+    "pt": "Janeiro de 1803",
+    "en": "January 1803",
+    "es": "Enero de 1803",
+    "fr": "Janvier 1803"
+   },
+   "texto": {
+    "pt": "Um marinheiro foi ferido por lanças e, na represália, os homens do navio mataram ao menos um homem aborígine.",
+    "en": "A sailor was wounded by spears and, in reprisal, the ship’s men killed at least one Aboriginal man.",
+    "es": "Un marinero fue herido con lanzas y, en represalia, los hombres del barco mataron al menos a un hombre aborigen.",
+    "fr": "Un marin fut blessé à coups de lance et, en représailles, les hommes du navire tuèrent au moins un Aborigène."
+   }
+  },
+  {
+   "lon": 57.5,
+   "lat": -20.2,
+   "nome": {
+    "pt": "Ilha Maurício",
+    "en": "Mauritius",
+    "es": "Isla Mauricio",
+    "fr": "Île Maurice"
+   },
+   "data": {
+    "pt": "1803–1810",
+    "en": "1803–1810",
+    "es": "1803–1810",
+    "fr": "1803–1810"
+   },
+   "texto": {
+    "pt": "Parou sem saber que a guerra com a França tinha recomeçado. Ficou detido mais de seis anos.",
+    "en": "He stopped without knowing that the war with France had begun again. He was held for more than six years.",
+    "es": "Paró sin saber que la guerra con Francia había vuelto a empezar. Estuvo detenido más de seis años.",
+    "fr": "Il fit escale sans savoir que la guerre avec la France avait repris. Il fut retenu plus de six ans."
+   }
+  }
+ ],
  "matthew-henson": [
   {
    "lon": -34,
@@ -31745,6 +33809,118 @@
     "en": "Dies in San Francisco on 21 June.",
     "es": "Muere en San Francisco, el 21 de junio.",
     "fr": "Meurt à San Francisco, le 21 juin."
+   }
+  }
+ ],
+ "nawang-gombu": [
+  {
+   "lon": 86.83,
+   "lat": 28.19,
+   "nome": {
+    "pt": "Mosteiro de Rongbuk",
+    "en": "Rongbuk Monastery",
+    "es": "Monasterio de Rongbuk",
+    "fr": "Monastère de Rongbuk"
+   },
+   "data": {
+    "pt": "Infância",
+    "en": "Childhood",
+    "es": "Infancia",
+    "fr": "Enfance"
+   },
+   "texto": {
+    "pt": "Foi mandado para cá estudar. Depois de um ano, fugiu com um amigo.",
+    "en": "He was sent here to study. After a year he ran away with a friend.",
+    "es": "Lo enviaron aquí a estudiar. Al cabo de un año huyó con un amigo.",
+    "fr": "On l’envoya étudier ici. Au bout d’un an, il s’enfuit avec un ami."
+   }
+  },
+  {
+   "lon": 86.58,
+   "lat": 28.1,
+   "nome": {
+    "pt": "Nangpa La",
+    "en": "Nangpa La",
+    "es": "Nangpa La",
+    "fr": "Nangpa La"
+   },
+   "data": {
+    "pt": "Infância",
+    "en": "Childhood",
+    "es": "Infancia",
+    "fr": "Enfance"
+   },
+   "texto": {
+    "pt": "A passagem com geleira, usada por comerciantes, por onde fugiu do mosteiro para o Nepal.",
+    "en": "The glaciated pass, used by traders, by which he fled the monastery for Nepal.",
+    "es": "El paso con glaciar, usado por comerciantes, por donde huyó del monasterio a Nepal.",
+    "fr": "Le col glaciaire, emprunté par les marchands, par lequel il s’enfuit du monastère vers le Népal."
+   }
+  },
+  {
+   "lon": 86.925,
+   "lat": 27.99,
+   "nome": {
+    "pt": "Everest",
+    "en": "Everest",
+    "es": "Everest",
+    "fr": "Everest"
+   },
+   "data": {
+    "pt": "1953, 1963 e 1965",
+    "en": "1953, 1963 and 1965",
+    "es": "1953, 1963 y 1965",
+    "fr": "1953, 1963 et 1965"
+   },
+   "texto": {
+    "pt": "Em 1953, levou carga ao Colo Sul. Chegou ao cume em 1º de maio de 1963 e em 20 de maio de 1965: o primeiro a subir duas vezes.",
+    "en": "In 1953 he carried loads to the South Col. He summited on 1 May 1963 and 20 May 1965: the first to climb it twice.",
+    "es": "En 1953 llevó carga al Collado Sur. Llegó a la cima el 1 de mayo de 1963 y el 20 de mayo de 1965: el primero en subir dos veces.",
+    "fr": "En 1953, il porta des charges au col Sud. Il atteignit le sommet le 1er mai 1963 et le 20 mai 1965 : le premier à le gravir deux fois."
+   }
+  },
+  {
+   "lon": 79.97,
+   "lat": 30.37,
+   "nome": {
+    "pt": "Nanda Devi",
+    "en": "Nanda Devi",
+    "es": "Nanda Devi",
+    "fr": "Nanda Devi"
+   },
+   "data": {
+    "pt": "1964",
+    "en": "1964",
+    "es": "1964",
+    "fr": "1964"
+   },
+   "texto": {
+    "pt": "Chegou ao cume desta montanha da Índia um ano antes do segundo Everest.",
+    "en": "He reached the top of this Indian mountain a year before his second Everest.",
+    "es": "Llegó a la cima de esta montaña de la India un año antes de su segundo Everest.",
+    "fr": "Il atteignit le sommet de cette montagne indienne un an avant son deuxième Everest."
+   }
+  },
+  {
+   "lon": 88.26,
+   "lat": 27.05,
+   "nome": {
+    "pt": "Darjeeling",
+    "en": "Darjeeling",
+    "es": "Darjeeling",
+    "fr": "Darjeeling"
+   },
+   "data": {
+    "pt": "1954–2011",
+    "en": "1954–2011",
+    "es": "1954–2011",
+    "fr": "1954–2011"
+   },
+   "texto": {
+    "pt": "Foi instrutor da escola de montanhismo e mais tarde ocupou o posto do tio, Tenzing Norgay. Morreu aqui.",
+    "en": "He was an instructor at the mountaineering school and later took over the post of his uncle, Tenzing Norgay. He died here.",
+    "es": "Fue instructor de la escuela de montañismo y más tarde ocupó el puesto de su tío, Tenzing Norgay. Murió aquí.",
+    "fr": "Il fut instructeur à l’école d’alpinisme, puis reprit le poste de son oncle, Tenzing Norgay. Il mourut ici."
    }
   }
  ],
@@ -34242,6 +36418,140 @@
    }
   }
  ],
+ "phanthog": [
+  {
+   "lon": 91.1,
+   "lat": 29.65,
+   "nome": {
+    "pt": "Lhasa",
+    "en": "Lhasa",
+    "es": "Lhasa",
+    "fr": "Lhassa"
+   },
+   "data": {
+    "pt": "1959",
+    "en": "1959",
+    "es": "1959",
+    "fr": "1959"
+   },
+   "texto": {
+    "pt": "Recrutadores da equipe chinesa de alpinismo a acharam aqui. Uma versão diz numa fazenda; outra, numa fábrica.",
+    "en": "Recruiters from the Chinese mountaineering team found her here. One version says on a farm; another, in a factory.",
+    "es": "Reclutadores del equipo chino de alpinismo la encontraron aquí. Una versión dice en una granja; otra, en una fábrica.",
+    "fr": "Les recruteurs de l’équipe chinoise d’alpinisme la trouvèrent ici. Une version dit dans une ferme ; une autre, dans une usine."
+   }
+  },
+  {
+   "lon": 75.12,
+   "lat": 38.28,
+   "nome": {
+    "pt": "Muztagh Ata",
+    "en": "Muztagh Ata",
+    "es": "Muztagh Ata",
+    "fr": "Muztagh Ata"
+   },
+   "data": {
+    "pt": "Julho de 1959",
+    "en": "July 1959",
+    "es": "Julio de 1959",
+    "fr": "Juillet 1959"
+   },
+   "texto": {
+    "pt": "Chegou ao cume, de 7.546 metros, com outras sete mulheres. Nenhuma mulher tinha subido tão alto.",
+    "en": "She reached the summit, at 7,546 metres, with seven other women. No woman had climbed so high.",
+    "es": "Llegó a la cima, de 7.546 metros, con otras siete mujeres. Ninguna mujer había subido tan alto.",
+    "fr": "Elle atteignit le sommet, à 7 546 mètres, avec sept autres femmes. Aucune femme n’était montée si haut."
+   }
+  },
+  {
+   "lon": 75.2,
+   "lat": 38.62,
+   "nome": {
+    "pt": "Kongur Jiubie",
+    "en": "Kongur Jiubie",
+    "es": "Kongur Jiubie",
+    "fr": "Kongur Jiubie"
+   },
+   "data": {
+    "pt": "Junho de 1961",
+    "en": "June 1961",
+    "es": "Junio de 1961",
+    "fr": "Juin 1961"
+   },
+   "texto": {
+    "pt": "Foi a 7.595 metros e bateu a própria marca. Na descida, uma avalanche matou companheiros, e os pés dela congelaram.",
+    "en": "She went to 7,595 metres, beating her own mark. On the way down an avalanche killed companions, and her feet froze.",
+    "es": "Llegó a 7.595 metros y batió su propia marca. En el descenso, un alud mató a compañeros y se le congelaron los pies.",
+    "fr": "Elle monta à 7 595 mètres et battit sa propre marque. À la descente, une avalanche tua des compagnons, et ses pieds gelèrent."
+   }
+  },
+  {
+   "lon": 86.93,
+   "lat": 27.99,
+   "nome": {
+    "pt": "Everest",
+    "en": "Everest",
+    "es": "Everest",
+    "fr": "Everest"
+   },
+   "data": {
+    "pt": "27 de maio de 1975",
+    "en": "27 May 1975",
+    "es": "27 de mayo de 1975",
+    "fr": "27 mai 1975"
+   },
+   "texto": {
+    "pt": "Primeira mulher no cume pelo lado norte. Deitou-se no gelo por uns sete minutos para fazer um eletrocardiograma.",
+    "en": "The first woman on the summit from the north side. She lay on the ice for about seven minutes for an electrocardiogram.",
+    "es": "Primera mujer en la cima por el lado norte. Se tumbó en el hielo unos siete minutos para un electrocardiograma.",
+    "fr": "Première femme au sommet par le versant nord. Elle s’allongea sur la glace environ sept minutes pour un électrocardiogramme."
+   }
+  },
+  {
+   "lon": 116.4,
+   "lat": 39.9,
+   "nome": {
+    "pt": "Pequim",
+    "en": "Beijing",
+    "es": "Pekín",
+    "fr": "Pékin"
+   },
+   "data": {
+    "pt": "2008",
+    "en": "2008",
+    "es": "2008",
+    "fr": "2008"
+   },
+   "texto": {
+    "pt": "Viveu aqui uns dez anos. Em 2008, foi uma das oito pessoas que entraram no estádio com a bandeira olímpica.",
+    "en": "She lived here for about ten years. In 2008 she was one of eight people who carried the Olympic flag into the stadium.",
+    "es": "Vivió aquí unos diez años. En 2008 fue una de las ocho personas que entraron en el estadio con la bandera olímpica.",
+    "fr": "Elle y vécut une dizaine d’années. En 2008, elle fut l’une des huit personnes à porter le drapeau olympique dans le stade."
+   }
+  },
+  {
+   "lon": 120.3,
+   "lat": 31.5,
+   "nome": {
+    "pt": "Wuxi",
+    "en": "Wuxi",
+    "es": "Wuxi",
+    "fr": "Wuxi"
+   },
+   "data": {
+    "pt": "1981–2014",
+    "en": "1981–2014",
+    "es": "1981–2014",
+    "fr": "1981–2014"
+   },
+   "texto": {
+    "pt": "A cidade do marido. “Ainda sinto falta das montanhas que se erguem sobre o meu Tibete”, disse em 1986.",
+    "en": "Her husband’s city. “I still miss the mountains that tower above my native Tibet”, she said in 1986.",
+    "es": "La ciudad de su marido. “Todavía echo de menos las montañas que se alzan sobre mi Tíbet”, dijo en 1986.",
+    "fr": "La ville de son mari. « Les montagnes qui dominent mon Tibet natal me manquent encore », dit-elle en 1986."
+   }
+  }
+ ],
  "pierre-louis-maupertuis": [
   {
    "lon": 24.15,
@@ -34628,6 +36938,96 @@
    }
   }
  ],
+ "rachel-carson": [
+  {
+   "lon": -79.78,
+   "lat": 40.54,
+   "nome": {
+    "pt": "Springdale",
+    "en": "Springdale",
+    "es": "Springdale",
+    "fr": "Springdale"
+   },
+   "data": {
+    "pt": "27 de maio de 1907",
+    "en": "27 May 1907",
+    "es": "27 de mayo de 1907",
+    "fr": "27 mai 1907"
+   },
+   "texto": {
+    "pt": "Cresceu numa fazenda a centenas de quilômetros da costa. Aos 10 anos, publicou a primeira história.",
+    "en": "She grew up on a farm hundreds of kilometres from the coast. At 10 she published her first story.",
+    "es": "Creció en una granja a cientos de kilómetros de la costa. A los 10 años publicó su primer cuento.",
+    "fr": "Elle grandit dans une ferme à des centaines de kilomètres de la côte. À 10 ans, elle publia sa première histoire."
+   }
+  },
+  {
+   "lon": -70.67,
+   "lat": 41.53,
+   "nome": {
+    "pt": "Woods Hole",
+    "en": "Woods Hole",
+    "es": "Woods Hole",
+    "fr": "Woods Hole"
+   },
+   "data": {
+    "pt": "1929",
+    "en": "1929",
+    "es": "1929",
+    "fr": "1929"
+   },
+   "texto": {
+    "pt": "Aos 22 anos, um curso de verão neste laboratório foi o primeiro encontro longo com o mar.",
+    "en": "At 22, a summer course at this laboratory was her first long meeting with the sea.",
+    "es": "A los 22 años, un curso de verano en este laboratorio fue su primer encuentro largo con el mar.",
+    "fr": "À 22 ans, un cours d’été dans ce laboratoire fut sa première longue rencontre avec la mer."
+   }
+  },
+  {
+   "lon": -69.67,
+   "lat": 43.82,
+   "nome": {
+    "pt": "Southport, Maine",
+    "en": "Southport, Maine",
+    "es": "Southport, Maine",
+    "fr": "Southport, Maine"
+   },
+   "data": {
+    "pt": "Depois de 1951",
+    "en": "After 1951",
+    "es": "Después de 1951",
+    "fr": "Après 1951"
+   },
+   "texto": {
+    "pt": "Com o dinheiro dos livros, teve uma casa aqui. Andava pelas poças da maré baixa com o ilustrador Bob Hines.",
+    "en": "With the money from her books she had a house here. She explored the low-tide pools with the illustrator Bob Hines.",
+    "es": "Con el dinero de los libros tuvo una casa aquí. Recorría las pozas de la marea baja con el ilustrador Bob Hines.",
+    "fr": "Avec l’argent de ses livres, elle eut une maison ici. Elle parcourait les mares à marée basse avec l’illustrateur Bob Hines."
+   }
+  },
+  {
+   "lon": -77.03,
+   "lat": 39.0,
+   "nome": {
+    "pt": "Silver Spring",
+    "en": "Silver Spring",
+    "es": "Silver Spring",
+    "fr": "Silver Spring"
+   },
+   "data": {
+    "pt": "14 de abril de 1964",
+    "en": "14 April 1964",
+    "es": "14 de abril de 1964",
+    "fr": "14 avril 1964"
+   },
+   "texto": {
+    "pt": "Morreu aqui, aos 56 anos, menos de dois anos depois de publicar Primavera Silenciosa.",
+    "en": "She died here, aged 56, less than two years after publishing Silent Spring.",
+    "es": "Murió aquí, a los 56 años, menos de dos años después de publicar Primavera silenciosa.",
+    "fr": "Elle mourut ici, à 56 ans, moins de deux ans après la parution de Printemps silencieux."
+   }
+  }
+ ],
  "radhanath-sikdar": [
   {
    "lon": 78.03,
@@ -34761,6 +37161,162 @@
     "en": "Arrives with three companions. On the 20th a military plane confirms the position.",
     "es": "Llega con tres compañeros. El día 20, un avión militar confirma la posición.",
     "fr": "Arrive avec trois compagnons. Le 20, un avion militaire confirme la position."
+   }
+  }
+ ],
+ "raymonde-de-laroche": [
+  {
+   "lon": 2.35,
+   "lat": 48.86,
+   "nome": {
+    "pt": "Paris",
+    "en": "Paris",
+    "es": "París",
+    "fr": "Paris"
+   },
+   "data": {
+    "pt": "22 de agosto de 1882",
+    "en": "22 August 1882",
+    "es": "22 de agosto de 1882",
+    "fr": "22 août 1882"
+   },
+   "texto": {
+    "pt": "Nasceu aqui, filha de um encanador. Foi atriz antes de voar. Alguns textos dão 1886.",
+    "en": "Born here, a plumber’s daughter. She was an actress before she flew. Some texts give 1886.",
+    "es": "Nació aquí, hija de un fontanero. Fue actriz antes de volar. Algunos textos dan 1886.",
+    "fr": "Elle naquit ici, fille de plombier. Elle fut actrice avant de voler. Certains textes donnent 1886."
+   }
+  },
+  {
+   "lon": 4.36,
+   "lat": 49.13,
+   "nome": {
+    "pt": "Campo de Châlons",
+    "en": "Châlons airfield",
+    "es": "Campo de Châlons",
+    "fr": "Camp de Châlons"
+   },
+   "data": {
+    "pt": "22 de outubro de 1909",
+    "en": "22 October 1909",
+    "es": "22 de octubre de 1909",
+    "fr": "22 octobre 1909"
+   },
+   "texto": {
+    "pt": "Voou uns 270 metros e pousou. No dia seguinte, deu duas voltas no campo com vento forte.",
+    "en": "She flew about 270 metres and landed. The next day she made two circuits of the field in a strong wind.",
+    "es": "Voló unos 270 metros y aterrizó. Al día siguiente dio dos vueltas al campo con viento fuerte.",
+    "fr": "Elle vola environ 270 mètres et se posa. Le lendemain, elle fit deux tours de terrain par vent fort."
+   }
+  },
+  {
+   "lon": 31.33,
+   "lat": 30.1,
+   "nome": {
+    "pt": "Heliópolis, Egito",
+    "en": "Heliopolis, Egypt",
+    "es": "Heliópolis, Egipto",
+    "fr": "Héliopolis, Égypte"
+   },
+   "data": {
+    "pt": "1910",
+    "en": "1910",
+    "es": "1910",
+    "fr": "1910"
+   },
+   "texto": {
+    "pt": "Ficou em oitavo lugar no encontro aéreo. As correntes de ar sacudiam os aviões, embora o céu parecesse calmo.",
+    "en": "She came eighth at the air meeting. Air currents shook the planes, although the sky looked calm.",
+    "es": "Quedó en octavo lugar en el encuentro aéreo. Las corrientes de aire sacudían los aviones, aunque el cielo parecía en calma.",
+    "fr": "Elle se classa huitième du meeting. Les courants d’air secouaient les avions, alors que le ciel semblait calme."
+   }
+  },
+  {
+   "lon": 30.31,
+   "lat": 59.94,
+   "nome": {
+    "pt": "São Petersburgo",
+    "en": "Saint Petersburg",
+    "es": "San Petersburgo",
+    "fr": "Saint-Pétersbourg"
+   },
+   "data": {
+    "pt": "1910",
+    "en": "1910",
+    "es": "1910",
+    "fr": "1910"
+   },
+   "texto": {
+    "pt": "Subiu a 150 metros, desligou o motor e desceu planando. O czar quis cumprimentá-la.",
+    "en": "She climbed to 150 metres, cut the engine and glided down. The tsar wished to congratulate her.",
+    "es": "Subió a 150 metros, apagó el motor y bajó planeando. El zar quiso saludarla.",
+    "fr": "Elle monta à 150 mètres, coupa le moteur et descendit en planant. Le tsar voulut la féliciter."
+   }
+  },
+  {
+   "lon": 19.05,
+   "lat": 47.5,
+   "nome": {
+    "pt": "Budapeste",
+    "en": "Budapest",
+    "es": "Budapest",
+    "fr": "Budapest"
+   },
+   "data": {
+    "pt": "1910",
+    "en": "1910",
+    "es": "1910",
+    "fr": "1910"
+   },
+   "texto": {
+    "pt": "Fez aqui um voo de 37 minutos.",
+    "en": "She made a flight of 37 minutes here.",
+    "es": "Hizo aquí un vuelo de 37 minutos.",
+    "fr": "Elle fit ici un vol de 37 minutes."
+   }
+  },
+  {
+   "lon": 4.03,
+   "lat": 49.25,
+   "nome": {
+    "pt": "Reims",
+    "en": "Reims",
+    "es": "Reims",
+    "fr": "Reims"
+   },
+   "data": {
+    "pt": "8 de julho de 1910",
+    "en": "8 July 1910",
+    "es": "8 de julio de 1910",
+    "fr": "8 juillet 1910"
+   },
+   "texto": {
+    "pt": "Caiu de uns 60 metros e quebrou um braço e as duas pernas. Levou cerca de dois anos para voltar.",
+    "en": "She fell from about 60 metres and broke an arm and both legs. It took her about two years to return.",
+    "es": "Cayó desde unos 60 metros y se rompió un brazo y las dos piernas. Tardó unos dos años en volver.",
+    "fr": "Elle tomba d’environ 60 mètres et se cassa un bras et les deux jambes. Il lui fallut environ deux ans pour revenir."
+   }
+  },
+  {
+   "lon": 1.62,
+   "lat": 50.22,
+   "nome": {
+    "pt": "Le Crotoy",
+    "en": "Le Crotoy",
+    "es": "Le Crotoy",
+    "fr": "Le Crotoy"
+   },
+   "data": {
+    "pt": "18 de julho de 1919",
+    "en": "18 July 1919",
+    "es": "18 de julio de 1919",
+    "fr": "18 juillet 1919"
+   },
+   "texto": {
+    "pt": "Morreu num avião Caudron em teste, com o piloto que ia junto. Queria ser piloto de provas.",
+    "en": "She died in a Caudron aircraft on test, with the pilot who was with her. She wanted to be a test pilot.",
+    "es": "Murió en un avión Caudron en pruebas, con el piloto que iba con ella. Quería ser piloto de pruebas.",
+    "fr": "Elle mourut dans un Caudron à l’essai, avec le pilote qui l’accompagnait. Elle voulait être pilote d’essai."
    }
   }
  ],
@@ -39588,6 +42144,118 @@
    }
   }
  ],
+ "vilhjalmur-stefansson": [
+  {
+   "lon": -135.0,
+   "lat": 68.9,
+   "nome": {
+    "pt": "Delta do Mackenzie",
+    "en": "Mackenzie Delta",
+    "es": "Delta del Mackenzie",
+    "fr": "Delta du Mackenzie"
+   },
+   "data": {
+    "pt": "1906",
+    "en": "1906",
+    "es": "1906",
+    "fr": "1906"
+   },
+   "texto": {
+    "pt": "Veio estudar os Inuvialuit, que o ensinaram a caçar, a se vestir e a falar.",
+    "en": "He came to study the Inuvialuit, who taught him to hunt, dress and speak.",
+    "es": "Vino a estudiar a los inuvialuit, que le enseñaron a cazar, a vestirse y a hablar.",
+    "fr": "Il vint étudier les Inuvialuit, qui lui apprirent à chasser, à s’habiller et à parler."
+   }
+  },
+  {
+   "lon": -113.0,
+   "lat": 68.1,
+   "nome": {
+    "pt": "Golfo da Coroação",
+    "en": "Coronation Gulf",
+    "es": "Golfo de la Coronación",
+    "fr": "Golfe du Couronnement"
+   },
+   "data": {
+    "pt": "1910",
+    "en": "1910",
+    "es": "1910",
+    "fr": "1910"
+   },
+   "texto": {
+    "pt": "Encontrou os Inuinnait, que a imprensa chamou de “esquimós loiros”. A ideia de antepassados vikings não tinha base científica.",
+    "en": "He met the Inuinnait, whom the press called “blond Eskimos”. The idea of Viking ancestors had no scientific basis.",
+    "es": "Encontró a los inuinnait, a los que la prensa llamó “esquimales rubios”. La idea de antepasados vikingos no tenía base científica.",
+    "fr": "Il rencontra les Inuinnait, que la presse appela « Esquimaux blonds ». L’idée d’ancêtres vikings n’avait aucune base scientifique."
+   }
+  },
+  {
+   "lon": -150.0,
+   "lat": 71.3,
+   "nome": {
+    "pt": "O Karluk no gelo",
+    "en": "The Karluk in the ice",
+    "es": "El Karluk en el hielo",
+    "fr": "Le Karluk dans les glaces"
+   },
+   "data": {
+    "pt": "Setembro de 1913",
+    "en": "September 1913",
+    "es": "Septiembre de 1913",
+    "fr": "Septembre 1913"
+   },
+   "texto": {
+    "pt": "Saiu com cinco homens para caçar. Um temporal levou o navio, com 25 pessoas. Onze morreram antes do resgate. Ponto aproximado.",
+    "en": "He left with five men to hunt. A storm carried off the ship, with 25 people. Eleven died before the rescue. Approximate point.",
+    "es": "Salió con cinco hombres a cazar. Un temporal se llevó el barco, con 25 personas. Once murieron antes del rescate. Punto aproximado.",
+    "fr": "Il partit chasser avec cinq hommes. Une tempête emporta le navire, avec 25 personnes. Onze moururent avant les secours. Point approximatif."
+   }
+  },
+  {
+   "lon": -111.5,
+   "lat": 78.5,
+   "nome": {
+    "pt": "Ilhas novas no mapa",
+    "en": "Islands new to the map",
+    "es": "Islas nuevas en el mapa",
+    "fr": "Îles nouvelles sur la carte"
+   },
+   "data": {
+    "pt": "1913–1918",
+    "en": "1913–1918",
+    "es": "1913–1918",
+    "fr": "1913–1918"
+   },
+   "texto": {
+    "pt": "Andou sobre o gelo à deriva, vivendo de focas e ursos, e mapeou cinco ilhas: Brock, Borden, Mackenzie King, Meighen e Lougheed.",
+    "en": "He travelled over drifting ice, living on seals and bears, and mapped five islands: Brock, Borden, Mackenzie King, Meighen and Lougheed.",
+    "es": "Anduvo sobre el hielo a la deriva, viviendo de focas y osos, y cartografió cinco islas: Brock, Borden, Mackenzie King, Meighen y Lougheed.",
+    "fr": "Il marcha sur la glace à la dérive, vivant de phoques et d’ours, et cartographia cinq îles : Brock, Borden, Mackenzie King, Meighen et Lougheed."
+   }
+  },
+  {
+   "lon": -72.29,
+   "lat": 43.7,
+   "nome": {
+    "pt": "Hanover",
+    "en": "Hanover",
+    "es": "Hanover",
+    "fr": "Hanover"
+   },
+   "data": {
+    "pt": "26 de agosto de 1962",
+    "en": "26 August 1962",
+    "es": "26 de agosto de 1962",
+    "fr": "26 août 1962"
+   },
+   "texto": {
+    "pt": "Morreu aos 82 anos, na cidade do Dartmouth College, onde trabalhava.",
+    "en": "He died aged 82 in the home town of Dartmouth College, where he worked.",
+    "es": "Murió a los 82 años en la ciudad del Dartmouth College, donde trabajaba.",
+    "fr": "Il mourut à 82 ans dans la ville du Dartmouth College, où il travaillait."
+   }
+  }
+ ],
  "villas-boas-brothers": [
   {
    "lon": -52.35,
@@ -41089,6 +43757,140 @@
     "en": "The aircraft crashes. Lieutenant Thomas Selfridge dies and Orville is badly injured.",
     "es": "El avión cae. El teniente Thomas Selfridge muere y Orville queda gravemente herido.",
     "fr": "L’avion s’écrase. Le lieutenant Thomas Selfridge meurt et Orville est grièvement blessé."
+   }
+  }
+ ],
+ "wu-lien-teh": [
+  {
+   "lon": 100.33,
+   "lat": 5.41,
+   "nome": {
+    "pt": "Penang",
+    "en": "Penang",
+    "es": "Penang",
+    "fr": "Penang"
+   },
+   "data": {
+    "pt": "1879 e 1960",
+    "en": "1879 and 1960",
+    "es": "1879 y 1960",
+    "fr": "1879 et 1960"
+   },
+   "texto": {
+    "pt": "Nasceu aqui, filho de um ourives, e aqui morreu. Aos 17 anos ganhou uma bolsa para Cambridge.",
+    "en": "Born here, a goldsmith’s son, and died here. At 17 he won a scholarship to Cambridge.",
+    "es": "Nació aquí, hijo de un orfebre, y aquí murió. A los 17 años ganó una beca para Cambridge.",
+    "fr": "Il naquit ici, fils d’orfèvre, et y mourut. À 17 ans, il obtint une bourse pour Cambridge."
+   }
+  },
+  {
+   "lon": 117.2,
+   "lat": 39.13,
+   "nome": {
+    "pt": "Tianjin",
+    "en": "Tianjin",
+    "es": "Tianjin",
+    "fr": "Tianjin"
+   },
+   "data": {
+    "pt": "1908",
+    "en": "1908",
+    "es": "1908",
+    "fr": "1908"
+   },
+   "texto": {
+    "pt": "Aceitou um convite para ensinar na escola médica do exército.",
+    "en": "He accepted an invitation to teach at the army medical school.",
+    "es": "Aceptó una invitación para enseñar en la escuela médica del ejército.",
+    "fr": "Il accepta une invitation à enseigner à l’école de médecine de l’armée."
+   }
+  },
+  {
+   "lon": 126.63,
+   "lat": 45.75,
+   "nome": {
+    "pt": "Harbin",
+    "en": "Harbin",
+    "es": "Harbin",
+    "fr": "Harbin"
+   },
+   "data": {
+    "pt": "24 de dezembro de 1910",
+    "en": "24 December 1910",
+    "es": "24 de diciembre de 1910",
+    "fr": "24 décembre 1910"
+   },
+   "texto": {
+    "pt": "Achou o bacilo e viu que aquela peste passava de pessoa para pessoa. O último caso foi em 1º de março de 1911.",
+    "en": "He found the bacillus and saw that this plague passed from person to person. The last case came on 1 March 1911.",
+    "es": "Halló el bacilo y vio que aquella peste pasaba de persona a persona. El último caso fue el 1 de marzo de 1911.",
+    "fr": "Il trouva le bacille et vit que cette peste passait de personne à personne. Le dernier cas date du 1er mars 1911."
+   }
+  },
+  {
+   "lon": 123.43,
+   "lat": 41.8,
+   "nome": {
+    "pt": "Shenyang",
+    "en": "Shenyang",
+    "es": "Shenyang",
+    "fr": "Shenyang"
+   },
+   "data": {
+    "pt": "Abril de 1911",
+    "en": "April 1911",
+    "es": "Abril de 1911",
+    "fr": "Avril 1911"
+   },
+   "texto": {
+    "pt": "Presidiu aqui uma conferência com cientistas de 11 países.",
+    "en": "Here he chaired a conference with scientists from 11 countries.",
+    "es": "Presidió aquí una conferencia con científicos de 11 países.",
+    "fr": "Il y présida une conférence réunissant des scientifiques de 11 pays."
+   }
+  },
+  {
+   "lon": 121.47,
+   "lat": 31.23,
+   "nome": {
+    "pt": "Xangai",
+    "en": "Shanghai",
+    "es": "Shanghái",
+    "fr": "Shanghai"
+   },
+   "data": {
+    "pt": "1930",
+    "en": "1930",
+    "es": "1930",
+    "fr": "1930"
+   },
+   "texto": {
+    "pt": "Assumiu a quarentena dos portos, que antes estava em mãos estrangeiras.",
+    "en": "He took over the quarantine of the ports, until then in foreign hands.",
+    "es": "Asumió la cuarentena de los puertos, que antes estaba en manos extranjeras.",
+    "fr": "Il prit en charge la quarantaine des ports, jusque-là en mains étrangères."
+   }
+  },
+  {
+   "lon": 101.08,
+   "lat": 4.6,
+   "nome": {
+    "pt": "Ipoh",
+    "en": "Ipoh",
+    "es": "Ipoh",
+    "fr": "Ipoh"
+   },
+   "data": {
+    "pt": "1937",
+    "en": "1937",
+    "es": "1937",
+    "fr": "1937"
+   },
+   "texto": {
+    "pt": "De volta à Malásia por causa da invasão japonesa, atendia de graça quem não podia pagar.",
+    "en": "Back in Malaya because of the Japanese invasion, he treated those who could not pay for free.",
+    "es": "De vuelta en Malasia por la invasión japonesa, atendía gratis a quien no podía pagar.",
+    "fr": "De retour en Malaisie à cause de l’invasion japonaise, il soignait gratuitement ceux qui ne pouvaient pas payer."
    }
   }
  ],
