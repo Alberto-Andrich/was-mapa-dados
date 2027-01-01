@@ -964,6 +964,33 @@
    "fr": "La dernière tentative vers le sommet de l’Everest, avec George Mallory (1924)"
   }
  },
+ "anesia-pinheiro-machado": {
+  "nasc_ano": 1904,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1999,
+   "aprox": false,
+   "lugar": {
+    "pt": "Rio de Janeiro",
+    "en": "Rio de Janeiro",
+    "es": "Rio de Janeiro",
+    "fr": "Rio de Janeiro"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Voou de São Paulo ao Rio em 1922 e de Nova York ao Rio em 1951",
+   "en": "Flew from São Paulo to Rio in 1922 and from New York to Rio in 1951",
+   "es": "Voló de São Paulo a Río en 1922 y de Nueva York a Río en 1951",
+   "fr": "Vola de São Paulo à Rio en 1922 et de New York à Rio en 1951"
+  }
+ },
  "ang-rita-sherpa": {
   "nasc_ano": 1948,
   "nasc_aprox": false,
@@ -1057,6 +1084,33 @@
    "fr": "Changea la lecture de l’art des grottes et dirigea la mission qui trouva Luzia"
   }
  },
+ "annie-londonderry": {
+  "nasc_ano": 1870,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1947,
+   "aprox": false,
+   "lugar": {
+    "pt": "Nova York",
+    "en": "New York",
+    "es": "Nueva York",
+    "fr": "New York"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Deu a volta ao mundo com uma bicicleta, de 1894 a 1895",
+   "en": "Went round the world with a bicycle, from 1894 to 1895",
+   "es": "Dio la vuelta al mundo con una bicicleta, de 1894 a 1895",
+   "fr": "Fit le tour du monde avec une bicyclette, de 1894 à 1895"
+  }
+ },
  "annie-smith-peck": {
   "nasc_ano": 1850,
   "nasc_aprox": false,
@@ -1104,6 +1158,60 @@
    "en": "Flew the airmail over the Sahara and Patagonia and told of those journeys in his books",
    "es": "Llevó el correo aéreo por el Sahara y la Patagonia y contó esos viajes en sus libros",
    "fr": "Transporta le courrier aérien au-dessus du Sahara et de la Patagonie et raconta ces voyages dans ses livres"
+  }
+ },
+ "antonio-pigafetta": {
+  "nasc_ano": {
+   "pt": "fim de 1492 ou depois",
+   "en": "late 1492 or after",
+   "es": "finales de 1492 o después",
+   "fr": "fin 1492 ou après"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "entre 1525 e 1532",
+    "en": "between 1525 and 1532",
+    "es": "entre 1525 y 1532",
+    "fr": "entre 1525 et 1532"
+   },
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Escreveu o relato da primeira volta ao mundo, de 1519 a 1522",
+   "en": "Wrote the account of the first voyage round the world, 1519 to 1522",
+   "es": "Escribió el relato de la primera vuelta al mundo, de 1519 a 1522",
+   "fr": "Écrivit le récit du premier tour du monde, de 1519 à 1522"
+  }
+ },
+ "apsley-cherry-garrard": {
+  "nasc_ano": 1886,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1959,
+   "aprox": false,
+   "lugar": {
+    "pt": "Londres",
+    "en": "London",
+    "es": "Londres",
+    "fr": "Londres"
+   },
+   "pais": {
+    "pt": "Reino Unido",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fr": "Royaume-Uni"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Fez a viagem de inverno ao cabo Crozier, em 1911, e a contou num livro",
+   "en": "Made the winter journey to Cape Crozier in 1911 and told it in a book",
+   "es": "Hizo el viaje de invierno al cabo Crozier en 1911 y lo contó en un libro",
+   "fr": "Fit le voyage d’hiver au cap Crozier en 1911 et le raconta dans un livre"
   }
  },
  "arnarulunnguaq": {
@@ -1315,6 +1423,33 @@
    "en": "The scientific expedition through the Brazilian interior, 1821 to 1829",
    "es": "La expedición científica por el interior de Brasil, de 1821 a 1829",
    "fr": "L’expédition scientifique à l’intérieur du Brésil, de 1821 à 1829"
+  }
+ },
+ "barbara-hillary": {
+  "nasc_ano": 1931,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2019,
+   "aprox": false,
+   "lugar": {
+    "pt": "Nova York",
+    "en": "New York",
+    "es": "Nueva York",
+    "fr": "New York"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Primeira mulher negra de que se tem registro nos dois polos",
+   "en": "First Black woman on record at both poles",
+   "es": "Primera mujer negra de la que hay registro en los dos polos",
+   "fr": "Première femme noire connue pour avoir atteint les deux pôles"
   }
  },
  "barnum-brown": {
@@ -2122,6 +2257,33 @@
    "fr": "Il dirigea l’exploitation des Lignes Latécoère et de l’Aéropostale de 1920 à 1932"
   }
  },
+ "diogo-cao": {
+  "nasc_ano": {
+   "pt": "meados do século 15",
+   "en": "mid-15th century",
+   "es": "mediados del siglo XV",
+   "fr": "milieu du XVe siècle"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "depois de 1485",
+    "en": "after 1485",
+    "es": "después de 1485",
+    "fr": "après 1485"
+   },
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Chegou à foz do Congo e a Cape Cross, na Namíbia, entre 1482 e 1486",
+   "en": "Reached the mouth of the Congo and Cape Cross, Namibia, between 1482 and 1486",
+   "es": "Llegó a la boca del Congo y a Cape Cross, Namibia, entre 1482 y 1486",
+   "fr": "Atteignit l’embouchure du Congo et Cape Cross, en Namibie, entre 1482 et 1486"
+  }
+ },
  "don-walsh": {
   "nasc_ano": 1931,
   "nasc_aprox": false,
@@ -2439,6 +2601,33 @@
    "en": "Found Mylius-Erichsen’s message and survived two winters on the ice with Iver Iversen",
    "es": "Halló el mensaje de Mylius-Erichsen y sobrevivió dos inviernos en el hielo con Iver Iversen",
    "fr": "Trouva le message de Mylius-Erichsen et survécut deux hivers dans les glaces avec Iver Iversen"
+  }
+ },
+ "ekai-kawaguchi": {
+  "nasc_ano": 1866,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1945,
+   "aprox": false,
+   "lugar": {
+    "pt": "Tóquio",
+    "en": "Tokyo",
+    "es": "Tokio",
+    "fr": "Tokyo"
+   },
+   "pais": {
+    "pt": "Japão",
+    "en": "Japan",
+    "es": "Japón",
+    "fr": "Japon"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Viveu em Lhasa sem ser reconhecido, em 1901 e 1902",
+   "en": "Lived in Lhasa unrecognised, in 1901 and 1902",
+   "es": "Vivió en Lhasa sin ser reconocido, en 1901 y 1902",
+   "fr": "Vécut à Lhassa sans être reconnu, en 1901 et 1902"
   }
  },
  "elisha-kent-kane": {
@@ -3197,6 +3386,33 @@
    "en": "The first known descent of the Amazon River, from the Andes to the Atlantic, in 1542",
    "es": "El primer descenso conocido del río Amazonas, de los Andes al Atlántico, en 1542",
    "fr": "La première descente connue de l’Amazone, des Andes à l’Atlantique, en 1542"
+  }
+ },
+ "francisco-jose-de-caldas": {
+  "nasc_ano": 1768,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1816,
+   "aprox": false,
+   "lugar": {
+    "pt": "Bogotá",
+    "en": "Bogotá",
+    "es": "Bogotá",
+    "fr": "Bogota"
+   },
+   "pais": {
+    "pt": "Colômbia",
+    "en": "Colombia",
+    "es": "Colombia",
+    "fr": "Colombie"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Mediu a altitude pela temperatura em que a água ferve",
+   "en": "Measured altitude by the temperature at which water boils",
+   "es": "Midió la altitud por la temperatura a la que hierve el agua",
+   "fr": "Mesura l’altitude par la température à laquelle l’eau bout"
   }
  },
  "francisco-moreno": {
@@ -4631,6 +4847,38 @@
    "fr": "Rejoignit seul le navire Ariel et guida le sauvetage des survivants de l’expédition de Kennedy, en 1848"
   }
  },
+ "jacob-wainwright": {
+  "nasc_ano": {
+   "pt": "entre 1849 e 1859",
+   "en": "between 1849 and 1859",
+   "es": "entre 1849 y 1859",
+   "fr": "entre 1849 et 1859"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1892,
+   "aprox": false,
+   "lugar": {
+    "pt": "Urambo",
+    "en": "Urambo",
+    "es": "Urambo",
+    "fr": "Urambo"
+   },
+   "pais": {
+    "pt": "Tanzânia",
+    "en": "Tanzania",
+    "es": "Tanzania",
+    "fr": "Tanzanie"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Escreveu o diário da caravana que levou o corpo de Livingstone ao mar",
+   "en": "Kept the diary of the caravan that took Livingstone’s body to the sea",
+   "es": "Escribió el diario de la caravana que llevó el cuerpo de Livingstone al mar",
+   "fr": "Tint le journal de la caravane qui porta le corps de Livingstone à la mer"
+  }
+ },
  "jacques-cartier": {
   "nasc_ano": 1491,
   "nasc_aprox": false,
@@ -4710,6 +4958,33 @@
    "en": "Descended to the Challenger Deep, the deepest point in the oceans, with Don Walsh, in 1960",
    "es": "Descendió al Challenger Deep, el punto más profundo de los océanos, con Don Walsh, en 1960",
    "fr": "Descendit au Challenger Deep, le point le plus profond des océans, avec Don Walsh, en 1960"
+  }
+ },
+ "james-beckwourth": {
+  "nasc_ano": 1798,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1866,
+   "aprox": false,
+   "lugar": {
+    "pt": "Aldeia apsáalooke, em Montana",
+    "en": "Apsáalooke village, in Montana",
+    "es": "Aldea apsáalooke, en Montana",
+    "fr": "Village apsáalooke, au Montana"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Abriu para carroças a passagem da Sierra Nevada que leva o seu nome",
+   "en": "Opened to wagons the Sierra Nevada pass that bears his name",
+   "es": "Abrió a las carretas el paso de la Sierra Nevada que lleva su nombre",
+   "fr": "Ouvrit aux chariots le col de la Sierra Nevada qui porte son nom"
   }
  },
  "james-bruce": {
@@ -4884,6 +5159,33 @@
    "en": "Saw at Gombe, in 1960, that chimpanzees make and use tools",
    "es": "Vio en Gombe, en 1960, que los chimpancés fabrican y usan herramientas",
    "fr": "Vit à Gombe, en 1960, que les chimpanzés fabriquent et utilisent des outils"
+  }
+ },
+ "jean-francois-de-la-perouse": {
+  "nasc_ano": 1741,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1788,
+   "aprox": false,
+   "lugar": {
+    "pt": "Região de Vanikoro",
+    "en": "Vanikoro area",
+    "es": "Región de Vanikoro",
+    "fr": "Région de Vanikoro"
+   },
+   "pais": {
+    "pt": "Ilhas Salomão",
+    "en": "Solomon Islands",
+    "es": "Islas Salomón",
+    "fr": "Îles Salomon"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Chefiou a expedição francesa ao Pacífico que desapareceu em 1788",
+   "en": "Led the French expedition to the Pacific that vanished in 1788",
+   "es": "Dirigió la expedición francesa al Pacífico que desapareció en 1788",
+   "fr": "Dirigea l’expédition française dans le Pacifique disparue en 1788"
   }
  },
  "jean-mermoz": {
@@ -6035,6 +6337,33 @@
    "fr": "Atteignit le sommet de l’Annapurna avec Maurice Herzog, en 1950, la première ascension d’un 8 000"
   }
  },
+ "louise-boyd": {
+  "nasc_ano": 1887,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1972,
+   "aprox": false,
+   "lugar": {
+    "pt": "San Francisco",
+    "en": "San Francisco",
+    "es": "San Francisco",
+    "fr": "San Francisco"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Pagou e chefiou sete expedições ao Ártico, entre 1926 e 1941",
+   "en": "Paid for and led seven Arctic expeditions between 1926 and 1941",
+   "es": "Pagó y dirigió siete expediciones al Ártico, entre 1926 y 1941",
+   "fr": "Finança et dirigea sept expéditions arctiques, entre 1926 et 1941"
+  }
+ },
  "ludvig-mylius-erichsen": {
   "nasc_ano": 1872,
   "nasc_aprox": false,
@@ -6143,6 +6472,33 @@
    "fr": "Commanda le Yelcho lors du sauvetage des 22 hommes de Shackleton, en 1916"
   }
  },
+ "luis-piedrabuena": {
+  "nasc_ano": 1833,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1883,
+   "aprox": false,
+   "lugar": {
+    "pt": "Buenos Aires",
+    "en": "Buenos Aires",
+    "es": "Buenos Aires",
+    "fr": "Buenos Aires"
+   },
+   "pais": {
+    "pt": "Argentina",
+    "en": "Argentina",
+    "es": "Argentina",
+    "fr": "Argentine"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Construiu um barco na ilha dos Estados, em 1873, e socorreu náufragos no extremo sul",
+   "en": "Built a boat on Staten Island in 1873 and rescued castaways in the far south",
+   "es": "Construyó un barco en la isla de los Estados en 1873 y socorrió a náufragos en el extremo sur",
+   "fr": "Construisit un bateau sur l’île des États en 1873 et secourut des naufragés dans l’extrême sud"
+  }
+ },
  "luis-vaz-de-torres": {
   "nasc_ano": 1565,
   "nasc_aprox": true,
@@ -6221,6 +6577,28 @@
    "fr": "Première personne à nager des États-Unis à l’Union soviétique, par le détroit de Béring, en 1987"
   }
  },
+ "ma-huan": {
+  "nasc_ano": 1380,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": {
+    "pt": "depois de 1451",
+    "en": "after 1451",
+    "es": "después de 1451",
+    "fr": "après 1451"
+   },
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Intérprete da frota de Zheng He, descreveu os portos do oceano Índico",
+   "en": "Interpreter in Zheng He’s fleet, he described the ports of the Indian Ocean",
+   "es": "Intérprete de la flota de Zheng He, describió los puertos del océano Índico",
+   "fr": "Interprète de la flotte de Zheng He, il décrivit les ports de l’océan Indien"
+  }
+ },
  "malinche": {
   "nasc_ano": 1500,
   "nasc_aprox": true,
@@ -6246,6 +6624,38 @@
    "en": "Was the language bridge between the Spaniards and the peoples of Mexico, 1519–1524",
    "es": "Fue el puente de lenguas entre los españoles y los pueblos de México, de 1519 a 1524",
    "fr": "Fut le pont linguistique entre les Espagnols et les peuples du Mexique, de 1519 à 1524"
+  }
+ },
+ "mamiya-rinzo": {
+  "nasc_ano": {
+   "pt": "1775 ou 1780",
+   "en": "1775 or 1780",
+   "es": "1775 o 1780",
+   "fr": "1775 ou 1780"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1844,
+   "aprox": false,
+   "lugar": {
+    "pt": "Edo, hoje Tóquio",
+    "en": "Edo, now Tokyo",
+    "es": "Edo, hoy Tokio",
+    "fr": "Edo, aujourd’hui Tokyo"
+   },
+   "pais": {
+    "pt": "Japão",
+    "en": "Japan",
+    "es": "Japón",
+    "fr": "Japon"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Mapeou Sacalina como ilha, em 1809",
+   "en": "Mapped Sakhalin as an island, in 1809",
+   "es": "Cartografió Sajalín como isla, en 1809",
+   "fr": "Cartographia Sakhaline comme une île, en 1809"
   }
  },
  "manuel-urbano-da-encarnacao": {
@@ -6312,6 +6722,33 @@
    "en": "First Brazilian in space, aboard the International Space Station, in 2006",
    "es": "Primer brasileño en el espacio, en la Estación Espacial Internacional, en 2006",
    "fr": "Premier Brésilien dans l’espace, à bord de la Station spatiale internationale, en 2006"
+  }
+ },
+ "margaret-mee": {
+  "nasc_ano": 1909,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1988,
+   "aprox": false,
+   "lugar": {
+    "pt": "Leicestershire",
+    "en": "Leicestershire",
+    "es": "Leicestershire",
+    "fr": "Leicestershire"
+   },
+   "pais": {
+    "pt": "Reino Unido",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fr": "Royaume-Uni"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Fez quinze viagens para pintar a flora da Amazônia no lugar",
+   "en": "Made fifteen journeys to paint the plants of the Amazon on the spot",
+   "es": "Hizo quince viajes para pintar la flora de la Amazonia en el lugar",
+   "fr": "Fit quinze voyages pour peindre la flore d’Amazonie sur place"
   }
  },
  "maria-graham": {
@@ -6528,6 +6965,33 @@
    "en": "The 1507 map that first used the name America",
    "es": "El mapa de 1507 que usó por primera vez el nombre America",
    "fr": "La carte de 1507 qui employa pour la première fois le nom America"
+  }
+ },
+ "mary-anning": {
+  "nasc_ano": 1799,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1847,
+   "aprox": false,
+   "lugar": {
+    "pt": "Lyme Regis",
+    "en": "Lyme Regis",
+    "es": "Lyme Regis",
+    "fr": "Lyme Regis"
+   },
+   "pais": {
+    "pt": "Reino Unido",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fr": "Royaume-Uni"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Achou o primeiro esqueleto completo de plesiossauro, em 1823",
+   "en": "Found the first complete plesiosaur skeleton, in 1823",
+   "es": "Halló el primer esqueleto completo de plesiosaurio, en 1823",
+   "fr": "Trouva le premier squelette complet de plésiosaure, en 1823"
   }
  },
  "mary-kingsley": {
@@ -6910,6 +7374,33 @@
    "fr": "Commander le Mirny dans l’expédition qui aperçut l’Antarctique, en 1820"
   }
  },
+ "mina-hubbard": {
+  "nasc_ano": 1870,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1956,
+   "aprox": false,
+   "lugar": {
+    "pt": "Surrey",
+    "en": "Surrey",
+    "es": "Surrey",
+    "fr": "Surrey"
+   },
+   "pais": {
+    "pt": "Reino Unido",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fr": "Royaume-Uni"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Cruzou o Labrador com quatro guias, em 1905, e mapeou dois rios",
+   "en": "Crossed Labrador with four guides in 1905 and mapped two rivers",
+   "es": "Cruzó Labrador con cuatro guías en 1905 y cartografió dos ríos",
+   "fr": "Traversa le Labrador avec quatre guides en 1905 et cartographia deux rivières"
+  }
+ },
  "mungo-park": {
   "nasc_ano": 1771,
   "nasc_aprox": false,
@@ -7043,6 +7534,38 @@
    "en": "The crossing from Wejh towards Aqaba in 1917 and the mission to the Druze",
    "es": "La travesía de Wejh hacia Áqaba en 1917 y la misión a los drusos",
    "fr": "La traversée de Wejh vers Aqaba en 1917 et la mission auprès des Druzes"
+  }
+ },
+ "nasir-khusraw": {
+  "nasc_ano": 1004,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "entre 1072 e 1088",
+    "en": "between 1072 and 1088",
+    "es": "entre 1072 y 1088",
+    "fr": "entre 1072 et 1088"
+   },
+   "aprox": false,
+   "lugar": {
+    "pt": "Yumgan",
+    "en": "Yumgan",
+    "es": "Yumgan",
+    "fr": "Yumgan"
+   },
+   "pais": {
+    "pt": "Afeganistão",
+    "en": "Afghanistan",
+    "es": "Afganistán",
+    "fr": "Afghanistan"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Escreveu o Safarnama, relato da viagem de 1046 a 1052",
+   "en": "Wrote the Safarnama, an account of his journey from 1046 to 1052",
+   "es": "Escribió el Safarnama, relato del viaje de 1046 a 1052",
+   "fr": "Écrivit le Safarnama, récit de son voyage de 1046 à 1052"
   }
  },
  "nathaniel-palmer": {
@@ -7550,6 +8073,33 @@
    "en": "Traveled up and down the entire Amazon River, from Belém to Quito, between 1637 and 1639",
    "es": "Remontó y descendió todo el río Amazonas, de Belém a Quito, entre 1637 y 1639",
    "fr": "Il remonta et redescendit tout l’Amazone, de Belém à Quito, entre 1637 et 1639"
+  }
+ },
+ "pedro-vicente-maldonado": {
+  "nasc_ano": 1704,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1748,
+   "aprox": false,
+   "lugar": {
+    "pt": "Londres",
+    "en": "London",
+    "es": "Londres",
+    "fr": "Londres"
+   },
+   "pais": {
+    "pt": "Reino Unido",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fr": "Royaume-Uni"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Desceu o Amazonas em 1743 e fez o mapa da província de Quito",
+   "en": "Came down the Amazon in 1743 and made the map of the province of Quito",
+   "es": "Bajó el Amazonas en 1743 e hizo el mapa de la provincia de Quito",
+   "fr": "Descendit l’Amazone en 1743 et dressa la carte de la province de Quito"
   }
  },
  "pei-xiu": {
@@ -8369,6 +8919,33 @@
    "en": "The 1707 map of the Amazon",
    "es": "El mapa del Amazonas de 1707",
    "fr": "La carte de l’Amazone de 1707"
+  }
+ },
+ "selim-aga": {
+  "nasc_ano": 1826,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1875,
+   "aprox": false,
+   "lugar": {
+    "pt": "Perto do cabo Palmas",
+    "en": "Near Cape Palmas",
+    "es": "Cerca del cabo Palmas",
+    "fr": "Près du cap des Palmes"
+   },
+   "pais": {
+    "pt": "Libéria",
+    "en": "Liberia",
+    "es": "Liberia",
+    "fr": "Liberia"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Escreveu o relato da própria captura e viajou pelo Níger em 1857",
+   "en": "Wrote the account of his own capture and travelled up the Niger in 1857",
+   "es": "Escribió el relato de su propia captura y viajó por el Níger en 1857",
+   "fr": "Écrivit le récit de sa propre capture et remonta le Niger en 1857"
   }
  },
  "semyon-dezhnev": {
@@ -9528,6 +10105,28 @@
    "fr": "Montra le poids des langues bantoues dans le portugais du Brésil"
   }
  },
+ "yijing": {
+  "nasc_ano": 635,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 713,
+   "aprox": false,
+   "lugar": null,
+   "pais": {
+    "pt": "China",
+    "en": "China",
+    "es": "China",
+    "fr": "Chine"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Foi por mar à Índia e escreveu a vida de 56 peregrinos",
+   "en": "Went by sea to India and wrote the lives of 56 pilgrims",
+   "es": "Fue por mar a la India y escribió la vida de 56 peregrinos",
+   "fr": "Alla par mer en Inde et écrivit la vie de 56 pèlerins"
+  }
+ },
  "ynes-mexia": {
   "nasc_ano": 1870,
   "nasc_aprox": false,
@@ -9653,6 +10252,33 @@
    "en": "Seven voyages of the treasure fleet across the Indian Ocean, from 1405 to 1433",
    "es": "Siete viajes de la flota del tesoro por el océano Índico, de 1405 a 1433",
    "fr": "Sept voyages de la flotte des trésors dans l’océan Indien, de 1405 à 1433"
+  }
+ },
+ "zhou-daguan": {
+  "nasc_ano": {
+   "pt": "desconhecida",
+   "en": "unknown",
+   "es": "desconocida",
+   "fr": "inconnue"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "desconhecida",
+    "en": "unknown",
+    "es": "desconocida",
+    "fr": "inconnue"
+   },
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Viveu em Angkor em 1296 e 1297 e descreveu a cidade",
+   "en": "Lived in Angkor in 1296 and 1297 and described the city",
+   "es": "Vivió en Angkor en 1296 y 1297 y describió la ciudad",
+   "fr": "Vécut à Angkor en 1296 et 1297 et décrivit la ville"
   }
  }
 }

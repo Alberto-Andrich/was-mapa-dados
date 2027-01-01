@@ -1168,3 +1168,5 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 1/1, 2h46: SIM: 'Conservar não é preservar' e 'Everest sem oxigênio' entram na fila depois dos exploradores; não dependem dele para começar.
 - FEITO (1/1, 3h40): Perrengues em 100, Biblioteca em 520, Mistérios em 50, dez exploradores novos (393 no CMS), visita confirmada no painel, menu 3.95. Aberturas de 13 páginas refeitas em 16:9: a cabeça aparecia cortada no computador.
 - PENDENTE: ícones dos guias de parques (perguntar); busto de Saint-Hilaire no lugar da gravura (perguntado às 3h17); leitura integral de Meryon, Burckhardt e Spix.
+- FEITO (1/1, 5h05): 23 exploradores novos no ar (416 no CMS). Cronica de Annie Londonderry corrigida: o premio nao tem prova. Kintup sem "500 troncos" no mapa.
+- PENDENTE (perguntas ao Alberto): icone dos guias de parques; Saint-Hilaire (busto); fotos "sem restricoes conhecidas" do Smithsonian para Anesia; retrato pequeno de Margaret Mee; carta de 1858 de Selim Aga; Orundellico (falar antes com a comunidade yagan?); foto de Gombu com licenca do governo da India.

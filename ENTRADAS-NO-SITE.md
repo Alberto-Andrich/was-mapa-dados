@@ -7,6 +7,29 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Widget de atualizações (19/12/2026):** cada linha daqui vira um item de `atualizacoes/atualizacoes.json`, lido pelo widget "Atualizações WAS" no iPhone do Alberto (workflow "Registro de atualizações", sozinho a cada push deste arquivo). Para sair bem no widget: comece a linha com `- DD/MM HHhMM · Seção · `, ponha logo depois uma frase curta e clara sobre o que mudou, diga "espelho publicado" quando publicar e inclua o endereço da página (/explorers/slug).
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 01/01 · Grandes exploradores · Anésia Pinheiro Machado · /explorers/anesia-pinheiro-machado · perfil novo, 4 línguas; já em: mini-mapa v156, categorias (cat-13), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Antonio Pigafetta · /explorers/antonio-pigafetta · perfil novo, 4 línguas; já em: mini-mapa v156, categorias (cat-13), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Apsley Cherry-Garrard · /explorers/apsley-cherry-garrard · perfil novo, 4 línguas; já em: mini-mapa v156, categorias (cat-13), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Diogo Cão · /explorers/diogo-cao · perfil novo, 4 línguas; já em: mini-mapa v156, guias, categorias (cat-13), mapa dos exploradores, linha do tempo, ligador
+- 01/01 · Grandes exploradores · Jacob Wainwright · /explorers/jacob-wainwright · perfil novo, 4 línguas; já em: mini-mapa v156, categorias (cat-13), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Jean-François de La Pérouse · /explorers/jean-francois-de-la-perouse · perfil novo, 4 línguas; já em: mini-mapa v156, guias, categorias (cat-13), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Ma Huan · /explorers/ma-huan · perfil novo, 4 línguas; já em: mini-mapa v156, categorias (cat-13), mapa dos exploradores, linha do tempo, ligador
+- 01/01 · Grandes exploradores · Margaret Mee · /explorers/margaret-mee · perfil novo, 4 línguas; já em: mini-mapa v156, guias, categorias (cat-13), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Mary Anning · /explorers/mary-anning · perfil novo, 4 línguas; já em: mini-mapa v156, categorias (cat-13), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Mina Hubbard · /explorers/mina-hubbard · perfil novo, 4 línguas; já em: mini-mapa v156, categorias (cat-13), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Annie Londonderry · /explorers/annie-londonderry · perfil novo, 4 línguas; já em: mini-mapa v156, categorias (cat-13), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Barbara Hillary · /explorers/barbara-hillary · perfil novo, 4 línguas; já em: mini-mapa v156, guias, categorias (cat-13), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Kawaguchi Ekai · /explorers/ekai-kawaguchi · perfil novo, 4 línguas; já em: mini-mapa v156, guias, categorias (cat-13), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Francisco José de Caldas · /explorers/francisco-jose-de-caldas · perfil novo, 4 línguas; já em: mini-mapa v156, categorias (cat-13), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · James Beckwourth · /explorers/james-beckwourth · perfil novo, 4 línguas; já em: mini-mapa v156, categorias (cat-13), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Louise Boyd · /explorers/louise-boyd · perfil novo, 4 línguas; já em: mini-mapa v156, guias, categorias (cat-13), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Luis Piedrabuena · /explorers/luis-piedrabuena · perfil novo, 4 línguas; já em: mini-mapa v156, guias, categorias (cat-13), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Mamiya Rinzō · /explorers/mamiya-rinzo · perfil novo, 4 línguas; já em: mini-mapa v156, categorias (cat-13), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Nasir Khusraw · /explorers/nasir-khusraw · perfil novo, 4 línguas; já em: mini-mapa v156, categorias (cat-13), mapa dos exploradores, linha do tempo, ligador
+- 01/01 · Grandes exploradores · Pedro Vicente Maldonado · /explorers/pedro-vicente-maldonado · perfil novo, 4 línguas; já em: mini-mapa v156, categorias (cat-13), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Selim Aga · /explorers/selim-aga · perfil novo, 4 línguas; já em: mini-mapa v156, guias, categorias (cat-13), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Yijing · /explorers/yijing · perfil novo, 4 línguas; já em: mini-mapa v156, guias, categorias (cat-13), mapa dos exploradores, linha do tempo, ligador
+- 01/01 · Grandes exploradores · Zhou Daguan · /explorers/zhou-daguan · perfil novo, 4 línguas; já em: mini-mapa v156, guias, categorias (cat-13), mapa dos exploradores, linha do tempo, ligador
 - 01/01 · Perrengues · O homem que esqueceu a pá do lado de fora · /mishaps/courtauld-spade-left-outside · alimenta: série, menu, home
 - 01/01 · Perrengues · O poeta que procurava o caminho mais fácil · /mishaps/petrarch-ventoux-easy-way · alimenta: série, menu, home
 - 01/01 · Perrengues · A caixa que fazia barulho à noite · /mishaps/merian-box-of-lanterns · alimenta: série, menu, home
