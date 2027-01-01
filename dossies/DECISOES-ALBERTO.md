@@ -1144,3 +1144,5 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 31/12, 20h33: PENDENTE dele: novas imagens para o guia das onças de Porto Jofre (o Pantanal visto do barco).
 - 31/12, 20h40: na home, o guia do Thistlegorm dá lugar ao do Tavurvur (foto feia): rodizio-capas-2.7.0.
 - 31/12, 20h59: PORTAL ABERTO. Conferido às 21h01 nas 4 línguas.
+- 31/12, 21h46: REGRA de enquadramento de retratos: como um busto, até a altura do peito, não só o rosto, e sempre com um pequeno respiro acima da cabeça. Aplicada na faixa Grandes exploradores da home.
+- 31/12, 21h45: Mistérios sem Resposta deve chegar a pelo menos 50; 10 sugestões enviadas para ele escolher os próximos 5.
