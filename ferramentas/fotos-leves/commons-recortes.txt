@@ -195,3 +195,5 @@ Sophia Hinerangi.jpg | 0.1061,0.0576,0.8921,0.6729 | sophia-hinerangi-busto-alta
 Bernard Moitessier and William Rodarmor on Moitissier's boat Joshua in Tahiti in 1971.jpg | 0.14,0.02,0.455,0.6 | bernard-moitessier-busto-alta
 Gibson Desert and moon from Alfred & Marie Range.jpg | 0.0,0.1331,1.0,0.8831 | tommy-windich-gibson
 Bear Gulch Reservoir, Pinnacles National Park, California (13414023934).jpg | 0.08,0.0,1.0,0.94 | pinnacles-bear-gulch
+Entre serras e flores.jpg | 0.025,0.055,0.972,0.900 | sempre-vivas-entre-serras
+PARNA Montanhas do Tumucumaque-Rodrigo.Argenton(001).jpg | 0.020,0.150,0.565,0.830 | tumucumaque-mata
