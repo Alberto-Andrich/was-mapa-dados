@@ -1,10 +1,10 @@
 {
- "at": "2027-01-01T04:43:43Z",
+ "at": "2027-01-01T05:02:40Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 31,
+ "hoje": 40,
  "dias": {
-  "2027-01-01": 31,
+  "2027-01-01": 41,
   "2026-12-31": 17,
   "2026-12-30": 0,
   "2026-12-29": 32,
@@ -20,6 +20,86 @@
   "2026-12-19": 86
  },
  "itens": [
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "O balão que não queria descer",
+   "link": "https://was-mirror.webflow.io/mishaps/piccard-kipfer-stratosphere",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "O dia que sumiu do calendário",
+   "link": "https://was-mirror.webflow.io/mishaps/victoria-lost-day",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "O balão que ameaçou as cortinas do rei",
+   "link": "https://was-mirror.webflow.io/mishaps/gusmao-balloon-curtains",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "O Boeing que virou planador",
+   "link": "https://was-mirror.webflow.io/mishaps/gimli-glider",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "Onze anos atrás de Vênus, e veio uma nuvem",
+   "link": "https://was-mirror.webflow.io/mishaps/le-gentil-venus-cloud",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "Ela viu a praia subir, e ele duvidou",
+   "link": "https://was-mirror.webflow.io/mishaps/maria-graham-raised-beach",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "Sabão no tanque, malária na ilha",
+   "link": "https://was-mirror.webflow.io/mishaps/jahu-soap-in-the-tank",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "A corrida que Nellie Bly não sabia que corria",
+   "link": "https://was-mirror.webflow.io/mishaps/nellie-bly-race-time",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "O homem que perdeu 25 dias numa caverna",
+   "link": "https://was-mirror.webflow.io/mishaps/siffre-lost-days",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "A barba virou um bloco de gelo",
+   "link": "https://was-mirror.webflow.io/mishaps/ibn-fadlan-frozen-beard",
+   "publicado": false
+  },
   {
    "t": "2027-01-01T12:00-03:00",
    "hora": false,
@@ -258,86 +338,6 @@
    "secao": "Perrengues",
    "titulo": "A escova de dentes que consertou a estação espacial",
    "link": "https://was-mirror.webflow.io/mishaps/toothbrush-space-station",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "O exército derrubado pelo mel",
-   "link": "https://was-mirror.webflow.io/mishaps/xenophon-mad-honey",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-31T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "Três desconhecidos pretos de fuligem",
-   "link": "https://was-mirror.webflow.io/mishaps/antarctic-sooty-strangers",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-31T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "As toras que ninguém viu passar",
-   "link": "https://was-mirror.webflow.io/mishaps/kintup-logs-nobody-saw",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-31T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "A Amazônia de Wallace em chamas",
-   "link": "https://was-mirror.webflow.io/mishaps/wallace-burning-ship",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-31T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "As calças foram para o mar",
-   "link": "https://was-mirror.webflow.io/mishaps/blanchard-jeffries-trousers",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-31T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "Darwin comeu a ave que procurava",
-   "link": "https://was-mirror.webflow.io/mishaps/darwin-ate-the-rhea",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-31T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Sinal Wow!",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/wow-signal-1977",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-31T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Mary Celeste",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/mary-celeste-1872",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-31T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Voo 19",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/flight-19-1945",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-31T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Roanoke",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/roanoke-lost-colony",
    "publicado": false
   }
  ]
