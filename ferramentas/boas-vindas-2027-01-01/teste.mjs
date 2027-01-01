@@ -20,7 +20,7 @@ async function sobe({ env = {}, listas = true, dia = 86400000, muda = [] } = {})
     if (q.method === 'GET') return jj(t); if (c.emailBlacklisted !== undefined) t.emailBlacklisted = c.emailBlacklisted; Object.assign(t.attributes, c.attributes || {}); t.listIds = [...new Set([...t.listIds, ...(c.listIds || [])])].filter(x => !(c.unlinkListIds || []).includes(x)); return jj(null, 204);
   };
   const mods = fs.readdirSync(PASTA).filter(f => f.endsWith('.js')).map(f => { let c = fs.readFileSync(PASTA + '/' + f, 'utf8');
-    if (f === 'boas-vindas.js') { c = troca(c, 'MINUTO = 60000, DIA = 86400000', `MINUTO = 400, DIA = ${dia}`); if (listas) c = c.replace(/const LISTAS = \{[^}]*\}/, 'const LISTAS = { geral: 3, PT: 11, EN: 12, ES: 13, FR: 14 }'); for (const [a, z] of muda) c = troca(c, a, z); }
+    if (f === 'boas-vindas.js') { c = troca(c, 'MINUTO = 60000, DIA = 86400000', `MINUTO = 400, DIA = ${dia}`); c = c.replace(/const LISTAS = \{[^}]*\}/, listas ? 'const LISTAS = { geral: 3, PT: 11, EN: 12, ES: 13, FR: 14 }' : 'const LISTAS = { geral: 3, PT: 0, EN: 0, ES: 0, FR: 0 }'); for (const [a, z] of muda) c = troca(c, a, z); }
     return { type: 'ESModule', path: f, contents: c }; });
   mods.sort(x => x.path === 'index.js' ? -1 : 1); const registros = [];
   const mf = new Miniflare({ modules: mods, compatibilityDate: '2026-07-30', cf: false, bindings: { BREVO_API_KEY: 'chave-de-ensaio', WEBFLOW_GANCHO_SEGREDO: SEG, ...env }, durableObjects: { CONTAS: { className: 'ContagemWAS', useSQLite: true }, BOASVINDAS: { className: 'BoasVindasWAS', useSQLite: true } },
