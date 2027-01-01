@@ -1181,3 +1181,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - FEITO (1/1, 9h46): 30 parques nacionais, reportagens Everest sem oxigenio e Conservar nao e preservar, quatro perfis com fotos e texto aprovados, menu 3.96, rodizio 2.8.0, atlas 1.0.47.
 - FEITO (1/1, 10h30): mais 35 exploradores no ar: 505 no CMS (meta de 500 cumprida). Mini-mapa v160, cat-16.
 - EM PRODUCAO: 10 parques (Jau, Ilha Grande do rio Parana, Saint-Hilaire/Lange, Pau Brasil, Serra das Confusoes e cinco dos EUA).
+- FEITO (1/1, 11h35): mais 10 parques nacionais (5 do Brasil, 5 dos EUA), 36 guias vizinhos ligados a eles, atlas 1.0.48, gp-complemento 1.0.3 (fotos dos perfis novos). Em producao: lotes BR5 e EUA5.

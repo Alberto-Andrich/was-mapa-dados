@@ -7,6 +7,16 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Widget de atualizações (19/12/2026):** cada linha daqui vira um item de `atualizacoes/atualizacoes.json`, lido pelo widget "Atualizações WAS" no iPhone do Alberto (workflow "Registro de atualizações", sozinho a cada push deste arquivo). Para sair bem no widget: comece a linha com `- DD/MM HHhMM · Seção · `, ponha logo depois uma frase curta e clara sobre o que mudou, diga "espelho publicado" quando publicar e inclua o endereço da página (/explorers/slug).
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 01/01 · Destinos · Jaú · /destinations/jau-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Ilha Grande (PR/MS) · /destinations/ilha-grande-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Saint-Hilaire/Lange · /destinations/saint-hilaire-lange-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Pau Brasil · /destinations/pau-brasil-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Serra das Confusões · /destinations/serra-das-confusoes-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · White Sands · /destinations/white-sands-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Petrified Forest · /destinations/petrified-forest-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Great Sand Dunes · /destinations/great-sand-dunes-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Lassen Volcanic · /destinations/lassen-volcanic-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Big Bend · /destinations/big-bend-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
 - 01/01 · Grandes exploradores · Eugenie Clark · /explorers/eugenie-clark · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
 - 01/01 · Grandes exploradores · Anna Mani · /explorers/anna-mani · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
 - 01/01 · Grandes exploradores · Wangari Maathai · /explorers/wangari-maathai · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
