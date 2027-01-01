@@ -1,10 +1,10 @@
 {
- "at": "2027-01-01T05:02:40Z",
+ "at": "2027-01-01T06:06:14Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2027-01-01": 41,
+  "2027-01-01": 75,
   "2026-12-31": 17,
   "2026-12-30": 0,
   "2026-12-29": 32,
@@ -20,6 +20,278 @@
   "2026-12-19": 86
  },
  "itens": [
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Gil Eanes",
+   "link": "https://was-mirror.webflow.io/explorers/gil-eanes",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "René Caillié",
+   "link": "https://was-mirror.webflow.io/explorers/rene-caillie",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Ludwig Leichhardt",
+   "link": "https://was-mirror.webflow.io/explorers/ludwig-leichhardt",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Maria Graham",
+   "link": "https://was-mirror.webflow.io/explorers/maria-graham",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Johann Baptist von Spix",
+   "link": "https://was-mirror.webflow.io/explorers/johann-baptist-von-spix",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Auguste de Saint-Hilaire",
+   "link": "https://was-mirror.webflow.io/explorers/auguste-de-saint-hilaire",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Johann Ludwig Burckhardt",
+   "link": "https://was-mirror.webflow.io/explorers/johann-ludwig-burckhardt",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Hester Stanhope",
+   "link": "https://was-mirror.webflow.io/explorers/hester-stanhope",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Alexine Tinne",
+   "link": "https://was-mirror.webflow.io/explorers/alexine-tinne",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Píteas",
+   "link": "https://was-mirror.webflow.io/explorers/pytheas",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "O enviado que todo mundo mandava embora",
+   "link": "https://was-mirror.webflow.io/mishaps/wenamun-stolen-gold",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "Seis tentativas para atravessar um mar",
+   "link": "https://was-mirror.webflow.io/mishaps/ganjin-six-tries-to-japan",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "A peregrina que ninguém queria na mesa",
+   "link": "https://was-mirror.webflow.io/mishaps/margery-kempe-ditched-pilgrim",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "O astrônomo preso como pirata no Recife",
+   "link": "https://was-mirror.webflow.io/mishaps/halley-pirate-in-recife",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "Chegaram a Macau e passaram por cima",
+   "link": "https://was-mirror.webflow.io/mishaps/patria-overflew-macau",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "A bola de aço que voltou cheia d’água",
+   "link": "https://was-mirror.webflow.io/mishaps/beebe-flooded-bathysphere",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "Sem escova, com a nave virada para o lado errado",
+   "link": "https://was-mirror.webflow.io/mishaps/tereshkova-wrong-way-home",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "Raio na subida, martelada na câmera",
+   "link": "https://was-mirror.webflow.io/mishaps/apollo-12-lightning-and-hammer",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "Puxada pelos tornozelos para fora da avalanche",
+   "link": "https://was-mirror.webflow.io/mishaps/tabei-avalanche-by-the-ankles",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Biblioteca",
+   "titulo": "Relato de un náufrago",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/relato-de-un-naufrago",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Biblioteca",
+   "titulo": "Los cuarenta bramadores",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/los-cuarenta-bramadores",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Biblioteca",
+   "titulo": "O turista aprendiz",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/o-turista-aprendiz",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Biblioteca",
+   "titulo": "Rondônia",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/rondonia",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Biblioteca",
+   "titulo": "In Search of Flowers of the Amazon Forests",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/in-search-of-flowers-of-the-amazon-forests",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Biblioteca",
+   "titulo": "Unbowed",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/unbowed",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Biblioteca",
+   "titulo": "Oku no Hosomichi",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/oku-no-hosomichi",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Biblioteca",
+   "titulo": "Gorillas in the Mist",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/gorillas-in-the-mist",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Biblioteca",
+   "titulo": "Tracks",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/tracks",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Biblioteca",
+   "titulo": "Hidden Figures",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/hidden-figures",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Biblioteca",
+   "titulo": "Voyage d’une Parisienne à Lhassa",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/voyage-dune-parisienne-a-lhassa",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Biblioteca",
+   "titulo": "The Coldest March",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/the-coldest-march",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Biblioteca",
+   "titulo": "Les Conquérants de l’inutile",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/les-conquerants-de-linutile",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Biblioteca",
+   "titulo": "The Right Stuff",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/the-right-stuff",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Ida Pfeiffer, o ataque em Petrópolis",
+   "link": "https://was-mirror.webflow.io/explorers/ida-pfeiffer",
+   "publicado": false
+  },
   {
    "t": "2027-01-01T12:00-03:00",
    "hora": false,
@@ -66,278 +338,6 @@
    "secao": "Perrengues",
    "titulo": "Ela viu a praia subir, e ele duvidou",
    "link": "https://was-mirror.webflow.io/mishaps/maria-graham-raised-beach",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "Sabão no tanque, malária na ilha",
-   "link": "https://was-mirror.webflow.io/mishaps/jahu-soap-in-the-tank",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "A corrida que Nellie Bly não sabia que corria",
-   "link": "https://was-mirror.webflow.io/mishaps/nellie-bly-race-time",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "O homem que perdeu 25 dias numa caverna",
-   "link": "https://was-mirror.webflow.io/mishaps/siffre-lost-days",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "A barba virou um bloco de gelo",
-   "link": "https://was-mirror.webflow.io/mishaps/ibn-fadlan-frozen-beard",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Passo Dyatlov",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/dyatlov-pass-1959",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Joshua Slocum",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/joshua-slocum-1909",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Saint-Exupéry",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/saint-exupery-1944",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Everett Ruess",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/everett-ruess-1934",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Michael Rockefeller",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/michael-rockefeller-1961",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Peng Jiamu",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/peng-jiamu-lop-nur-1980",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Ilhas Flannan",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/flannan-isles-lighthouse-1900",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Onde está o túmulo de John Franklin?",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/franklin-grave",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Waratah",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/ss-waratah-1909",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Le Griffon",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/le-griffon-1679",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Guanahani",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/columbus-guanahani-1492",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "O corpo de Fernão de Magalhães",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/magellan-body-mactan",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Dom Sebastião",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/king-sebastian-tomb",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "O túmulo de Gengis Khan",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/genghis-khan-tomb",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "O túmulo de Cleópatra e Marco Antônio",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/cleopatra-antony-tomb",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Onde está o túmulo de Alexandre, o Grande?",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/alexander-great-tomb",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Onde ficava a terra de Punt?",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/land-of-punt",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Para que serviam as linhas de Nazca?",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/nazca-lines-purpose",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Pedra Furada",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/pedra-furada-first-americans",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Planície dos Jarros",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/plain-of-jars",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "As esferas de pedra da Costa Rica",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/costa-rica-stone-spheres",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "O manuscrito Voynich",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/voynich-manuscript",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "A escrita do Indo",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/indus-script",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Quipus",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/inca-khipu",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Tunguska, 1908",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/tunguska-1908",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Onde nascem os tubarões-baleia?",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/whale-shark-nurseries",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "O telescópio que perdeu o foco no eclipse",
-   "link": "https://was-mirror.webflow.io/mishaps/sobral-eclipse-focus",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "Mirou Paris, pousou no pasto",
-   "link": "https://was-mirror.webflow.io/mishaps/earhart-culmore-pasture",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "Dois dias na corda, debaixo de raios",
-   "link": "https://was-mirror.webflow.io/mishaps/gertrude-bell-finsteraarhorn",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "A escova de dentes que consertou a estação espacial",
-   "link": "https://was-mirror.webflow.io/mishaps/toothbrush-space-station",
    "publicado": false
   }
  ]
