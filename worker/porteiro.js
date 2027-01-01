@@ -473,7 +473,7 @@ const SCRIPTS_NOVOS = [['mini-mapa-reportagens-v8.js', 'mini-mapa-reportagens-v9
   ['bib-complemento-1.0.5.js', 'bib-complemento-1.0.6.js', 'sha384-mAPBRXole/BVKiyQgWuHb70J6T6SMtYu5WObXUhOTUNo+8wJArAqiSGh3uwIsAfL'],
   ['menu-3.88.js', 'menu-3.95.js', ''],
   ['home-registrados-1.0.2.js', 'home-registrados-1.0.3.js', 'sha384-JpqCUcjjnRgua7yiKSgJWr6Y95ufUnVF39ejgPpztUTAeXhy6ZEyBHyEh3+EKMUL'],
-  ['destinos-atlas-1.0.44.js', 'destinos-atlas-1.0.45.js', ''],
+  ['destinos-atlas-1.0.44.js', 'destinos-atlas-1.0.47.js', ''],
   ['recordes-1.0.3.js', 'recordes-1.0.5.js', 'sha384-slH+EvTENxCRjHb1SNogbpU2Rx1oVOeSV0hHCTZnUkEI9arYE9EsHdGutwbdF25s'],
   ['gehomerodizio5-2.2.0.js', 'gehomerodizio5-2.3.1.js', 'sha384-kaB/s06KHhIUUEd2r+72EatmM9v7an8rjk3WhJImC/RmlNEh2hpxXadum4LiC0mp'],
   ['rodizio-capas-2.6.0.js', 'rodizio-capas-2.7.0.js', ''],

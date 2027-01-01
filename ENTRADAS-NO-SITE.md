@@ -7,6 +7,38 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Widget de atualizações (19/12/2026):** cada linha daqui vira um item de `atualizacoes/atualizacoes.json`, lido pelo widget "Atualizações WAS" no iPhone do Alberto (workflow "Registro de atualizações", sozinho a cada push deste arquivo). Para sair bem no widget: comece a linha com `- DD/MM HHhMM · Seção · `, ponha logo depois uma frase curta e clara sobre o que mudou, diga "espelho publicado" quando publicar e inclua o endereço da página (/explorers/slug).
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 01/01 09h46 · Grandes reportagens · Everest sem oxigênio: quem repetiu Messner e Habeler · /world/everest-without-oxygen · página nova, 4 línguas
+- 01/01 09h46 · Grandes reportagens · Conservar não é preservar: seis palavras que a gente confunde · /world/conservation-and-preservation · página nova, 4 línguas
+- 01/01 · Destinos · Serra da Bocaina · /destinations/serra-da-bocaina-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Restinga de Jurubatiba · /destinations/restinga-de-jurubatiba-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Ubajara · /destinations/ubajara-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Parque Nacional de Brasília · /destinations/brasilia-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Campos Gerais · /destinations/campos-gerais-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Acadia · /destinations/acadia-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Joshua Tree · /destinations/joshua-tree-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Monte Rainier · /destinations/mount-rainier-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Redwood · /destinations/redwood-national-and-state-parks · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Crater Lake · /destinations/crater-lake-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · São Joaquim · /destinations/sao-joaquim-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Monte Pascoal · /destinations/monte-pascoal-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Serra Geral · /destinations/serra-geral-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Sete Cidades · /destinations/sete-cidades-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Superagui · /destinations/superagui-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Ocmulgee Mounds · /destinations/ocmulgee-mounds-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Chiricahua · /destinations/chiricahua-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Glacier Bay · /destinations/glacier-bay-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Haleakalā · /destinations/haleakala-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Capitol Reef · /destinations/capitol-reef-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Shenandoah · /destinations/shenandoah-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Badlands · /destinations/badlands-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Saguaro · /destinations/saguaro-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Katmai · /destinations/katmai-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Fiordes de Kenai · /destinations/kenai-fjords-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Serra da Bodoquena · /destinations/serra-da-bodoquena-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Catimbau · /destinations/catimbau-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Chapada das Mesas · /destinations/chapada-das-mesas-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Lagoa do Peixe · /destinations/lagoa-do-peixe-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Serra de Itabaiana · /destinations/serra-de-itabaiana-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
 - 01/01 · Grandes exploradores · Babu Chiri Sherpa · /explorers/babu-chiri-sherpa · perfil novo, 4 línguas; já em: mini-mapa v158, guias, categorias (cat-15), mapa dos exploradores, ligador
 - 01/01 · Grandes exploradores · Darcy Ribeiro · /explorers/darcy-ribeiro · perfil novo, 4 línguas; já em: mini-mapa v158, categorias (cat-15), mapa dos exploradores, linha do tempo, Neste dia, ligador
 - 01/01 · Grandes exploradores · Egéria · /explorers/egeria · perfil novo, 4 línguas; já em: mini-mapa v158, guias, categorias (cat-15), mapa dos exploradores, ligador
