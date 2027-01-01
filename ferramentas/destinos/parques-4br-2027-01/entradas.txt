@@ -1,0 +1,4 @@
+- 01/01 · Destinos · Ilhas dos Currais · /destinations/ilhas-dos-currais-marine-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Nascentes do Rio Parnaíba · /destinations/nascentes-do-rio-parnaiba-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Boqueirão da Onça · /destinations/boqueirao-da-onca-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Serra das Lontras · /destinations/serra-das-lontras-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
