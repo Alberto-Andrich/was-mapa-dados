@@ -79,8 +79,8 @@ export const linguaDoPais = (pais, al = '') => Object.hasOwn(DUAS, pais) ? doApa
 // Páginas que o índice da busca só achou em português: ficam sem hreflang até alguém conferir as outras línguas. Conferida: tirar o nome daqui.
 const SO_PT = /^\/historias\/(?:de-volta-as-origens-da-terra|nos-trilhos-da-vida|onca-pintada)$/;
 // 1/1/2027, pedidos do Alberto (18h15 e 18h28): imagem de compartilhamento que toma o lugar da que está no Webflow
-const B_OG = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/', CAPAS_OG = { '/contact/mailing-list': B_OG + 'newsletter/og-newsletter-1.0.0.jpg', '/world/conservation-and-preservation': B_OG + 'reportagens/conservar-preservar/og-1.0.1.jpg' };
-const CSS_NOVOS = [['conservar-preservar-1.0.0.css', 'conservar-preservar-1.0.1.css'], ['everest-sem-oxigenio-1.0.0.css', 'everest-sem-oxigenio-1.0.1.css']]; // capa nova de Conservar; cumes inteiros no Everest
+const B_OG = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/', CAPAS_OG = { '/world/where-is-the-end-of-the-world': B_OG + 'reportagens/fim-do-mundo/og-1.0.4.jpg', '/contact/mailing-list': B_OG + 'newsletter/og-newsletter-1.0.0.jpg', '/world/conservation-and-preservation': B_OG + 'reportagens/conservar-preservar/og-1.0.1.jpg' };
+const CSS_NOVOS = [['fim-do-mundo-1.0.3.css', 'fim-do-mundo-1.0.4.css'], ['conservar-preservar-1.0.0.css', 'conservar-preservar-1.0.1.css'], ['everest-sem-oxigenio-1.0.0.css', 'everest-sem-oxigenio-1.0.1.css']]; // capa nova de Conservar; cumes inteiros no Everest
 const capaOg = url => CAPAS_OG[url.pathname.replace(/^\/(?:en|es|fr)(?=\/)/, '').replace(/\/+$/, '')];
 const FOTO_PADRAO = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/home/mapa-capa-v2-og-1200.jpg'; // página sem foto de compartilhamento
 const CAPA_GALERIA = { 'leonardo-papini': 'https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/lp-02-arco-iris-na-trindade-1600.webp', 'thistlegorm': 'https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp' }; // 27/12/2026: galerias sem campo de imagem no CMS
@@ -486,7 +486,7 @@ const SCRIPTS_NOVOS = [['mini-mapa-reportagens-v8.js', 'mini-mapa-reportagens-v9
   ['destinos-atlas-1.0.44.js', 'destinos-atlas-1.0.54.js', ''],
   ['recordes-1.0.3.js', 'recordes-1.0.5.js', 'sha384-slH+EvTENxCRjHb1SNogbpU2Rx1oVOeSV0hHCTZnUkEI9arYE9EsHdGutwbdF25s'],
   ['gehomerodizio5-2.2.0.js', 'gehomerodizio5-2.3.1.js', 'sha384-kaB/s06KHhIUUEd2r+72EatmM9v7an8rjk3WhJImC/RmlNEh2hpxXadum4LiC0mp'],
-  ['rodizio-capas-2.6.0.js', 'rodizio-capas-2.8.2.js', ''],
+  ['rodizio-capas-2.6.0.js', 'rodizio-capas-2.8.3.js', ''],
   ['radar-home-1.0.15.js', 'radar-home-1.0.17.js', 'sha384-/yZ5bJiSiZsAEPUKQoRZZn4Y7ydsEaAv9aoB/WEPcizEPYGaQE2dYpSMGate6h0y']];
 const TROCA_SCRIPT = { element(e) { const v = e.getAttribute('src') || ''; for (const [de, para, i] of SCRIPTS_NOVOS) if (v.includes(de)) { e.setAttribute('src', v.replace(de, para)); if (e.getAttribute('integrity')) e.setAttribute('integrity', i); } } };
 const TIRA_PERFIL = { element(e) { const d = perfilFora(e.getAttribute('href')); if (!d) return; if (d.includes('/aventureiros-e-exploradores/')) e.setAttribute('href', d); else if (/card-link|btn/.test(e.getAttribute('class') || '')) e.remove(); else e.removeAndKeepContent(); } };
