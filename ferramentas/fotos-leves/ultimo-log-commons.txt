@@ -1,8 +1,20 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 4411 erros: 0
-lista: 2409; faltam: 2
+novas: 0 prontas: 4413 erros: 0
+lista: 2421; faltam: 14
+ok _Les_Eclaireurs__Lighthouse_in_the_Beagle_Channel__552532929-f8c76bdc (1920, 1280)
+ok Amanecer_en_tongakiri_donde_se_encuentran_los_15_majestuosos-a16fb33b (1920, 960)
+ok Amanecer_en_tongakiri__isla_de_pascua__2_-8eba5639 (1920, 949)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
+ok Farol_Les__claireurs-c809df7 (1920, 1440)
+ok Greenland_scoresby-sydkapp_hg-dd784d8c (1920, 1440)
+ok Hills__46850905162_-b9930d6c (1920, 1080)
+ok Inaccessible_Island__March_14__2024-5d749a9e (1920, 636)
+ok Ittoqqortoormiit_houses-43986eda (1920, 1440)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-novas: 0 prontas: 4411 erros: 2
+ok Minor_variations_-_Ittoqqortoormiit-57e52175 (1920, 1080)
+ok Panorama_of_Tristan_da_Cunha__bright_sunny_day-c2fcb6d1 (1920, 441)
+ok Settlement_on_Tristan__7089086383_-5f3d13c3 (1920, 421)
+ok Ushuaia_aerial_panorama-c5c68a19 (1920, 1041)
+novas: 12 prontas: 4425 erros: 2
