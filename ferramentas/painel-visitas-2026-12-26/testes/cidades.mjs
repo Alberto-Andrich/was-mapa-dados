@@ -57,7 +57,7 @@ await vai(m, '/', gente(), BH); await dorme(6500); d = await le(m, c); ok(d.tota
 const { chromium } = createRequire('/opt/npm-tools/node_modules/')('playwright'), b = await chromium.launch(), HTML = fs.readFileSync(AQUI + '/../painel.html', 'utf8');
 const abre = async (w, h, tema, dados) => { const x = await b.newContext({ viewport: { width: w, height: h }, colorScheme: tema, deviceScaleFactor: w < 500 ? 2 : 1, timezoneId: 'America/Sao_Paulo' }), p = await x.newPage(), er = []; p.on('pageerror', e => er.push(e.message)); p.on('console', q => q.type() === 'error' && er.push(q.text()));
   await x.route('**/*', r => r.request().url().includes('dados.json') ? r.fulfill({ json: dados }) : r.fulfill({ contentType: 'text/html; charset=utf-8', body: dados ? HTML.replace('data-modo="exemplo"', 'data-modo="real"') : HTML }));
-  await p.goto(W + '/porta/painel'); await p.waitForSelector('#nums b'); await p.waitForTimeout(200); return { p, er, fim: () => x.close() }; };
+  await p.goto(W + '/porta/painel'); await p.waitForSelector('#nums b'); if (dados) await p.click('[data-so=todas]'); await p.waitForTimeout(200); return { p, er, fim: () => x.close() }; };
 const caixa = p => p.locator('#l-cidade').innerText();
 let q = await abre(390, 844, 'light', comMau), txt = await caixa(q.p);
 ok(txt.includes('<img src=x') && await q.p.evaluate(() => !window.furou && !document.querySelector('#l-cidade img, #l-cidade script') && document.documentElement.scrollWidth <= innerWidth), 'na tela o texto malicioso aparece como texto, não executa e não estoura a largura');

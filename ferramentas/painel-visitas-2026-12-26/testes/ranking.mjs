@@ -28,16 +28,16 @@ const soma = (q, agora) => o.soma({ h: [[Math.floor(agora / 3600000), 'pagina', 
 soma(1, AGORA + 20000); leituras = []; let d = o.dados('', AGORA + 20000);
 ok(nn(d, 'dia') === 10 && nn(d, 'tudo') === 9 && leituras.length === 1, 'antes de 60 s os períodos longos não são refeitos; o dia é');
 leituras = []; d = o.dados('', AGORA + 61000); const corte = Math.floor(AGORA / 3600000) - 1;
-ok(nn(d, 'd7') === 10 && nn(d, 'd30') === 10 && nn(d, 'tudo') === 10 && leituras.length === 4 && leituras.slice(1).every(a => a[0] === corte), 'depois de 60 s são refeitos, lendo de novo só as últimas horas');
+ok(nn(d, 'd7') === 10 && nn(d, 'd30') === 10 && nn(d, 'tudo') === 10 && leituras.length === 4 && leituras.filter(a => a[0] === corte).length === 3, 'depois de 60 s são refeitos, lendo de novo só as últimas horas');
 let t = AGORA; for (let i = 1; i <= 40; i++) { t += 3600000 * 1.4; o.soma({ h: [[Math.floor(t / 3600000), 'pagina', '/p' + i % 7, i], [Math.floor(t / 3600000) - 1, 'pagina', '/news-now', 2]] }, t); const a = o.dados('', t).ranking, b = novo().dados('', t).ranking; assert.deepEqual(a, b); }
 ok(true, '56 horas de contas, virando 2 meias-noites e com hora atrasada: a soma guardada é sempre igual à soma feita do zero');
 for (let i = 0; i < 120; i++) sql.exec('INSERT INTO horas(hora,dim,chave,n) VALUES(?,?,?,?)', Math.floor(t / 3600000), 'pagina', '/x/' + i, 100 + i); t += 61000;
 r = novo().dados('', t).ranking; ok(r.dia.itens.length === 50 && r.tudo.itens.length === 50 && r.dia.quantos > 120 && r.dia.itens[0].n >= r.dia.itens[49].n, 'no máximo 50 páginas; o total de páginas diferentes continua certo');
-ok(JSON.parse(antes).every(x => { const y = db.prepare('SELECT n FROM horas WHERE hora=? AND dim=? AND chave=?').get(x.hora, x.dim, x.chave); return y && y.n >= x.n; }) && db.prepare("SELECT COUNT(*) c FROM sqlite_master WHERE type='table'").get().c === 4, 'nenhum número antigo sumiu e nenhuma tabela nova');
+ok(JSON.parse(antes).every(x => { const y = db.prepare('SELECT n FROM horas WHERE hora=? AND dim=? AND chave=?').get(x.hora, x.dim, x.chave); return y && y.n >= x.n; }) && db.prepare("SELECT COUNT(*) c FROM sqlite_master WHERE type='table'").get().c === 5, 'nenhum número antigo sumiu; só a tabela vistos é nova (1/1/2027)');
 
 /* 2. o Worker inteiro no simulador */
 const CHAVE = crypto.randomBytes(12).toString('hex'), SENHA = crypto.randomBytes(12).toString('hex'), HASH = crypto.createHash('sha256').update(CHAVE).digest('hex');
-const prepara = (f, aberto) => { let c = fs.readFileSync(f, 'utf8').replace(/HASH = "[0-9a-f]{64}"/, `HASH = "${HASH}"`); const re = /ABERTURA = Date\.UTC\(2026, 11, 31, 23, 59, 0\)/; assert(re.test(c)); return aberto ? c.replace(re, 'ABERTURA = 1') : c; };
+const prepara = (f, aberto) => { let c = fs.readFileSync(f, 'utf8').replace(/HASH = "[0-9a-f]{64}"/, `HASH = "${HASH}"`); const re = /ABERTURA = Date\.UTC\(2026, 11, 31, 23, 59, 0\)/; assert(re.test(c)); return c.replace(re, aberto ? 'ABERTURA = 1' : 'ABERTURA = 9e12'); };
 const NOMES = fs.readFileSync(AQUI + '/../../../v1/painel/nomes-1.0.0.json', 'utf8'), pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'cofre-'));
 const sobe = script => new Miniflare({ modules: true, script, compatibilityDate: '2026-08-01', cf: false, durableObjects: { CONTAS: { className: 'ContagemWAS', useSQLite: true } }, durableObjectsPersist: pasta, serviceBindings: { ASSETS: q => new URL(q.url).pathname === '/v1/painel/nomes-1.0.0.json' ? new Resp(NOMES, { headers: { 'content-type': 'application/json' } }) : new Resp('x', { status: 404 }) },
   outboundService: () => new Resp('<!doctype html><html><head></head><body>Oi</body></html>', { headers: { 'content-type': 'text/html' } }) });
@@ -52,6 +52,7 @@ ok(velho.total.paginas === 3 && vazio.total.paginas === 3 && vazio.desde === vel
 let q = await vai(m, '/porta/painel/dados.json'); ok(q.status === 401 && !(await q.text()).includes('ranking'), 'sem sessão: 401, sem ranking'); await m.dispose();
 m = sobe(prepara(T + '/pacote/index.js', true));
 await vai(m, '/world/expeditions'); await vai(m, '/en/world/expeditions/'); await vai(m, '/fr'); await vai(m, '/Pagina%20Estranha'); await vai(m, '/world/expeditions', gente({ cookie: 'was_porta=x' })); await vai(m, '/world/expeditions', gente({ 'user-agent': 'Googlebot/2.1' }));
+for (const p of ['/world/expeditions', '/en/world/expeditions/', '/Pagina%20Estranha']) await vai(m, '/porta/visto', gente({ origin: W, 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'no-cors', 'sec-fetch-dest': 'empty' }), { method: 'POST', body: 'p=' + encodeURIComponent(p) }); // 1/1/2027: confirmadas
 await dorme(1500); d = await le();
 ok(curto(d.ranking.tudo) === '/world/expeditions=2 /=1' && d.ranking.tudo.fora === 1 && d.ranking.tudo.espera === 3 && d.total.equipe === 1, 'portal aberto: línguas somadas; equipe e robô fora do ranking');
 q = await vai(m, '/v1/painel/nomes-1.0.0.json', gente({ 'sec-fetch-dest': 'empty' })); ok(q.status === 200 && (await q.json())['/world/expeditions'].startsWith('Expedições'), 'o arquivo de nomes sai no próprio domínio oficial');
@@ -64,7 +65,7 @@ const abre = async (w, tema, dados, nomes = NOMES) => { const h = w < 500 ? 844 
   await p.goto(W + '/porta/painel'); await p.waitForSelector('#nums b'); await p.waitForTimeout(250); return { p, er, x, foto: async f => { if (!FOTOS) return; await p.screenshot({ path: `${FOTOS}/${f}-inteiro.png`, fullPage: true }); await p.locator('#ranking').screenshot({ path: `${FOTOS}/${f}-ranking.png` }); } }; };
 const L = x => x.p.locator('#l-pagina li'), txt = x => x.p.locator('#ranking').innerText();
 const medir = () => { // sobra lateral, alvos de toque e contraste de cada texto do bloco
-  const lum = c => { const v = c.match(/[\d.]+/g).slice(0, 3).map(x => (x /= 255) <= .03928 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4); return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; }, fundo = e => { for (; e; e = e.parentElement) { const c = getComputedStyle(e).backgroundColor; if (!/, 0\)$/.test(c)) return c; } };
+  const lum = c => { const v = c.match(/[\d.]+/g).slice(0, 3).map(x => (x /= 255) <= .03928 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4); return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; }, fundo = e => { for (; e; e = e.parentElement) { const c = getComputedStyle(e).backgroundColor; if (!/^rgba.*, 0\)$/.test(c)) return c; } };
   let pior = 99; const R = document.getElementById('ranking'); for (const e of R.querySelectorAll('*')) if (e.offsetParent && [...e.childNodes].some(x => x.nodeType === 3 && x.data.trim())) { const a = lum(getComputedStyle(e).color), z = lum(fundo(e)); pior = Math.min(pior, (Math.max(a, z) + .05) / (Math.min(a, z) + .05)); }
   return { sobra: document.documentElement.scrollWidth - innerWidth, alvo: Math.min(...[...R.querySelectorAll('a,button')].filter(e => e.offsetParent).map(e => e.getBoundingClientRect().height)), pior }; };
 let piorC = 99, menor = 99;
@@ -75,6 +76,7 @@ for (const w of [320, 390, 820, 1440]) for (const tema of ['light', 'dark']) {
   await s.p.click('[data-per=tudo]'); assert((await txt(s)).includes('Desde 27/12/2026')); await s.p.click('#r-mais'); assert(await L(s).count() === 30); await s.p.click('#r-mais'); assert(await L(s).count() === 50 && (await txt(s)).includes('Mostrar só as 10')); assert((await s.p.evaluate(medir)).sobra <= 0); if (w === 1440 || w === 390) await s.foto(nome + '-50'); await s.p.click('#r-mais'); assert(await L(s).count() === 10);
   await s.p.click('[data-per=dia]'); await s.p.click('[data-dia=ontem]'); assert((await txt(s)).includes('Ontem') && (await txt(s)).includes('ainda não estava aberto')); assert.deepEqual(s.er, []); await s.x.close(); }
 ok(true, `exemplo em 320, 390, 820 e 1440 px, claro e escuro: 4 períodos, 10, 30 e 50 páginas, sem sobra lateral; menor contraste ${piorC.toFixed(1)}; menor alvo ${menor} px`);
+Object.assign(vazio, { agora: Date.UTC(2026, 11, 30, 15), hoje: '2026-12-30', dia: '2026-12-30' }); // como era antes da abertura
 for (const w of [390, 1440]) for (const tema of ['light', 'dark']) { const s = await abre(w, tema, vazio), z = await txt(s), v = await s.p.evaluate(medir); assert(/começa a encher na abertura do portal/.test(z) && z.includes('Página de espera: 3 aberturas') && !(await s.p.locator('#r-mais').isVisible()) && v.sobra <= 0 && v.pior >= 4.5, z); assert.deepEqual(s.er, []); await s.foto(`real-vazio-${w}-${tema === 'light' ? 'claro' : 'escuro'}`); await s.x.close(); }
 ok(true, 'dados de verdade antes da abertura: frase explicando e página de espera à parte');
 let s = await abre(390, 'light', d); const a = L(s).first().locator('a');

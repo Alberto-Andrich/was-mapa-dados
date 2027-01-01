@@ -2,8 +2,8 @@
    Regras: (1) a página sai primeiro; a conta é feita depois, por trás, e qualquer falha aqui é engolida; (2) nada de IP, cookie, identificador ou
    endereço completo: só somas por hora; (3) robôs, equipe e gente em contas separadas. Desligar: LIGADA = false. */
 export const LIGADA = true;
-export const PAINEL = '/porta/painel', INSCRITO = '/porta/inscrito';
-const LOTE_MS = 1000, MAX_CHAVES = 400, PRAZO_MS = 5000, DESCANSO_MS = 60000;
+export const PAINEL = '/porta/painel', INSCRITO = '/porta/inscrito', VISTO = '/porta/visto';
+const LOTE_MS = 1000, MAX_CHAVES = 400, PRAZO_MS = 5000, DESCANSO_MS = 60000, MAX_VISTO_MIN = 600;
 
 const FALSO_ROBO = /Telegram-Android|\bCUBOT/gi; // navegador de dentro do Telegram e celulares Cubot são gente
 const ROBO = /bot\b|bot\/|crawl|spider|slurp|facebookexternalhit|facebookcatalog|meta-external|whatsapp|telegram|preview|embedly|lighthouse|Google-InspectionTool|GoogleOther|Google-CloudVertexBot|(?:ChatGPT|Claude|Perplexity)-User|anthropic-ai|cohere-ai|Bytespider|Diffbot|Omgili|curl\/|wget|python|aiohttp|httpx|scrapy|go-http|java\/|okhttp|axios|node-fetch|undici|libwww|headless|phantom|puppeteer|playwright|selenium|postman|uptime|pingdom|statuscake|gtmetrix|pagespeed|scanner|monitor/i;
@@ -12,6 +12,18 @@ const NOMES = [[/Googlebot|Google-InspectionTool|GoogleOther|AdsBot|Mediapartner
   [/ahrefs|semrush|mj12|dotbot|dataforseo|blexbot/i, 'Ferramentas de SEO'], [/uptime|pingdom|statuscake|gtmetrix|pagespeed|lighthouse|monitor/i, 'Testes e monitores'], [/curl|wget|python|aiohttp|httpx|scrapy|go-http|java\/|okhttp|axios|node-fetch|undici|libwww|headless|phantom|puppeteer|playwright|selenium|postman/i, 'Programas e scripts']];
 // redes de servidores alugados: gente comum não navega dali. Fora da lista, de propósito: Cloudflare, Akamai e Fastly (Retransmissão Privada da Apple) e Google (VPN de celulares).
 const SERVIDOR = /amazon|\baws\b|hetzner|\bovh|digitalocean|contabo|alibaba|tencent|huawei cloud|oracle|scaleway|vultr|choopa|leaseweb|microsoft|hostinger|ionos|godaddy/i;
+
+// 1/1/2027: nome curto de quem se declara robô e não está na lista acima ("Outros"). Só letras, números, ponto e hífen, até 30; nunca o texto inteiro do navegador.
+// Endereços, e-mails e números de IP saem antes; números de versão ou de série no fim também.
+const COMUM = /^(mozilla|applewebkit|khtml|like|gecko|chrome|chromium|safari|firefox|version|mobile|compatible|windows|nt|win64|x64|wow64|linux|x11|android|macintosh|intel|mac|os|cpu|iphone|ipad|edg|opr|bot|crawler|spider|robot|crawl|preview|scanner|monitor|http|https|www|the|a|for|and|by|from|u|build|rv|trident|msie|en-us)$/i;
+export function nomeCurto(ua) {
+  const t = String(ua || '').slice(0, 500).replace(/\S*@\S*|\+?https?:\S*|\bwww\.\S*|\d{1,3}(?:\.\d{1,3}){3}/gi, ' ');
+  const limpa = s => s.replace(/[-.]?v?\d[\d.]*$/i, '').slice(0, 30).replace(/^[-.]+|[-.]+$/g, '');
+  const serve = s => s.length >= 2 && /^[A-Za-z]/.test(s) && !COMUM.test(s) && !/\d{5}|[0-9a-f]{12}/i.test(s);
+  const l = (t.match(/[A-Za-z0-9.-]+/g) || []).slice(0, 80).map(limpa).filter(serve);
+  return l.find(s => /bot|crawl|spider|scan|monitor|preview|fetch/i.test(s)) || l[0] || 'sem-nome';
+}
+const dimsRobo = (nome, req) => [['total', 'robo'], ['robo', nome], ...(nome === 'Outros' ? [['outro', nomeCurto(req.headers.get('user-agent'))]] : [])];
 
 export function quem(req) {
   const h = n => req.headers.get(n) || '', ua = h('user-agent');
@@ -60,20 +72,21 @@ export function cidadeDe(cf) {
 
 /* ---- fila na memória: os pedidos de cada segundo viram um envio só ---- */
 let fila = null, falhas = 0, parada = 0, perdidas = 0;
-const nova = () => ({ desde: 0, h: new Map(), m: new Map(), n: 0 });
+const nova = () => ({ desde: 0, h: new Map(), m: new Map(), mc: new Map(), c: 0, n: 0 }); // mc e c: só as páginas confirmadas
 const espera = ms => new Promise(r => setTimeout(r, ms));
-function poe(agora, dims, minuto) {
+function poe(agora, dims, minuto, confirmada) {
   if (!fila) fila = nova();
   const hora = Math.floor(agora / 3600000);
   for (const [d, k] of dims) { const c = hora + '\t' + d + '\t' + k; if (fila.h.has(c)) fila.h.set(c, fila.h.get(c) + 1); else if (fila.h.size < MAX_CHAVES) fila.h.set(c, 1); }
-  if (minuto) { const t = Math.floor(agora / 60000), v = fila.m.get(t) || [0, 0]; v[0]++; v[1] += minuto > 1 ? 1 : 0; fila.m.set(t, v); }
+  if (minuto) { const t = Math.floor(agora / 60000), mapa = confirmada ? fila.mc : fila.m, v = mapa.get(t) || [0, 0]; v[0]++; v[1] += minuto > 1 ? 1 : 0; mapa.set(t, v); }
+  if (confirmada) fila.c++;
   fila.n++;
 }
 const cofre = env => env.CONTAS.get(env.CONTAS.idFromName('site'), { locationHint: 'enam' });
 async function descarrega(env) {
   await espera(LOTE_MS);
   const f = fila; fila = null; if (!f || !f.n) return;
-  const corpo = JSON.stringify({ h: [...f.h].map(([c, n]) => [...c.split('\t'), n]), m: [...f.m].map(([t, v]) => [t, ...v]), perdidas });
+  const corpo = JSON.stringify({ v: 2, c: f.c, mc: [...f.mc].map(([t, v]) => [t, ...v]), h: [...f.h].map(([c, n]) => [...c.split('\t'), n]), m: [...f.m].map(([t, v]) => [t, ...v]), perdidas });
   const levadas = perdidas;
   try {
     const r = await Promise.race([cofre(env).fetch('https://cofre/soma', { method: 'POST', body: corpo }), espera(PRAZO_MS).then(() => { throw new Error('prazo'); })]);
@@ -93,14 +106,14 @@ export function contaVisita(req, url, resp, env, ctx, abertura, agora = Date.now
     if (/prefetch|prerender/i.test(h('sec-purpose') + h('purpose'))) return; // o navegador adivinhou; ninguém abriu
     const destino = h('sec-fetch-dest'); if (destino && destino !== 'document') return; // script, imagem ou quadro lendo a página
     if (!(resp.status === 200 && html) && !(resp.status === 304 && destino === 'document')) {
-      if (resp.status === 403) poe(agora, [['total', 'robo'], ['robo', quem(req)[1] || 'Outros']]);
+      if (resp.status === 403) poe(agora, dimsRobo(quem(req)[1] || 'Outros', req));
       else if (resp.status === 404 && /^text\/plain/i.test(tipo)) poe(agora, [['total', 'robo'], ['robo', 'Varredura de invasores']]);
       else return;
       return agenda(env, ctx, agora);
     }
     if (/(?:^|;\s*)was_porta=[^;]/.test(h('cookie'))) { poe(agora, [['total', 'equipe']]); return agenda(env, ctx, agora); } // quem entrou pelo link secreto
     const [tipoDe, nome] = quem(req);
-    if (tipoDe === 'robo') poe(agora, [['total', 'robo'], ['robo', nome]]);
+    if (tipoDe === 'robo') poe(agora, dimsRobo(nome, req));
     else if (tipoDe === 'suspeito') poe(agora, [['total', 'suspeito']]);
     else {
       const [lingua, pagina] = lugar(url, agora < abertura), de = deOnde(req, url), dims = [['total', 'paginas'], ['pagina', pagina], ['lingua', lingua]];
@@ -111,8 +124,26 @@ export function contaVisita(req, url, resp, env, ctx, abertura, agora = Date.now
   } catch (e) { /* a contagem nunca atrapalha a página */ }
 }
 
-/* ---- rotas do painel e do aviso de inscrição ---- */
-const ROTAS = new Set([PAINEL, PAINEL + '/', PAINEL + '/dados.json', PAINEL + '/sair', INSCRITO]);
+/* ---- 1/1/2027: visita confirmada. O navegador avisa depois de 2 segundos com a página à vista (v1/site/medicao-1.0.3.js). Robô que só baixa a página não avisa ----
+   Chega: o caminho, o nome do site de origem e a marca da campanha. Fica: só a soma por hora, nas mesmas divisões da contagem de sempre, com "c-" na frente. */
+let vistos = [0, 0];
+export async function contaVisto(req, url, env, ctx, agora = Date.now()) {
+  try {
+    if (!LIGADA || !env || !env.CONTAS || !ctx || agora < parada || quem(req)[0] !== 'gente' || /(?:^|;\s*)was_porta=[^;]/.test(req.headers.get('cookie') || '')) return;
+    if (+(req.headers.get('content-length') || 0) > 2000) return;
+    const min = Math.floor(agora / 60000); if (vistos[0] !== min) vistos = [min, 0]; if (++vistos[1] > MAX_VISTO_MIN) return; // o cofre tem o mesmo teto, somando o mundo todo
+    const corpo = await req.text(); if (corpo.length > 1500) return;
+    const f = new URLSearchParams(corpo), p = f.get('p') || '', r = f.get('r') || ''; if (p[0] !== '/') return;
+    const u = new URL(url.origin); u.pathname = p; f.delete('p'); f.delete('r'); u.search = f.toString();
+    const veio = { headers: { get: n => n === 'referer' ? (/^[a-z0-9.-]{1,100}$/i.test(r) ? 'https://' + r + '/' : '') : n === 'sec-fetch-site' ? '' : req.headers.get(n) } }; // mesma regra de origem da contagem de sempre
+    const [lingua, pagina] = lugar(u, false), de = deOnde(veio, u), dims = [['total', 'c-paginas'], ['c-pagina', pagina], ['c-lingua', lingua]];
+    if (de) { dims.push(['total', 'c-visitas'], ['c-origem', de], ['c-pais', paisDe(req.cf)], ['c-aparelho', aparelho(req.headers.get('user-agent') || '')]); const cidade = cidadeDe(req.cf); if (cidade) dims.push(['c-cidade', cidade]); }
+    poe(agora, dims, de ? 2 : 1, true); agenda(env, ctx, agora);
+  } catch (e) { /* idem */ }
+}
+
+/* ---- rotas do painel e dos avisos ---- */
+const ROTAS = new Set([PAINEL, PAINEL + '/', PAINEL + '/dados.json', PAINEL + '/sair', INSCRITO, VISTO]);
 const ATALHO = PAINEL + '/entrar/'; // 27/12/2026: um toque só. Abre o painel já reconhecendo o link secreto, no navegador em que a pessoa está
 export const ehDoPainel = url => (ROTAS.has(url.pathname) || url.pathname.startsWith(ATALHO)) && url.hostname === 'www.worldadventuresociety.org' && url.protocol === 'https:'; // sem www ou http: o porteiro leva ao endereço certo
 const SEGURO = { 'cache-control': 'private, no-store', 'x-robots-tag': 'noindex, nofollow', 'x-content-type-options': 'nosniff', 'x-frame-options': 'DENY', 'referrer-policy': 'same-origin' };
@@ -125,12 +156,17 @@ const COOKIE = 'was_painel';
 const biscoito = (v, s) => `${COOKIE}=${v}; Path=${PAINEL}; Max-Age=${s}; HttpOnly; Secure; SameSite=Lax`;
 
 // confere: a função do porteiro que confirma o link secreto. html: a página do painel. entrada: a página de senha.
-export async function painel(req, url, env, { confere, html, entrada }) {
+export async function painel(req, url, env, { confere, html, entrada, ctx }) {
   const p = url.pathname.replace(/\/$/, '');
   try {
     if (p.startsWith(ATALHO)) {
       const k = p.slice(ATALHO.length), ok = req.method === 'GET' && await confere(k);
       return new Response(null, { status: 303, headers: { ...SEGURO, 'referrer-policy': 'no-referrer', location: PAINEL, ...(ok ? { 'set-cookie': `was_porta=${k}; Path=/; Max-Age=1209600; HttpOnly; Secure; SameSite=Lax` } : {}) } });
+    }
+    if (p === VISTO) {
+      if (req.method !== 'POST') return new Response(null, { status: 405, headers: { ...SEGURO, allow: 'POST' } });
+      if (!daqui(req, url)) return new Response(null, { status: 403, headers: SEGURO });
+      await contaVisto(req, url, env, ctx); return new Response(null, { status: 204, headers: SEGURO }); // só lê o aviso; não espera o cofre
     }
     if (!env.CONTAS) return p === INSCRITO ? new Response(null, { status: 204 }) : js({ erro: 'contagem desligada' }, 503);
     const pede = (rota, corpo) => cofre(env).fetch('https://cofre/' + rota, { method: 'POST', body: JSON.stringify(corpo || {}) });

@@ -6,8 +6,8 @@
 <meta name="robots" content="noindex">
 <title>Visitas do site · WAS</title>
 <style>
-:root{color-scheme:light;--fundo:#f7f5f0;--cartao:#fff;--linha:#ddd7ca;--grade:#e8e3d8;--tinta:#1b222b;--suave:#56606b;--gente:#b90000;--robo:#257de0;--marca:#b90000;--trilho:#f0ece2;--aviso:#fff3cd;--avisot:#4a3500}
-html[data-tema="escuro"]{color-scheme:dark;--fundo:#080b0f;--cartao:#11161d;--linha:#2b333e;--grade:#222a34;--tinta:#e9ebee;--suave:#a5aeb8;--gente:#e24b4b;--robo:#338ced;--marca:#ff7b7b;--trilho:#1b222b;--aviso:#3a2d06;--avisot:#ffe08a}
+:root{color-scheme:light;--fundo:#f7f5f0;--cartao:#fff;--linha:#ddd7ca;--grade:#e8e3d8;--tinta:#1b222b;--suave:#56606b;--gente:#b90000;--robo:#257de0;--antigo:#8a8f96;--marca:#b90000;--trilho:#f0ece2;--aviso:#fff3cd;--avisot:#4a3500}
+html[data-tema="escuro"]{color-scheme:dark;--fundo:#080b0f;--cartao:#11161d;--linha:#2b333e;--grade:#222a34;--tinta:#e9ebee;--suave:#a5aeb8;--gente:#e24b4b;--robo:#338ced;--antigo:#7b8592;--marca:#ff7b7b;--trilho:#1b222b;--aviso:#3a2d06;--avisot:#ffe08a}
 *{box-sizing:border-box}
 body{margin:0;background:var(--fundo);color:var(--tinta);font:400 16px/1.45 Lato,"Helvetica Neue",Arial,sans-serif}
 button,input{font:inherit;color:inherit}
@@ -43,6 +43,14 @@ html[data-modo="real"] .exemplo,html[data-modo="real"] .selo,html[data-modo="exe
 .num span{color:var(--suave);font-size:15px;display:block}
 .num .selo{display:inline;font-size:12px;color:var(--avisot)}
 html[data-modo="real"] .num .selo{display:none}
+.num .ao strong{font-size:22px;color:var(--tinta);font-variant-numeric:tabular-nums}
+.num .velha{margin-top:6px;padding-left:10px;border-left:3px solid var(--antigo)}
+.explica{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;background:var(--cartao);border:1px solid var(--linha);border-left:4px solid var(--gente);border-radius:8px;padding:14px 20px;margin:0 0 16px}
+.explica div:first-child{flex:1 1 240px}.explica p{margin:0;max-width:80ch}.explica p+p{margin-top:6px;color:var(--suave);font-size:15px}.explica p:empty{display:none}
+.explica .periodo{margin:0}
+.chaves{display:flex;flex-wrap:wrap;gap:4px 20px;color:var(--suave);font-size:15px;margin:10px 0 0}.chaves:empty{display:none}
+.chaves span{display:inline-flex;align-items:center;gap:7px}.chaves u{flex:none;width:12px;height:12px;border-radius:2px;background:var(--gente)}.chaves .g u{background:var(--antigo)}
+.c h3{font-size:16px;margin:18px 0 0}
 .heroi{font-size:60px;line-height:1.05;font-weight:700;margin:6px 0 0}
 .svg{position:relative}
 svg{display:block;width:100%;overflow:visible}
@@ -83,10 +91,10 @@ svg .topo-b{fill:var(--tinta);stroke:var(--cartao);stroke-width:3px;paint-order:
 .vazio{color:var(--suave);margin:8px 0}
 .duas{display:flex;gap:2px;height:28px;margin:6px 0 12px}
 .duas i{display:block;min-width:3px}
-.duas i:first-child{background:var(--gente);border-radius:4px 0 0 4px}.duas i:last-child{background:var(--robo);border-radius:0 4px 4px 0}
+.duas{border-radius:4px;overflow:hidden}.duas i{background:var(--gente)}.duas .g{background:var(--antigo)}.duas .r{background:var(--robo)}
 .par{display:flex;flex-wrap:wrap;gap:8px 28px;margin:0 0 14px}
 .par div{display:grid;grid-template-columns:14px auto;gap:0 8px;align-items:center}
-.par u{width:12px;height:12px;border-radius:2px;background:var(--gente)}.par .r u{background:var(--robo)}
+.par u{width:12px;height:12px;border-radius:2px;background:var(--gente)}.par .r u{background:var(--robo)}.par .g u{background:var(--antigo)}
 .par small{grid-column:2;color:var(--suave);font-size:14px}
 .robos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 32px}
 details{margin-top:10px}
@@ -105,10 +113,11 @@ th,td{text-align:right;padding:5px 8px;border-bottom:1px solid var(--grade)}th:f
 <div class="exemplo" role="note">EXEMPLO: todos os números desta tela são inventados, só para mostrar o painel.</div>
 <main>
 <div class="filtros" role="group" aria-label="Escolher o dia"><button type="button" data-dia="hoje">Hoje</button><button type="button" data-dia="ontem">Ontem</button><button type="button" data-dia="2026-12-31">Lançamento, 31/12</button><label>Outro dia <input type="date" id="dia"></label><span class="estado" id="estado" role="status">Carregando</span></div>
+<div class="explica"><div><p><b>Visita confirmada:</b> a página ficou 2 segundos à vista no aparelho de alguém. Robô que só copia a página não confirma.</p><p id="aviso" role="status"></p></div><div class="periodo" role="group" aria-label="O que mostrar"><button type="button" data-so="conf" aria-pressed="true">Só confirmadas</button><button type="button" data-so="todas" aria-pressed="false">Todas</button></div></div>
 <div class="grade">
 <section class="c agora"><h2>Agora<span class="selo">EXEMPLO</span></h2><p class="heroi" id="cinco">0</p><p class="leg" id="cincoleg">visitas nos últimos 5 minutos</p><div class="svg" id="g-min"></div></section>
 <div class="nums" id="nums"></div>
-<section class="c"><h2><span id="t-hora">Visitas por hora</span><span class="selo">EXEMPLO</span></h2><p class="leg">Hora de Brasília. Só gente, sem robôs e sem a equipe.</p><div class="svg" id="g-hora"></div><details><summary>Ver em tabela</summary><div class="rola" id="tab-hora"></div></details></section>
+<section class="c"><h2><span id="t-hora">Visitas por hora</span><span class="selo">EXEMPLO</span></h2><p class="leg">Hora de Brasília. Sem os robôs que se identificam e sem a equipe.</p><div class="svg" id="g-hora"></div><div class="chaves" id="k-hora"></div><details><summary>Ver em tabela</summary><div class="rola" id="tab-hora"></div></details></section>
 <section class="c" id="ranking"><h2>Ranking de páginas<span class="selo">EXEMPLO</span></h2><p class="leg">As páginas mais abertas do site, nas 4 línguas juntas. Sem robôs e sem a equipe (link secreto).</p><div class="periodo" role="group" aria-label="Período do ranking"><button type="button" data-per="dia" aria-pressed="true">Hoje</button><button type="button" data-per="d7" aria-pressed="false">7 dias</button><button type="button" data-per="d30" aria-pressed="false">30 dias</button><button type="button" data-per="tudo" aria-pressed="false">Desde o início</button></div><p class="leg" id="r-leg"></p><div id="l-pagina"></div><button type="button" class="mais" id="r-mais" hidden></button><p class="discreta" id="r-fora"></p></section>
 <section class="c dupla"><h2>De onde vieram<span class="selo">EXEMPLO</span></h2><p class="leg">Visitas. O WhatsApp quase nunca se identifica e entra em “Direto”.</p><div id="l-origem"></div></section>
 <div class="dupla pilha">
@@ -117,9 +126,9 @@ th,td{text-align:right;padding:5px 8px;border-bottom:1px solid var(--grade)}th:f
 </div>
 <section class="c dupla"><h2>Países<span class="selo">EXEMPLO</span></h2><p class="leg">Visitas.</p><div id="l-pais"></div></section>
 <section class="c dupla"><h2>Cidades<span class="selo">EXEMPLO</span></h2><p class="leg">Lugar aproximado, pela rede de internet. VPN e internet do celular podem mostrar outra cidade.</p><div id="l-cidade"></div></section>
-<section class="c"><h2>Gente e robôs<span class="selo">EXEMPLO</span></h2><p class="leg">Páginas pedidas no dia. Os robôs ficam fora de todos os outros números.</p><div id="g-robo"></div></section>
-<section class="c"><h2>Últimos 14 dias<span class="selo">EXEMPLO</span></h2><p class="leg">Visitas por dia.</p><div class="svg" id="g-dias"></div><details><summary>Ver em tabela</summary><div class="rola" id="tab-dias"></div></details></section>
-<section class="c ler"><h2>Como ler</h2><p><b>Visita</b> é cada chegada de fora: alguém que digitou o endereço, tocou num link ou veio de uma busca. Quem volta mais tarde conta de novo. O painel não reconhece pessoas, por isso não diz quantas pessoas diferentes vieram.</p><p><b>Inscrições</b> são os formulários enviados com sucesso, contados na hora. A lista de nomes continua no Webflow, e é ela que vale.</p><p>O Google Analytics mostra números menores, porque só conta quem aceita os cookies.</p><p id="desde"></p></section>
+<section class="c"><h2>Gente e robôs<span class="selo">EXEMPLO</span></h2><p class="leg">Páginas pedidas no dia. Os robôs que se identificam ficam fora de todos os outros números.</p><div id="g-robo"></div></section>
+<section class="c"><h2>Últimos 14 dias<span class="selo">EXEMPLO</span></h2><p class="leg">Visitas por dia.</p><div class="svg" id="g-dias"></div><div class="chaves" id="k-dias"></div><details><summary>Ver em tabela</summary><div class="rola" id="tab-dias"></div></details></section>
+<section class="c ler"><h2>Como ler</h2><p><b>Visita</b> é cada chegada de fora: alguém que digitou o endereço, tocou num link ou veio de uma busca. Quem volta mais tarde conta de novo. O painel não reconhece pessoas, por isso não diz quantas pessoas diferentes vieram.</p><p><b>Inscrições</b> são os formulários enviados com sucesso, contados na hora. A lista de nomes continua no Webflow, e é ela que vale.</p><p><b>Sem confirmação</b> é, quase sempre, robô que finge ser navegador. Também entra aqui quem sai em menos de 2 segundos ou usa o navegador sem JavaScript. Um robô mais caprichado, que abre a página num navegador de verdade, ainda pode passar por gente.</p><p><b>Contagem antiga</b> são as visitas de antes de a confirmação existir. Não dá para saber quais eram de robô, por isso o painel só avisa e não tira nada.</p><p>O Google Analytics mostra números menores, porque só conta quem aceita os cookies.</p><p id="desde"></p></section>
 </div>
 </main>
 <script>
@@ -153,7 +162,7 @@ function colunas(cx,L,o){
   var passos=o.baixo?2:4;for(var i=0;i<=passos;i++){var v=T*i/passos;s.appendChild(sv('line',{x1:e,x2:W,y1:y(v),y2:y(v),stroke:i?'var(--grade)':'var(--linha)'}));var q=sv('text',{x:e-(fina?5:8),y:y(v)+4,'text-anchor':'end',style:fina?'font-size:11px':''});q.textContent=f(v);s.appendChild(q)}
   var fundo=sv('rect',{y:t,height:H-t-b,width:w,fill:'var(--trilho)',opacity:0});s.appendChild(fundo);
   var maior=0;L.forEach(function(x,i){if(x.v>L[maior].v)maior=i});
-  L.forEach(function(x,i){var cxx=e+w*i+w/2,h=y(0)-y(x.v);if(x.v>0){h=Math.max(h,2);var r=Math.min(4,bw/2,h),x0=cxx-bw/2,y0=y(0);s.appendChild(sv('path',{d:'M'+x0+' '+y0+'v'+-(h-r)+'q0 '+-r+' '+r+' '+-r+'h'+(bw-2*r)+'q'+r+' 0 '+r+' '+r+'v'+(h-r)+'z',fill:'var(--gente)'}))}
+  L.forEach(function(x,i){var cxx=e+w*i+w/2,g=x.g||0,pinta=function(de,ate,cor){var h=Math.max(y(de)-y(ate),2),r=ate===x.v?Math.min(4,bw/2,h):0,x0=cxx-bw/2;s.appendChild(sv('path',{d:'M'+x0+' '+y(de)+'v'+-(h-r)+'q0 '+-r+' '+r+' '+-r+'h'+(bw-2*r)+'q'+r+' 0 '+r+' '+r+'v'+(h-r)+'z',fill:cor}))};if(x.v>g)pinta(0,x.v-g,'var(--gente)');if(g>0)pinta(x.v-g,x.v,'var(--antigo)')
     if(x.r&&(!o.pula||i%o.pula(W)===0)){var a=sv('text',{x:cxx,y:H-5,'text-anchor':'middle'});a.textContent=x.r;s.appendChild(a)}});
   if(o.todos)L.forEach(function(x,i){if(!(x.v>0))return;var cx=e+w*i+w/2,cy=Math.min(y(x.v),y(0)-2)-5,a={x:cx,y:cy,'class':'topo-b'+(i===maior?' forte':''),style:'font-size:'+letra+'px;stroke-width:'+(deitado?3:Math.max(.5,Math.min(3,w-letra*.74)))+'px'};
     if(!deitado){a.x=cx+letra*.36;a.transform='rotate(-90 '+a.x+' '+cy+')'}else a['text-anchor']='middle';var q=sv('text',a);q.textContent=f(x.v);s.appendChild(q)});
@@ -175,7 +184,8 @@ var LING={pt:'Português',en:'Inglês',es:'Espanhol',fr:'Francês'};
 function cidade(k,L){var p=k.split('|'),xara=L.filter(function(x){var q=x.k.split('|');return q[0]===p[0]&&q[2]===p[2]}).length>1;
   return[p[0],p[1]&&p[1]!==p[0]&&(xara||/^(BR|US|CA|AU)$/.test(p[2]))?p[1]:'',p[2]&&p[2]!=='XX'?nome('pais',p[2]):''].filter(Boolean).join(', ')}
 function nome(tipo,k,L){
-  if(k==='outras')return tipo==='cidade'?'Outras cidades':'Outras';
+  if(k==='outras')return tipo==='cidade'?'Outras cidades':tipo==='outro'?'Outros nomes':'Outras';
+  if(tipo==='outro'&&k==='sem-nome')return'Sem nome claro';
   if(tipo==='cidade')return cidade(k,L);
   if(tipo==='pais'){if(k==='XX')return'Não identificado';if(k==='T1')return'Rede Tor';try{return regiao.of(k)||k}catch(e){return k}}
   if(tipo==='lingua')return LING[k]||k;
@@ -189,16 +199,16 @@ function lista(id,tipo,t,vazio){var cx=$(id);cx.textContent='';if(!t||!t.itens.l
 var SITE='https://www.worldadventuresociety.org',per='dia',quer=10,nomes={},pintado='';
 function botaoDia(){return dia==='hoje'?'Hoje':dia==='ontem'?'Ontem':dado&&dado.dia===dado.hoje?'Hoje':'Dia '+dm(qual())}
 function ranking(){
-  var d=dado;if(!d)return;var P=d.ranking&&d.ranking[per],cx=$('l-pagina'),mais=$('r-mais'),ini=per==='d7'?soma(d.hoje,-6):per==='d30'?soma(d.hoje,-29):'';
+  var d=dado;if(!d)return;var K=!!(so==='conf'&&d.ranking&&d.ranking.c&&!(per==='dia'&&antiga(d.dia))),P=K?d.ranking.c[per]:d.ranking&&d.ranking[per],cx=$('l-pagina'),mais=$('r-mais'),ini=per==='d7'?soma(d.hoje,-6):per==='d30'?soma(d.hoje,-29):'';
   D.querySelectorAll('[data-per]').forEach(function(b){var p=b.getAttribute('data-per');b.setAttribute('aria-pressed',p===per?'true':'false');if(p==='dia')b.textContent=botaoDia()});
   if(!P)P={itens:[],quantos:0,total:0,espera:0,fora:0};
   var L=P.itens.slice(0,quer),de=d.desde?new Date(d.desde-108e5).toISOString().slice(0,10):'',quando=per==='dia'?(d.dia===d.hoje?'Hoje, ':'')+dm(d.dia):per==='tudo'?(de?'Desde '+dm(de)+'/'+de.slice(0,4):'Desde o início'):'De '+dm(ini)+' a '+dm(d.hoje);
-  $('r-leg').textContent=quando+(P.total?': '+fala(P.total,'abertura','aberturas')+(P.quantos?' em '+fala(P.quantos,'página','páginas'):'')+'.':'.')+(per==='dia'?'':' Atualiza a cada minuto.');
+  $('r-leg').textContent=quando+(P.total?': '+fala(P.total,'abertura','aberturas')+(P.quantos?' em '+fala(P.quantos,'página','páginas'):'')+'.':'.')+(K?' Só confirmadas'+((per==='dia'?d.dia===diaC():per==='tudo'||ini<=diaC())?', desde '+inicioC():'')+'.':'')+(per==='dia'?'':' Atualiza a cada minuto.');
   $('r-fora').textContent='Página de espera: '+fala(P.espera,'abertura','aberturas')+'.'+(P.fora?' Outros endereços, fora do padrão do site: '+fala(P.fora,'abertura','aberturas')+'.':'');
   mais.hidden=P.itens.length<=10;mais.textContent=quer<Math.min(50,P.itens.length)?'Mostrar mais':'Mostrar só as 10 primeiras';
-  var cara=JSON.stringify([L,P.total,d.agora<ABRE,d.dia,per,Object.keys(nomes).length]);if(cara===pintado)return;pintado=cara; // nada mudou: não mexe na lista enquanto a pessoa lê ou toca
+  var cara=JSON.stringify([L,P.total,K,d.agora<ABRE,d.dia,per,Object.keys(nomes).length]);if(cara===pintado)return;pintado=cara; // nada mudou: não mexe na lista enquanto a pessoa lê ou toca
   var ativo=cx.contains(D.activeElement)?D.activeElement.getAttribute('href'):null;cx.textContent='';
-  if(!L.length){cx.appendChild(el('p','vazio',d.agora<ABRE?'O ranking começa a encher na abertura do portal, em 31/12/2026, às 20h59. Até lá, o público só vê a página de espera.':per==='dia'&&d.dia<DIA_ABRE?'Neste dia o portal ainda não estava aberto: o público só via a página de espera.':'Nenhuma página aberta neste período.'));return}
+  if(!L.length){cx.appendChild(el('p','vazio',d.agora<ABRE?'O ranking começa a encher na abertura do portal, em 31/12/2026, às 20h59. Até lá, o público só vê a página de espera.':per==='dia'&&d.dia<DIA_ABRE?'Neste dia o portal ainda não estava aberto: o público só via a página de espera.':K?'Nenhuma página confirmada neste período. Em “Todas” aparecem as sem confirmação.':'Nenhuma página aberta neste período.'));return}
   var u=el('ol','rank');u.setAttribute('role','list');
   L.forEach(function(x,i){var li=el('li'),a=el('a'),v=el('span','v',f(x.n)),pc=100*x.n/P.total,tem=Object.prototype.hasOwnProperty.call(nomes,x.k)&&typeof nomes[x.k]==='string',tr=el('div','t'),b=el('i');
     a.href=SITE+x.k;a.target='_blank';a.rel='noopener';if(tem)a.appendChild(el('b','',nomes[x.k]));a.appendChild(el(tem?'small':'b','',x.k));
@@ -209,31 +219,56 @@ D.querySelectorAll('[data-per]').forEach(function(b){b.onclick=function(){per=b.
 $('r-mais').onclick=function(){var n=dado.ranking[per].itens.length;if(quer<Math.min(50,n))quer+=20;else{quer=10;$('ranking').scrollIntoView({block:'start'})}ranking()};
 if(real)fetch('/v1/painel/nomes-1.0.0.json',{credentials:'omit'}).then(function(r){if(!r.ok)throw 1;return r.json()}).then(function(j){if(j&&typeof j==='object'){nomes=j;ranking()}}).catch(function(){});
 
-function numero(tit,v,sub){var d=el('section','num'),h=el('h2','',tit);h.appendChild(el('span','selo','EXEMPLO'));d.appendChild(h);d.appendChild(el('b','',f(v)));d.appendChild(el('span','',sub));return d}
+function numero(tit,v,sub,ao,velha){var d=el('section','num'),h=el('h2','',tit);h.appendChild(el('span','selo','EXEMPLO'));d.appendChild(h);d.appendChild(el('b','',f(v)));
+  if(ao!=null){var a=el('span','ao');a.appendChild(el('strong','',f(ao)));a.appendChild(D.createTextNode(' sem confirmação (provável robô)'));d.appendChild(a)}
+  d.appendChild(el('span','',sub));if(velha)d.appendChild(el('span','velha',velha));return d}
+/* 1/1/2027: confirmadas. Em cada trecho: c = confirmadas, s = sem confirmação, a = contagem antiga (de antes de a confirmação existir) */
+var so='conf';
+function diaC(){return dado&&dado.confirma?new Date(dado.confirma.desde-108e5).toISOString().slice(0,10):'9999-12-31'}
+function inicioC(){return dm(diaC())+', às '+hora(dado.confirma.desde)}
+function antiga(d){return d<diaC()}
+function total(L,k){var q=k==='visitas'?'v':'p',c=0,e=0,a=0;L.forEach(function(x){var n=x[k]||0,j=x['e'+q]||0;c+=x['c'+q]||0;e+=j;a+=Math.max(0,n-j)});return{c:c,s:Math.max(0,e-c),a:a}}
+function trecho(x,k){return total([x],k)}
+function barra(x){var t=trecho(x,'visitas'),g=t.a+(so==='conf'?0:t.s);return{v:t.c+g,g:g}}
+function falas(x){var t=trecho(x,'visitas'),l=[];if(t.c||!t.a)l.push(fala(t.c,'visita confirmada','visitas confirmadas'));if(t.s)l.push(f(t.s)+' sem confirmação');if(t.a)l.push(fala(t.a,'visita','visitas')+' na contagem antiga');l.push(fala(x.paginas,'página aberta','páginas abertas'));return l}
+function chaves(id,L){var cx=$(id),t=total(L,'visitas'),s=so!=='conf'&&t.s;cx.textContent='';if(!t.a&&!s)return;
+  [[t.c,'','Confirmadas'],[1,'g',t.a&&s?'Sem confirmação e contagem antiga':t.a?'Contagem antiga, sem confirmação: pode ter robôs':'Sem confirmação (provável robô)']].forEach(function(z){if(!z[0])return;var q=el('span',z[1]);q.appendChild(el('u'));q.appendChild(D.createTextNode(z[2]));cx.appendChild(q)})}
+D.querySelectorAll('[data-so]').forEach(function(b){b.onclick=function(){so=b.getAttribute('data-so');D.querySelectorAll('[data-so]').forEach(function(z){z.setAttribute('aria-pressed',z===b?'true':'false')});desenha()}});
 function desenha(){
-  var d=dado;if(!d)return;var ehHoje=d.dia===d.hoje,T=d.total,V=d.vespera,rot=ehHoje?'hoje':'em '+dm(d.dia),ant=(ehHoje?'Ontem, o dia inteiro: ':'Na véspera: ');
-  var u=d.minutos.slice(-5),v5=u.reduce(function(s,x){return s+x.visitas},0),p5=u.reduce(function(s,x){return s+x.paginas},0);
-  $('cinco').textContent=f(v5);$('cincoleg').textContent=(v5===1?'visita':'visitas')+' nos últimos 5 minutos, '+fala(p5,'página aberta','páginas abertas')+'. Abaixo, a última hora, minuto a minuto.';
-  colunas($('g-min'),d.minutos.map(function(x,i){return{v:x.visitas,r:i%15===0?hora(x.t):'',d:[hora(x.t),fala(x.visitas,'visita','visitas'),fala(x.paginas,'página aberta','páginas abertas')]}}),{alto:130,baixo:1,pico:1,nome:'Visitas por minuto na última hora'});
+  var d=dado;if(!d)return;var ehHoje=d.dia===d.hoje,T=d.total,V=d.vespera,rot=ehHoje?'hoje':'em '+dm(d.dia),ant=(ehHoje?'Ontem, o dia inteiro: ':'Na véspera: '),tem=d.confirma,velho=antiga(d.dia),conf=so==='conf'&&!velho,tv=total(d.horas,'visitas'),tp=total(d.horas,'paginas'),
+    avi=!tem?'A confirmação ainda não começou: os números abaixo são da contagem antiga e podem incluir robôs disfarçados.':velho?'Neste dia ainda não havia confirmação: os números são da contagem antiga e podem incluir robôs disfarçados. A confirmação começou em '+inicioC()+'.':so!=='conf'?'Mostrando todas: entram as sem confirmação, quase sempre robôs disfarçados.':tv.a?'A confirmação começou neste dia, às '+hora(tem.desde)+'. As listas são só das confirmadas; em “Todas” está o dia inteiro.':'';
+  if($('aviso').textContent!==avi)$('aviso').textContent=avi;
+  d.minutos.forEach(function(x){var j=tem&&x.t>=Math.floor(tem.desde/6e4)*6e4;x.ev=j?x.visitas:0;x.ep=j?x.paginas:0});
+  var u=d.minutos.slice(-5),t5=total(u,'visitas'),c5=tem&&so==='conf',v5=c5?t5.c:u.reduce(function(s,x){return s+x.visitas},0),p5=u.reduce(function(s,x){return s+x.paginas},0);
+  $('cinco').textContent=f(v5);$('cincoleg').textContent=(v5===1?'visita':'visitas')+(c5?v5===1?' confirmada':' confirmadas':'')+' nos últimos 5 minutos'+(c5&&t5.s?', mais '+f(t5.s)+' sem confirmação':'')+', '+fala(p5,'página aberta','páginas abertas')+'. Abaixo, a última hora, minuto a minuto.';
+  colunas($('g-min'),d.minutos.map(function(x,i){var b=barra(x);return{v:b.v,g:b.g,r:i%15===0?hora(x.t):'',d:[hora(x.t)].concat(falas(x))}}),{alto:130,baixo:1,pico:1,nome:'Visitas por minuto na última hora'});
   var N=$('nums');N.textContent='';var ins=(T['inscrito-teaser']||0)+(T['inscrito-portal']||0),tudo=(d.tudo['inscrito-teaser']||0)+(d.tudo['inscrito-portal']||0);
-  N.appendChild(numero('Visitas '+rot,T.visitas,ant+f(V.visitas)));N.appendChild(numero('Páginas abertas '+rot,T.paginas,ant+f(V.paginas)));
+  [['visitas','Visitas ',tv],['paginas','Páginas ',tp]].forEach(function(z){var k=z[0],a=tem&&tem.vespera?trecho(tem.vespera,k):null,t=z[2];
+    if(!conf)N.appendChild(numero((k==='visitas'?'Visitas ':'Páginas abertas ')+rot,T[k],ant+f(V[k])+'.',null,!tem||velho?'Contagem antiga, sem confirmação: pode incluir robôs.':'Entre elas, confirmadas: '+f(t.c)+'.'));
+    else N.appendChild(numero(z[1]+'confirmadas '+rot,t.c,ant+(a&&(a.c||a.s)?fala(a.c,'confirmada','confirmadas')+(a.a?', mais '+f(a.a)+' na contagem antiga':''):f(V[k])+(V[k]?' na contagem antiga':''))+'.',t.s,t.a?'Antes das '+hora(tem.desde)+', quando a confirmação começou: mais '+f(t.a)+' na contagem antiga.':''))});
+  
   N.appendChild(numero('Inscrições '+rot,ins,'Desde o começo da contagem: '+f(tudo)));N.appendChild(numero('Equipe '+rot,T.equipe,'Páginas abertas pelo link secreto, fora da conta'));
+  chaves('k-hora',d.horas);chaves('k-dias',d.dias);
   $('t-hora').textContent=d.dia===DIA_ABRE?'Visitas por hora no dia do lançamento':'Visitas por hora '+rot;
-  colunas($('g-hora'),d.horas.map(function(x,i){return{v:x.visitas,r:i+'h',d:['Das '+i+'h às '+(i+1)+'h',fala(x.visitas,'visita','visitas'),fala(x.paginas,'página aberta','páginas abertas')]}}),{alto:260,pico:1,todos:1,marca:d.dia===DIA_ABRE&&d.agora>=ABRE?20+59/60:null,pula:function(W){return W<560?4:W<900?2:1},nome:'Visitas por hora em '+dm(d.dia)});
-  tabela($('tab-hora'),['Hora','Visitas','Páginas','Robôs'],d.horas.map(function(x,i){return[i+'h',f(x.visitas),f(x.paginas),f(x.robos)]}));
+  colunas($('g-hora'),d.horas.map(function(x,i){var b=barra(x);return{v:b.v,g:b.g,r:i+'h',d:['Das '+i+'h às '+(i+1)+'h'].concat(falas(x))}}),{alto:260,pico:1,todos:1,marca:d.dia===DIA_ABRE&&d.agora>=ABRE?20+59/60:null,pula:function(W){return W<560?4:W<900?2:1},nome:'Visitas por hora em '+dm(d.dia)});
+  tabela($('tab-hora'),['Hora','Visitas confirmadas','Sem confirmação','Contagem antiga','Páginas abertas','Robôs'],d.horas.map(function(x,i){var t=trecho(x,'visitas');return[i+'h',f(t.c),f(t.s),f(t.a),f(x.paginas),f(x.robos)]}));
   ranking();
-  ['origem','pais','lingua','aparelho'].forEach(function(k){lista('l-'+k,k,d.topos[k])});
-  var tc=d.topos.cidade,comeco=d.dia===DIA_CIDADE,semc=(T.visitas||0)-(tc?tc.itens.reduce(function(s,x){return s+x.n},tc.resto):0);
-  lista('l-cidade','cidade',tc,d.dia<=DIA_CIDADE?'Contagem de cidades começou em 27/12/2026.':T.visitas?'Nenhuma cidade identificada neste dia.':'');
+  var tops=conf&&d.topos.c?d.topos.c:d.topos,visT=conf?tv.c:T.visitas||0,nada=conf&&tv.s?'Nenhuma confirmada neste dia.':'';
+  ['origem','pais','lingua','aparelho'].forEach(function(k){lista('l-'+k,k,tops[k],nada)});
+  var tc=tops.cidade,comeco=d.dia===DIA_CIDADE,semc=visT-(tc?tc.itens.reduce(function(s,x){return s+x.n},tc.resto):0);
+  lista('l-cidade','cidade',tc,d.dia<=DIA_CIDADE?'Contagem de cidades começou em 27/12/2026.':visT?'Nenhuma cidade identificada neste dia.':'');
   if(tc&&tc.itens.length&&semc>0)$('l-cidade').appendChild(el('p','vazio','Sem cidade conhecida: '+fala(semc,'visita','visitas')+'.'+(comeco?' A contagem de cidades começou neste dia, 27/12/2026.':'')));
   var g=$('g-robo'),pg=T.paginas||0,rb=(T.robo||0),su=(T.suspeito||0),tt=pg+rb+su;g.textContent='';
   if(!tt)g.appendChild(el('p','vazio','Nada contado neste dia.'));else{
-    var bar=el('div','duas');[pg,rb+su].forEach(function(n){var i=el('i');i.style.flex=n+' 1 0';if(!n)i.style.display='none';bar.appendChild(i)});g.appendChild(bar);
-    var par=el('div','par');[['Gente',pg,''],['Robôs',rb+su,'r']].forEach(function(x){var q=el('div',x[2]);q.appendChild(el('u'));q.appendChild(el('b','',x[0]+': '+f(x[1])+' ('+Math.round(100*x[1]/tt)+'%)'));if(x[2])q.appendChild(el('small','',f(rb)+' se identificam como robôs; '+f(su)+' parecem robôs disfarçados'));par.appendChild(q)});g.appendChild(par);
-    var a=el('div','az');a.id='l-robo';g.appendChild(a);lista('l-robo','robo',d.topos.robo,'Nenhum robô identificado neste dia.');var ul=a.querySelector('.lista');if(ul)ul.className='lista robos'}
-  colunas($('g-dias'),d.dias.map(function(x){return{v:x.visitas,r:dm(x.dia),d:[dm(x.dia),fala(x.visitas,'visita','visitas'),fala(x.paginas,'página aberta','páginas abertas'),fala(x.inscritos,'inscrição','inscrições')]}}),{alto:200,pico:1,todos:1,pula:function(W){return W<560?4:W<900?2:1},nome:'Visitas por dia nos últimos 14 dias'});
-  tabela($('tab-dias'),['Dia','Visitas','Páginas','Inscrições'],d.dias.slice().reverse().map(function(x){return[dm(x.dia),f(x.visitas),f(x.paginas),f(x.inscritos)]}));
-  $('desde').textContent=(d.desde?'A contagem começou em '+new Date(d.desde).toLocaleDateString('pt-BR',{timeZone:BR})+', às '+hora(d.desde)+'.':'A contagem ainda não recebeu nenhuma visita.')+(d.tudo.perdida?' Contas que se perderam no caminho até hoje: '+f(d.tudo.perdida)+'.':'');
+    var bar=el('div','duas');var semP=Math.max(0,pg-tp.c);[[Math.min(pg,tp.c),''],[semP,'g'],[rb+su,'r']].forEach(function(z){var n=z[0],i=el('i',z[1]);i.style.flex=n+' 1 0';if(!n)i.style.display='none';bar.appendChild(i)});g.appendChild(bar);
+    var par=el('div','par');[['Gente confirmada',Math.min(pg,tp.c),''],['Sem confirmação',semP,'g',[tp.s?f(tp.s)+' de provável robô disfarçado':'',tp.a?f(tp.a)+' da contagem antiga, que pode ter gente e robôs':''].filter(Boolean).join('; ')],['Robôs',rb+su,'r',f(rb)+' se identificam como robôs; '+f(su)+' parecem robôs disfarçados']].forEach(function(x){if(!x[1]&&x[2]!=='r')return;var q=el('div',x[2]);q.appendChild(el('u'));q.appendChild(el('b','',x[0]+': '+f(x[1])+' ('+Math.round(100*x[1]/tt)+'%)'));if(x[3])q.appendChild(el('small','',x[3]));par.appendChild(q)});g.appendChild(par);
+    var a=el('div','az');a.id='l-robo';g.appendChild(a);lista('l-robo','robo',d.topos.robo,'Nenhum robô identificado neste dia.');var ul=a.querySelector('.lista');if(ul)ul.className='lista robos';
+    var oo=(d.topos.robo.itens.filter(function(x){return x.k==='Outros'})[0]||{n:0}).n,to=d.topos.outro;
+    if(to&&(to.itens.length||oo)){g.appendChild(el('h3','','Quem são os “Outros”'));g.appendChild(el('p','leg','O nome que o próprio robô declara.'));var z=el('div','az');z.id='l-outro';g.appendChild(z);lista('l-outro','outro',to,'Os nomes ainda não eram guardados neste dia.');ul=z.querySelector('.lista');if(ul)ul.className='lista robos';
+      var falta=oo-to.itens.reduce(function(s,x){return s+x.n},to.resto);if(falta>0&&to.itens.length)z.appendChild(el('p','vazio','Mais '+f(falta)+' de antes de os nomes serem guardados.'))}}
+  colunas($('g-dias'),d.dias.map(function(x){var b=barra(x);return{v:b.v,g:b.g,r:dm(x.dia),d:[dm(x.dia)].concat(falas(x),fala(x.inscritos,'inscrição','inscrições'))}}),{alto:200,pico:1,todos:1,pula:function(W){return W<560?4:W<900?2:1},nome:'Visitas por dia nos últimos 14 dias'});
+  tabela($('tab-dias'),['Dia','Visitas confirmadas','Sem confirmação','Contagem antiga','Páginas abertas','Inscrições'],d.dias.slice().reverse().map(function(x){var t=trecho(x,'visitas');return[dm(x.dia),f(t.c),f(t.s),f(t.a),f(x.paginas),f(x.inscritos)]}));
+  $('desde').textContent=(d.desde?'A contagem começou em '+new Date(d.desde).toLocaleDateString('pt-BR',{timeZone:BR})+', às '+hora(d.desde)+'.':'A contagem ainda não recebeu nenhuma visita.')+(d.tudo.perdida?' Contas que se perderam no caminho até hoje: '+f(d.tudo.perdida)+'.':'')+(tem?' A confirmação começou em '+inicioC()+'.':'')+(d.tudo['c-teto']?' Avisos de confirmação recusados por passarem do limite por minuto: '+f(d.tudo['c-teto'])+'.':'');
   marcaBotoes()}
 function marcaBotoes(){D.querySelectorAll('[data-dia]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-dia')===dia?'true':'false')});$('dia').value=qual()}
 function estado(t,ruim){$('estado').textContent=t;$('estado').className='estado'+(ruim?' ruim':'')}
@@ -253,17 +288,22 @@ function exemplo(d){
   var s=0;for(var i=0;i<d.length;i++)s=(s*31+d.charCodeAt(i))>>>0;function a(){s=(s*1664525+1013904223)>>>0;return s/4294967296}
   var L=d===DIA_ABRE,agora=ABRE+77*6e4,hj=DIA_ABRE,horas=[],i,forma=[3,2,1,1,1,2,4,8,12,15,17,18,19,17,16,17,19,22,28,40,95,310,240,0];
   for(i=0;i<24;i++){var b=(L?forma[i]:forma[Math.min(i,19)]*.7)*(.85+a()*.3)*2;if(L&&i===22)b*=.3;if(d>hj)b=0;var v=Math.round(b);horas.push({visitas:v,paginas:Math.round(v*(L&&i>20?3.4:1.3)),robos:d>hj||L&&i>22?0:Math.round(18+a()*22)})}
+  var COM=Date.UTC(2026,11,30,17,10),dC='2026-12-30'; // no exemplo a confirmação começa em 30/12, às 14h10
+  function marca(x,nova,t){x.ev=nova?x.visitas:0;x.ep=nova?x.paginas:0;x.cv=Math.round(x.ev*t);x.cp=Math.round(x.ep*(t+.08));return x}
+  horas.forEach(function(x,h){marca(x,d>dC||d===dC&&h>=14,.74+h%3*.03)});
   function tot(k){return horas.reduce(function(x,y){return x+y[k]},0)}var V=tot('visitas'),P=tot('paginas'),B=tot('robos');
   function top(n,l,extra){var it=l.map(function(x){return{k:x[0],n:Math.round(n*x[1])}}).filter(function(x){return x.n>0}),so=it.reduce(function(q,x){return q+x.n},0);return{itens:it,resto:extra?Math.max(0,n-so):0,quantos:it.length+(extra&&n>so?extra:0)}}
-  var min=[];for(i=0;i<60;i++){var k=Math.round((14-i*.13)*(.6+a()*.8));min.push({t:agora-(59-i)*6e4,visitas:k,paginas:Math.round(k*3.1)})}
-  var dias=[];for(i=13;i>=0;i--){var q=soma(hj,-i),z=i?Math.round((210+(13-i)*14)*(.8+a()*.4)):null;dias.push({dia:q,visitas:z==null?(L?V:1408):z,paginas:z==null?(L?P:3360):Math.round(z*1.3),inscritos:z==null?52:Math.round(z*.03)})}
+  var min=[];for(i=0;i<60;i++){var k=Math.round((14-i*.13)*(.6+a()*.8));min.push(marca({t:agora-(59-i)*6e4,visitas:k,paginas:Math.round(k*3.1)},1,.8))}
+  var dias=[];for(i=13;i>=0;i--){var q=soma(hj,-i),z=i?Math.round((210+(13-i)*14)*(.8+a()*.4)):null;var o=marca({dia:q,visitas:z==null?(L?V:1408):z,paginas:z==null?(L?P:3360):Math.round(z*1.3),inscritos:z==null?52:Math.round(z*.03)},q>=dC,.76);if(q===dC)['ev','ep','cv','cp'].forEach(function(y){o[y]=Math.round(o[y]*.5)});dias.push(o)}
   nomes={'/':'Página inicial','/world/adventure-map':'Mapa da aventura no mundo: parques nacionais e áreas protegidas','/news-now':'Plantão WAS · Notícias de agora','/world/explorers-and-adventurers':'Exploradores e Aventureiros','/world/great-explorers':'Grandes exploradores e aventureiros da história','/world/expeditions':'Expedições: grandes reportagens de aventura da WAS','/content/library':'Biblioteca: livros de aventura e exploração','/on-this-day':'Neste dia na aventura','/world/antarctica':'Antártica: história, exploradores, vida e como ir','/mishaps':'Perrengues da Aventura: os piores dias dos grandes exploradores','/destinations/kilimanjaro-national-park':'Kilimanjaro: guia do parque, rotas e quando ir','/world/castles':'Muralhas: mil anos de castelos, do penhasco ao deserto'};
   function rk(n,espera,troca){var l=n?Object.keys(nomes).concat('/search'):[],pe=.24;if(troca)l.splice(1,0,l.splice(troca,1)[0]);for(var z=1;n&&z<=48;z++)l.push('/destinations/exemplo-'+z);var it=l.map(function(k,z){var q=Math.round(n*pe*(z<13?1:.6));pe*=z<13?.8:.95;return{k:k,n:q}}).filter(function(x){return x.n>0}).sort(function(x,y){return y.n-x.n});return{itens:it.slice(0,50),quantos:n?184:0,total:n,espera:espera,fora:Math.round(n*.004)}}
-  return{agora:agora,dia:d,hoje:hj,ranking:{dia:rk(L?Math.round(P*.72):0,L?Math.round(P*.28):P),d7:rk(5240,2140,4),d30:rk(6180,2380,6),tudo:rk(6430,2380,8)},desde:Date.UTC(2026,11,27,13,15),total:{visitas:V,paginas:P,robo:Math.round(B*.7),suspeito:Math.round(B*.3),equipe:d>hj?0:48,'inscrito-teaser':Math.round(V*.018),'inscrito-portal':L?27:0},vespera:{visitas:Math.round(395*.9),paginas:512},tudo:{'inscrito-teaser':142,'inscrito-portal':27},horas:horas,minutos:min,dias:dias,
-    topos:{
-      pais:top(V,[['BR',.61],['PT',.09],['US',.08],['FR',.05],['ES',.04],['AR',.03],['GB',.02],['DE',.02],['CA',.01]],14),cidade:top(V,[['Belo Horizonte|MG|BR',.14],['São Paulo|SP|BR',.12],['Rio de Janeiro|RJ|BR',.07],['Lisbon|Lisbon|PT',.045],['Brasília|DF|BR',.04],['Curitiba|PR|BR',.03],['Paris|Île-de-France|FR',.025],['New York|NY|US',.022],['Porto|Porto|PT',.02],['Brumadinho|MG|BR',.018],['Madrid|Madrid|ES',.016],['Buenos Aires|Buenos Aires F.D.|AR',.014]],96),lingua:top(P,[['pt',.7],['en',.15],['es',.08],['fr',.07]]),
-      origem:top(V,[['Direto ou WhatsApp',.46],['Instagram',.27],['Google',.09],['WhatsApp',.07],['LinkedIn',.05],['Newsletter',.03],['Facebook',.02]],6),aparelho:top(V,[['Celular',.72],['Computador',.24],['Tablet',.04]]),
-      robo:top(Math.round(B*.7),[['Google',.34],['WhatsApp (prévia do link)',.21],['Bing',.12],['Varredura de invasores',.11],['Facebook e Instagram (Meta)',.09],['ChatGPT (OpenAI)',.05],['Programas e scripts',.05]],3)}}}
+  function seis(V,P){return{pais:top(V,[['BR',.61],['PT',.09],['US',.08],['FR',.05],['ES',.04],['AR',.03],['GB',.02],['DE',.02],['CA',.01]],14),cidade:top(V,[['Belo Horizonte|MG|BR',.14],['São Paulo|SP|BR',.12],['Rio de Janeiro|RJ|BR',.07],['Lisbon|Lisbon|PT',.045],['Brasília|DF|BR',.04],['Curitiba|PR|BR',.03],['Paris|Île-de-France|FR',.025],['New York|NY|US',.022],['Porto|Porto|PT',.02],['Brumadinho|MG|BR',.018],['Madrid|Madrid|ES',.016],['Buenos Aires|Buenos Aires F.D.|AR',.014]],96),lingua:top(P,[['pt',.7],['en',.15],['es',.08],['fr',.07]]),
+      origem:top(V,[['Direto ou WhatsApp',.46],['Instagram',.27],['Google',.09],['WhatsApp',.07],['LinkedIn',.05],['Newsletter',.03],['Facebook',.02]],6),aparelho:top(V,[['Celular',.72],['Computador',.24],['Tablet',.04]])}}
+  var CP=tot('cp'),S=seis(V,P),VE={visitas:356,paginas:512,ev:L?178:0,ep:L?256:0,cv:L?137:0,cp:L?215:0};
+  return{agora:agora,dia:d,hoje:hj,confirma:{desde:COM,vespera:VE},ranking:{dia:rk(L?Math.round(P*.72):0,L?Math.round(P*.28):P),d7:rk(5240,2140,4),d30:rk(6180,2380,6),tudo:rk(6430,2380,8),c:{dia:rk(L?Math.round(CP*.72):0,L?Math.round(CP*.28):CP),d7:rk(4130,900,4),d30:rk(4150,900,6),tudo:rk(4170,900,8)}},desde:Date.UTC(2026,11,27,13,15),total:{visitas:V,paginas:P,robo:Math.round(B*.7),suspeito:Math.round(B*.3),equipe:d>hj?0:48,'inscrito-teaser':Math.round(V*.018),'inscrito-portal':L?27:0},vespera:{visitas:Math.round(395*.9),paginas:512},tudo:{'inscrito-teaser':142,'inscrito-portal':27},horas:horas,minutos:min,dias:dias,
+    topos:{c:seis(tot('cv'),CP),outro:top(Math.round(B*.07),[['SeznamBot',.34],['CCBot',.25],['archive.org',.17],['sem-nome',.1]],3),
+      pais:S.pais,cidade:S.cidade,lingua:S.lingua,origem:S.origem,aparelho:S.aparelho,
+      robo:top(Math.round(B*.7),[['Google',.34],['WhatsApp (prévia do link)',.21],['Bing',.12],['Varredura de invasores',.11],['Facebook e Instagram (Meta)',.09],['ChatGPT (OpenAI)',.05],['Programas e scripts',.05],['Outros',.07]],3)}}}
 marcaBotoes();le();
 })();
 </script>

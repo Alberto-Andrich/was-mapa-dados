@@ -1,8 +1,8 @@
 /* WAS · Cofre da contagem: um Durable Object com SQLite, dentro do próprio Worker. Guarda só somas por hora e a senha do painel embaralhada (PBKDF2).
    Não tem endereço na internet: só o Worker fala com ele. Guia: ferramentas/painel-visitas-2026-12-26/LEIA.md */
 const GERACAO = 1; // esqueceu a senha? Somar 1 e subir: o painel volta a pedir para criar uma, só a quem tem o link secreto. Os números ficam.
-const BRT = 3, SESSAO = 30 * 86400000, JANELA = 900000, MAX_TENTA = 20, MAX_INSCRITO_MIN = 60;
-const LIMITE = { pagina: 3000, origem: 300, robo: 60, pais: 260, cidade: 400, aparelho: 5, lingua: 5, total: 20 }; // nomes diferentes por hora; o resto vira "outras"
+const BRT = 3, SESSAO = 30 * 86400000, JANELA = 900000, MAX_TENTA = 20, MAX_INSCRITO_MIN = 60, MAX_VISTO_MIN = 600;
+const LIMITE = { pagina: 3000, origem: 300, robo: 60, pais: 260, cidade: 400, aparelho: 5, lingua: 5, total: 20, outro: 40, 'c-pagina': 3000, 'c-origem': 300, 'c-pais': 260, 'c-cidade': 400, 'c-aparelho': 5, 'c-lingua': 5 }; // nomes diferentes por hora; o resto vira "outras"
 const RANKING = 50, GUARDA_RANKING = 60000; // 28/12/2026: ranking de páginas. 7 dias, 30 dias e desde o início são refeitos no máximo uma vez por minuto
 const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
 const sha = async t => hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)));
@@ -25,9 +25,10 @@ function ranking(pares) {
 
 export class ContagemWAS {
   constructor(state) {
-    this.sql = state.storage.sql; this.guardado = null; this.inscritos = [0, 0]; this.podou = 0; this.bases = {}; this.longos = null;
+    this.sql = state.storage.sql; this.guardado = null; this.inscritos = [0, 0]; this.vistos = [0, 0]; this.podou = 0; this.bases = {}; this.longos = null;
     this.sql.exec('CREATE TABLE IF NOT EXISTS horas(hora INTEGER, dim TEXT, chave TEXT, n INTEGER NOT NULL, PRIMARY KEY(hora, dim, chave)) WITHOUT ROWID');
     this.sql.exec('CREATE TABLE IF NOT EXISTS minutos(t INTEGER PRIMARY KEY, paginas INTEGER NOT NULL, visitas INTEGER NOT NULL)');
+    this.sql.exec('CREATE TABLE IF NOT EXISTS vistos(t INTEGER PRIMARY KEY, paginas INTEGER NOT NULL, visitas INTEGER NOT NULL)'); // 1/1/2027: minuto a minuto das confirmadas
     this.sql.exec('CREATE TABLE IF NOT EXISTS cfg(k TEXT PRIMARY KEY, v TEXT)');
     this.sql.exec('CREATE TABLE IF NOT EXISTS sessoes(h TEXT PRIMARY KEY, ate INTEGER)');
   }
@@ -72,41 +73,55 @@ export class ContagemWAS {
     return j({ erro: 'rota' }, 404);
   }
   desde(agora) { if (!this.temDesde) { if (!this.cfg('desde')) this.grava('desde', agora); this.temDesde = true; } }
+  // 1/1/2027: quando a confirmação começou e quanto já havia naquela hora. O que veio antes não podia ser confirmado: fica como "contagem antiga", nunca como robô
+  confirma() { if (this.conf === undefined) this.conf = JSON.parse(this.cfg('confirma') || 'null'); return this.conf; }
+  comeca(agora) {
+    if (this.confirma()) return; const hora = Math.floor(agora / 3600000), n = k => (this.um("SELECT n FROM horas WHERE hora=? AND dim='total' AND chave=?", hora, k) || { n: 0 }).n;
+    this.conf = { t: agora, hora, visitas: n('visitas'), paginas: n('paginas') }; this.grava('confirma', JSON.stringify(this.conf)); this.guardado = this.longos = null;
+  }
+  podia(hora, chave, n) { const c = this.confirma(); return !c || hora < c.hora ? 0 : hora > c.hora ? n : Math.max(0, n - c[chave]); } // das n visitas desta hora, quantas vieram com a confirmação já ligada
   soma(c, agora) {
-    const h0 = Math.floor(agora / 3600000); this.desde(agora);
-    for (const [hora, dim, chave, n] of (c.h || []).slice(0, 500)) { const t = +hora, q = +n; if (Math.abs(t - h0) > 1 || !Object.hasOwn(LIMITE, dim) || !(q > 0)) continue; this.mais(t, dim, String(chave).slice(0, 120), Math.floor(q)); }
+    const h0 = Math.floor(agora / 3600000), min = Math.floor(agora / 60000), q = Math.max(0, Math.floor(+c.c || 0)); this.desde(agora); if (+c.v >= 2) this.comeca(agora);
+    if (this.vistos[0] !== min) this.vistos = [min, 0];
+    const cabe = this.vistos[1] < MAX_VISTO_MIN; this.vistos[1] += q; if (q && !cabe) this.mais(h0, 'total', 'c-teto', q); // avisos demais num minuto: não entram na conta, mas ficam anotados
+    for (const [hora, dim, chave, n] of (c.h || []).slice(0, 500)) { const t = +hora, q = +n; if (Math.abs(t - h0) > 1 || !Object.hasOwn(LIMITE, dim) || !(q > 0) || (!cabe && /^c-/.test(dim === 'total' ? chave : dim))) continue; this.mais(t, dim, String(chave).slice(0, 120), Math.floor(q)); }
     for (const [t, p, v] of (c.m || []).slice(0, 10)) this.sql.exec('INSERT INTO minutos(t,paginas,visitas) VALUES(?,?,?) ON CONFLICT(t) DO UPDATE SET paginas=paginas+excluded.paginas, visitas=visitas+excluded.visitas', +t, +p, +v);
+    if (cabe) for (const [t, p, v] of (c.mc || []).slice(0, 10)) this.sql.exec('INSERT INTO vistos(t,paginas,visitas) VALUES(?,?,?) ON CONFLICT(t) DO UPDATE SET paginas=paginas+excluded.paginas, visitas=visitas+excluded.visitas', +t, +p, +v);
     if (+c.perdidas > 0) this.mais(h0, 'total', 'perdida', Math.floor(+c.perdidas));
-    if (agora - this.podou > 3600000) { this.podou = agora; this.sql.exec('DELETE FROM minutos WHERE t<?', Math.floor(agora / 60000) - 2880); }
+    if (agora - this.podou > 3600000) { this.podou = agora; this.sql.exec('DELETE FROM minutos WHERE t<?', min - 2880); this.sql.exec('DELETE FROM vistos WHERE t<?', min - 2880); }
     return j({ ok: true });
   }
   // soma por página da hora `ini` até agora. soma() só aceita a hora atual e as vizinhas: as mais antigas não mudam mais, então ficam somadas na memória e só as últimas são lidas de novo
-  paginas(nome, ini, agora) {
-    const corte = Math.floor(agora / 3600000) - 1, junta = (m, a, z) => { for (const r of this.sql.exec("SELECT chave, SUM(n) AS n FROM horas WHERE dim='pagina' AND hora>=? AND hora<? GROUP BY chave", a, z)) m.set(r.chave, (m.get(r.chave) || 0) + r.n); return m; };
+  paginas(nome, ini, agora, dim = 'pagina') {
+    const corte = Math.floor(agora / 3600000) - 1, junta = (m, a, z) => { for (const r of this.sql.exec(`SELECT chave, SUM(n) AS n FROM horas WHERE dim='${dim}' AND hora>=? AND hora<? GROUP BY chave`, a, z)) m.set(r.chave, (m.get(r.chave) || 0) + r.n); return m; };
     let b = this.bases[nome]; if (!b || b.ini !== ini || b.ate > corte) b = this.bases[nome] = { ini, ate: ini, m: new Map() };
     if (corte > b.ate) { junta(b.m, b.ate, corte); b.ate = corte; }
     return junta(new Map(b.m), b.ate, 9e9);
   }
   rankings(hoje, h1, agora) { // h1: a meia-noite de hoje em Brasília
     const g = this.longos; if (g && g.hoje === hoje && agora - g.agora >= 0 && agora - g.agora < GUARDA_RANKING) return g;
-    const r = (nome, ini) => ranking(this.paginas(nome, ini, agora));
-    return this.longos = { agora, hoje, d7: r('d7', h1 - 24 * 6), d30: r('d30', h1 - 24 * 29), tudo: r('tudo', 0) };
+    const r = (nome, ini, dim) => ranking(this.paginas(nome, ini, agora, dim)), tres = (x, dim) => ({ d7: r(x + 'd7', h1 - 24 * 6, dim), d30: r(x + 'd30', h1 - 24 * 29, dim), tudo: r(x + 'tudo', 0, dim) });
+    return this.longos = { agora, hoje, ...tres('', 'pagina'), c: this.confirma() ? tres('c-', 'c-pagina') : null };
   }
   dados(dia, agora) {
     const hoje = diaDe(Math.floor(agora / 3600000)); if (!/^\d{4}-\d\d-\d\d$/.test(dia || '') || isNaN(Date.parse(dia))) dia = hoje;
     if (this.guardado && this.guardado.dia === dia && agora - this.guardado.agora < 5000) return this.guardado; // várias abas abertas leem a mesma conta
     const ini = Date.parse(dia + 'T00:00:00Z') / 3600000 + BRT, fim = ini + 24;
     const totais = (a, b) => Object.fromEntries([...this.sql.exec("SELECT chave, SUM(n) AS n FROM horas WHERE dim='total' AND hora>=? AND hora<? GROUP BY chave", a, b)].map(r => [r.chave, r.n]));
-    const horas = Array.from({ length: 24 }, () => ({ visitas: 0, paginas: 0, robos: 0 }));
-    for (const r of this.sql.exec("SELECT hora, chave, n FROM horas WHERE dim='total' AND hora>=? AND hora<?", ini, fim)) { const o = horas[r.hora - ini]; if (r.chave === 'visitas' || r.chave === 'paginas') o[r.chave] = r.n; else if (r.chave === 'robo' || r.chave === 'suspeito') o.robos += r.n; }
+    const junta = (o, r) => { if (r.chave === 'visitas') { o.visitas += r.n; o.ev += this.podia(r.hora, 'visitas', r.n); } else if (r.chave === 'paginas') { o.paginas += r.n; o.ep += this.podia(r.hora, 'paginas', r.n); } else if (r.chave === 'c-visitas') o.cv += r.n; else if (r.chave === 'c-paginas') o.cp += r.n; };
+    const horas = Array.from({ length: 24 }, () => ({ visitas: 0, paginas: 0, robos: 0, cv: 0, cp: 0, ev: 0, ep: 0 })); // cv, cp: confirmadas. ev, ep: as que podiam ser confirmadas
+    for (const r of this.sql.exec("SELECT hora, chave, n FROM horas WHERE dim='total' AND hora>=? AND hora<?", ini, fim)) { const o = horas[r.hora - ini]; junta(o, r); if (r.chave === 'robo' || r.chave === 'suspeito') o.robos += r.n; }
     const topo = (d, n) => { const l = [...this.sql.exec('SELECT chave AS k, SUM(n) AS n FROM horas WHERE dim=? AND hora>=? AND hora<? GROUP BY chave ORDER BY 2 DESC, 1', d, ini, fim)]; return { itens: l.slice(0, n), resto: l.slice(n).reduce((s, x) => s + x.n, 0), quantos: l.length }; };
     const t0 = Math.floor(agora / 60000), min = new Map([...this.sql.exec('SELECT t, paginas, visitas FROM minutos WHERE t>?', t0 - 60)].map(r => [r.t, r]));
     const minutos = Array.from({ length: 60 }, (_, i) => { const t = t0 - 59 + i, r = min.get(t); return { t: t * 60000, paginas: r ? r.paginas : 0, visitas: r ? r.visitas : 0 }; });
-    const h1 = Date.parse(hoje + 'T00:00:00Z') / 3600000 + BRT, dias = new Map(Array.from({ length: 14 }, (_, i) => [diaDe(h1 - 24 * (13 - i)), { visitas: 0, paginas: 0, inscritos: 0 }]));
-    for (const r of this.sql.exec("SELECT hora, chave, n FROM horas WHERE dim='total' AND hora>=?", h1 - 24 * 13)) { const o = dias.get(diaDe(r.hora)); if (!o) continue; if (r.chave === 'visitas' || r.chave === 'paginas') o[r.chave] += r.n; else if (r.chave.startsWith('inscrito')) o.inscritos += r.n; }
-    const doDia = this.sql.exec("SELECT chave, SUM(n) AS n FROM horas WHERE dim='pagina' AND hora>=? AND hora<? GROUP BY chave", ini, fim), longos = this.rankings(hoje, h1, agora);
+    const minC = new Map([...this.sql.exec('SELECT t, paginas, visitas FROM vistos WHERE t>?', t0 - 60)].map(r => [r.t * 60000, r])); for (const x of minutos) { const r = minC.get(x.t); x.cv = r ? r.visitas : 0; x.cp = r ? r.paginas : 0; }
+    const h1 = Date.parse(hoje + 'T00:00:00Z') / 3600000 + BRT, dias = new Map(Array.from({ length: 14 }, (_, i) => [diaDe(h1 - 24 * (13 - i)), { visitas: 0, paginas: 0, inscritos: 0, cv: 0, cp: 0, ev: 0, ep: 0 }]));
+    for (const r of this.sql.exec("SELECT hora, chave, n FROM horas WHERE dim='total' AND hora>=?", h1 - 24 * 13)) { const o = dias.get(diaDe(r.hora)); if (!o) continue; junta(o, r); if (r.chave.startsWith('inscrito')) o.inscritos += r.n; }
+    const c = this.confirma(), vesp = { visitas: 0, paginas: 0, cv: 0, cp: 0, ev: 0, ep: 0 }; for (const r of this.sql.exec("SELECT hora, chave, n FROM horas WHERE dim='total' AND hora>=? AND hora<?", ini - 24, ini)) junta(vesp, r);
+    const seis = pre => ({ pagina: topo(pre + 'pagina', 12), pais: topo(pre + 'pais', 10), cidade: topo(pre + 'cidade', 12), lingua: topo(pre + 'lingua', 4), origem: topo(pre + 'origem', 10), aparelho: topo(pre + 'aparelho', 3) });
+    const doDia = dim => ranking([...this.sql.exec(`SELECT chave, SUM(n) AS n FROM horas WHERE dim='${dim}' AND hora>=? AND hora<? GROUP BY chave`, ini, fim)].map(r => [r.chave, r.n])), longos = this.rankings(hoje, h1, agora);
     return this.guardado = { v: 1, agora, dia, hoje, desde: +this.cfg('desde') || null, total: totais(ini, fim), vespera: totais(ini - 24, ini), tudo: totais(0, 9e9), horas, minutos,
-      dias: [...dias].map(([d, o]) => ({ dia: d, ...o })), topos: { pagina: topo('pagina', 12), pais: topo('pais', 10), cidade: topo('cidade', 12), lingua: topo('lingua', 4), origem: topo('origem', 10), aparelho: topo('aparelho', 3), robo: topo('robo', 8) },
-      ranking: { dia: ranking([...doDia].map(r => [r.chave, r.n])), d7: longos.d7, d30: longos.d30, tudo: longos.tudo } };
+      dias: [...dias].map(([d, o]) => ({ dia: d, ...o })), topos: { ...seis(''), robo: topo('robo', 8), outro: topo('outro', 15), c: c ? seis('c-') : null }, confirma: c ? { desde: c.t, vespera: vesp } : null,
+      ranking: { dia: doDia('pagina'), d7: longos.d7, d30: longos.d30, tudo: longos.tudo, c: c && longos.c ? { dia: doDia('c-pagina'), ...longos.c } : null } };
   }
 }

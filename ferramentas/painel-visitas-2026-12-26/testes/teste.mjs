@@ -7,7 +7,7 @@ const CHAVE = crypto.randomBytes(12).toString('hex'), HASH = crypto.createHash('
 const velho = cod.match(/HASH = "([0-9a-f]{64})"/); assert(velho); cod = cod.replace(velho[1], HASH);
 const reAb = /ABERTURA = Date\.UTC\(2026, 11, 31, 23, 59, 0\)/; assert(reAb.test(cod));
 const W = 'https://www.worldadventuresociety.org', PAG = '<!doctype html><html><head><title>x</title></head><body><h1>Oi</h1></body></html>';
-const sobe = (aberto, extra = {}, troca = c => c) => new Miniflare({ modules: true, script: troca(aberto ? cod.replace(reAb, 'ABERTURA = 1') : cod), compatibilityDate: '2026-08-01', cf: false,
+const sobe = (aberto, extra = {}, troca = c => c) => new Miniflare({ modules: true, script: troca(cod.replace(reAb, aberto ? 'ABERTURA = 1' : 'ABERTURA = 9e12')), compatibilityDate: '2026-08-01', cf: false,
   durableObjects: { CONTAS: { className: 'ContagemWAS', useSQLite: true } }, serviceBindings: { ASSETS: () => new Response('arquivo') },
   outboundService: r => { const p = new URL(r.url).pathname; return p === '/quebra' ? new Response('x', { status: 500 }) : p === '/nada' ? new Response(PAG, { status: 404, headers: { 'content-type': 'text/html' } }) : new Response(PAG, { headers: { 'content-type': 'text/html; charset=utf-8' } }); }, ...extra });
 const CHROME = 'Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36';

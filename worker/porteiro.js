@@ -13,7 +13,7 @@ const LIXO = /^\/(wp-|wordpress|xmlrpc|cgi-bin|phpmyadmin|vendor\/|\.env|\.git|\
 const COPIA = /GPTBot|ClaudeBot|anthropic-ai|CCBot|Bytespider|meta-externalagent|FacebookBot|Amazonbot|cohere-ai|Diffbot|ImagesiftBot|Omgili|Timpibot|PetalBot|AhrefsBot|SemrushBot|MJ12bot|DotBot|DataForSeoBot|BLEXBot/i;
 // endereços do tradutor antigo (Weglot): vão para a mesma página no site novo
 const ANTIGOS = { 'en.worldadventuresociety.org': '/en', 'pt.worldadventuresociety.org': '' };
-const MEDICAO = '/v1/site/medicao-1.0.2.js';
+const MEDICAO = '/v1/site/medicao-1.0.3.js';
 const LINGUAS = ['en', 'es', 'fr'];
 // Idioma pelo país do visitante (Alberto, 22/12/2026 19h49): fora destas listas, inglês
 const PAIS = {};

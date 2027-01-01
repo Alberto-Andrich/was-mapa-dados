@@ -1,6 +1,6 @@
 import fs from 'fs'; import crypto from 'crypto'; import { createRequire } from 'module';
-const T='/tmp/painel-dev',{Miniflare,Response}=createRequire(T+'/')('miniflare4');
-let cod=fs.readFileSync(T+'/pacote/index.js','utf8'); const K=crypto.randomBytes(12).toString('hex'),H=crypto.createHash('sha256').update(K).digest('hex'); cod=cod.replace(cod.match(/HASH = "([0-9a-f]{64})"/)[1],H);
+const T=process.env.PAINEL_TMP||'/tmp/painel-dev',{Miniflare,Response}=createRequire(T+'/')('miniflare4');
+let cod=fs.readFileSync(T+'/pacote/index.js','utf8'); const K=crypto.randomBytes(12).toString('hex'),H=crypto.createHash('sha256').update(K).digest('hex'); cod=cod.replace(/ABERTURA = Date\.UTC\(2026, 11, 31, 23, 59, 0\)/,'ABERTURA = 9e12'); cod=cod.replace(cod.match(/HASH = "([0-9a-f]{64})"/)[1],H);
 const m=new Miniflare({modules:true,script:cod,compatibilityDate:'2026-08-01',cf:false,durableObjects:{CONTAS:{className:'ContagemWAS',useSQLite:true}},serviceBindings:{ASSETS:()=>new Response('a')},outboundService:()=>new Response('<html><head></head></html>',{headers:{'content-type':'text/html'}})});
 const W='https://www.worldadventuresociety.org',v=(p,o={})=>m.dispatchFetch(W+p,{redirect:'manual',...o,headers:{'user-agent':'x','accept-language':'pt',...(o.headers||{})}});
 let r=await v('/porta/painel/entrar/'+K); const ck=(r.headers.get('set-cookie')||'').split(';')[0]; console.log('atalho',r.status,r.headers.get('location'),!!ck);

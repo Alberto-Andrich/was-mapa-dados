@@ -83,3 +83,13 @@ Telas em `telas/`: exemplo (computador, tablet, celular; claro e escuro), entrad
 - **Nomes:** `v1/painel/nomes-1.0.0.json`, feito por `node testes/gera-nomes.mjs` a partir de `v1/busca/indice.json`. Rodar de novo quando o índice da busca mudar. Página sem nome, ou arquivo fora do ar: aparece o endereço.
 - "Línguas" e "Aparelhos" subiram para o lado de "De onde vieram"; "Países" e "Cidades" continuam lado a lado.
 - **Testes:** `sh testes/monta.sh`, depois `ranking.mjs` (23), `teste.mjs` (28), `atalho.mjs` (7) e `cidades.mjs` (19).
+
+## 1/1/2027: visita confirmada e nome dos "Outros"
+- **Por quê:** na madrugada de 1/1, 617 "visitas de gente" em 1h25 eram quase todas um robô que finge ser navegador.
+- **Como:** `v1/site/medicao-1.0.3.js` avisa `/porta/visto` depois de 2 segundos seguidos com a página à vista. Vai só o caminho, o nome do site de origem e a marca da campanha (nunca o código do gclid ou fbclid). Não depende do aceite de cookies: não lê nem grava nada no aparelho e não identifica ninguém.
+- **Guarda:** as mesmas somas por hora, com "c-" na frente (`c-pagina`, `c-origem`, `c-pais`, `c-cidade`, `c-aparelho`, `c-lingua`; totais `c-visitas`, `c-paginas`), e a tabela nova `vistos` (minuto a minuto, 2 dias). Nenhum número antigo muda.
+- **Fora:** equipe (was_porta), robô declarado, servidor alugado, POST de outro site (403), navegador que se declara automático. Teto de 600 avisos por minuto; o que passar aparece no fim do painel.
+- **Painel:** "Só confirmadas" (padrão) e "Todas". Vermelho = confirmada; cinza = sem confirmação ou contagem antiga. O começo da confirmação é gravado sozinho, com o que já havia naquela hora: o que veio antes nunca é chamado de robô.
+- **Limites:** quem sai em menos de 2 segundos ou não usa JavaScript fica sem confirmação. Robô com navegador de verdade confirma.
+- **"Outros":** guarda o nome curto do robô declarado (até 30 caracteres, 40 nomes por hora, dim `outro`).
+- **Testes:** `sh testes/monta.sh`; depois `confirmada.mjs` (42), `teste.mjs` (28), `atalho.mjs` (7), `cidades.mjs` (19), `ranking.mjs` (23) e `barras.mjs` (40 telas). Em 1/1, `teste`, `ranking` e `atalho` deixaram de depender da data: o portal já abriu, e os dois primeiros falhavam só por isso.
