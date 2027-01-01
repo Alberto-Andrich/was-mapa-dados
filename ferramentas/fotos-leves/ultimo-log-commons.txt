@@ -1,28 +1,28 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 4170 erros: 0
-lista: 2194; faltam: 22
-ok 2014-09-15_14_01_24_Bristlecone_Pines_along_the_Bristlecone_-92590bc6 (1920, 1440)
-ok 2015-01-14_13_34_46_Rock_formations_within_Lehman_Caves_in_G-b825992c (1920, 1440)
-ok Anacapa_Island_Lighthouse-38f2724c (1920, 1317)
-ok Anacapa_Island__Arch_Rock-3d9f3ca8 (1920, 1292)
-ok Between_Cavern_Point__Potato_Harbor__and_Scorpion_Ranch__San-f646189f (1920, 1440)
-ok Bison_Theodore_Roosevelt_NP_ND2-2d596c2c (1920, 1204)
-ok BlackCanyonoftheGunnisonNationalPark-f6c5d7ca (1920, 1280)
-ok Cannonball_concretions__Sentinel_Butte_Formation__Upper_Pale-2752d161 (1920, 1277)
+novas: 0 prontas: 4190 erros: 0
+lista: 2214; faltam: 22
+ok Alto_rio_Moa__Parque_Nacional_Serra_do_Divisor__Acre__Brazil-8aa4ef4 (1920, 1440)
+ok Cachoeirinha_gerada_por_perfura__o-d0e95b0a (1920, 1080)
+ok Costa_do_Descobrimento-86aa3b2d (1920, 1280)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Dry_Tortugas_8-fdc4bc5c (1920, 1280)
-ok Dry_Tortugas_National_Park_-_49656877052-3bf8777 (1920, 1280)
-ok Great_Basin_National_Park_-_53836639497-2109921d (1920, 1446)
-ok Great_Basin_National_Park_-_53837789943-e311a992 (1920, 1446)
-ok Gunnison_River__Black_Canyon_of_the_Gunnison_National_Park__-dddda881 (1920, 1277)
-ok Magnificent_Frigatebirds_in_the_sky__5632226798_-e01f9e2e (1920, 1280)
+ok Grande_Sertao_Veredas_1-50dfdb4f (1920, 1440)
+ok Imagina_Cabral-d61b5512 (1920, 1280)
+ok MARCIO_FILHO_PARQUE_NACIONAL_DO_DESCOBRIMENTO_PRADO_BAHIA__2-6b864ee8 (1920, 1280)
+ok MARCIO_FILHO_PARQUE_NACIONAL_DO_DESCOBRIMENTO_PRADO_BAHIA__3-ff4a4f0c (1920, 1080)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Oxbow_overlook_Theodore_Roosevelt_NP_north_unit_ND1-a6cf8ac4 (1920, 1280)
-ok Painted_Wall__Black_Canyon_Of_The_Gunnison-abc7fa05 (1920, 1341)
-ok Santa_Cruz_Island_Fox__25384494408___cropped_-ce071890 (1920, 1254)
-ok The_Dy_Tortugas_and_Fort_Jefferson-11f247e (1920, 1280)
-ok Theodore_Roosevelt_National_Park_ND2-67d6d55d (1920, 1225)
-ok Winter_scene_of_Painted_Wall__4bbb33ac-c585-4784-8921-c61663-77f36526 (1920, 1280)
-novas: 20 prontas: 4190 erros: 2
+ok Melocactus_ernestii__Boa_Nova_-_Bahia__Brazil_imported_from_-ef15bcb7 (1920, 1326)
+ok Monasa_atra_-_Parque_Nacional_do_Viru__por_Rodrigo_Tetsuo_Ar-e96d3f32 (1920, 1280)
+ok Parna_Boa_Nova_-_Mata_de_Cipo-55257a80 (1920, 1277)
+ok Parque_Nacional_de_Boa_Nova_-_Uanderson_Souza__01_-b80bf762 (1920, 1440)
+ok Parque_Nacional_do_Viru__por_Rodrigo_Tetsuo_Argenton__001_-c5cc473e (1920, 1280)
+ok Parque_Nacional_do_Viru__por_Rodrigo_Tetsuo_Argenton__269_-e20957f2 (1920, 1440)
+ok Parque_Nacional_do_Viru__por_Rodrigo_Tetsuo_Argenton__270_-1673cb5a (1920, 1440)
+ok ParqueNacGrandeSert_oVeredas_EvertonGoncalves__03_-d869be36 (1920, 1280)
+ok P_r_do_sol_no_Grande_Sert_o_Veredas-e0313eaf (1920, 1285)
+ok Rhopornis_ardesiacus_-_Slender_antbird__female_-6ec471e2 (1920, 1589)
+ok Thamnophilus_divisorius_-_Acre_Antshrike__male___Serra_do_Di-11c71867 (1920, 1442)
+ok Veredas-f6ccd084 (1896, 1188)
+ok Vista_panor_mica_do_Rio_Moa_-_Observat_rio_da_Cachoeira_do_A-5c78c73 (1920, 1080)
+novas: 20 prontas: 4210 erros: 2
