@@ -1,32 +1,12 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 4295 erros: 0
-lista: 2320; faltam: 26
-ok 2012_07_22_Great_Kobuk_Sand_Dunes-31935bc (1920, 1278)
-ok A_Perfect_Fall_Day_in_the_Wild__8517269996_-e2c27ee9 (1920, 1440)
-ok A_distant_view_of_the_Arrigetch_Peaks__50324991481_-271edf20 (1920, 1282)
-ok Brown_bear__Crescent_lake__55658351114_-12e62669 (1920, 1280)
-ok Courthouse_Dome__St__Louis-d432a758 (1920, 1277)
+novas: 0 prontas: 4319 erros: 0
+lista: 2324; faltam: 6
+ok Brandywine_Falls_at_Cuyahoga_Valley_National_Park2-46e627c0 (1920, 1280)
+ok Cuyahoga_Valley_National_Park__97bc0872-16a6-4c82-8a30-77c28-526b95b0 (1920, 945)
+ok Cuyahoga_Valley_National_Park_14-f0e020c1 (1920, 1280)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Dune_Succession_Trail_at_West_Beach__Indiana_Dunes_National_-f3584fc0 (1920, 1280)
-ok Gates_of_the_Arctic_National_Park___Preserve__29398124834_-96f05edc (1920, 1281)
-ok Gates_of_the_Arctic-Taken_by_NPS-Nina_Chambers__27562565200_-a6877e48 (1920, 1440)
-ok Gateway_Arch__St__Louis__Missouri-fae7e096 (1920, 1440)
-ok Great_Marsh_near_Beverly_Shores_Indiana_Dunes_Natl_Park-b866907f (1920, 1440)
-ok Gulpha_Gorge_Trail_Hot_Springs_NP_2023-2924e527 (1920, 1280)
-ok Hot_Springs_NP_Hot_Spring-8b9c7f7b (1920, 1440)
-ok Kobuk_River__8029774281_-83b9f379 (1920, 1278)
-ok Lake_Clark_National_Park_and_Preserve_-_32852214567-13c89680 (1920, 1280)
+ok Ledges_at_Cuyahoga_Valley_National_Park__10544153704_-92e1523c (1920, 1039)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Maurice_Bathhouse_Hot_Springs_NP_2023-3a8dc6ba (1920, 1280)
-ok Mount_Baldy_Moving_Inland-65d86b62 (1920, 1280)
-ok Mount_Baldy_at_Indiana_Dunes_National_Park-ea279047 (1920, 1280)
-ok Old_Saint_Louis_Courthouse_-_Saint_Louis__Missouri_-_March_3-cdb23840 (1920, 1440)
-ok On_the_shoreline_of_Upper_Tazimina__107fdb62-d8cc-4b7f-911e--550796df (1920, 1281)
-ok Peaks_in_the_Arrigetch_Valley__50324418453_-a01a9e5b (1920, 1282)
-ok Redoubt_pre-eruption_2009-8e9b8506 (1920, 1272)
-ok St_Louis_night_expblend-1ec652f2 (1920, 1235)
-ok Swimming_the_Kobuk__8510280141_-a17d38e6 (1920, 1296)
-ok View3_Hot_Springs_NP_Mountain_Tower_2023-a2378874 (1920, 1080)
-novas: 24 prontas: 4319 erros: 2
+novas: 4 prontas: 4323 erros: 2
