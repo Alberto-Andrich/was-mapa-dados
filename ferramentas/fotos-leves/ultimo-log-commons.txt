@@ -1,16 +1,9 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 3484 erros: 0
-lista: 1732; faltam: 10
-ok 20171115_Plain_of_Jars_Laos_Site_3_2784_DxO-5b6b9ddc (1920, 1272)
-ok Bend_in_the_Escalante_River__Glen_Canyon_National_Recreation-fa13297a (1920, 1280)
-ok Burkhan_Khaldun_mount3-54a1b550 (709, 471)
+novas: 0 prontas: 3496 erros: 0
+lista: 1733; faltam: 3
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Le_Griffon-9292403d (1517, 1162)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Santa_Valley_Quipu_in_the_Lima_Art_Museum-e1906a65 (1920, 1440)
-ok Steamship__Waratah__berthed_at_Port_Adelaide_GN03178_-ea6d2de9 (1920, 1440)
-ok S_tio_Arqueol_gico_Boqueir_o_da_Pedra_Furada-d33adebc (1920, 1080)
-ok Tunguska_Ereignis-1-4a36c5d9 (1920, 1304)
-novas: 8 prontas: 3492 erros: 2
+ok Rivier_in_het_Asmat-gebied_in_het_bisdom_Agats__KITLV_D904-cab049d2 (1920, 1243)
+novas: 1 prontas: 3497 erros: 2
