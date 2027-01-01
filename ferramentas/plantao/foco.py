@@ -8,6 +8,8 @@
 # Foco posto à mão nunca é trocado. Uso: python3 ferramentas/plantao/foco.py
 import json, os, re
 GENTE = re.compile(r'astronaut|cosmonaut|apollo|moonwalk|spacewalk|homem|mulher|pessoa|escalador|alpinist|mergulhador|explorador|piloto|pescador|climber|diver|hiker|sailor|portrait|retrato|scoops', re.I)
+# 1/1/2027, pedido do Alberto (K2 com o cume cortado): foto de montanha mostra o alto; o corte fica embaixo. Vale também para as fotos do carrossel.
+MONTE = re.compile(r'\bK2\b|everest|montanh|\bmonte\b|\bpico\b|cume|\bpeak\b|\bmount\b|mountain|summit|\bridge\b|himala|karakor|carac[oó]r|lhotse|makalu|annapurna|parbat|gasherbrum|rakaposhi|dhaulagiri|vulc[aã]o|volcano|patag', re.I)
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 P = os.path.join(RAIZ, 'v1/plantao/notas.json'); IMG = os.path.join(RAIZ, 'v1/plantao/img')
 MODELO = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'face_detection_yunet_2023mar.onnx')
@@ -33,6 +35,7 @@ def foco(caminho, cat, texto=''):
     try: r = rosto(caminho)
     except Exception as e: print('sem detector:', repr(e)[:120]); return None
     if not r:
+        if MONTE.search(texto): return 8
         if w / h < 1.35 and GENTE.search(texto): return 4
         return 12 if cat == 'historia' and w / h < 1 else 35 if w / h < 1.35 else 50
     jan = min(1, (w / 1.78) / h); t, b = r[0]; alt = b - t
@@ -50,5 +53,12 @@ if __name__ == '__main__':
         f = foco(c, n.get('cat'), ' '.join([n['t']['pt'].get('alt') or '', n['t']['pt'].get('titulo') or '', n.get('img_src') or '']))
         if f is None: continue
         n['foco'] = f; n0 += 1; print(n['id'], f)
+    for n in d['notas']:
+        for g in n.get('galeria') or []:
+            c = os.path.join(IMG, '%s-960.webp' % g.get('img'))
+            if 'foco' in g or not os.path.exists(c): continue
+            f = foco(c, n.get('cat'), ' '.join([g.get('arquivo') or '', g.get('src') or '']))
+            if f is None: continue
+            g['foco'] = f; n0 += 1
     if n0: json.dump(d, open(P, 'w'), ensure_ascii=False, indent=1)
     print('fotos com foco novo:', n0)

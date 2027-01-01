@@ -53,23 +53,27 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Atlas_detector.jpeg/1920px-Atlas_detector.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "User:Frederickaplan, Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:Atlas detector.jpeg"
+     "arquivo": "File:Atlas detector.jpeg",
+     "foco": 35
     },
     {
      "img": "67a1fd49f8-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/ATLAS_%28November_2006%29.jpg/1920px-ATLAS_%28November_2006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Justin Clements, Wikimedia Commons, CC BY 2.0",
      "ilustr": true,
-     "arquivo": "File:ATLAS (November 2006).jpg"
+     "arquivo": "File:ATLAS (November 2006).jpg",
+     "foco": 35
     },
     {
      "img": "67a1fd49f8-4",
      "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/ATLAS_Big_Wheel_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "alpinethread, Wikimedia Commons, CC BY-SA 2.0",
      "ilustr": true,
-     "arquivo": "File:ATLAS Big Wheel (2).jpg"
+     "arquivo": "File:ATLAS Big Wheel (2).jpg",
+     "foco": 35
     }
-   ]
+   ],
+   "foco": 35
   },
   {
    "id": "319b595261",
@@ -123,23 +127,27 @@
      "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/K2_2006b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "Svy123, Wikimedia Commons, CC BY 3.0",
      "ilustr": true,
-     "arquivo": "File:K2 2006b.jpg"
+     "arquivo": "File:K2 2006b.jpg",
+     "foco": 0
     },
     {
      "img": "319b595261-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Hello_K2_-_Flickr_-_zmotoly.jpg/1920px-Hello_K2_-_Flickr_-_zmotoly.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Molly Tolzmann, Wikimedia Commons, CC BY-SA 2.0",
      "ilustr": true,
-     "arquivo": "File:Hello K2 - Flickr - zmotoly.jpg"
+     "arquivo": "File:Hello K2 - Flickr - zmotoly.jpg",
+     "foco": 10
     },
     {
      "img": "319b595261-4",
      "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/K2-above-Bottleneck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "Rolf Zemp, Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:K2-above-Bottleneck.jpg"
+     "arquivo": "File:K2-above-Bottleneck.jpg",
+     "foco": 25
     }
-   ]
+   ],
+   "foco": 0
   },
   {
    "id": "h-ceres-1801",
@@ -194,7 +202,8 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Haulani_Crater_-_Dawn_%2831051059961%29.png/1920px-Haulani_Crater_-_Dawn_%2831051059961%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Justin Cowart, Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:Haulani Crater - Dawn (31051059961).png"
+     "arquivo": "File:Haulani Crater - Dawn (31051059961).png",
+     "foco": 50
     }
    ],
    "foco": 35
@@ -253,21 +262,24 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Bouvet_Island_ISS017-E-16161_no_text_%28cropped%29.JPG/1920px-Bouvet_Island_ISS017-E-16161_no_text_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "International Space Station crew, Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:Bouvet Island ISS017-E-16161 no text (cropped).JPG"
+     "arquivo": "File:Bouvet Island ISS017-E-16161 no text (cropped).JPG",
+     "foco": 50
     },
     {
      "img": "h-bouvet-1739-3",
      "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/FMIB_53703_Weftsufte_der_Bouvet-Insel_mid_der_Sudsufte_im_Hintergrunde.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "Carl Chun, Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:FMIB 53703 Weftsufte der Bouvet-Insel mid der Sudsufte im Hintergrunde.jpeg"
+     "arquivo": "File:FMIB 53703 Weftsufte der Bouvet-Insel mid der Sudsufte im Hintergrunde.jpeg",
+     "foco": 50
     },
     {
      "img": "h-bouvet-1739-4",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Antarktisk_pelssel_p%C3%A5_Bouvet%C3%B8ya%2C_Nyr%C3%B8ysa.jpg/1920px-Antarktisk_pelssel_p%C3%A5_Bouvet%C3%B8ya%2C_Nyr%C3%B8ysa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "AudunNarvestad, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Antarktisk pelssel på Bouvetøya, Nyrøysa.jpg"
+     "arquivo": "File:Antarktisk pelssel på Bouvetøya, Nyrøysa.jpg",
+     "foco": 50
     }
    ]
   },
@@ -372,14 +384,16 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Chandra_Broadband_Image_of_Cassiopeia_A_%282004-casa-more-4%29.tiff/lossy-page1-1920px-Chandra_Broadband_Image_of_Cassiopeia_A_%282004-casa-more-4%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "(Credit: NASA/CXC/GSFC/U.Hwang et al.), Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:Chandra Broadband Image of Cassiopeia A (2004-casa-more-4).tiff"
+     "arquivo": "File:Chandra Broadband Image of Cassiopeia A (2004-casa-more-4).tiff",
+     "foco": 35
     },
     {
      "img": "a3c4d5794f-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Cassiopeia_A-_Chandra_Maps_Vital_Elements_in_Supernovas_%281999-casajph_-_casa%29.tiff/lossy-page1-1920px-Cassiopeia_A-_Chandra_Maps_Vital_Elements_in_Supernovas_%281999-casajph_-_casa%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "NASA/CXC/SAO/Rutgers/J.Hughes, Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:Cassiopeia A- Chandra Maps Vital Elements in Supernovas (1999-casajph - casa).tiff"
+     "arquivo": "File:Cassiopeia A- Chandra Maps Vital Elements in Supernovas (1999-casajph - casa).tiff",
+     "foco": 35
     }
    ]
   },
@@ -436,21 +450,24 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Siphonops_paulensis_-_Salom%C3%A3o_Janderson_Ferreira_Bispo_-_349174422.jpeg/1920px-Siphonops_paulensis_-_Salom%C3%A3o_Janderson_Ferreira_Bispo_-_349174422.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Salomão Janderson Ferreira Bispo, Wikimedia Commons, CC BY 4.0",
      "ilustr": true,
-     "arquivo": "File:Siphonops paulensis - Salomão Janderson Ferreira Bispo - 349174422.jpeg"
+     "arquivo": "File:Siphonops paulensis - Salomão Janderson Ferreira Bispo - 349174422.jpeg",
+     "foco": 50
     },
     {
      "img": "425227da03-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Siphonops_paulensis-PE_Caminho_dos_Gerais-Alvesz.fotos%28001%29.jpg/1920px-Siphonops_paulensis-PE_Caminho_dos_Gerais-Alvesz.fotos%28001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Alvesz.fotos, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Siphonops paulensis-PE Caminho dos Gerais-Alvesz.fotos(001).jpg"
+     "arquivo": "File:Siphonops paulensis-PE Caminho dos Gerais-Alvesz.fotos(001).jpg",
+     "foco": 50
     },
     {
      "img": "425227da03-4",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Siphonops_annulatus%2C_Cambridge.jpg/1920px-Siphonops_annulatus%2C_Cambridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Lajmmoore, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Siphonops annulatus, Cambridge.jpg"
+     "arquivo": "File:Siphonops annulatus, Cambridge.jpg",
+     "foco": 35
     }
    ]
   },
@@ -570,21 +587,24 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Artemis_III_Short_Stack_Rollout_On_the_Move_%28SLS_KSC_Artemis_III_Short_Stack_Rollout_7%29.jpg/1920px-Artemis_III_Short_Stack_Rollout_On_the_Move_%28SLS_KSC_Artemis_III_Short_Stack_Rollout_7%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "NASA Marshall Space Flight Center / NASA/ Sam Lott / n/a, Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:Artemis III Short Stack Rollout On the Move (SLS KSC Artemis III Short Stack Rollout 7).jpg"
+     "arquivo": "File:Artemis III Short Stack Rollout On the Move (SLS KSC Artemis III Short Stack Rollout 7).jpg",
+     "foco": 28
     },
     {
      "img": "5c270a80ec-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Artemis_III_Short_Stack_Rollout_to_Pad_39B_%28SLS_KSC_Artemis_III_Short_Stack_Rollout_11%29.jpg/1920px-Artemis_III_Short_Stack_Rollout_to_Pad_39B_%28SLS_KSC_Artemis_III_Short_Stack_Rollout_11%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "NASA Marshall Space Flight Center / NASA/ Sam Lott / n/a, Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:Artemis III Short Stack Rollout to Pad 39B (SLS KSC Artemis III Short Stack Rollout 11).jpg"
+     "arquivo": "File:Artemis III Short Stack Rollout to Pad 39B (SLS KSC Artemis III Short Stack Rollout 11).jpg",
+     "foco": 48
     },
     {
      "img": "5c270a80ec-4",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/SLS_KSC_Artemis_III_Short_Stack_Rollout_Sunrise_%28SLS_KSC_Artemis_III_Short_Stack_Rollout_sunrise_3%29.jpg/1920px-SLS_KSC_Artemis_III_Short_Stack_Rollout_Sunrise_%28SLS_KSC_Artemis_III_Short_Stack_Rollout_sunrise_3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "NASA Marshall Space Flight Center / NASA/ Sam Lott / n/a, Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:SLS KSC Artemis III Short Stack Rollout Sunrise (SLS KSC Artemis III Short Stack Rollout sunrise 3).jpg"
+     "arquivo": "File:SLS KSC Artemis III Short Stack Rollout Sunrise (SLS KSC Artemis III Short Stack Rollout sunrise 3).jpg",
+     "foco": 50
     }
    ]
   },
@@ -640,21 +660,24 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Supermoon_over_Kruunuvuori_bridge%2C_Nov_26%2C_2026.jpg/1920px-Supermoon_over_Kruunuvuori_bridge%2C_Nov_26%2C_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Kotivalo, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Supermoon over Kruunuvuori bridge, Nov 26, 2026.jpg"
+     "arquivo": "File:Supermoon over Kruunuvuori bridge, Nov 26, 2026.jpg",
+     "foco": 50
     },
     {
      "img": "4811db8ae0-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Saturn%2C_Moon%2C_Venus_and_Mercury_at_dawn_-_10_Dec._2012.jpg/1920px-Saturn%2C_Moon%2C_Venus_and_Mercury_at_dawn_-_10_Dec._2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Mike Lewinski from Embudo, NM, United States, Wikimedia Commons, CC BY 2.0",
      "ilustr": true,
-     "arquivo": "File:Saturn, Moon, Venus and Mercury at dawn - 10 Dec. 2012.jpg"
+     "arquivo": "File:Saturn, Moon, Venus and Mercury at dawn - 10 Dec. 2012.jpg",
+     "foco": 50
     },
     {
      "img": "4811db8ae0-4",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Ssc2005-04a.jpg/1920px-Ssc2005-04a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "NASA/JPL-Caltech/M. Kelley (Univ. of Minnesota), Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:Ssc2005-04a.jpg"
+     "arquivo": "File:Ssc2005-04a.jpg",
+     "foco": 35
     }
    ]
   },
@@ -710,23 +733,27 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Mount_Gongga_%28Gonggashan_Nature_Reserve_with_WDPA_ID_315667%29.jpg/1920px-Mount_Gongga_%28Gonggashan_Nature_Reserve_with_WDPA_ID_315667%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Toni Wöhrl, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Mount Gongga (Gonggashan Nature Reserve with WDPA ID 315667).jpg"
+     "arquivo": "File:Mount Gongga (Gonggashan Nature Reserve with WDPA ID 315667).jpg",
+     "foco": 30
     },
     {
      "img": "8bf2ff9713-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Mount_Siguniang.jpg/1920px-Mount_Siguniang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Ben Kaethner, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Mount Siguniang.jpg"
+     "arquivo": "File:Mount Siguniang.jpg",
+     "foco": 20
     },
     {
      "img": "8bf2ff9713-4",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/7%2C546m_Muztagh_Ata_3%2C600m_Lake_Karakul_Karakoram_Highway_Kyrgyz_Xinjiang_China_%E6%96%B0%E7%96%86_%E5%90%89%E7%88%BE%E5%90%89%E6%96%AF_%E5%96%80%E5%96%87%E6%98%86%E4%BB%91%E5%85%AC%E8%B7%AF_%E5%96%80%E6%8B%89%E5%BA%AB%E5%8B%92%E6%B9%96_%E6%85%95%E5%A3%AB%E5%A1%94%E6%A0%BC%E5%B3%B0_-_panoramio_%281%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Hiroki Ogawa, Wikimedia Commons, CC BY 3.0",
      "ilustr": true,
-     "arquivo": "File:7,546m Muztagh Ata 3,600m Lake Karakul Karakoram Highway Kyrgyz Xinjiang China 新疆 吉爾吉斯 喀喇昆仑公路 喀拉庫勒湖 慕士塔格峰 - panoramio (1).jpg"
+     "arquivo": "File:7,546m Muztagh Ata 3,600m Lake Karakul Karakoram Highway Kyrgyz Xinjiang China 新疆 吉爾吉斯 喀喇昆仑公路 喀拉庫勒湖 慕士塔格峰 - panoramio (1).jpg",
+     "foco": 30
     }
-   ]
+   ],
+   "foco": 10
   },
   {
    "id": "h-breton-1849",
@@ -782,7 +809,8 @@
      "src": "https://upload.wikimedia.org/wikipedia/commons/9/98/Maya_Facade_-_Upper_Temple_of_Jaguars%2C_Chichen_Itza%2C_1969.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "Jeff Hart, Wikimedia Commons, CC BY 2.0",
      "ilustr": true,
-     "arquivo": "File:Maya Facade - Upper Temple of Jaguars, Chichen Itza, 1969.jpg"
+     "arquivo": "File:Maya Facade - Upper Temple of Jaguars, Chichen Itza, 1969.jpg",
+     "foco": 30
     },
     {
      "img": "h-breton-1849-3",
@@ -889,28 +917,31 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Cruise_ship_passing_Miraflores_Locks_2019-10-24.jpg/1920px-Cruise_ship_passing_Miraflores_Locks_2019-10-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Alexey Komarov, Wikimedia Commons, CC BY-SA 4.0",
-   "foco": 50,
+   "foco": 0,
    "galeria": [
     {
      "img": "h-panama-1999-2",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/06._Canal_de_Panama_%2824%29.JPG/1920px-06._Canal_de_Panama_%2824%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Elemaki, Wikimedia Commons, CC BY 3.0",
      "ilustr": true,
-     "arquivo": "File:06. Canal de Panama (24).JPG"
+     "arquivo": "File:06. Canal de Panama (24).JPG",
+     "foco": 0
     },
     {
      "img": "h-panama-1999-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/06._Canal_de_Panama_%2817%29.JPG/1920px-06._Canal_de_Panama_%2817%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Elemaki, Wikimedia Commons, CC BY 3.0",
      "ilustr": true,
-     "arquivo": "File:06. Canal de Panama (17).JPG"
+     "arquivo": "File:06. Canal de Panama (17).JPG",
+     "foco": 35
     },
     {
      "img": "h-panama-1999-4",
      "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Panama_Canal_locks_1994_ships.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "Ancestor of Infrogmation of New Orleans, Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:Panama Canal locks 1994 ships.jpg"
+     "arquivo": "File:Panama Canal locks 1994 ships.jpg",
+     "foco": 50
     }
    ]
   },
@@ -1014,7 +1045,8 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Indo-Pacific_Hump-backed_Dolphin_%285868854015%29.jpg/1920px-Indo-Pacific_Hump-backed_Dolphin_%285868854015%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Mike Prince from Bangalore, India, Wikimedia Commons, CC BY 2.0",
      "ilustr": true,
-     "arquivo": "File:Indo-Pacific Hump-backed Dolphin (5868854015).jpg"
+     "arquivo": "File:Indo-Pacific Hump-backed Dolphin (5868854015).jpg",
+     "foco": 50
     },
     {
      "img": "74183ce891-3",
@@ -1023,7 +1055,8 @@
      "ilustr": true,
      "arquivo": "File:Sousa chinensis (1) by Zureks.jpg"
     }
-   ]
+   ],
+   "foco": 50
   },
   {
    "id": "6d8268f3c7",
@@ -1078,21 +1111,24 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Gipeto_adulto_in_volo.jpg/1920px-Gipeto_adulto_in_volo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Morgancasale, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Gipeto adulto in volo.jpg"
+     "arquivo": "File:Gipeto adulto in volo.jpg",
+     "foco": 50
     },
     {
      "img": "6d8268f3c7-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Gipeto_adulto.jpg/1920px-Gipeto_adulto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Luca Casale, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Gipeto adulto.jpg"
+     "arquivo": "File:Gipeto adulto.jpg",
+     "foco": 50
     },
     {
      "img": "6d8268f3c7-4",
      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Gypaetus_Barbatus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "Aangelo, Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:Gypaetus Barbatus.jpg"
+     "arquivo": "File:Gypaetus Barbatus.jpg",
+     "foco": 50
     }
    ]
   },
@@ -1142,7 +1178,7 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Rakaposhi_Mountain%2C_GB.jpg/1920px-Rakaposhi_Mountain%2C_GB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Thealimir, Wikimedia Commons, CC BY-SA 4.0",
-   "foco": 50,
+   "foco": 15,
    "galeria": [
     {
      "img": "ad163a8ce7-2",
@@ -1156,14 +1192,16 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Breathtaking_view_of_rakaposhi_mountain_in_karakoram_mountain_range.jpg/1920px-Breathtaking_view_of_rakaposhi_mountain_in_karakoram_mountain_range.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Shozib ali, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Breathtaking view of rakaposhi mountain in karakoram mountain range.jpg"
+     "arquivo": "File:Breathtaking view of rakaposhi mountain in karakoram mountain range.jpg",
+     "foco": 10
     },
     {
      "img": "ad163a8ce7-4",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/View_of_Rakaposhi_from_Hunza_valley.jpg/1920px-View_of_Rakaposhi_from_Hunza_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Wasif Mehmood Arain, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:View of Rakaposhi from Hunza valley.jpg"
+     "arquivo": "File:View of Rakaposhi from Hunza valley.jpg",
+     "foco": 30
     }
    ]
   },
@@ -1213,21 +1251,23 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0",
-   "foco": 35,
+   "foco": 10,
    "galeria": [
     {
      "img": "k0bu5c4mp2-2",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/ISS026-E-15209_-_View_of_Earth_-_Khumbu_Icefall_-_Everest_West_shoulder_-_Lho_La_-_Khumbutse_peak_-_Rongbuk_glacier_-_Changtse_peak_-_East_Rongbuk_Glacier_%28cropped%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center, Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:ISS026-E-15209 - View of Earth - Khumbu Icefall - Everest West shoulder - Lho La - Khumbutse peak - Rongbuk glacier - Changtse peak - East Rongbuk Glacier (cropped).jpg"
+     "arquivo": "File:ISS026-E-15209 - View of Earth - Khumbu Icefall - Everest West shoulder - Lho La - Khumbutse peak - Rongbuk glacier - Changtse peak - East Rongbuk Glacier (cropped).jpg",
+     "foco": 8
     },
     {
      "img": "k0bu5c4mp2-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Everest_from_Khala_Phthar.JPG/1920px-Everest_from_Khala_Phthar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "James Heilman, MD, Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:Everest from Khala Phthar.JPG"
+     "arquivo": "File:Everest from Khala Phthar.JPG",
+     "foco": 15
     }
    ]
   },
@@ -1284,21 +1324,24 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Cholla_Cactus_Skeleton_%2825752293774%29.jpg/1920px-Cholla_Cactus_Skeleton_%2825752293774%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Chris Hunkeler from Carlsbad, California, USA, Wikimedia Commons, CC BY-SA 2.0",
      "ilustr": true,
-     "arquivo": "File:Cholla Cactus Skeleton (25752293774).jpg"
+     "arquivo": "File:Cholla Cactus Skeleton (25752293774).jpg",
+     "foco": 35
     },
     {
      "img": "0030d0c9cb-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Sonoran_Desert_National_Monument_%2826093966604%29.jpg/1920px-Sonoran_Desert_National_Monument_%2826093966604%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "BLMArizona, Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:Sonoran Desert National Monument (26093966604).jpg"
+     "arquivo": "File:Sonoran Desert National Monument (26093966604).jpg",
+     "foco": 50
     },
     {
      "img": "0030d0c9cb-4",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Carnegiea_gigantea%2C_Saguaro%2C_Late_Winter%2C_Sonoran_Desert%2C_2013_-_panoramio_%281%29.jpg/1920px-Carnegiea_gigantea%2C_Saguaro%2C_Late_Winter%2C_Sonoran_Desert%2C_2013_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Chris English, Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:Carnegiea gigantea, Saguaro, Late Winter, Sonoran Desert, 2013 - panoramio (1).jpg"
+     "arquivo": "File:Carnegiea gigantea, Saguaro, Late Winter, Sonoran Desert, 2013 - panoramio (1).jpg",
+     "foco": 0
     }
    ]
   },
@@ -1450,21 +1493,24 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/2022-08-27_05_View_of_L%27Anse_aux_Meadows%2C_NFL_CAN.jpg/1920px-2022-08-27_05_View_of_L%27Anse_aux_Meadows%2C_NFL_CAN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Gordon Leggett, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:2022-08-27 05 View of L'Anse aux Meadows, NFL CAN.jpg"
+     "arquivo": "File:2022-08-27 05 View of L'Anse aux Meadows, NFL CAN.jpg",
+     "foco": 50
     },
     {
      "img": "h-ingstad-1899-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Anse_aux_Meadows%2C_Newfoundland._%2826493555417%29.jpg/1920px-Anse_aux_Meadows%2C_Newfoundland._%2826493555417%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Michel Rathwell from Cornwall, Canada, Wikimedia Commons, CC BY 2.0",
      "ilustr": true,
-     "arquivo": "File:Anse aux Meadows, Newfoundland. (26493555417).jpg"
+     "arquivo": "File:Anse aux Meadows, Newfoundland. (26493555417).jpg",
+     "foco": 50
     },
     {
      "img": "h-ingstad-1899-4",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Anse_aux_Meadows%2C_Newfoundland._%2826493076757%29.jpg/1920px-Anse_aux_Meadows%2C_Newfoundland._%2826493076757%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Michel Rathwell from Cornwall, Canada, Wikimedia Commons, CC BY 2.0",
      "ilustr": true,
-     "arquivo": "File:Anse aux Meadows, Newfoundland. (26493076757).jpg"
+     "arquivo": "File:Anse aux Meadows, Newfoundland. (26493076757).jpg",
+     "foco": 50
     }
    ]
   },
@@ -1514,14 +1560,15 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Trekkers_along_with_porters_towards_Snow_Lake%2C_over_Biafo_Glacier_61Km.jpg/1920px-Trekkers_along_with_porters_towards_Snow_Lake%2C_over_Biafo_Glacier_61Km.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Vasiq Eqbal, Wikimedia Commons, CC BY-SA 4.0",
-   "foco": 50,
+   "foco": 0,
    "galeria": [
     {
      "img": "c395edcbc9-2",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/ESC_large_ISS014_ISS014-E-6852.JPG/1920px-ESC_large_ISS014_ISS014-E-6852.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Nasa, ISS, Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:ESC large ISS014 ISS014-E-6852.JPG"
+     "arquivo": "File:ESC large ISS014 ISS014-E-6852.JPG",
+     "foco": 50
     }
    ]
   },
@@ -1578,14 +1625,16 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Bathyraja.jpg/1920px-Bathyraja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "This illustration was made by Citron You must credit this : Citron / CC-BY-SA-3., Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:Bathyraja.jpg"
+     "arquivo": "File:Bathyraja.jpg",
+     "foco": 45
     },
     {
      "img": "b42d877e3a-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Bathyraja_top_view_in_mud.tif/lossy-page1-1920px-Bathyraja_top_view_in_mud.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Bjorn G. Altenburg, Wikimedia Commons, CC0",
      "ilustr": true,
-     "arquivo": "File:Bathyraja top view in mud.tif"
+     "arquivo": "File:Bathyraja top view in mud.tif",
+     "foco": 50
     }
    ]
   },
@@ -1641,7 +1690,8 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Aphrocallistes_vastus_%2810.3897-BDJ.10.e76050%29_Figure_2d.jpeg/1920px-Aphrocallistes_vastus_%2810.3897-BDJ.10.e76050%29_Figure_2d.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Simon et al. (2022), Wikimedia Commons, CC0",
      "ilustr": true,
-     "arquivo": "File:Aphrocallistes vastus (10.3897-BDJ.10.e76050) Figure 2d.jpeg"
+     "arquivo": "File:Aphrocallistes vastus (10.3897-BDJ.10.e76050) Figure 2d.jpeg",
+     "foco": 35
     },
     {
      "img": "dec64bda7d-3",
@@ -1657,7 +1707,8 @@
      "ilustr": true,
      "arquivo": "File:Expl2849 (9737492704).jpg"
     }
-   ]
+   ],
+   "foco": 35
   },
   {
    "id": "ha-2026-12-30-2000",
@@ -1807,14 +1858,16 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Monodon_monoceros_pod.jpg/1920px-Monodon_monoceros_pod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Dr. Kristin Laidre, Polar Science Center, UW NOAA/OAR/OER, Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:Monodon monoceros pod.jpg"
+     "arquivo": "File:Monodon monoceros pod.jpg",
+     "foco": 35
     },
     {
      "img": "46b3f6ab00-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Narwhal_at_ice_edge.jpg/1920px-Narwhal_at_ice_edge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Paul Gierszewski, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Narwhal at ice edge.jpg"
+     "arquivo": "File:Narwhal at ice edge.jpg",
+     "foco": 35
     },
     {
      "img": "46b3f6ab00-4",
@@ -1878,21 +1931,24 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ant_and_Ophiocordyceps.jpg/1920px-Ant_and_Ophiocordyceps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Bealeiderman, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Ant and Ophiocordyceps.jpg"
+     "arquivo": "File:Ant and Ophiocordyceps.jpg",
+     "foco": 35
     },
     {
      "img": "31d1028681-3",
      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Ophiocordyceps_unilateralis_group_346872.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "This image was created by user walt sturgeon (Mycowalt) at Mushroom Observer, a , Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:Ophiocordyceps unilateralis group 346872.jpg"
+     "arquivo": "File:Ophiocordyceps unilateralis group 346872.jpg",
+     "foco": 35
     },
     {
      "img": "31d1028681-4",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Complex_Ophiocordyceps_unilateralis_%28Zombie_Ant_Fungus%29.jpg/1920px-Complex_Ophiocordyceps_unilateralis_%28Zombie_Ant_Fungus%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Aloony loon, Wikimedia Commons, CC BY 4.0",
      "ilustr": true,
-     "arquivo": "File:Complex Ophiocordyceps unilateralis (Zombie Ant Fungus).jpg"
+     "arquivo": "File:Complex Ophiocordyceps unilateralis (Zombie Ant Fungus).jpg",
+     "foco": 60
     }
    ]
   },
@@ -1949,21 +2005,24 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/D%C3%ADa_nublado_en_el_R%C3%ADo_Paran%C3%A1_%28Rosario%29.jpg/1920px-D%C3%ADa_nublado_en_el_R%C3%ADo_Paran%C3%A1_%28Rosario%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "César Pérez, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Día nublado en el Río Paraná (Rosario).jpg"
+     "arquivo": "File:Día nublado en el Río Paraná (Rosario).jpg",
+     "foco": 50
     },
     {
      "img": "61a932a5bb-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Veleros_en_R%C3%ADo_Paran%C3%A1_%28Rosario%29.jpg/1920px-Veleros_en_R%C3%ADo_Paran%C3%A1_%28Rosario%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "César Pérez, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Veleros en Río Paraná (Rosario).jpg"
+     "arquivo": "File:Veleros en Río Paraná (Rosario).jpg",
+     "foco": 35
     },
     {
      "img": "61a932a5bb-4",
      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Paran%C3%A1_River%2C_Rosario_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "Pablo D. Flores, Wikimedia Commons, CC BY-SA 2.5",
      "ilustr": true,
-     "arquivo": "File:Paraná River, Rosario (1).jpg"
+     "arquivo": "File:Paraná River, Rosario (1).jpg",
+     "foco": 50
     }
    ]
   },
@@ -2013,14 +2072,15 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0",
-   "foco": 35,
+   "foco": 10,
    "galeria": [
     {
      "img": "a56700b119-2",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg/1920px-ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center, Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:ISS056-E-201412 - View of Himalayas - Mount Everest (East side) - Changtse Peak - Pumori - West Lingtren - West Rongbuk Glacier (cropped).jpg"
+     "arquivo": "File:ISS056-E-201412 - View of Himalayas - Mount Everest (East side) - Changtse Peak - Pumori - West Lingtren - West Rongbuk Glacier (cropped).jpg",
+     "foco": 8
     }
    ]
   },
@@ -2077,14 +2137,16 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Apollo_11_sample_10020%2C57.jpg/1920px-Apollo_11_sample_10020%2C57.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "NASA, Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:Apollo 11 sample 10020,57.jpg"
+     "arquivo": "File:Apollo 11 sample 10020,57.jpg",
+     "foco": 60
     },
     {
      "img": "cc6381be69-3",
      "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Apollo_11_moon_rock%2C_sample_10072%2C80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "Mitch Ames, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Apollo 11 moon rock, sample 10072,80.jpg"
+     "arquivo": "File:Apollo 11 moon rock, sample 10072,80.jpg",
+     "foco": 50
     },
     {
      "img": "cc6381be69-4",
@@ -2200,7 +2262,8 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Velociraptor_MPC-D_100_982.jpg/1920px-Velociraptor_MPC-D_100_982.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Gabriele Bindellini, Alfio Moscarella, Peter Makovicky, Fabio Manucci, Marco Rom, Wikimedia Commons, CC BY 4.0",
      "ilustr": true,
-     "arquivo": "File:Velociraptor MPC-D 100 982.jpg"
+     "arquivo": "File:Velociraptor MPC-D 100 982.jpg",
+     "foco": 35
     }
    ]
   },
@@ -2257,21 +2320,24 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Schleierwasserfall_wilder_kaiser.JPG/1920px-Schleierwasserfall_wilder_kaiser.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Ironbernietyrol at German Wikipedia, Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:Schleierwasserfall wilder kaiser.JPG"
+     "arquivo": "File:Schleierwasserfall wilder kaiser.JPG",
+     "foco": 20
     },
     {
      "img": "b707f33c0d-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Schleierwasserfall_im_Herbst_II.jpg/1920px-Schleierwasserfall_im_Herbst_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Ironbernietyrol, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Schleierwasserfall im Herbst II.jpg"
+     "arquivo": "File:Schleierwasserfall im Herbst II.jpg",
+     "foco": 10
     },
     {
      "img": "b707f33c0d-4",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Schleierwasserfall_im_Herbst_I.jpg/1920px-Schleierwasserfall_im_Herbst_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Ironbernietyrol, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Schleierwasserfall im Herbst I.jpg"
+     "arquivo": "File:Schleierwasserfall im Herbst I.jpg",
+     "foco": 15
     }
    ]
   },
@@ -2376,14 +2442,16 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/A_damaged_bridge_on_Yangon%E2%80%93Mandalay_Expressway_after_the_2025_Myanmar_earthquake.jpg/1920px-A_damaged_bridge_on_Yangon%E2%80%93Mandalay_Expressway_after_the_2025_Myanmar_earthquake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Ninjastrikers, Wikimedia Commons, CC BY 4.0",
      "ilustr": true,
-     "arquivo": "File:A damaged bridge on Yangon–Mandalay Expressway after the 2025 Myanmar earthquake.jpg"
+     "arquivo": "File:A damaged bridge on Yangon–Mandalay Expressway after the 2025 Myanmar earthquake.jpg",
+     "foco": 35
     },
     {
      "img": "2f36694fd8-3",
      "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Collpased_building_in_Naypyidaw%2C_2025_Earthquake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "User:Minntheking, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Collpased building in Naypyidaw, 2025 Earthquake.jpg"
+     "arquivo": "File:Collpased building in Naypyidaw, 2025 Earthquake.jpg",
+     "foco": 20
     }
    ]
   },
@@ -2440,21 +2508,24 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Areia_Branca_-_State_of_Rio_Grande_do_Norte%2C_Brazil_-_panoramio.jpg/1920px-Areia_Branca_-_State_of_Rio_Grande_do_Norte%2C_Brazil_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Pablo Soares, Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:Areia Branca - State of Rio Grande do Norte, Brazil - panoramio.jpg"
+     "arquivo": "File:Areia Branca - State of Rio Grande do Norte, Brazil - panoramio.jpg",
+     "foco": 35
     },
     {
      "img": "87446d46a3-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Centro_de_Areia_Branca_-_Vista_do_Rio_Mossor%C3%B3.jpg/1920px-Centro_de_Areia_Branca_-_Vista_do_Rio_Mossor%C3%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "allanpatrick, Wikimedia Commons, CC BY-SA 2.0",
      "ilustr": true,
-     "arquivo": "File:Centro de Areia Branca - Vista do Rio Mossoró.jpg"
+     "arquivo": "File:Centro de Areia Branca - Vista do Rio Mossoró.jpg",
+     "foco": 35
     },
     {
      "img": "87446d46a3-4",
      "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/Terminal_Salineiro_no_Rio_Grande_do_Norte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "marcusrg, Wikimedia Commons, CC BY 2.0",
      "ilustr": true,
-     "arquivo": "File:Terminal Salineiro no Rio Grande do Norte.jpg"
+     "arquivo": "File:Terminal Salineiro no Rio Grande do Norte.jpg",
+     "foco": 35
     }
    ]
   },
@@ -2558,14 +2629,16 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Kap_Deschnjow_4_2014-08-17.jpg/1920px-Kap_Deschnjow_4_2014-08-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Ansgar Walk, Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:Kap Deschnjow 4 2014-08-17.jpg"
+     "arquivo": "File:Kap Deschnjow 4 2014-08-17.jpg",
+     "foco": 50
     },
     {
      "img": "d2b4c222e4-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Prowidenija_1_2013-07-25.jpg/1920px-Prowidenija_1_2013-07-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Ansgar Walk, Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:Prowidenija 1 2013-07-25.jpg"
+     "arquivo": "File:Prowidenija 1 2013-07-25.jpg",
+     "foco": 50
     },
     {
      "img": "d2b4c222e4-4",
@@ -2628,7 +2701,8 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Uranus_%28NIRCam_Compass_Image%29_%282023-117-01GWQDSFM5JFT8D8D2GHCBEY23%29.png/1920px-Uranus_%28NIRCam_Compass_Image%29_%282023-117-01GWQDSFM5JFT8D8D2GHCBEY23%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "SCIENCE: NASA, ESA, CSA, STScI IMAGE PROCESSING: Joseph DePasquale (STScI), Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:Uranus (NIRCam Compass Image) (2023-117-01GWQDSFM5JFT8D8D2GHCBEY23).png"
+     "arquivo": "File:Uranus (NIRCam Compass Image) (2023-117-01GWQDSFM5JFT8D8D2GHCBEY23).png",
+     "foco": 35
     },
     {
      "img": "3035d8a744-3",
@@ -2692,21 +2766,24 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Artemis_II_Crew_geology_training_in_Iceland_-_jsc2024e055198.jpg/1920px-Artemis_II_Crew_geology_training_in_Iceland_-_jsc2024e055198.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "NASA Johnson Space Center / ROBERT MARKOWITZ NASA-JSC, Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:Artemis II Crew geology training in Iceland - jsc2024e055198.jpg"
+     "arquivo": "File:Artemis II Crew geology training in Iceland - jsc2024e055198.jpg",
+     "foco": 50
     },
     {
      "img": "9dbf9ecb5c-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/B%C3%A1r%C3%B0arbunga_Volcano%2C_September_4_2014_-_15145848192.jpg/1920px-B%C3%A1r%C3%B0arbunga_Volcano%2C_September_4_2014_-_15145848192.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "peterhartree, Wikimedia Commons, CC BY-SA 2.0",
      "ilustr": true,
-     "arquivo": "File:Bárðarbunga Volcano, September 4 2014 - 15145848192.jpg"
+     "arquivo": "File:Bárðarbunga Volcano, September 4 2014 - 15145848192.jpg",
+     "foco": 8
     },
     {
      "img": "9dbf9ecb5c-4",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Dyngjuj%C3%B6kull_%40_Kverkj%C3%B6kull_01.jpg/1920px-Dyngjuj%C3%B6kull_%40_Kverkj%C3%B6kull_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Rémih, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Dyngjujökull @ Kverkjökull 01.jpg"
+     "arquivo": "File:Dyngjujökull @ Kverkjökull 01.jpg",
+     "foco": 35
     }
    ]
   },
@@ -2821,7 +2898,7 @@
       "O jovem escalador americano Bayes Wilder fez “Death of Villains”, 5.15a (9a+), na caverna Hurricave, em Utah: é a via mais difícil da carreira dele.",
       "A via, equipada por Joe Kinder, teve a primeira ascensão de Kai Lightner em fevereiro de 2024 e a segunda de Tyler Thompson. Wilder encadenou o primeiro 5.14a aos 10 anos, no Wild Iris, em Wyoming."
      ],
-     "alt": "Escalada esportiva em teto de caverna"
+     "alt": "Imagem ilustrativa: as falésias Hurricane Cliffs, perto de St. George, em Utah"
     },
     "en": {
      "titulo": "15-year-old Bayes Wilder sends 5.15a at the Hurricave, Utah",
@@ -2829,7 +2906,7 @@
       "Young American climber Bayes Wilder has climbed “Death of Villains”, 5.15a (9a+), at the Hurricave in Utah, the hardest route of his career.",
       "Bolted by Joe Kinder, the route was first climbed by Kai Lightner in February 2024 and repeated by Tyler Thompson. Wilder sent his first 5.14a at age 10, at Wild Iris, Wyoming."
      ],
-     "alt": "Sport climbing on a cave roof"
+     "alt": "Illustrative image: the Hurricane Cliffs near St. George, Utah"
     },
     "es": {
      "titulo": "Bayes Wilder, de 15 años, encadena un 5.15a en la Hurricave, en Utah",
@@ -2837,7 +2914,7 @@
       "El joven escalador estadounidense Bayes Wilder hizo “Death of Villains”, 5.15a (9a+), en la cueva Hurricave, en Utah: es la vía más difícil de su carrera.",
       "Equipada por Joe Kinder, la vía tuvo su primera ascensión a cargo de Kai Lightner en febrero de 2024 y la segunda de Tyler Thompson. Wilder encadenó su primer 5.14a a los 10 años, en Wild Iris, Wyoming."
      ],
-     "alt": "Escalada deportiva en el techo de una cueva"
+     "alt": "Imagen ilustrativa: los acantilados Hurricane Cliffs, cerca de St. George, en Utah"
     },
     "fr": {
      "titulo": "Bayes Wilder, 15 ans, enchaîne un 5.15a à la Hurricave, dans l’Utah",
@@ -2845,7 +2922,7 @@
       "Le jeune grimpeur américain Bayes Wilder a réussi « Death of Villains », 5.15a (9a+), dans la grotte Hurricave, dans l’Utah : la voie la plus dure de sa carrière.",
       "Équipée par Joe Kinder, la voie a été gravie pour la première fois par Kai Lightner en février 2024, puis répétée par Tyler Thompson. Wilder avait enchaîné son premier 5.14a à 10 ans, à Wild Iris, dans le Wyoming."
      ],
-     "alt": "Escalade sportive dans un toit de grotte"
+     "alt": "Image d’illustration : les falaises Hurricane Cliffs, près de St. George, dans l’Utah"
     }
    }
   },
@@ -2895,28 +2972,31 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Broad_Peak_from_Concordia.jpg/1920px-Broad_Peak_from_Concordia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Sallahuddin shah, Wikimedia Commons, CC BY-SA 4.0",
-   "foco": 50,
+   "foco": 20,
    "galeria": [
     {
      "img": "02d5d4f36d-2",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Broad_Peak_and_K2.jpg/1920px-Broad_Peak_and_K2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Sallahuddin shah, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Broad Peak and K2.jpg"
+     "arquivo": "File:Broad Peak and K2.jpg",
+     "foco": 20
     },
     {
      "img": "02d5d4f36d-3",
      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/BP_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "Svy123, Wikimedia Commons, CC BY 3.0",
      "ilustr": true,
-     "arquivo": "File:BP 1.jpg"
+     "arquivo": "File:BP 1.jpg",
+     "foco": 35
     },
     {
      "img": "02d5d4f36d-4",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Broad_Peak_and_Gasherbrum_IV.jpg/1920px-Broad_Peak_and_Gasherbrum_IV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Black Zero, Wikimedia Commons, CC BY 2.0",
      "ilustr": true,
-     "arquivo": "File:Broad Peak and Gasherbrum IV.jpg"
+     "arquivo": "File:Broad Peak and Gasherbrum IV.jpg",
+     "foco": 25
     }
    ]
   },
@@ -2973,21 +3053,24 @@
      "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/NGC_602_NIRCam_%28crop%29_%28potm2612b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota, M. Zamani (ESA/Webb), Wikimedia Commons, CC BY 4.0",
      "ilustr": true,
-     "arquivo": "File:NGC 602 NIRCam (crop) (potm2612b).jpg"
+     "arquivo": "File:NGC 602 NIRCam (crop) (potm2612b).jpg",
+     "foco": 50
     },
     {
      "img": "bece170f3a-3",
      "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/NGC_602_MIRI_%28crop%29_%28potm2612c%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, Wikimedia Commons, CC BY 4.0",
      "ilustr": true,
-     "arquivo": "File:NGC 602 MIRI (crop) (potm2612c).jpg"
+     "arquivo": "File:NGC 602 MIRI (crop) (potm2612c).jpg",
+     "foco": 50
     },
     {
      "img": "bece170f3a-4",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/NGC_602_%28Webb_image%29_%28weic2425c%29.jpg/1920px-NGC_602_%28Webb_image%29_%28weic2425c%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota, M. Zamani (ESA/Webb), Wikimedia Commons, CC BY 4.0",
      "ilustr": true,
-     "arquivo": "File:NGC 602 (Webb image) (weic2425c).jpg"
+     "arquivo": "File:NGC 602 (Webb image) (weic2425c).jpg",
+     "foco": 35
     }
    ]
   },
@@ -3044,7 +3127,8 @@
      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Women_near_Messarkund_Bugyal_Meadow_near_Munsiyari%2C_in_the_Pithoragarh_District_of_Uttarakhand%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "anurag agnihotri from India, Wikimedia Commons, CC BY 2.0",
      "ilustr": true,
-     "arquivo": "File:Women near Messarkund Bugyal Meadow near Munsiyari, in the Pithoragarh District of Uttarakhand, India.jpg"
+     "arquivo": "File:Women near Messarkund Bugyal Meadow near Munsiyari, in the Pithoragarh District of Uttarakhand, India.jpg",
+     "foco": 50
     },
     {
      "img": "dcf6298e6f-3",
@@ -3108,21 +3192,23 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Sentinel-2_liftoff_%2818487016324%29.jpg/1920px-Sentinel-2_liftoff_%2818487016324%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "ESA_events, Wikimedia Commons, CC BY-SA 2.0",
-   "foco": 35,
+   "foco": 25,
    "galeria": [
     {
      "img": "f228ba2f64-2",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Sentinel-2_liftoff_%2818487014764%29.jpg/1920px-Sentinel-2_liftoff_%2818487014764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "ESA_events, Wikimedia Commons, CC BY-SA 2.0",
      "ilustr": true,
-     "arquivo": "File:Sentinel-2 liftoff (18487014764).jpg"
+     "arquivo": "File:Sentinel-2 liftoff (18487014764).jpg",
+     "foco": 35
     },
     {
      "img": "f228ba2f64-3",
      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Vega_VV05_assembled_in_ELV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "ESA_events, Wikimedia Commons, CC BY-SA 2.0",
      "ilustr": true,
-     "arquivo": "File:Vega VV05 assembled in ELV.jpg"
+     "arquivo": "File:Vega VV05 assembled in ELV.jpg",
+     "foco": 0
     }
    ]
   },
@@ -3220,21 +3306,23 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Mount_Ararat%2C_Ararat_Plain%2C_Armenia-Turkey_border%2C_Armenia.jpg/1920px-Mount_Ararat%2C_Ararat_Plain%2C_Armenia-Turkey_border%2C_Armenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0",
-   "foco": 50,
+   "foco": 30,
    "galeria": [
     {
      "img": "h-tournefort-1708-2",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Mount_Ararat_seen_from_the_Gegham_Mountains.jpg/1920px-Mount_Ararat_seen_from_the_Gegham_Mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Wowan1978, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Mount Ararat seen from the Gegham Mountains.jpg"
+     "arquivo": "File:Mount Ararat seen from the Gegham Mountains.jpg",
+     "foco": 0
     },
     {
      "img": "h-tournefort-1708-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Mount_Ararat_and_the_Yerevan_skyline.jpg/1920px-Mount_Ararat_and_the_Yerevan_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Սէրուժ Ուրիշեան (Serouj Ourishian), Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:Mount Ararat and the Yerevan skyline.jpg"
+     "arquivo": "File:Mount Ararat and the Yerevan skyline.jpg",
+     "foco": 0
     }
    ]
   },
@@ -3339,21 +3427,24 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Jugal_Himal_01.jpg/1920px-Jugal_Himal_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Milan Paudyal, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Jugal Himal 01.jpg"
+     "arquivo": "File:Jugal Himal 01.jpg",
+     "foco": 35
     },
     {
      "img": "1a69f42bad-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/View_of_Dorje_Lhakpa_mountain_from_Suryachaur%2C_Nuwakot.jpg/1920px-View_of_Dorje_Lhakpa_mountain_from_Suryachaur%2C_Nuwakot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Shadow Ayush, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:View of Dorje Lhakpa mountain from Suryachaur, Nuwakot.jpg"
+     "arquivo": "File:View of Dorje Lhakpa mountain from Suryachaur, Nuwakot.jpg",
+     "foco": 8
     },
     {
      "img": "1a69f42bad-4",
      "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Jugal_Range.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "Ananda Raj Devkota, Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:Jugal Range.JPG"
+     "arquivo": "File:Jugal Range.JPG",
+     "foco": 35
     }
    ]
   },
@@ -3409,14 +3500,16 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Upper_Bear_River%2C_Wyoming_%2849749892723%29.jpg/1920px-Upper_Bear_River%2C_Wyoming_%2849749892723%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "USFWS Mountain Prairie, Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:Upper Bear River, Wyoming (49749892723).jpg"
+     "arquivo": "File:Upper Bear River, Wyoming (49749892723).jpg",
+     "foco": 35
     },
     {
      "img": "0ef8fb451a-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/The_Uinta_Mountains._A_distance_view_from_the_foothills_bordering_the_Bear_River._Summit_County%2C_Utah._-_NARA_-_516930.jpg/1920px-The_Uinta_Mountains._A_distance_view_from_the_foothills_bordering_the_Bear_River._Summit_County%2C_Utah._-_NARA_-_516930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "William Henry Jackson, Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:The Uinta Mountains. A distance view from the foothills bordering the Bear River. Summit County, Utah. - NARA - 516930.jpg"
+     "arquivo": "File:The Uinta Mountains. A distance view from the foothills bordering the Bear River. Summit County, Utah. - NARA - 516930.jpg",
+     "foco": 8
     }
    ]
   },
@@ -3521,28 +3614,32 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Sibuyan_Island_%28Romblon%3B_12-05-2023%29.jpg/1920px-Sibuyan_Island_%28Romblon%3B_12-05-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Patrickroque01, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Sibuyan Island (Romblon; 12-05-2023).jpg"
+     "arquivo": "File:Sibuyan Island (Romblon; 12-05-2023).jpg",
+     "foco": 35
     },
     {
      "img": "397a9a2893-3",
      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Sibuyan_Island.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "P199, Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:Sibuyan Island.JPG"
+     "arquivo": "File:Sibuyan Island.JPG",
+     "foco": 50
     },
     {
      "img": "397a9a2893-4",
      "src": "https://upload.wikimedia.org/wikipedia/commons/6/64/Green_turtle_swimming.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "Profmauri, Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:Green turtle swimming.JPG"
+     "arquivo": "File:Green turtle swimming.JPG",
+     "foco": 50
     },
     {
      "img": "397a9a2893-5",
      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Underwater_portrait_of_green_turtle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "Brocken Inaglory, Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:Underwater portrait of green turtle.jpg"
+     "arquivo": "File:Underwater portrait of green turtle.jpg",
+     "foco": 55
     }
    ]
   },
@@ -3598,21 +3695,24 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Faro_de_Cabo_Trafalgar_-_01.jpg/1920px-Faro_de_Cabo_Trafalgar_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Maesi64, Wikimedia Commons, CC0",
      "ilustr": true,
-     "arquivo": "File:Faro de Cabo Trafalgar - 01.jpg"
+     "arquivo": "File:Faro de Cabo Trafalgar - 01.jpg",
+     "foco": 20
     },
     {
      "img": "3f04a29fe8-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Faro_del_cabo_de_Trafalgar%2C_Zahora%2C_C%C3%A1diz%2C_Espa%C3%B1a%2C_2015-12-09%2C_DD_01.JPG/1920px-Faro_del_cabo_de_Trafalgar%2C_Zahora%2C_C%C3%A1diz%2C_Espa%C3%B1a%2C_2015-12-09%2C_DD_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Diego Delso, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Faro del cabo de Trafalgar, Zahora, Cádiz, España, 2015-12-09, DD 01.JPG"
+     "arquivo": "File:Faro del cabo de Trafalgar, Zahora, Cádiz, España, 2015-12-09, DD 01.JPG",
+     "foco": 50
     },
     {
      "img": "3f04a29fe8-4",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Faro_de_Cabo_Trafalgar_-_03.jpg/1920px-Faro_de_Cabo_Trafalgar_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Maesi64, Wikimedia Commons, CC0",
      "ilustr": true,
-     "arquivo": "File:Faro de Cabo Trafalgar - 03.jpg"
+     "arquivo": "File:Faro de Cabo Trafalgar - 03.jpg",
+     "foco": 10
     }
    ]
   },
@@ -3669,7 +3769,8 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Apollo_11_bootprint.jpg/1920px-Apollo_11_bootprint.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "NASA / Buzz Aldrin, Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:Apollo 11 bootprint.jpg"
+     "arquivo": "File:Apollo 11 bootprint.jpg",
+     "foco": 60
     },
     {
      "img": "113b7943aa-3",
@@ -3683,7 +3784,8 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/View_of_Apollo_17_lunar_rock_sample_no_72255_%28S73-16007%29.jpg/1920px-View_of_Apollo_17_lunar_rock_sample_no_72255_%28S73-16007%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "NASA Johnson Space Center, Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:View of Apollo 17 lunar rock sample no 72255 (S73-16007).jpg"
+     "arquivo": "File:View of Apollo 17 lunar rock sample no 72255 (S73-16007).jpg",
+     "foco": 45
     }
    ]
   },
@@ -3782,28 +3884,31 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Yaomei_Feng_Northface.JPG/1920px-Yaomei_Feng_Northface.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Kogo, Wikimedia Commons, CC BY-SA 3.0 de",
-   "foco": 50,
+   "foco": 15,
    "galeria": [
     {
      "img": "f6a50b56c1-2",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Mount_Siguniang_2.jpg/1920px-Mount_Siguniang_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Johannes Böckh, Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:Mount Siguniang 2.jpg"
+     "arquivo": "File:Mount Siguniang 2.jpg",
+     "foco": 20
     },
     {
      "img": "f6a50b56c1-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%E5%9B%9B%E5%A7%91%E5%A8%98%E5%B1%B1%E6%99%AF%E5%8C%BA_Mount_Siguniang_Scenic_Area_27.jpg/1920px-%E5%9B%9B%E5%A7%91%E5%A8%98%E5%B1%B1%E6%99%AF%E5%8C%BA_Mount_Siguniang_Scenic_Area_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "George N, Wikimedia Commons, CC BY 2.0",
      "ilustr": true,
-     "arquivo": "File:四姑娘山景区 Mount Siguniang Scenic Area 27.jpg"
+     "arquivo": "File:四姑娘山景区 Mount Siguniang Scenic Area 27.jpg",
+     "foco": 0
     },
     {
      "img": "f6a50b56c1-4",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%E5%9B%9B%E5%A7%91%E5%A8%98%E5%B1%B1%E6%99%AF%E5%8C%BA_Mount_Siguniang_Scenic_Area_16.jpg/1920px-%E5%9B%9B%E5%A7%91%E5%A8%98%E5%B1%B1%E6%99%AF%E5%8C%BA_Mount_Siguniang_Scenic_Area_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "George N, Wikimedia Commons, CC BY 2.0",
      "ilustr": true,
-     "arquivo": "File:四姑娘山景区 Mount Siguniang Scenic Area 16.jpg"
+     "arquivo": "File:四姑娘山景区 Mount Siguniang Scenic Area 16.jpg",
+     "foco": 0
     }
    ]
   },
@@ -3949,14 +4054,15 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Roussanou_Monastery_on_its_rock_at_Meteora_in_winter%2C_Greece%2C_2009.jpg/1920px-Roussanou_Monastery_on_its_rock_at_Meteora_in_winter%2C_Greece%2C_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Josep M. Gracia, Wikimedia Commons, CC BY-SA 4.0",
-   "foco": 50,
+   "foco": 30,
    "galeria": [
     {
      "img": "0e5293cb17-2",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Roussanou_Monastery_and_Meteora_rock_formations_in_winter%2C_Greece%2C_2009.jpg/1920px-Roussanou_Monastery_and_Meteora_rock_formations_in_winter%2C_Greece%2C_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Josep M. Gracia, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Roussanou Monastery and Meteora rock formations in winter, Greece, 2009.jpg"
+     "arquivo": "File:Roussanou Monastery and Meteora rock formations in winter, Greece, 2009.jpg",
+     "foco": 35
     },
     {
      "img": "0e5293cb17-3",
@@ -3970,7 +4076,8 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Custer_Gallatin_National_Forest%2C_Hyalite_Canyon-_Ice_climber_on_Genesis_Wall_%287%29.jpg/1920px-Custer_Gallatin_National_Forest%2C_Hyalite_Canyon-_Ice_climber_on_Genesis_Wall_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Forest Service Northern Region, Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:Custer Gallatin National Forest, Hyalite Canyon- Ice climber on Genesis Wall (7).jpg"
+     "arquivo": "File:Custer Gallatin National Forest, Hyalite Canyon- Ice climber on Genesis Wall (7).jpg",
+     "foco": 50
     }
    ]
   },
@@ -4188,7 +4295,8 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/90_sea-ice_pressure_ridge%2C_detail%2C_Cape_Columbia.jpg/1920px-90_sea-ice_pressure_ridge%2C_detail%2C_Cape_Columbia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Matti&Keti, Lorenz.King@geogr.uni-giessen.de, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:90 sea-ice pressure ridge, detail, Cape Columbia.jpg"
+     "arquivo": "File:90 sea-ice pressure ridge, detail, Cape Columbia.jpg",
+     "foco": 8
     }
    ]
   },
@@ -4244,14 +4352,16 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Cross-bedded_sandstone_%28Dakota_Sandstone%2C_Upper_Cretaceous%3B_outcrop_south_of_Interstate_70%2C_Ellsworth_County%2C_Kansas%2C_USA%29_%2839183497432%29.jpg/1920px-Cross-bedded_sandstone_%28Dakota_Sandstone%2C_Upper_Cretaceous%3B_outcrop_south_of_Interstate_70%2C_Ellsworth_County%2C_Kansas%2C_USA%29_%2839183497432%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "James St. John, Wikimedia Commons, CC BY 2.0",
      "ilustr": true,
-     "arquivo": "File:Cross-bedded sandstone (Dakota Sandstone, Upper Cretaceous; outcrop south of Interstate 70, Ellsworth County, Kansas, USA) (39183497432).jpg"
+     "arquivo": "File:Cross-bedded sandstone (Dakota Sandstone, Upper Cretaceous; outcrop south of Interstate 70, Ellsworth County, Kansas, USA) (39183497432).jpg",
+     "foco": 50
     },
     {
      "img": "4252d73cfe-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Sabal_palmetto_%28cabbage_palm_tree%29_%28Sanibel_Island%2C_Florida%2C_USA%29_6_%2825762970725%29.jpg/1920px-Sabal_palmetto_%28cabbage_palm_tree%29_%28Sanibel_Island%2C_Florida%2C_USA%29_6_%2825762970725%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "James St. John, Wikimedia Commons, CC BY 2.0",
      "ilustr": true,
-     "arquivo": "File:Sabal palmetto (cabbage palm tree) (Sanibel Island, Florida, USA) 6 (25762970725).jpg"
+     "arquivo": "File:Sabal palmetto (cabbage palm tree) (Sanibel Island, Florida, USA) 6 (25762970725).jpg",
+     "foco": 5
     }
    ]
   },
@@ -4451,21 +4561,24 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Eucalyptus_grandis_Whian_Whian_State_Forest_New_South_Wales_1980s_IGA_3_5_2018_6_43_35_666b.tif/lossy-page1-1920px-Eucalyptus_grandis_Whian_Whian_State_Forest_New_South_Wales_1980s_IGA_3_5_2018_6_43_35_666b.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "John Robert McPherson, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Eucalyptus grandis Whian Whian State Forest New South Wales 1980s IGA 3 5 2018 6 43 35 666b.tif"
+     "arquivo": "File:Eucalyptus grandis Whian Whian State Forest New South Wales 1980s IGA 3 5 2018 6 43 35 666b.tif",
+     "foco": 50
     },
     {
      "img": "ff13da812d-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Eucalyptus_pilularis_in_wallum_heath_Broadwater_National_Park_Evans_Head_New_South_Wales_August_1986_08-23-2015_11.tif/lossy-page1-1920px-Eucalyptus_pilularis_in_wallum_heath_Broadwater_National_Park_Evans_Head_New_South_Wales_August_1986_08-23-2015_11.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "John Robert McPherson, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Eucalyptus pilularis in wallum heath Broadwater National Park Evans Head New South Wales August 1986 08-23-2015 11.tif"
+     "arquivo": "File:Eucalyptus pilularis in wallum heath Broadwater National Park Evans Head New South Wales August 1986 08-23-2015 11.tif",
+     "foco": 0
     },
     {
      "img": "ff13da812d-4",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Blue_Mountains_National_Park_%28AU%29%2C_Three_Sisters_--_2019_--_1987-9.jpg/1920px-Blue_Mountains_National_Park_%28AU%29%2C_Three_Sisters_--_2019_--_1987-9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Dietmar Rabich, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9.jpg"
+     "arquivo": "File:Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9.jpg",
+     "foco": 8
     }
    ]
   },
@@ -4609,7 +4722,7 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Eastern_Lowland_Gorilla_Infant_in_Kahuzi_Biega_National_Park.jpg/1920px-Eastern_Lowland_Gorilla_Infant_in_Kahuzi_Biega_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Joe McKenna from San Diego, California, Wikimedia Commons, CC BY 2.0",
-   "foco": 50
+   "foco": 20
   },
   {
    "id": "7f1a53a75d",
@@ -4807,14 +4920,16 @@
      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/SH_106-_Bipolar_Star-forming_Region_%28noao-sh106africa%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "KPNO/NOIRLab/NSF/AURA/Eric Africa/Adam Block, Wikimedia Commons, CC BY 4.0",
      "ilustr": true,
-     "arquivo": "File:SH 106- Bipolar Star-forming Region (noao-sh106africa).jpg"
+     "arquivo": "File:SH 106- Bipolar Star-forming Region (noao-sh106africa).jpg",
+     "foco": 50
     },
     {
      "img": "c10c022357-3",
      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Sharpless_2-106_%28gemini1004a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "International Gemini Observatory, Wikimedia Commons, CC BY 4.0",
      "ilustr": true,
-     "arquivo": "File:Sharpless 2-106 (gemini1004a).jpg"
+     "arquivo": "File:Sharpless 2-106 (gemini1004a).jpg",
+     "foco": 35
     }
    ]
   },
@@ -4864,28 +4979,31 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Barren-ground_caribou_-_DPLA_-_7dbd35fc5b60a56c41b55e258008d57a.jpg/1920px-Barren-ground_caribou_-_DPLA_-_7dbd35fc5b60a56c41b55e258008d57a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Department of the Interior. U.S. Fish and Wildlife Service. National Conservatio, Wikimedia Commons, Public domain",
-   "foco": 50,
+   "foco": 20,
    "galeria": [
     {
      "img": "7908311827-2",
      "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Barren_Ground_Caribou_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "bottomdollar, Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:Barren Ground Caribou - panoramio.jpg"
+     "arquivo": "File:Barren Ground Caribou - panoramio.jpg",
+     "foco": 0
     },
     {
      "img": "7908311827-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Caribou_crossing_snowy_tundra.jpg/1920px-Caribou_crossing_snowy_tundra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Goldmann Jo, U.S. Fish and Wildlife Service, Wikimedia Commons, Public domain",
      "ilustr": true,
-     "arquivo": "File:Caribou crossing snowy tundra.jpg"
+     "arquivo": "File:Caribou crossing snowy tundra.jpg",
+     "foco": 50
     },
     {
      "img": "7908311827-4",
      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Barren-ground_Caribou_imported_from_iNaturalist_photo_2521464_on_31_December_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "Greg Barrett, Wikimedia Commons, CC BY 4.0",
      "ilustr": true,
-     "arquivo": "File:Barren-ground Caribou imported from iNaturalist photo 2521464 on 31 December 2023.jpg"
+     "arquivo": "File:Barren-ground Caribou imported from iNaturalist photo 2521464 on 31 December 2023.jpg",
+     "foco": 35
     }
    ]
   },
@@ -5128,7 +5246,7 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Udzungwa_Mountains-2.jpg/1920px-Udzungwa_Mountains-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Marc Veraart, Wikimedia Commons, CC BY 2.0",
-   "foco": 50
+   "foco": 0
   },
   {
    "id": "1950776338",
@@ -5366,7 +5484,7 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Killerwhales_jumping.jpg/1920px-Killerwhales_jumping.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Robert Pittman, Wikimedia Commons, Public domain",
-   "foco": 50
+   "foco": 20
   },
   {
    "id": "678f81bc44",
@@ -5414,7 +5532,7 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/HST-SM4.jpeg/1920px-HST-SM4.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Ruffnax (Crew of STS-125), Wikimedia Commons, Public domain",
-   "foco": 50
+   "foco": 0
   },
   {
    "id": "908b32f2bf",
@@ -5462,7 +5580,7 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Cuernos_y_Torres_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile2.jpg/1920px-Cuernos_y_Torres_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Diego Delso, Wikimedia Commons, CC BY-SA 3.0",
-   "foco": 50
+   "foco": 10
   },
   {
    "id": "6d938dfcbf",
@@ -5746,7 +5864,7 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Everest%2C_Himalayas.jpg/1920px-Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0",
-   "foco": 50
+   "foco": 10
   },
   {
    "id": "dabda378e3",
@@ -5945,7 +6063,8 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Porto_di_Siracusa_06.jpg/1920px-Porto_di_Siracusa_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Davide Mauro, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
-     "arquivo": "File:Porto di Siracusa 06.jpg"
+     "arquivo": "File:Porto di Siracusa 06.jpg",
+     "foco": 35
     },
     {
      "img": "5ir4cu54sl-3",
@@ -5959,7 +6078,8 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Porto_di_Siracusa%2C_tramonto.jpg/1920px-Porto_di_Siracusa%2C_tramonto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Fred Bigio, Wikimedia Commons, CC BY 2.0",
      "ilustr": true,
-     "arquivo": "File:Porto di Siracusa, tramonto.jpg"
+     "arquivo": "File:Porto di Siracusa, tramonto.jpg",
+     "foco": 35
     }
    ]
   },
@@ -6104,7 +6224,7 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Artemis_I_First_Rollout_%28NHQ202203170023%29_crop.jpg/1920px-Artemis_I_First_Rollout_%28NHQ202203170023%29_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "NASA, Wikimedia Commons, Public domain",
-   "foco": 50
+   "foco": 20
   },
   {
    "id": "b116be9160",
@@ -6293,7 +6413,7 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Half_Dome_with_Eastern_Yosemite_Valley_%2850MP%29.jpg/1920px-Half_Dome_with_Eastern_Yosemite_Valley_%2850MP%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Thomas Wolf, www.foto-tw.de, Wikimedia Commons, CC BY-SA 3.0",
-   "foco": 50
+   "foco": 25
   },
   {
    "id": "803f2e0a0b",
@@ -6341,7 +6461,7 @@
    "img_src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/StateLibQld_1_169487_United_States_%28ship%29_%28colorized%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "img_ilustr": true,
    "img_credito": "Unknown authorUnknown author, Wikimedia Commons, Public domain",
-   "foco": 50,
+   "foco": 10,
    "galeria": [
     {
      "img": "803f2e0a0b-2",
@@ -7159,7 +7279,7 @@
      "alt": "L’Everest, à gauche, éclairé par le soleil couchant"
     }
    },
-   "foco": 50,
+   "foco": 10,
    "img": "98fc9243c5",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Alpenglow_on_Everest.jpg/1920px-Alpenglow_on_Everest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
@@ -8169,7 +8289,7 @@
    "img_src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/7_15_BroadPeak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "img_ilustr": true,
    "img_credito": "Kogo, Wikimedia Commons, CC BY-SA 3.0",
-   "foco": 50
+   "foco": 0
   },
   {
    "id": "07ee247a4e",
@@ -8390,7 +8510,7 @@
    "img_src": "https://upload.wikimedia.org/wikipedia/commons/5/57/Kangchenjunga%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "img_ilustr": true,
    "img_credito": "My Discovery, Wikimedia Commons, CC BY 2.0",
-   "foco": 50
+   "foco": 25
   },
   {
    "id": "de39b53619",
@@ -8478,7 +8598,7 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Tatra_mountains_western_side_2.jpg/1920px-Tatra_mountains_western_side_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Piotr J, Wikimedia Commons, CC BY 2.5",
-   "foco": 50
+   "foco": 30
   },
   {
    "id": "92179a827a",
@@ -8661,7 +8781,8 @@
    "img": "ddf7d46007",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Pic_d%C2%B4Anie_-_Au%C3%B1amendi.jpg/1920px-Pic_d%C2%B4Anie_-_Au%C3%B1amendi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Teofrasto820, Wikimedia Commons, CC BY-SA 4.0"
+   "img_credito": "Teofrasto820, Wikimedia Commons, CC BY-SA 4.0",
+   "foco": 0
   },
   {
    "id": "78760fa9c9",
