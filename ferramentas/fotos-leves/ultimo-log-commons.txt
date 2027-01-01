@@ -1,9 +1,22 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 3468 erros: 0
-lista: 1710; faltam: 3
+novas: 0 prontas: 3470 erros: 0
+lista: 1724; faltam: 16
+ok 20240324_Deserts_near_Lop_Nur_01-7c25d4a9 (1800, 1200)
+ok Clevelandart_1973_160-811e47a5 (1920, 1770)
+ok Deir_el-Bahari_2016-03-25q-fb1ea829 (1920, 1280)
+ok Diquis_Stone_Spheres_in_situ_Finca_6_CR_12_2020-97657788 (1920, 1280)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Lockheed_Vega_5B_piloted_by_Amelia_Earhart_during_her_histor-3a734c24 (1920, 1440)
+ok Egyptian_Conglomerate_Sarcophagus_of_Nectanebo_II_Later_Used-cc5143d8 (1920, 1280)
+ok Franklin_s_Summer_Camp_site_3_3_miles_south_of_Cape_Felix__K-62b82e78 (1920, 1303)
+ok Lisboa-Mosteiro_dos_Jer_nimos-T_mba_de_D__Sebasti_o-20140916-ac882d3f (1920, 1280)
+ok L_neas_de_Nazca__Nazca__Per___2015-07-29__DD_39-d42b222d (1920, 1306)
+ok Mactan_Shrine_Magellan_marker__Punta_Enga_o_Road__Lapu-Lapu_-27ce1af3 (1920, 1440)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-novas: 1 prontas: 3469 erros: 2
+ok Saint_Exupery_exhibit_-_Air___Space_Museum__Le_Bourget__Pari-792c483a (1920, 1440)
+ok Schooner_SPRAY_on_Sydney_Harbour__8570567204_-a4ec8d64 (1920, 1502)
+ok Studies_in_bird_migration__1912___14565088407_-9d0431ed (1920, 1550)
+ok Voynich_Manuscript__158_-d7e1655f (1536, 1494)
+ok __________________________________1958_______-_51906749096-21db9602 (1920, 1264)
+novas: 14 prontas: 3484 erros: 2
