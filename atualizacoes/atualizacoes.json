@@ -1,10 +1,10 @@
 {
- "at": "2027-01-01T19:18:48Z",
+ "at": "2027-01-01T21:48:29Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2027-01-01": 282,
+  "2027-01-01": 296,
   "2026-12-31": 17,
   "2026-12-30": 0,
   "2026-12-29": 32,
@@ -20,6 +20,118 @@
   "2026-12-19": 86
  },
  "itens": [
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Guaricana",
+   "link": "https://was-mirror.webflow.io/destinations/guaricana-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Alto Cariri",
+   "link": "https://was-mirror.webflow.io/destinations/alto-cariri-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Campos Ferruginosos",
+   "link": "https://was-mirror.webflow.io/destinations/campos-ferruginosos-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Juruena",
+   "link": "https://was-mirror.webflow.io/destinations/juruena-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Serra do Pardo",
+   "link": "https://was-mirror.webflow.io/destinations/serra-do-pardo-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Serra da Mocidade",
+   "link": "https://was-mirror.webflow.io/destinations/serra-da-mocidade-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Mapinguari",
+   "link": "https://was-mirror.webflow.io/destinations/mapinguari-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Campos Amazônicos",
+   "link": "https://was-mirror.webflow.io/destinations/campos-amazonicos-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Acari",
+   "link": "https://was-mirror.webflow.io/destinations/acari-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Nascentes do Lago Jari",
+   "link": "https://was-mirror.webflow.io/destinations/nascentes-do-lago-jari-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Pacaás Novos",
+   "link": "https://was-mirror.webflow.io/destinations/pacaas-novos-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Serra da Cutia",
+   "link": "https://was-mirror.webflow.io/destinations/serra-da-cutia-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Jamanxim",
+   "link": "https://was-mirror.webflow.io/destinations/jamanxim-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Rio Novo",
+   "link": "https://was-mirror.webflow.io/destinations/rio-novo-national-park",
+   "publicado": false
+  },
   {
    "t": "2027-01-01T12:00-03:00",
    "hora": false,
@@ -226,118 +338,6 @@
    "secao": "Destinos",
    "titulo": "Araucárias",
    "link": "https://was-mirror.webflow.io/destinations/araucarias-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "New River Gorge",
-   "link": "https://was-mirror.webflow.io/destinations/new-river-gorge-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Congaree",
-   "link": "https://was-mirror.webflow.io/destinations/congaree-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Pinnacles",
-   "link": "https://was-mirror.webflow.io/destinations/pinnacles-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Montanhas Guadalupe",
-   "link": "https://was-mirror.webflow.io/destinations/guadalupe-mountains-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Wind Cave",
-   "link": "https://was-mirror.webflow.io/destinations/wind-cave-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Serra do Divisor",
-   "link": "https://was-mirror.webflow.io/destinations/serra-do-divisor-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Grande Sertão Veredas",
-   "link": "https://was-mirror.webflow.io/destinations/grande-sertao-veredas-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Viruá",
-   "link": "https://was-mirror.webflow.io/destinations/virua-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Boa Nova",
-   "link": "https://was-mirror.webflow.io/destinations/boa-nova-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Descobrimento",
-   "link": "https://was-mirror.webflow.io/destinations/descobrimento-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Channel Islands",
-   "link": "https://was-mirror.webflow.io/destinations/channel-islands-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Dry Tortugas",
-   "link": "https://was-mirror.webflow.io/destinations/dry-tortugas-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Great Basin",
-   "link": "https://was-mirror.webflow.io/destinations/great-basin-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Black Canyon of the Gunnison",
-   "link": "https://was-mirror.webflow.io/destinations/black-canyon-of-the-gunnison-national-park",
    "publicado": false
   }
  ]
