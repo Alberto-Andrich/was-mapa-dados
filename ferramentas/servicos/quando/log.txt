@@ -1,4 +1,4 @@
-pt: 562 publicados, 506 com 12 meses, 7 sem; sem foto []; em alerta máximo ['barranca-del-cobre', 'dead-sea', 'hegra-alula', 'mariposa-monarca', 'old-havana', 'tai-national-park']
+pt: 572 publicados, 516 com 12 meses, 7 sem; sem foto []; em alerta máximo ['barranca-del-cobre', 'dead-sea', 'hegra-alula', 'mariposa-monarca', 'old-havana', 'tai-national-park']
    ('oymyakon', 0, 28857)
    ('batagaika-crater', 0, 29133)
    ('lena-delta', 0, 26701)
@@ -6,7 +6,7 @@ pt: 562 publicados, 506 com 12 meses, 7 sem; sem foto []; em alerta máximo ['ba
    ('manpupuner', 0, 26544)
    ('franz-josef-land', 0, 27031)
    ('asmara', 0, 12402)
-en: 562 publicados, 506 com 12 meses, 7 sem; sem foto []; em alerta máximo ['barranca-del-cobre', 'dead-sea', 'hegra-alula', 'mariposa-monarca', 'old-havana', 'tai-national-park']
+en: 572 publicados, 516 com 12 meses, 7 sem; sem foto []; em alerta máximo ['barranca-del-cobre', 'dead-sea', 'hegra-alula', 'mariposa-monarca', 'old-havana', 'tai-national-park']
    ('oymyakon', 0, 28851)
    ('batagaika-crater', 0, 28876)
    ('lena-delta', 0, 26805)
@@ -14,7 +14,7 @@ en: 562 publicados, 506 com 12 meses, 7 sem; sem foto []; em alerta máximo ['ba
    ('manpupuner', 0, 26772)
    ('franz-josef-land', 0, 27149)
    ('asmara', 0, 12447)
-es: 562 publicados, 506 com 12 meses, 7 sem; sem foto []; em alerta máximo ['barranca-del-cobre', 'dead-sea', 'hegra-alula', 'mariposa-monarca', 'old-havana', 'tai-national-park']
+es: 572 publicados, 516 com 12 meses, 7 sem; sem foto []; em alerta máximo ['barranca-del-cobre', 'dead-sea', 'hegra-alula', 'mariposa-monarca', 'old-havana', 'tai-national-park']
    ('oymyakon', 0, 29406)
    ('batagaika-crater', 0, 29485)
    ('lena-delta', 0, 27152)
@@ -22,7 +22,7 @@ es: 562 publicados, 506 com 12 meses, 7 sem; sem foto []; em alerta máximo ['ba
    ('manpupuner', 0, 27067)
    ('franz-josef-land', 0, 27439)
    ('asmara', 0, 12589)
-fr: 562 publicados, 506 com 12 meses, 7 sem; sem foto []; em alerta máximo ['barranca-del-cobre', 'dead-sea', 'hegra-alula', 'mariposa-monarca', 'old-havana', 'tai-national-park']
+fr: 572 publicados, 516 com 12 meses, 7 sem; sem foto []; em alerta máximo ['barranca-del-cobre', 'dead-sea', 'hegra-alula', 'mariposa-monarca', 'old-havana', 'tai-national-park']
    ('oymyakon', 0, 30343)
    ('batagaika-crater', 0, 30471)
    ('lena-delta', 0, 27898)
@@ -30,6 +30,6 @@ fr: 562 publicados, 506 com 12 meses, 7 sem; sem foto []; em alerta máximo ['ba
    ('manpupuner', 0, 27871)
    ('franz-josef-land', 0, 28214)
    ('asmara', 0, 13015)
-{'238e0940e5cb58e657aef7cd81ef2c80': [('América do Norte', 61), ('Estados Unidos', 2), ('Kentucky, Tennessee e Virgínia', 1)], 'f4da0caf1f775c104b6fbc06bc609dd1': [('América do Sul', 80), ('Minas Gerais', 2), ('Rio de Janeiro', 2)], '001e999a9102628208e64ba8dbaa8d37': [('Oceania', 35), ('Polinésia Francesa', 2), ('Nova Zelândia', 1)], 'd52c4bb953694d98fa3dccaf1a298af1': [('África', 61), ('Egito', 1)], '0a3cdd631394d6dfc8e90c02ad27061a': [('Ásia', 69), ('Nepal', 3), ('Nepal e Tibete', 3)], '8c4a3d02468585a110b74708155c59ae': [('Europa', 97), ('Itália', 2), ('Eslovênia', 2)], '3dee4ad1453cb4ddf175fb591c7b9ac8': [('Antártida', 5), ('Europa', 1), ('Oceano Austral', 1)], 'b1781d39465414bac2f2d14da0d8927e': [('América Central e Caribe', 29), ('América Central', 6), ('Panamá', 1)]}
-[('Parques nacionais', 138), ('Patrimônio Mundial', 118), ('Trilhas', 112), ('Montanhas', 82), ('História', 79), ('Trekking', 62), ('Vida selvagem', 61), ('Parques', 52), ('Vulcões', 51), ('Ilhas', 45), ('Arqueologia', 35), ('Mergulho', 35), ('Cultura', 32), ('Cavernas', 26), ('Expedições', 26), ('Cachoeiras', 24), ('Desertos', 19), ('Lagos', 18), ('Aventura', 17), ('Grandes cumes', 17), ('Mata Atlântica', 15), ('Patrimônio histórico', 15), ('Praias', 13), ('Rios', 12), ('Florestas', 12), ('Aves', 11), ('Cidade antiga', 11), ('Desertos e cânions', 10), ('Cânions', 10), ('Recordes', 10), ('Povos indígenas', 9), ('Polos', 9), ('Cerrado', 7), ('Estradas', 7), ('Natureza', 7), ('Baleias', 7), ('Litoral', 6), ('Geologia', 6), ('Cachoeiras e rios', 5), ('Mares e ilhas', 5), ('Costa', 5), ('Montanhismo', 5), ('Povos e comunidades', 4), ('Amazônia', 4), ('Caminhadas', 4), ('Cidades', 4), ('Observação de fauna', 4), ('Fiordes', 4), ('Escalada', 4), ('Fauna', 4), ('Rotas históricas', 3), ('Caatinga', 3), ('Observação de aves', 3), ('Geleiras', 3), ('Lagoas', 3), ('Cidades históricas', 3), ('Rio', 3), ('Floresta', 3), ('Patrimônio', 3), ('Mar', 3)]
-miniaturas 506
+{'238e0940e5cb58e657aef7cd81ef2c80': [('América do Norte', 66), ('Estados Unidos', 2), ('Kentucky, Tennessee e Virgínia', 1)], 'f4da0caf1f775c104b6fbc06bc609dd1': [('América do Sul', 85), ('Minas Gerais', 2), ('Rio de Janeiro', 2)], '001e999a9102628208e64ba8dbaa8d37': [('Oceania', 35), ('Polinésia Francesa', 2), ('Nova Zelândia', 1)], 'd52c4bb953694d98fa3dccaf1a298af1': [('África', 61), ('Egito', 1)], '0a3cdd631394d6dfc8e90c02ad27061a': [('Ásia', 69), ('Nepal', 3), ('Nepal e Tibete', 3)], '8c4a3d02468585a110b74708155c59ae': [('Europa', 97), ('Itália', 2), ('Eslovênia', 2)], '3dee4ad1453cb4ddf175fb591c7b9ac8': [('Antártida', 5), ('Europa', 1), ('Oceano Austral', 1)], 'b1781d39465414bac2f2d14da0d8927e': [('América Central e Caribe', 29), ('América Central', 6), ('Panamá', 1)]}
+[('Parques nacionais', 138), ('Trilhas', 120), ('Patrimônio Mundial', 118), ('Montanhas', 84), ('História', 79), ('Vida selvagem', 64), ('Parques', 62), ('Trekking', 62), ('Vulcões', 51), ('Ilhas', 45), ('Arqueologia', 35), ('Mergulho', 35), ('Cultura', 34), ('Cavernas', 28), ('Expedições', 26), ('Cachoeiras', 24), ('Desertos', 19), ('Lagos', 18), ('Aventura', 17), ('Grandes cumes', 17), ('Mata Atlântica', 16), ('Patrimônio histórico', 15), ('Rios', 14), ('Praias', 13), ('Florestas', 12), ('Aves', 11), ('Cidade antiga', 11), ('Desertos e cânions', 10), ('Cânions', 10), ('Recordes', 10), ('Povos indígenas', 9), ('Polos', 9), ('Litoral', 7), ('Cerrado', 7), ('Estradas', 7), ('Natureza', 7), ('Baleias', 7), ('Cachoeiras e rios', 6), ('Observação de aves', 6), ('Amazônia', 6), ('Geologia', 6), ('Caatinga', 5), ('Mares e ilhas', 5), ('Costa', 5), ('Montanhismo', 5), ('Povos e comunidades', 4), ('Caminhadas', 4), ('Cidades', 4), ('Observação de fauna', 4), ('Fiordes', 4), ('Escalada', 4), ('Fauna', 4), ('Rotas históricas', 3), ('Geleiras', 3), ('Lagoas', 3), ('Cidades históricas', 3), ('Rio', 3), ('Floresta', 3), ('Patrimônio', 3), ('Mar', 3)]
+miniaturas 516
