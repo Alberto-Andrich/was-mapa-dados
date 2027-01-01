@@ -1,8 +1,28 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 4232 erros: 0
-lista: 2236; faltam: 2
+novas: 0 prontas: 4233 erros: 0
+lista: 2256; faltam: 22
+ok Amanhecer_nas_arauc_rias-df8d2c5c (1920, 1440)
+ok Araucaria_toca_o_c_u-91827bdf (1920, 1280)
+ok Corredeiras_do_Rio_Tapaj_s-eb797999 (1920, 1280)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
+ok Gralha_Azul_no_Parque_Nacional_de_Aparados_da_Serra-ad5381e7 (1920, 1280)
+ok Hypsolebias_antenori__Parque_Nacional_da_Furna_Feia__Diego_B-56da2b46 (1920, 1168)
+ok Igarap__do_Rego-50e1cc87 (1920, 1282)
+ok Mangue_em_forma__o-121e9bb7 (1920, 1440)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-novas: 0 prontas: 4232 erros: 2
+ok PARNA_da_Amaz_nia_-_Marcelo_Henrique_da_Silva_Reis_001_-233ba28c (1920, 1440)
+ok Papagaio-de-peito-roxo-4fb671b2 (1920, 1280)
+ok Parna_da_Amaz_nia_Allyson_Neri_02-17ecc53d (1920, 1440)
+ok Parque_Estadual_Pico_do_Jabre_Rodrigo_Nascimento_Lima__11_-e1e7ffa2 (1920, 1280)
+ok Parque_Nacional_da_Furna_Feia_Diego_Bento__06_-6f83e937 (1920, 1281)
+ok Parque_Nacional_da_Furna_Feia_Diego_Bento__17_-8b309c97 (1920, 1280)
+ok Parque_Nacional_da_Furna_Feia-d7e6e09d (1920, 1440)
+ok Parque_Nacional_do_Cabo_Orange_Bruno_Martins__01_-9620da8c (1920, 1440)
+ok Pedra_do_Vento_-_Pico_do_Jabre-323e50b4 (1920, 1277)
+ok Pico_do_Jabre-4e810696 (1920, 1281)
+ok Revoada_de_p_ssaros_no_manguezal-f1094140 (1920, 1440)
+ok Rio_Tapaj_s__visto_da_base_do_PN_da_Amaz_nia-11f71272 (1920, 1280)
+ok Vista_do_Pico_do_Jabre-acc586c4 (1920, 1275)
+novas: 20 prontas: 4253 erros: 2
