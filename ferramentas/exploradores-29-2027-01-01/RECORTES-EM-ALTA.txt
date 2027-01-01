@@ -1,0 +1,5 @@
+Darcy Ribeiro discursa na inauguração da Universidade de Brasília.jpg | 0.4056,0.1235,0.7743,0.6173 | darcy-ribeiro-unb-1962-alta
+Darcy Ribeiro discursa na inauguração da Universidade de Brasília.jpg | 0.4535,0.1481,0.7117,0.4938 | darcy-ribeiro-busto-alta
+80-G-42356 (27048304586).jpg | 0.5429,0.0267,1.0,0.5956 | poon-lim-busto-alta
+Cecilia Helena Payne-Gaposchkin (1900-1979) - Science Service.jpg | 0.1586,0.1509,0.6521,0.791 | cecilia-payne-busto-alta
+Monument Bento de Góis Vila Franca.jpg | 0.3472,0.148,0.614,0.3481 | bento-de-gois-busto-alta

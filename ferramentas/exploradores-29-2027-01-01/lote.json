@@ -1,0 +1,151 @@
+{
+ "data": "2027-01-01",
+ "hora": 15,
+ "lotes": {
+  "A": [
+   "babu-chiri-sherpa",
+   "darcy-ribeiro",
+   "egeria",
+   "hanno-the-navigator",
+   "inge-lehmann",
+   "jean-batten",
+   "john-wesley-powell",
+   "maria-klenova",
+   "poon-lim",
+   "vital-brazil",
+   "berta-ribeiro",
+   "cecilia-payne",
+   "erik-the-red",
+   "ermanno-stradelli",
+   "graziela-maciel-barroso",
+   "jean-francois-champollion",
+   "jeannette-piccard",
+   "kishen-singh",
+   "saman-kunan"
+  ],
+  "B": [
+   "al-masudi",
+   "ann-davison",
+   "antonio-de-andrade",
+   "bento-de-gois",
+   "janaki-ammal",
+   "katherine-johnson",
+   "lotfia-el-nadi",
+   "mabel-purefoy-fitzgerald",
+   "sheck-exley"
+  ],
+  "C": [
+   "patyegarang"
+  ]
+ },
+ "pastas": {
+  "lote7": [
+   "babu-chiri-sherpa",
+   "darcy-ribeiro",
+   "egeria",
+   "hanno-the-navigator",
+   "inge-lehmann",
+   "jean-batten",
+   "john-wesley-powell",
+   "maria-klenova",
+   "poon-lim",
+   "vital-brazil"
+  ],
+  "lote8": [
+   "berta-ribeiro",
+   "cecilia-payne",
+   "erik-the-red",
+   "ermanno-stradelli",
+   "graziela-maciel-barroso",
+   "jean-francois-champollion",
+   "jeannette-piccard",
+   "kishen-singh",
+   "saman-kunan"
+  ],
+  "lote9": [
+   "al-masudi",
+   "ann-davison",
+   "antonio-de-andrade",
+   "bento-de-gois",
+   "janaki-ammal",
+   "katherine-johnson",
+   "lotfia-el-nadi",
+   "mabel-purefoy-fitzgerald",
+   "patyegarang",
+   "sheck-exley"
+  ]
+ },
+ "lugares": {
+  "babu-chiri-sherpa": [
+   "mount-everest"
+  ],
+  "egeria": [
+   "mount-sinai-saint-catherine",
+   "istanbul"
+  ],
+  "john-wesley-powell": [
+   "grand-canyon-national-park"
+  ],
+  "ermanno-stradelli": [
+   "manaus-meeting-of-waters",
+   "anavilhanas"
+  ],
+  "jean-francois-champollion": [
+   "abu-simbel",
+   "luxor-valley-of-the-kings"
+  ],
+  "kishen-singh": [
+   "lhasa-potala-palace"
+  ],
+  "bento-de-gois": [
+   "azores"
+  ],
+  "lotfia-el-nadi": [
+   "pyramids-of-giza"
+  ]
+ },
+ "duvida": {
+  "egeria": {
+   "camino-de-santiago": "o texto só compara; ela não fez o Caminho"
+  },
+  "hanno-the-navigator": {
+   "cameroon": "não se sabe se Hanão chegou ao monte Camarões; o link de ida está no texto"
+  },
+  "inge-lehmann": {
+   "kola-superdeep-borehole": "ela não esteve lá"
+  },
+  "berta-ribeiro": {
+   "pico-da-neblina-national-park": "esteve na região de São Gabriel da Cachoeira, a porta do parque; o texto não diz que entrou nele"
+  },
+  "erik-the-red": {
+   "lanse-aux-meadows": "quem chegou à América foi Leif"
+  },
+  "graziela-maciel-barroso": {
+   "pantanal-matogrossense-national-park": "nasceu em Corumbá, na porta do Pantanal; o texto não fala do parque",
+   "tijuca-national-park": "o texto diz ao lado da floresta, e não dentro dela"
+  },
+  "saman-kunan": {
+   "sac-actun": "só uma comparação"
+  },
+  "al-masudi": {
+   "zanzibar": "Qanbalu deve ser Pemba, vizinha de Zanzibar; algumas obras dizem Zanzibar"
+  },
+  "antonio-de-andrade": {
+   "taj-mahal-agra": "chefiou a missão de Agra, mas o Taj Mahal é posterior à viagem",
+   "lhasa-potala-palace": "não foi a Lhasa"
+  },
+  "bento-de-gois": {
+   "taj-mahal-agra": "saiu de Agra antes de o Taj Mahal existir; o texto não tem link"
+  },
+  "janaki-ammal": {
+   "kaziranga-national-park": "andou perto de Shillong; o link é só para Assam"
+  },
+  "sheck-exley": {
+   "sac-actun": "o texto fala dos que vieram depois"
+  }
+ },
+ "padrao": "AB",
+ "espera": {
+  "patyegarang": "texto conferido; falta o contato com a comunidade dharug. Fica no lote C, que só entra se for pedido pela letra"
+ }
+}

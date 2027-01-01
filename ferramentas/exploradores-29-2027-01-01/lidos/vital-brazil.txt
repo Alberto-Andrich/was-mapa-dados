@@ -1,0 +1,92 @@
+Uma caixa de madeira segue de trem para São Paulo.
+Dentro há uma cobra viva.
+Quem mandou foi um lavrador, que vai receber soro em troca.
+O sistema foi inventado por Vital Brazil, médico mineiro que tinha visto trabalhadores da roça morrerem de picada sem poder fazer quase nada.
+Ele descobriu que não existe um soro para todas as cobras, e construiu um instituto em torno dessa descoberta.
+Um nome que é um endereço
+Ele se chamava Vital Brazil Mineiro da Campanha.
+Nasceu no dia de São Vital, no Brasil, em Minas, na cidade de Campanha.
+A família era pobre.
+Para estudar medicina no Rio de Janeiro, trabalhou como escrivão de polícia, emprego arranjado por amigos do pai.
+Formou-se em 1891.
+Foi clinicar no interior de São Paulo e entrou no serviço de saúde do estado.
+Em Botucatu, a partir de 1895, recebia muitos trabalhadores do campo picados por cobras.
+Alguns morriam em poucas horas.
+Vital testou extratos de plantas contra o veneno, sem chegar a um remédio.
+A peste e a fazenda
+Em 1897, Vital foi trabalhar com Adolpho Lutz no Instituto Bacteriológico de São Paulo e começou a estudar o veneno das cobras.
+Dois anos depois, a peste bubônica chegou ao porto de Santos.
+Ele foi combatê-la, ao lado de Oswaldo Cruz, pegou a doença e sobreviveu.
+O soro contra a peste vinha de fora e era pouco.
+O governo paulista comprou a fazenda Butantan, longe do centro, para fabricá-lo.
+Em 1901, o laboratório virou um instituto, e Vital foi o primeiro diretor.
+Um soro não serve para todas
+O soro contra veneno tinha nascido na França, em 1894.
+Albert Calmette, que trabalhava com najas da Ásia, achava que o dele servia contra qualquer cobra.
+Vital testou esse soro em animais contra as duas serpentes que mais feriam gente em São Paulo, a jararaca e a cascavel.
+Não funcionou.
+E o soro feito com veneno de cascavel falhava contra o da jararaca, e vice-versa.
+Cada soro protegia contra um grupo de cobras.
+A [[discussão com Calmette|/duel-of-ideas/vital-brazil-calmette-antivenom]] correu por cartas durante anos.
+Em 1911, o francês Maurice Arthus repetiu a prova e confirmou o resultado.
+A solução prática veio logo.
+O instituto passou a produzir soros para cada grupo e um que juntava os dois.
+Os primeiros saíram em 1901.
+Faltava a matéria-prima.
+Vital propôs a troca: quem mandasse serpentes recebia soro e seringa.
+Criou uma caixa segura para o transporte por trem, abriu uma escola para crianças e adultos e fez campanhas para ensinar a evitar picadas.
+Dizia também que não se deviam matar todas as cobras, porque elas comem ratos.
+A cobra nos braços do ex-presidente
+Em 1913, o ex-presidente dos Estados Unidos Theodore Roosevelt passou por São Paulo antes da [[expedição com Rondon|/historic-expeditions/roosevelt-rondon-expedition]].
+Queria levar soro para a mata.
+Vital lhe pôs nos braços uma muçurana, cobra mansa que come outras cobras.
+Sobre a mesa, o assistente soltou uma jararaca.
+Roosevelt contou a cena no livro da viagem: a jararaca atacou primeiro, a muçurana resistiu ao veneno, venceu e engoliu a rival diante dos fotógrafos.
+Ele escreveu que não conhecia outro instituto igual no mundo.
+Em janeiro de 1916, Vital estava em Nova York para um congresso quando o chamaram para ver um funcionário do zoológico do Bronx picado por uma cascavel.
+Aplicou o soro que levara na bagagem.
+O homem melhorou em poucas horas, e a notícia saiu no New York Times.
+Nasce em Campanha, em 28 de abril.
+Forma-se em medicina no Rio de Janeiro.
+Entra no Instituto Bacteriológico de São Paulo.
+Combate a peste em Santos e adoece.
+Dirige o novo instituto, no Butantan.
+Saem os primeiros soros do instituto contra cobras.
+Publica A defesa contra o ofidismo.
+Trata um funcionário do zoológico do Bronx, em Nova York.
+Deixa São Paulo e cria um instituto em Niterói.
+Volta a dirigir o Butantan, por três anos.
+Morre no Rio de Janeiro, em 8 de maio.
+Vital Brazil Mineiro da Campanha
+28 de abril de 1865, em Campanha, Minas Gerais
+8 de maio de 1950, no Rio de Janeiro
+Médico e pesquisador
+Provou que cada soro vale para um grupo de cobras
+Em 1919, descontente com os salários baixos que o faziam perder funcionários, Vital aceitou o convite do governo do Rio de Janeiro e fundou em Niterói o instituto que leva o seu nome.
+Ainda voltou ao Butantan entre 1924 e 1927.
+Morreu aos 85 anos, sem fortuna.
+A família vendeu o instituto de Niterói ao governo do estado.
+Um filho, Vital Brazil Filho, tinha morrido de uma infecção contraída no laboratório.
+Outro, Oswaldo, seguiu a pesquisa.
+Como [[Carlos Chagas|/explorers/carlos-chagas]], Vital faz parte da geração de médicos que foi ao interior, olhou a doença de perto e voltou com uma resposta.
+O soro feito com veneno de um grupo de cobras não serve para outro.
+Arthus confirmou em 1911.
+Os primeiros soros saíram em 1901, feitos no lugar que hoje é o Instituto Butantan.
+Roosevelt visitou o instituto e deixou o relato por escrito.
+Quantas pessoas morriam de picada.
+A Fapesp fala em 3 mil por ano só em São Paulo.
+O próprio Vital calculou cerca de 4.800 no país todo.
+O nome do funcionário do zoológico do Bronx não aparece nas fontes que lemos.
+Que ele inventou o soro contra picada de cobra.
+Não foi o primeiro: o soro nasceu na França.
+A descoberta dele foi que cada um vale para um grupo de serpentes.
+No mapa: de Campanha a Niterói
+Os lugares da vida de Vital Brazil no Sudeste do Brasil.
+Nova York, onde esteve em 1916, fica fora do mapa.
+Mapa do Sudeste do Brasil com Campanha, Botucatu, Santos, Butantan, Rio e Niterói
+Os lugares de Vital Brazil, 1865–1950.
+[-45.4, -21.84, 'Campanha (1865)', 'r']
+[-48.44, -22.89, 'Botucatu', 'l']
+[-46.33, -23.96, 'Santos (1899)', 'r']
+[-46.72, -23.57, 'Butantan (1901)', 'l']
+[-43.15, -22.9, 'Rio e Niterói (1919)', 'r']

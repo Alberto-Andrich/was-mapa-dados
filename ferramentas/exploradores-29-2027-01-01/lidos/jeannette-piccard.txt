@@ -1,0 +1,82 @@
+Jeannette Piccard voou com o marido, o professor Jean Piccard.
+Para quem imaginasse que ele estava no comando, ela tinha a resposta pronta: “Eu não subi com ele, ele subiu comigo”.
+Quem tinha a licença, quem largava o lastro e quem escolhia onde descer era ela.
+Em 1934, levou uma cabine de metal, o marido e uma tartaruga a 17.550 metros de altura, pendurados num balão de hidrogênio.
+Uma licença de piloto aos 39 anos
+Jeannette Ridlon nasceu numa família de nove filhos.
+Aos 11 anos, disse à mãe que queria ser padre, e a mãe saiu chorando da sala.
+Estudou filosofia, psicologia e química.
+Em Chicago, conheceu o professor suíço Jean Piccard, irmão gêmeo de [[Auguste Piccard|/explorers/auguste-piccard]], o homem que em 1931 tinha [[subido à estratosfera e quase não conseguira descer|/mishaps/piccard-kipfer-stratosphere]].
+Em 1933, um balão feito para a exposição mundial de Chicago, o Century of Progress, bateu um recorde com outros pilotos e foi entregue ao casal.
+Eles decidiram voar por conta própria: Jean cuidaria dos instrumentos, e ela, do balão.
+Aprendeu em Dearborn, com o balonista Edward Hill.
+Em 16 de junho de 1934, fez o primeiro voo sozinha.
+Foi a primeira mulher com licença de balonista nos Estados Unidos.
+Perguntaram por que não contratavam um piloto.
+“Quanta lealdade se pode esperar de alguém que você contrata?”, respondeu.
+E paraquedas?
+Ela disse que não tinha treinado: se não desse certo no primeiro salto, não adiantava tentar de novo.
+23 de outubro de 1934
+O dinheiro quase não veio.
+Jeannette contou que a National Geographic não queria saber de mandar uma mulher, e mãe, para o perigo num balão.
+Ela vendeu selos, programas e a própria história aos jornais.
+Uma fábrica de rádios completou a conta.
+Às 6h51, diante de 45 mil pessoas, o balão saiu do aeroporto da Ford, em Dearborn.
+O hidrogênio que o erguia pega fogo fácil, e lá em cima o ar não basta para respirar: a vida deles dependia da cabine fechada.
+Com o céu encoberto, encurtaram a viagem e fizeram menos ciência do que planejavam.
+Para subir mais, largaram todo o lastro.
+Chegaram a 17.550 metros.
+Depois de oito horas, sobre o lago Erie e além, desceram perto de Cadiz, em Ohio, a uns 480 quilômetros da partida.
+Ela escolheu pousar sobre uns olmos.
+O balão se rasgou, e Jean quebrou costelas e ossos do pé.
+“Que bagunça!
+Eu queria pousar no gramado da Casa Branca”, disse.
+Da Nasa ao altar
+Nenhum dos dois voltou à estratosfera.
+Foram para Minneapolis, onde Jean deu aula na universidade e ela fez doutorado em educação.
+Um aluno daquele tempo, Robert Gilruth, acabou chefiando o centro de voos tripulados da Nasa.
+Depois da morte de Jean, em 1963, chamou Jeannette como consultora.
+Dela, dizia: “Era pelo menos metade do cérebro daquela família”.
+De 1964 a 1970, ela percorreu o país explicando as viagens à Lua.
+Depois voltou ao sonho dos 11 anos.
+Em 29 de julho de 1974, na Filadélfia, onze mulheres foram ordenadas na Igreja Episcopal, contra as regras da época.
+Jeannette, com 79 anos, foi a primeira da fila.
+Dois anos depois, a igreja abriu o sacerdócio às mulheres.
+Nasce em Chicago, em 5 de janeiro.
+Conclui o mestrado em química e casa com Jean Piccard.
+O casal volta da Suíça para os Estados Unidos.
+Tira a licença e chega à estratosfera em 23 de outubro.
+Doutora-se em educação na Universidade de Minnesota.
+Começa a trabalhar para a Nasa, em Houston.
+É ordenada na Filadélfia, em 29 de julho.
+Morre em Minneapolis, em 17 de maio, aos 86 anos.
+Jeannette Ridlon.
+Piccard depois do casamento, em 1919
+5 de janeiro de 1895, em Chicago, Estados Unidos
+17 de maio de 1981, em Minneapolis
+Balonista e educadora
+Primeira mulher a chegar à estratosfera, em 1934
+O filho Don também virou balonista.
+O sobrinho dela, [[Jacques Piccard|/explorers/jacques-piccard]], foi no sentido contrário e desceu ao ponto mais fundo do mar.
+Em 1998, Jeannette entrou para o Salão da Fama Espacial Internacional.
+Do voo, guardou sobretudo o silêncio: “Você vai aonde o vento vai.
+Sente que faz parte do ar”.
+Ela comandou o balão durante todo o voo de 23 de outubro de 1934.
+Foi a primeira mulher a chegar à estratosfera.
+Foi consultora da Nasa depois de 1963.
+Quanto rendeu a ciência do voo.
+As nuvens encurtaram o trabalho, e os dois não registraram tudo o que fizeram.
+“A primeira mulher no espaço”, como alguns jornais a chamaram.
+O espaço costuma ser contado a partir de 100 quilômetros, e ela chegou a 17,5.
+O título é de [[Valentina Tereshkova|/explorers/valentina-tereshkova]].
+No mapa: o voo e a vida
+A linha liga a partida ao pouso de 1934.
+O caminho real do balão fez curvas com o vento.
+Mapa do leste dos Estados Unidos com Chicago, Dearborn, Cadiz, Minneapolis, Houston e Filadélfia
+Os lugares de Jeannette Piccard, 1895–1981.
+[-87.63, 41.88, 'Chicago', 'l']
+[-83.18, 42.31, 'Dearborn (decolagem)', 'r']
+[-81.0, 40.27, 'Cadiz (pouso)', 'r']
+[-93.27, 44.98, 'Minneapolis', 'l']
+[-95.37, 29.76, 'Houston', 'l']
+[-75.16, 39.95, 'Filadélfia', 'r']

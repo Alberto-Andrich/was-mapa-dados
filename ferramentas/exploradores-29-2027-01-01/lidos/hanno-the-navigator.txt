@@ -1,0 +1,104 @@
+De Hanão sobrou uma página.
+São dezoito parágrafos em grego, traduzidos de uma inscrição que ele teria deixado num templo de Cartago.
+Neles há cidades novas, rios com crocodilos, tambores na noite e uma montanha em chamas.
+Não há data, nem medida segura, nem mapa.
+Há séculos se discute onde ele esteve.
+O texto é o que temos, e vale a pena lê-lo sabendo o que ele não prova.
+Uma pedra que ninguém viu
+O texto se apresenta como o relato de Hanão, “rei”
+dos cartagineses, gravado no templo do deus que os gregos chamavam de Cronos, talvez Baal Hamon.
+“Rei”
+deve ser a palavra grega para um alto magistrado da cidade.
+A inscrição se perdeu.
+Restou a versão grega, resumida, em cópias da Idade Média.
+A mais antiga, do século 9, está na universidade de Heidelberg.
+Nada mais se sabe do homem.
+Nem a data é certa: os historiadores falam entre o começo do século 6 e o fim do século 5 antes de Cristo.
+Colonos, amigos e intérpretes
+A ordem era sair pelo estreito de Gibraltar e fundar cidades.
+O texto fala em 60 navios de cinquenta remos e 30 mil homens e mulheres.
+A conta não fecha: não caberia tanta gente.
+Dois pesquisadores franceses sugerem 5 mil.
+Os colonos desembarcaram em vários pontos da costa do atual [[Marrocos|/paises/marrocos]].
+Os nomes são difíceis de casar com o mapa, mas a arqueologia confirma a presença cartaginesa por ali, por exemplo no ilhéu diante de Essaouira.
+Junto ao rio Lixos, Hanão ficou um tempo com pastores nômades, os lixitas.
+“Tornamo-nos amigos”, diz o relato.
+Eles lhe deram intérpretes e informações.
+Sem essa gente, cujos nomes o texto não guardou, a viagem para o sul não teria quem falasse por ela.
+A última colônia foi numa ilha pequena, Cerne.
+Ninguém sabe ao certo qual é.
+Tambores, fogo e uma montanha
+De Cerne, os navios seguiram a costa.
+Acharam um rio cheio de crocodilos e hipopótamos, talvez o Senegal.
+Os moradores fugiam ao vê-los.
+Em outro lugar, foram recebidos a pedradas.
+Depois de doze dias, nem os lixitas entendiam mais a língua.
+Numa ilha, de dia, viram só floresta.
+À noite, viram fogueiras e ouviram flautas, pratos, tambores e gritos.
+Tiveram medo e partiram.
+Mais adiante, passaram por uma costa em chamas e por uma montanha altíssima, de onde parecia sair fogo até as estrelas: a Carruagem dos Deuses.
+Para alguns, é o monte [[Camarões|/destinations/cameroon]], um vulcão.
+Para outros, o monte Kakulima, na Guiné, e então os fogos seriam queimadas.
+As três mortas da última ilha
+O fim do relato é duro.
+Numa ilha, os cartagineses encontraram seres que o texto chama de “selvagens”.
+A maioria eram “mulheres”
+de corpo peludo, a quem os intérpretes davam o nome de gorilas.
+Os homens escaparam escalando as rochas e se defenderam com pedras.
+Três mulheres foram agarradas e resistiram com mordidas e arranhões.
+Foram mortas, e as peles, levadas para Cartago.
+Eram pessoas ou grandes macacos?
+Não há resposta segura.
+O historiador Jona Lendering não duvida de que eram animais.
+Mark Cartwright acha que provavelmente não eram.
+Se eram gente, a página descreve um crime, contado sem remorso.
+O nome do animal veio muito depois: em 1847, o missionário Thomas Savage e o anatomista Jeffries Wyman, americanos, tiraram a palavra deste texto para batizar o grande macaco africano.
+Ali os mantimentos acabaram, e Hanão voltou.
+Século 6 ou 5 a.C.
+Hanão sai de Cartago com colonos e deixa um relato num templo.
+Século 1
+Plínio cita a viagem e diz que as peles ficaram num templo até a queda de Cartago.
+Século 9
+Um copista faz a cópia mais antiga que existe.
+O texto grego é impresso em Basileia.
+Savage e Wyman usam a palavra gorila para o macaco do Gabão.
+P.
+E.
+H.
+Hair questiona o valor do texto como fonte sobre a África.
+Hanão (Hanno).
+O nome era comum em Cartago
+Data e lugar desconhecidos
+Data e lugar desconhecidos
+Navegador e alto magistrado de Cartago, segundo o texto
+Levou colonos para além do estreito de Gibraltar
+Hanão não foi o único a contar uma viagem assim.
+Heródoto já falava de fenícios que teriam [[dado a volta à África|/historic-expeditions/necho-africa-circumnavigation]] antes dele.
+Mais ao norte, o grego [[Píteas|/explorers/pytheas]] também deixou um relato que os antigos puseram em dúvida.
+O que resta é pouco e bonito: o medo de uma noite de tambores, a amizade com pastores do deserto, uma montanha acesa.
+Os povos daquela costa, que viram chegar os navios, não deixaram a sua versão escrita.
+Falta metade da história.
+O texto grego existe, em cópias medievais, e autores antigos como Plínio e Arriano falaram da viagem.
+Cartagineses estiveram na costa atlântica do atual Marrocos.
+A arqueologia confirma.
+Até onde ele foi: sul do Marrocos, Serra Leoa, Camarões ou Gabão.
+Quem ou o que eram os “gorilas”
+do relato.
+Quanto do texto é fato.
+O historiador P.
+E.
+H.
+Hair, em 1987, o chamou de autêntico só em parte, no melhor dos casos.
+A volta completa à África até a Arábia.
+Plínio a afirma, mas o próprio relato diz que Hanão voltou por falta de mantimentos.
+No mapa: o certo e o duvidoso
+Os lugares com ponto de interrogação são propostas de estudiosos.
+Não traçamos a rota, porque ninguém a conhece.
+Mapa da África ocidental e do Mediterrâneo com Cartago, Gibraltar, Essaouira, rio Senegal, Serra Leoa e monte Camarões
+Lugares possíveis da viagem de Hanão.
+[10.32, 36.85, 'Cartago', 'r']
+[-5.6, 35.95, 'Estreito de Gibraltar', 'l']
+[-9.78, 31.5, 'Essaouira (Arambys?)', 'l']
+[-16.5, 16.0, 'Rio Senegal (?)', 'l']
+[-13.2, 8.48, 'Serra Leoa (?)', 'l']
+[9.17, 4.2, 'Monte Camarões (?)', 'r']

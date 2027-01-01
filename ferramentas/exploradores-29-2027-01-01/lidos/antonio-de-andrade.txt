@@ -1,0 +1,95 @@
+Diziam na Índia que havia cristãos do outro lado do Himalaia.
+Em 1624, um padre português de 44 anos juntou-se a peregrinos hindus e subiu para ver.
+Ficou cego da neve, perdeu um pedaço do dedo e chegou a uma cidade escavada na rocha.
+Não achou cristãos.
+Achou budistas, um rei curioso e um reino que, seis anos depois, deixaria de existir.
+Com os peregrinos
+Andrade entrou na Companhia de Jesus em 1596 e foi para Goa em 1600.
+Aprendeu persa, a língua da corte mogol.
+Em 1621, chefiava a missão de [[Agra|/destinations/taj-mahal-agra]].
+Em 30 de março de 1624, saiu de Agra com o irmão Manuel Marques e dois criados cristãos, cujos nomes as fontes que lemos não dão.
+Em Délhi, juntaram-se a hindus que iam ao templo de Badrinath.
+O caminho subia por Srinagar de Garhwal, na beira do rio.
+Ele não abriu essa estrada: seguiu a dos peregrinos.
+Como quem nada
+Depois de Badrinath fica a aldeia de Mana e, acima dela, o passo, a mais de 5.400 metros.
+As autoridades locais proibiram a subida.
+Andrade deixou Marques para trás e partiu às pressas com os dois criados e um guia de Mana.
+Homens foram atrás deles com um recado: voltassem ou morreriam.
+O guia voltou.
+Eles continuaram.
+A neve chegava aos ombros.
+Avançavam, contou ele, como quem nada.
+As mãos e os pés perderam a sensação, e ele só percebeu que tinha perdido um pedaço de um dedo ao ver o sangue.
+No alto, viu um “grande tanque”
+e escreveu que dali nascia o Ganges.
+Dali sai o Saraswati, um dos rios que o formam.
+Depois, a neve o cegou, e tiveram de recuar.
+Esperaram a passagem abrir, com Marques de novo no grupo.
+No começo de agosto, chegaram a Tsaparang.
+O rei de Guge
+A cidade subia por um morro cheio de cavernas, com o palácio no alto.
+As mulheres foram às janelas ver os estrangeiros, e a rainha, à varanda.
+O rei pensou que fossem mercadores.
+Andrade avisou que não vinha comprar nem vender.
+Quando soube que o padre vinha falar de religião, mandou chamá-lo muitas vezes.
+Conversavam em persa, por meio de um intérprete muçulmano da Caxemira, e a rainha ouvia atrás de uma cortina.
+Andrade reparou nas orações, na comida, nos pêssegos e damascos.
+Comparou aquela gente com a da terra dele.
+Ficou cerca de um mês e prometeu voltar.
+Voltou em 1625.
+Em abril de 1626, lançou a primeira pedra de uma igreja, paga pelo rei.
+O preço da amizade
+A amizade custou caro ao rei.
+Um irmão dele chefiava um grande mosteiro, e os monges não queriam os estrangeiros.
+O rei respondeu tirando poder dos monges.
+É o que conta Paul Hattaway, autor missionário.
+Andrade partiu por volta de 1629, chamado para dirigir os jesuítas em Goa.
+Em 1630, o rei de Ladakh invadiu Guge e levou o rei preso.
+A missão, com quase quatrocentos cristãos, perdeu o protetor e definhou.
+Em Goa, Andrade foi também deputado da Inquisição, o tribunal que perseguia quem saía da fé católica.
+Morreu em 19 de março de 1634, depois de beber água que parecia envenenada.
+A suspeita caiu sobre o filho de um homem que ele investigava.
+O caso não foi provado.
+Nasce em Oleiros, Portugal.
+Parte para Goa.
+Torna-se superior da missão de Agra.
+Cruza o Himalaia e fica cerca de um mês em Tsaparang.
+Começa a igreja, em abril.
+O relato sai em Lisboa.
+Ladakh invade Guge.
+Andrade já está em Goa.
+Morre em Goa, em 19 de março.
+António de Andrade
+1580, em Oleiros, Portugal
+19 de março de 1634, em Goa, na Índia portuguesa
+Padre jesuíta, superior da missão de Agra
+Cruzou o Himalaia e entrou no Tibete em 1624
+O relato de Andrade deu à Europa um Tibete com gente dentro: rei, rainha, monges, mercadores da Caxemira.
+Foi escrito por um homem que queria converter aquela gente, e é preciso lê-lo sabendo disso.
+Outros viajantes chegariam depois por outros caminhos, como [[Nain Singh|/explorers/nain-singh]] e [[Alexandra David-Néel|/explorers/alexandra-david-neel]], rumo a [[Lhasa|/destinations/lhasa-potala-palace]].
+Tsaparang ficou no oeste, vazia, com templos pintados e cavernas.
+Saiu de Agra em 30 de março de 1624 e foi a Tsaparang pelo passo de Mana.
+O rei e a rainha de Guge o receberam bem e deixaram que voltasse.
+O relato dele foi impresso em Lisboa em 1626.
+O que o rei de Guge pensava de fato.
+Quase tudo o que lemos da conversa vem do padre.
+Quem o envenenou, se foi veneno.
+O fim de Manuel Marques, preso no Tibete numa viagem posterior.
+O último sinal dele é um pedido de socorro de cerca de 1642.
+O primeiro europeu no Tibete.
+Muitos dizem isso dele.
+O certo é dizer o primeiro de que há relato seguro por esse caminho.
+O lago Manasarovar.
+Já se disse que ele o descobriu.
+O historiador Wessels mostrou que não passou por lá.
+No mapa: de Agra a Tsaparang
+O caminho aproximado de 1624, pela estrada dos peregrinos e pelo passo de Mana.
+Mapa do norte da Índia e do oeste do Tibete com a rota de Agra a Tsaparang, por Délhi, Srinagar de Garhwal e Badrinath
+A primeira viagem de António de Andrade ao Tibete, 1624.
+[78.01, 27.18, 'Agra (30/3/1624)', 'r']
+[77.2, 28.6, 'Délhi', 'l']
+[78.78, 30.22, 'Srinagar de Garhwal', 'l']
+[79.49, 30.74, 'Badrinath', 'r']
+[79.37, 31.07, 'Passo de Mana', 'l']
+[79.68, 31.47, 'Tsaparang', 'r']

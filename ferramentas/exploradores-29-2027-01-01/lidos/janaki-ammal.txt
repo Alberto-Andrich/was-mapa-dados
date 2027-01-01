@@ -1,0 +1,90 @@
+“Estou para começar uma proeza ousada”, escreveu Janaki Ammal a um velho amigo.
+Ela tinha cerca de 80 anos.
+Queria registrar os cromossomos das árvores de Silent Valley, uma floresta do sul da Índia que o governo planejava afogar sob uma represa.
+Já havia criado canas mais doces, trabalhado em dois dos grandes centros de botânica da Inglaterra e coletado plantas no Nepal.
+O jardim do pai
+Janaki foi a décima de 19 irmãos.
+O pai, juiz, cuidava de um jardim, tinha uma biblioteca em casa e escrevia sobre aves.
+As irmãs foram casando, em uniões arranjadas.
+Ela não quis.
+O pai apoiou.
+Estudou botânica em Madras e deu aulas ali.
+Em 1924, ganhou uma bolsa da Universidade de Michigan.
+Ao chegar aos Estados Unidos, ficou retida na ilha Ellis até que alguém, vendo as sedas, perguntou se era uma princesa.
+“Eu não neguei”, contava.
+Em 1931, tornou-se doutora em botânica.
+Segundo a revista Smithsonian, foi a primeira indiana a receber esse título nos Estados Unidos.
+A cana doce e a porta estreita
+De 1934 a 1939, trabalhou no instituto de cana de Coimbatore.
+A Índia importava a cana mais doce, que vinha de Java.
+Janaki cruzou dezenas de plantas para achar as que davam mais açúcar naquele clima.
+Misturou cana até com milho e sorgo.
+Era uma mulher num meio de homens.
+Os colegas negavam crédito ao trabalho dela, e ela não podia publicar as próprias descobertas.
+Escreveu ao geneticista inglês Cyril Darlington que enfrentava uma “perseguição brutal”.
+A Sociedade Real de Horticultura, da Inglaterra, lembra outro peso: a família dela era vista como de casta inferior, e dela não se esperava um doutorado.
+A sobrinha-neta Geeta Doctor, escritora, faz uma ressalva: ver a casta no centro da história deixaria Janaki furiosa.
+A magnólia e a viagem ao Nepal
+Na Inglaterra desde o começo da guerra, fez com Darlington o grande atlas dos cromossomos das plantas cultivadas, de 1945.
+No ano seguinte, foi a primeira cientista mulher contratada pela Sociedade Real de Horticultura, no jardim de Wisley.
+Ali tratou mudas com colchicina, que dobra os cromossomos e engrossa pétalas e folhas.
+Uma magnólia branca nascida desse trabalho tem o nome dela.
+Entre 1948 e 1949, viajou ao Nepal para coletar.
+Voltou com morangos silvestres, íris, roseiras e rododendros, estes últimos a paixão de [[Joseph Hooker|/explorers/joseph-dalton-hooker]] no Himalaia, um século antes.
+Contou numa carta que achou abóboras grandes o bastante para a carruagem da Cinderela.
+“Kew venceu”, e depois a floresta
+Em 1951, voltou a convite do primeiro-ministro Nehru para reorganizar o levantamento botânico do país.
+Queria que as plantas da Índia fossem estudadas na Índia.
+O governo nomeou chefe um europeu, Hermenegild Santapau, formado na tradição de Kew.
+“Kew venceu, e nós perdemos”, escreveu ela.
+Viajando, via a mata sumir para dar lugar a lavouras.
+Perto de Shillong, no que era então [[Assam|/destinations/kaziranga-national-park]], foi a 60 quilômetros dali atrás de uma magnólia rara e soube que a tinham queimado.
+Em 1955, num congresso em Chicago em que era a única mulher, falou do valor do que os povos tradicionais e as mulheres sabem sobre as plantas.
+Nos anos 1970, a represa ameaçou Silent Valley.
+Um movimento popular ligado à ciência fez campanha contra ela.
+Janaki entrou com o nome que tinha e com o estudo das árvores.
+O governo desistiu.
+O parque nacional foi criado em 15 de novembro de 1984, nove meses depois da morte dela.
+Nasce em Tellicherry, em 4 de novembro.
+Doutora-se em botânica em Michigan.
+Começa a estudar a cana em Coimbatore.
+Publica o atlas dos cromossomos.
+É contratada para o jardim de Wisley.
+Parte para coletar no Nepal.
+Volta à Índia a convite de Nehru.
+Recebe o Padma Shri, uma das altas honrarias da Índia.
+Morre em 7 de fevereiro.
+Silent Valley vira parque em novembro.
+Edavalath Kakkat Janaki Ammal
+4 de novembro de 1897, em Tellicherry, hoje Thalassery, Kerala
+7 de fevereiro de 1984, na Índia
+Botânica, especialista em cromossomos de plantas
+Coautora do atlas dos cromossomos das plantas cultivadas, de 1945
+Janaki vivia com simplicidade, seguindo Gandhi, e na velhice vestia sempre sáris amarelos.
+Por isso a rosa que dois criadores indianos batizaram com o nome dela é amarela.
+Não gostava de falar de si.
+“O meu trabalho é o que vai sobreviver”, dizia.
+Sobreviveu na cana, nas magnólias de Wisley, que florescem na primavera, e em Silent Valley, casa do macaco-de-cauda-de-leão e de orquídeas ameaçadas.
+Bolsas de estudo com o nome dela levam hoje estudantes de outros países ao instituto inglês onde trabalhou.
+Doutorou-se em Michigan em 1931 e publicou o atlas com Darlington em 1945.
+Coletou no Nepal em 1948 e 1949.
+Há plantas dela no herbário de Wisley.
+Silent Valley virou parque nacional em 15 de novembro de 1984.
+Quantas plantas o atlas reúne.
+Duas fontes falam em cerca de 100 mil, mas o livro tem 397 páginas: a conta parece alta demais.
+Quanto a voz dela pesou no fim da represa.
+A campanha foi de muita gente.
+Por que ela deixou a Índia em 1939 ou 1940.
+Ela falou de perseguição no trabalho.
+A curadora Mandeep Matharu, da sociedade de horticultura, aponta o modo desigual como homens e mulheres eram tratados.
+No mapa: a Índia de Janaki
+Os lugares da vida e das coletas de Janaki na Índia e no Nepal.
+Ann Arbor, nos Estados Unidos, e Londres e Wisley, na Inglaterra, ficam fora do mapa.
+Mapa da Índia com Thalassery, Coimbatore, Silent Valley, Lucknow, Nepal e Shillong
+Os lugares de Janaki Ammal na Índia e no Nepal.
+[75.49, 11.75, 'Thalassery (1897)', 'l']
+[76.96, 11.02, 'Coimbatore (1934–1939)', 'r']
+[76.43, 11.13, 'Silent Valley (anos 1970)', 'l']
+[80.95, 26.85, 'Lucknow (anos 1950)', 'l']
+[85.32, 27.7, 'Nepal (1948–1949)', 'r']
+[91.88, 25.57, 'Shillong', 'r']

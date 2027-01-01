@@ -1,0 +1,84 @@
+Na madrugada de 13 de novembro de 1935, uma mulher de 26 anos decolou do Senegal para cruzar o Atlântico sozinha.
+Para aliviar o avião, deixou em terra o bote, as ferramentas, a pistola de sinal e a água de emergência.
+Levava um relógio e uma bússola.
+Treze horas e quinze minutos depois, pousou em Natal.
+Jean Batten vinha da Nova Zelândia, e ainda faltava a viagem que mais queria fazer: voar até em casa.
+O piano vendido
+Conta-se que a mãe, Ellen, pregou ao lado do berço a foto de um aviador, Louis Blériot, que acabara de cruzar o canal da Mancha.
+Jean estudava piano e balé.
+Aos 17 anos, leu sobre o voo de Charles Lindbergh e mudou de ideia.
+O pai, dentista, não aprovava.
+Ela vendeu o piano e embarcou com a mãe para Londres, em 1930.
+Não tinham dinheiro.
+Jean aprendeu a voar em pedaços curtos, conforme dava para pagar.
+Queria bater a marca de [[Amy Johnson|/mishaps/amy-johnson-wrong-field]], que fora sozinha até a Austrália.
+Pediu emprestado a amigos e namorados, e nem sempre devolveu.
+Duas quedas e uma chegada
+Na primeira tentativa, em 1933, pegou tempestades de areia e o motor falhou perto de Karachi, no atual Paquistão.
+O avião capotou.
+Na segunda, em abril de 1934, ficou sem combustível à noite sobre Roma e desceu entre antenas de rádio.
+Cortou o rosto.
+Dois dias depois de voltar à Inglaterra, partiu de novo, num biplano de segunda mão com as asas de baixo emprestadas pelo noivo.
+Chegou a Darwin, na Austrália, em 14 dias e 22 horas.
+Tirou mais de quatro dias da marca de Amy Johnson.
+O telegrama foi para a mãe: “Querida, conseguimos.
+O avião, você, eu.”
+Do Senegal a Natal, sozinha
+Em 1935, com um avião novo, um Percival Gull, quis o Atlântico Sul.
+Nenhuma mulher o cruzara pilotando sozinha.
+Ela escreveu que uma solidão terrível quase a venceu quando deixou a costa da África no escuro.
+Atravessou chuva forte sem ver nada, só pelos instrumentos.
+Quando surgiu uma linha amarela no horizonte, gritou de alegria: “Terra!”
+Era o litoral do Rio Grande do Norte.
+No dia seguinte, a caminho do Rio de Janeiro, um vazamento de combustível a obrigou a pousar numa praia.
+Passou a noite num povoado, e de manhã aviões brasileiros a encontraram.
+No Rio, o presidente Getúlio Vargas lhe deu a Ordem do Cruzeiro do Sul.
+Voar até em casa
+Em outubro de 1936, saiu da Inglaterra rumo à Nova Zelândia.
+Faltava o trecho mais temido, o mar da Tasmânia.
+Antes de partir de perto de Sydney, pediu que, se caísse, ninguém fosse procurá-la, para não arriscar outras vidas.
+Pousou em Auckland em 16 de outubro, 11 dias e 45 minutos depois da saída.
+Seis mil pessoas esperavam.
+Exausta, adoeceu.
+Meses depois, o piloto com quem ia se casar, Beverley Shepherd, morreu num acidente aéreo.
+Ela ainda bateu a marca da volta à Inglaterra, em 1937.
+Não fez mais grandes voos.
+Nasce em Rotorua, em 15 de setembro.
+Vai a Londres e tira a licença de piloto.
+Voa da Inglaterra à Austrália.
+Cruza o Atlântico Sul e pousa em Natal.
+Chega a Auckland em 16 de outubro.
+Bate a marca da Austrália à Inglaterra, seu último grande voo.
+Morre a mãe, Ellen, em Tenerife.
+Morre em Palma, em 22 de novembro.
+Jane Gardner Batten
+15 de setembro de 1909, em Rotorua, Nova Zelândia
+22 de novembro de 1982, em Palma de Maiorca, Espanha, aos 73 anos
+Aviadora
+Fez, em 1936, o primeiro voo direto da Inglaterra à Nova Zelândia
+Morreu num hotel pequeno de Palma, de uma infecção causada pela mordida de um cachorro.
+Ninguém avisou a família nem o governo do seu país.
+Foi enterrada numa vala comum, e o mundo só soube em 1987.
+Na [[Nova Zelândia|/paises/nova-zelandia]], o povo Te Arawa, de Rotorua, lhe dera um manto de penas e o nome Hine-o-te-Rangi, filha dos céus.
+Ela dividiu com [[Amelia Earhart|/explorers/amelia-earhart]] um prêmio pelos voos de 1935.
+No Brasil, outra mulher cruzaria as Américas sozinha anos depois: [[Ada Rogato|/explorers/ada-rogato]].
+Foi a primeira mulher a cruzar o Atlântico Sul pilotando sozinha.
+Fez o primeiro voo direto da Inglaterra à Nova Zelândia, em outubro de 1936.
+O lugar exato do pouso de emergência antes do Rio.
+A revista Time falou em pântano a 60 milhas (97 km) da cidade; um telegrama nos jornais da época, na Praia Seca, a 53 milhas (85 km); o biógrafo, em praia a 175 milhas (280 km).
+Quanto das memórias dela foi arrumado.
+O biógrafo achou dívidas e acidentes que ela não contou.
+Por que se afastou de todos depois da guerra.
+Fala-se do peso da mãe, com quem viveu até 1966, mas ninguém pode dizer o que ela sentia.
+No mapa: três viagens a partir da Inglaterra
+De Lympne, no sul da Inglaterra, Jean saiu para Darwin em 1934, para Natal em 1935 e para Auckland em 1936.
+Mapa do mundo com Lympne, Thiès, Natal, Rio de Janeiro, Darwin, Sydney, Auckland e Palma
+Os lugares de Jean Batten.
+[1.02, 51.08, 'Lympne, Inglaterra', 'l']
+[-16.93, 14.79, 'Thiès, Senegal', 'r']
+[-35.21, -5.79, 'Natal', 'r']
+[-43.2, -22.91, 'Rio de Janeiro', 'l']
+[130.84, -12.46, 'Darwin', 'l']
+[151.21, -33.87, 'Sydney', 'l']
+[174.76, -36.85, 'Auckland', 'rd']
+[2.65, 39.57, 'Palma', 'r']

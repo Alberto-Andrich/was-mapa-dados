@@ -1,0 +1,84 @@
+Em 1962, John Glenn ia dar a volta à Terra, e um computador da IBM tinha calculado o caminho.
+As máquinas falhavam, e os astronautas desconfiavam delas.
+Segundo Katherine Johnson, Glenn pediu que ela refizesse as contas à mão: se ela dissesse que estavam certas, ele podia ir.
+Ela nunca foi ao espaço.
+Trabalhou 33 anos em Langley, onde entrou como calculista numa sala só de mulheres negras.
+Duzentos quilômetros por uma escola
+A cidade de Katherine não tinha ensino médio para crianças negras.
+Todo outono, a mãe se mudava com os quatro filhos para Institute, a uns 200 quilômetros, onde havia.
+Katherine entrou aos dez anos.
+Na volta para casa, o diretor lhe mostrava as estrelas.
+Na faculdade, o professor William Claytor, um dos primeiros doutores negros em matemática do país, viu nela uma pesquisadora.
+Criou um curso de geometria analítica só para ela.
+Katherine se formou em 1937, em matemática e francês, com as notas mais altas, e foi dar aula.
+Por volta de 1940, foi uma das três primeiras pessoas negras escolhidas para a pós-graduação da universidade do estado.
+Ficou pouco.
+Teve três filhas com o primeiro marido, James Goble, e voltou a ensinar.
+A sala do lado oeste
+No verão de 1953, Katherine entrou em Langley, o laboratório da NACA, a agência de aeronáutica que virou a NASA.
+Calculista era profissão: mulheres transformavam em números úteis os dados dos voos e dos túneis de vento.
+As negras trabalhavam à parte, na seção oeste, e durante anos tiveram mesa de refeitório e banheiro separados.
+A chefe era Dorothy Vaughan, a primeira supervisora negra da NACA.
+Estava ali desde 1943, dez anos antes de Katherine.
+Duas semanas depois, mandou a novata para a divisão de pesquisa de voo, e a vaga provisória virou definitiva.
+Da mesma sala saíram a engenheira Mary Jackson e matemáticas como Eunice Smith e Kathryn Peddrew.
+Katherine ficou famosa.
+O trabalho era de dezenas de mulheres.
+Ela queria assistir às reuniões, onde mulher não entrava.
+Perguntou por que não podia, e tornou a perguntar.
+Cansados, os engenheiros a deixaram entrar.
+De Shepard a Glenn
+Em 1957, os soviéticos lançaram o Sputnik, e o laboratório virou a cabeça para o espaço.
+Não havia livro sobre o assunto.
+Em 1960, Katherine e o engenheiro Ted Skopinski publicaram um relatório com as equações para pôr uma nave em órbita e trazê-la de volta a um ponto escolhido da Terra.
+Ela contava que Ted insistiu com o chefe: a maior parte do trabalho era dela.
+Foi a primeira vez que uma mulher da divisão assinou um relatório.
+Ela analisou a trajetória do voo de Alan Shepard, em maio de 1961, o primeiro de um americano no espaço, três semanas depois de [[Iuri Gagarin|/explorers/yuri-gagarin]].
+Em 1962 veio a conferência das contas de Glenn, feita numa calculadora mecânica.
+O voo deu certo.
+Depois veio a Lua.
+Perguntada sobre a maior contribuição, Katherine citava os cálculos do encontro entre o módulo lunar e a nave que esperava em órbita, a peça central do [[caminho escolhido pela NASA|/duel-of-ideas/von-braun-houbolt-way-to-the-moon]].
+Trabalhou também no voo da [[Apollo 11|/historic-expeditions/apollo-11]], ao lado de muita gente.
+Cartas de navegação de reserva que ela preparara ajudaram a trazer a Apollo 13 de volta, em 1970, conta a NASA.
+Nasce em White Sulphur Springs, em 26 de agosto.
+Forma-se em matemática e francês.
+Entra em Langley, na seção de Dorothy Vaughan.
+Perde o marido, James Goble, em dezembro.
+Assina o relatório sobre o retorno de satélites.
+Confere as contas do voo de John Glenn.
+Aposenta-se, depois de 33 anos.
+Recebe a Medalha Presidencial da Liberdade.
+Morre em Newport News, em 24 de fevereiro.
+Katherine Coleman.
+Depois Goble e, no segundo casamento, Johnson
+26 de agosto de 1918, em White Sulphur Springs, Virgínia Ocidental
+24 de fevereiro de 2020, em Newport News, Virgínia
+Matemática e professora
+Calculou trajetórias dos primeiros voos espaciais dos Estados Unidos
+Por décadas, pouca gente fora de Langley soube dessas mulheres.
+Isso mudou em 2016, com o livro de Margot Lee Shetterly, Hidden Figures, e o filme que veio dele.
+Katherine tinha 98 anos.
+Antes disso, em 2015, recebera de Barack Obama a Medalha Presidencial da Liberdade, a maior honraria civil do país.
+Um prédio de computação em Langley tem o nome dela.
+Dorothy Vaughan aprendeu a programar em FORTRAN quando os computadores chegaram.
+Pediu outro cargo de chefia e nunca o teve.
+Morreu em 2008, antes da fama.
+Contar a história de Katherine é contar também a dela.
+Entrou em Langley em 1953 e se aposentou em 1986.
+Assinou com Ted Skopinski o relatório de 1960 sobre a volta de uma nave a um ponto escolhido.
+A seção das calculistas negras era segregada e acabou em 1958.
+Quantos relatórios ela assinou.
+Uma página da NASA diz 26, outra diz 13, e a Universidade de St Andrews diz 21.
+As palavras exatas de Glenn.
+Quem as contou foi a própria Katherine.
+O que teria sido a carreira dela se a pós-graduação tivesse continuado.
+As fontes não concordam nem sobre o motivo da saída: uma diz que foi para formar família; outra, que o marido adoeceu.
+No mapa: da escola ao lançamento
+Os lugares da vida de Katherine e a base de onde partiram os voos que ela ajudou a calcular.
+Mapa do leste dos Estados Unidos com White Sulphur Springs, Institute, Marion, Langley e Cabo Canaveral
+Os lugares de Katherine Johnson.
+[-80.3, 37.8, 'White Sulphur Springs (1918)', 'r']
+[-81.77, 38.38, 'Institute (estudos)', 'l']
+[-81.52, 36.83, 'Marion (professora, 1937)', 'l']
+[-76.38, 37.09, 'Langley (1953–1986)', 'r']
+[-80.6, 28.45, 'Cabo Canaveral', 'r']

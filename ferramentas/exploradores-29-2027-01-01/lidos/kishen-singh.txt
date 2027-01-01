@@ -1,0 +1,86 @@
+Em 12 de novembro de 1882, dois homens em farrapos chegaram a Darjeeling, na Índia.
+Estavam magros e sem dinheiro.
+Tinham saído dali quatro anos e meio antes.
+Um deles trazia, quase inteiras, as anotações de 4.500 quilômetros de caminho por terras que não estavam nos mapas europeus.
+Nos papéis do governo ele era só A-K.
+Chamava-se Kishen Singh.
+Um rosário de cem contas
+O Tibete estava fechado aos europeus, e o Império Britânico queria mapas.
+Na década de 1860, o capitão Montgomerie teve a ideia de mandar indianos da fronteira, que podiam passar por mercadores ou peregrinos.
+Ficaram conhecidos como pânditas, palavra que se usava para os professores.
+Cada homem aprendia a dar passos sempre iguais, 2.000 por milha.
+O rosário tinha 100 contas em vez de 108: a cada 100 passos, uma conta.
+As anotações iam dentro da roda de orações.
+A bússola, às vezes, também.
+Kishen era professor em Milam, aldeia de mercadores que falavam tibetano e cruzavam os passos todo verão.
+O primo [[Nain Singh|/explorers/nain-singh]], o primeiro pândita famoso, ajudou a treiná-lo.
+O lago gelado e os ladrões
+Em janeiro de 1872, deu a volta no lago Nam Co, no planalto ao norte de Lhasa, a mais de 4.600 metros, no meio do inverno.
+Semanas depois, cerca de 60 cavaleiros armados levaram quase tudo.
+Deixaram os instrumentos, que não lhes pareceram valer nada.
+O grupo chegou a Lhasa pedindo comida.
+Para voltar, Kishen penhorou a bússola.
+Em 1873 e 1874, foi a Yarkand com uma missão britânica.
+Na volta, sozinho com sua equipe, mediu um caminho novo pelas montanhas Kunlun.
+Durante quase 400 quilômetros, não viu ninguém.
+A posição que ele calculou para Yarkand foi conferida por rádio em 1914: a diferença era mínima.
+A viagem de quatro anos e meio
+Saiu de Darjeeling em abril de 1878 com dois companheiros, Chhumbel e Ganga Ram.
+Em [[Lhasa|/destinations/lhasa-potala-palace]], esperou um ano por uma caravana.
+Aproveitou: aprendeu mongol e mediu a cidade.
+Depois atravessou o Chang Tang, o grande planalto do norte, com 105 viajantes armados.
+Mais adiante, ladrões levaram quase tudo.
+Ganga Ram fugiu com quase todo o resto.
+Kishen e Chhumbel cuidaram de camelos e cabras em troca de comida e seguiram para o norte.
+Em janeiro de 1881, chegaram a [[Dunhuang|/accidental-discoveries/dunhuang-library-cave]], na beira do deserto.
+Foram retidos ali por sete meses, sob suspeita, até que um lama os levou como criados.
+Na volta, passou pelo leste do Tibete.
+Quando teve de ir a cavalo, contou os passos do animal.
+Em fevereiro de 1882, em Tatsienlu, mandou a primeira notícia em três anos.
+Ainda recitou livros sagrados de aldeia em aldeia para comer.
+O que viu ajudou a mostrar que o Tsangpo e o Brahmaputra são o mesmo rio, a pergunta que [[Kintup|/explorers/kintup]] perseguia na mesma época.
+Nasce em Milam, no vale de Johar.
+Entra no treinamento em Dehradun.
+Primeira viagem, ao lago Rakas Tal.
+Dá a volta no lago Nam Co, é assaltado e chega a Lhasa.
+Vai a Yarkand com a missão Forsyth.
+Parte de Darjeeling em abril e chega a Lhasa em setembro.
+Chega a Dunhuang em janeiro e é retido por sete meses.
+Volta a Darjeeling em 12 de novembro.
+Aposenta-se com a renda de uma aldeia.
+Morre em fevereiro, o último dos velhos pânditas.
+Kishen Singh Rawat, ou Krishna.
+Código A-K
+Por volta de 1850, em Milam, no vale de Johar.
+Uma fonte diz começo dos anos 1840
+Fevereiro de 1921
+Professor, agrimensor e pândita do Survey of India
+Quatro viagens em segredo ou com missões, de 1869 a 1882
+A volta foi triste.
+O único filho tinha morrido, e a casa se desfizera.
+Recebeu um título, medalhas de sociedades de geografia e a renda de uma aldeia.
+Nunca mais passou perto da fronteira: no Tibete, havia um preço pela sua cabeça.
+Para os tibetanos, aquele peregrino tinha sido um espião.
+Viveu quase quarenta anos mais e, em 1913, apoiou a cooperativa que queria melhorar a vida no vale de Johar.
+Quem o visitou na velhice achou um homem ágil e modesto, com baús cheios de livros, mapas e medalhas.
+Gente da comunidade dele mantém hoje uma página para que os jovens conheçam o seu nome.
+O Survey of India publicou o relatório da última viagem em 1884, sob o código A-K.
+As medidas dele eram muito boas.
+Décadas depois, outro agrimensor refez 190 quilômetros do caminho e a diferença não chegou a dois.
+O ano em que nasceu: por volta de 1850 para a comunidade dele e para a maioria, começo dos anos 1840 para Kenneth Mason.
+Se a Royal Geographical Society o premiou.
+A página da comunidade de Johar fala num relógio de ouro.
+Michael Ward diz que a sociedade só honrou Nain Singh.
+O que ele mesmo achava de medir em segredo uma terra vizinha para o império.
+Os diários pessoais, se existem, não foram publicados, até onde sabemos.
+No mapa: o mundo de A-K
+Os lugares principais das viagens, com nomes de hoje.
+Posições aproximadas.
+Mapa da Ásia Central com Milam, Darjeeling, Lhasa, Dunhuang, Kangding e Yarkand
+As viagens de Kishen Singh, 1869–1882.
+[80.15, 30.43, 'Milam', 'l']
+[88.26, 27.04, 'Darjeeling (1878 e 1882)', 'l']
+[91.12, 29.65, 'Lhasa (1878 a 1879)', 'r']
+[94.66, 40.14, 'Dunhuang (1881)', 'r']
+[101.96, 30.05, 'Tatsienlu, hoje Kangding (1882)', 'r']
+[77.25, 38.42, 'Yarkand (1873 a 1874)', 'r']

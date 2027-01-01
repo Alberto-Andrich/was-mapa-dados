@@ -1,0 +1,899 @@
+{
+ "_leia": "Caixa = frações da imagem (esquerda, topo, direita, base). tipo: inteira (sem arquivo novo); corte; tres2 (3:2 dentro da caixa; foco 0 = encosta em cima ou à esquerda, 1 = embaixo ou à direita); fundo (3:2 com as laterais desfocadas, ou da cor do papel se claro); ar (corte + faixa da cor do fundo no alto). ar = quanto somar em cima, em fração da altura cortada. origem = a foto vem desta chave, e não da chave do Commons. alta = mesma caixa, pedida do original (RECORTES-EM-ALTA.txt); quando <alta>-1600.webp chega, ela é usada sozinha e precisa ser olhada de novo (visto_alta). troca = caixas de uma foto que só vale se chegar (ver TROCA, em ajustes.py). visto = alguém olhou o resultado: só true libera a gravação.",
+ "babu-chiri-sherpa": {
+  "main": {
+   "arquivo": "Golden Everest from Kala Patthar.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "South Everest Base Camp sleeping platform.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Golden Everest from Kala Patthar.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 0.5,
+   "chave": "everest-dourado-kala-patthar-cartao",
+   "visto": true
+  }
+ },
+ "darcy-ribeiro": {
+  "main": {
+   "arquivo": "Darcy Ribeiro discursa na inauguração da Universidade de Brasília.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.4056,
+    0.1235,
+    0.7743,
+    0.6173
+   ],
+   "alta": "darcy-ribeiro-unb-1962-alta",
+   "nota": "o corte mais largo da conferência: ele ao microfone",
+   "chave": "darcy-ribeiro-unb-1962-recorte",
+   "visto_alta": true,
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Memorial Darcy Ribeiro (Beijodromo) (26812432384).jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Darcy Ribeiro discursa na inauguração da Universidade de Brasília.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.4535,
+    0.1481,
+    0.7117,
+    0.4938
+   ],
+   "alta": "darcy-ribeiro-busto-alta",
+   "nota": "busto; são só 700 px no original",
+   "chave": "darcy-ribeiro-unb-1962-cartao",
+   "visto_alta": true,
+   "visto": true
+  }
+ },
+ "egeria": {
+  "main": {
+   "arquivo": "Mount Moses.jpg",
+   "tipo": "inteira",
+   "nota": "a foto já é 3:2",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Balıklıgöl, Urfa 2015.jpg",
+   "tipo": "inteira",
+   "nota": "a foto já é 3:2",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Mount Moses.jpg",
+   "tipo": "inteira",
+   "nota": "a foto já é 3:2",
+   "visto": true
+  }
+ },
+ "hanno-the-navigator": {
+  "main": {
+   "arquivo": "The Periplus of Hanno - Map to illustrate the Periplus of Hanno.png",
+   "tipo": "corte",
+   "caixa": [
+    0.0,
+    0.0,
+    0.9462,
+    1.0
+   ],
+   "nota": "tira a margem com a escala",
+   "chave": "mapa-periplo-hanno-schoff-1913-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Mount Cameroon on a sunny day 07.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "The Periplus of Hanno - Map to illustrate the Periplus of Hanno.png",
+   "tipo": "tres2",
+   "caixa": [
+    0.0,
+    0.0,
+    0.9462,
+    1.0
+   ],
+   "foco": 0.5,
+   "chave": "mapa-periplo-hanno-schoff-1913-cartao",
+   "visto": true
+  }
+ },
+ "inge-lehmann": {
+  "main": {
+   "arquivo": "Inge Lehman.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.0,
+    0.0,
+    1.0,
+    0.6847
+   ],
+   "nota": "busto da conferência; respiro de 200 px",
+   "chave": "inge-lehmann-neuhaus-1932-busto",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Ittoqqortoormiit(js)1.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Inge Lehman.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.0,
+    0.0,
+    1.0,
+    0.6847
+   ],
+   "chave": "inge-lehmann-neuhaus-1932-cartao",
+   "visto": true
+  }
+ },
+ "jean-batten": {
+  "main": {
+   "arquivo": "Jean Batten in the cockpit.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.1962,
+    0.0583,
+    0.8713,
+    0.8772
+   ],
+   "nota": "busto da conferência; a janela corta o peito",
+   "chave": "jean-batten-cabine-1937-busto",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Jean Batten, aviadora neozelandesa. Fundo.tif",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Jean Batten in the cockpit.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 0.25,
+   "chave": "jean-batten-cabine-1937-cartao",
+   "visto": true
+  }
+ },
+ "john-wesley-powell": {
+  "main": {
+   "arquivo": "John Wesley Powell by Charles Parker, c. 1890, albumen silver print, from the National Portrait Gallery - NPG-8200234C 1.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.0508,
+    0.1314,
+    0.9445,
+    0.7098
+   ],
+   "nota": "busto da conferência",
+   "chave": "john-wesley-powell-parker-1890-busto",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Major Powell’s Boat, Grand Canyon. USGS 4. Hand colored. - DPLA - 9b2ba408d29b07e4f8efddc3cf94ead2.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.03,
+    0.024,
+    0.975,
+    0.97
+   ],
+   "nota": "tira a borda preta",
+   "chave": "barco-powell-grand-canyon-recorte",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "John Wesley Powell by Charles Parker, c. 1890, albumen silver print, from the National Portrait Gallery - NPG-8200234C 1.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.0508,
+    0.1314,
+    0.9445,
+    0.7098
+   ],
+   "claro": true,
+   "chave": "john-wesley-powell-parker-1890-cartao",
+   "visto": true
+  }
+ },
+ "maria-klenova": {
+  "main": {
+   "arquivo": "Модель судна Персей.JPG",
+   "tipo": "corte",
+   "caixa": [
+    0.0,
+    0.0,
+    1.0,
+    0.8989
+   ],
+   "nota": "tira a placa do museu",
+   "chave": "persey-maquete-navio-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Прибой - Surf - panoramio.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Модель судна Персей.JPG",
+   "tipo": "tres2",
+   "caixa": [
+    0.0,
+    0.0,
+    1.0,
+    0.8989
+   ],
+   "foco": 0.5,
+   "chave": "persey-maquete-navio-cartao",
+   "visto": true
+  }
+ },
+ "poon-lim": {
+  "main": {
+   "arquivo": "80-G-42356 (27048304586).jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "BrunaBrandao PraiadoFarolVelho Salinopolis PA (40414291794).jpg",
+   "tipo": "inteira",
+   "nota": "a foto já é 3:2",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "80-G-42356 (27048304586).jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.5429,
+    0.0267,
+    1.0,
+    0.5956
+   ],
+   "alta": "poon-lim-busto-alta",
+   "nota": "busto da conferência, sem a mão do almirante",
+   "chave": "poon-lim-marinha-eua-1943-cartao",
+   "visto_alta": true,
+   "visto": true
+  }
+ },
+ "vital-brazil": {
+  "main": {
+   "arquivo": "The American Museum journal (c1900-(1918)) (17974410299).jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Instituto Butantan01.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "The American Museum journal (c1900-(1918)) (17974410299).jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0.0042,
+    0.0031,
+    0.9958,
+    0.9958
+   ],
+   "foco": 0,
+   "nota": "ele é o primeiro à esquerda; Roosevelt ao lado",
+   "chave": "vital-brazil-roosevelt-butantan-1913-cartao",
+   "visto": true
+  }
+ },
+ "berta-ribeiro": {
+  "main": {
+   "arquivo": "Memorial dos Povos Indígenas in Brasília 2025-01-11.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.0,
+    0.065,
+    1.0,
+    0.9085
+   ],
+   "nota": "tira a assinatura do canto",
+   "chave": "memorial-povos-indigenas-brasilia-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Rio uaupes2.JPG",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Memorial dos Povos Indígenas in Brasília 2025-01-11.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0.0,
+    0.065,
+    1.0,
+    0.9085
+   ],
+   "foco": 0.35,
+   "chave": "memorial-povos-indigenas-brasilia-cartao",
+   "visto": true
+  }
+ },
+ "cecilia-payne": {
+  "main": {
+   "arquivo": "Cecilia Helena Payne-Gaposchkin (1900-1979) - Science Service.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.1586,
+    0.1509,
+    0.6521,
+    0.791
+   ],
+   "alta": "cecilia-payne-busto-alta",
+   "nota": "busto da conferência",
+   "chave": "cecilia-payne-science-service-busto",
+   "visto_alta": true,
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Observatory Women photographic group portrait, 1925.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.0185,
+    0.0228,
+    0.9811,
+    0.9459
+   ],
+   "nota": "tira a faixa branca com texto",
+   "chave": "mulheres-observatorio-harvard-1925-recorte",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Cecilia Helena Payne-Gaposchkin (1900-1979) - Science Service.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 0.4,
+   "chave": "cecilia-payne-science-service-cartao",
+   "visto": true
+  }
+ },
+ "erik-the-red": {
+  "main": {
+   "arquivo": "Jens Erik Carl Rasmussen - Sommernat under den grønlandske Kyst cirka Aar 1000 - 1875.png",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Ruiner Brattahlid.JPG",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Jens Erik Carl Rasmussen - Sommernat under den grønlandske Kyst cirka Aar 1000 - 1875.png",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 0.3,
+   "chave": "rasmussen-groenlandia-ano-1000-cartao",
+   "visto": true
+  }
+ },
+ "ermanno-stradelli": {
+  "main": {
+   "arquivo": "Imbarcazione con cui Stradelli scese il Rio Negro.png",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Veduta di Manaus, cattedrale Matriz (Stradelli).png",
+   "tipo": "corte",
+   "caixa": [
+    0.016,
+    0.1153,
+    0.984,
+    0.8997
+   ],
+   "nota": "tira os cantos escuros",
+   "chave": "stradelli-manaus-matriz-recorte",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Imbarcazione con cui Stradelli scese il Rio Negro.png",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 0.2,
+   "chave": "stradelli-barco-rio-negro-cartao",
+   "visto": true
+  }
+ },
+ "graziela-maciel-barroso": {
+  "main": {
+   "arquivo": "As palmeiras imperiais do Jardim Botânico - Rio de Janeiro. (9062349874).jpg",
+   "tipo": "inteira",
+   "nota": "a foto já é 3:2",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Philodendron grazielae kz2.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.0,
+    0.1628,
+    1.0,
+    0.8294
+   ],
+   "chave": "philodendron-grazielae-recorte",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "As palmeiras imperiais do Jardim Botânico - Rio de Janeiro. (9062349874).jpg",
+   "tipo": "inteira",
+   "nota": "a foto já é 3:2",
+   "visto": true
+  }
+ },
+ "jean-francois-champollion": {
+  "main": {
+   "arquivo": "Jean-François Champollion, by Léon Cogniet.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.095,
+    0.075,
+    0.9651,
+    0.7836
+   ],
+   "nota": "busto da conferência",
+   "chave": "champollion-cogniet-1831-busto",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Relief de Séthi I et Hathor - Musée du Louvre Antiquités Egyptiennes N 124.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.01,
+    0.008,
+    0.985,
+    0.67
+   ],
+   "nota": "a parte de cima, com as mãos dadas que o texto alternativo descreve",
+   "chave": "seti-hathor-louvre-champollion-recorte",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Jean-François Champollion, by Léon Cogniet.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.095,
+    0.075,
+    0.9651,
+    0.7836
+   ],
+   "chave": "champollion-cogniet-1831-cartao",
+   "visto": true
+  }
+ },
+ "jeannette-piccard": {
+  "main": {
+   "arquivo": "Jeannette Piccard 1934.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Jeannette Piccard 1934.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 0,
+   "nota": "foto pequena (1024 px): não ampliar",
+   "chave": "jeannette-piccard-cadiz-1934-cartao",
+   "visto": true
+  }
+ },
+ "kishen-singh": {
+  "main": {
+   "arquivo": "Unta dhura pass.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "1915 Route of Explorer Kishen Singh in Western Tibet in 1873-74 VI.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Unta dhura pass.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 0.15,
+   "chave": "unta-dhura-johar-2025-cartao",
+   "visto": true
+  }
+ },
+ "saman-kunan": {
+  "main": {
+   "arquivo": "Tham Luang Nang Non, cave mouth.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "4547274 Thai rescue workers positioning a pipe for the pumping operation in the Tham Luang cave.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Tham Luang Nang Non, cave mouth.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 0.5,
+   "chave": "tham-luang-boca-caverna-2026-cartao",
+   "visto": true
+  }
+ },
+ "al-masudi": {
+  "main": {
+   "arquivo": "NHM Bellariastraße side risalit right - Al Masudi - Emmerich Alexius Swoboda 3890.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.1626,
+    0.0249,
+    0.7893,
+    0.3793
+   ],
+   "nota": "busto da conferência",
+   "chave": "al-masudi-estatua-viena-busto",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Dhow Zanzibar-3.jpg",
+   "tipo": "inteira",
+   "nota": "a foto já é 3:2",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "NHM Bellariastraße side risalit right - Al Masudi - Emmerich Alexius Swoboda 3890.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.1626,
+    0.0249,
+    0.7893,
+    0.3793
+   ],
+   "claro": true,
+   "chave": "al-masudi-estatua-viena-cartao",
+   "visto": true
+  }
+ },
+ "ann-davison": {
+  "main": {
+   "arquivo": "Portsmouth (Dominica).jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "The Angry Waves (16396842845).jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.0,
+    0.1073,
+    1.0,
+    0.9496
+   ],
+   "nota": "da conferência: tira a marca do fotógrafo e guarda o farol inteiro",
+   "chave": "portland-bill-ondas-2015-recorte",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Portsmouth (Dominica).jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 0.5,
+   "chave": "dominica-baia-prince-rupert-2006-cartao",
+   "visto": true
+  }
+ },
+ "antonio-de-andrade": {
+  "main": {
+   "arquivo": "Tsaparang citadel.jpg",
+   "tipo": "inteira",
+   "nota": "a foto já é 3:2",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Tsaparang-ruins of ancient capital of Guge Kingdom 03.JPG",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Tsaparang citadel.jpg",
+   "tipo": "inteira",
+   "nota": "a foto já é 3:2",
+   "visto": true
+  }
+ },
+ "bento-de-gois": {
+  "main": {
+   "arquivo": "Monument Bento de Góis Vila Franca.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.3472,
+    0.148,
+    0.614,
+    0.3481
+   ],
+   "alta": "bento-de-gois-busto-alta",
+   "nota": "da conferência: até o meio das coxas, 120 px de respiro",
+   "chave": "bento-de-gois-monumento-vila-franca-busto",
+   "visto_alta": true,
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "CEM-36-NW-corner.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Monument Bento de Góis Vila Franca.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.3472,
+    0.148,
+    0.614,
+    0.3481
+   ],
+   "claro": true,
+   "alta": "bento-de-gois-busto-alta",
+   "chave": "bento-de-gois-monumento-vila-franca-cartao",
+   "visto_alta": true,
+   "visto": true
+  }
+ },
+ "janaki-ammal": {
+  "main": {
+   "arquivo": "Statue of E. K. Janaki Ammal.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.1901,
+    0.0201,
+    0.8705,
+    0.4751
+   ],
+   "nota": "busto da conferência",
+   "chave": "janaki-ammal-busto-2024-busto",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Kundhi River @ Silent Valley National Park - panoramio.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Statue of E. K. Janaki Ammal.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.1901,
+    0.0201,
+    0.8705,
+    0.4751
+   ],
+   "chave": "janaki-ammal-busto-2024-cartao",
+   "visto": true
+  }
+ },
+ "katherine-johnson": {
+  "main": {
+   "arquivo": "Portrait Katherine G Johnson (LRC-1971-B701 P-03033).tiff",
+   "tipo": "corte",
+   "caixa": [
+    0.0,
+    0.0,
+    1.0,
+    0.7949
+   ],
+   "nota": "busto da conferência",
+   "chave": "katherine-johnson-nasa-1971-busto",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Katherine Johnson At Her Desk at NASA Langley Research Center (LRC-1966-B701 P-06717).tiff",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Portrait Katherine G Johnson (LRC-1971-B701 P-03033).tiff",
+   "tipo": "fundo",
+   "caixa": [
+    0.0,
+    0.0,
+    1.0,
+    0.7949
+   ],
+   "chave": "katherine-johnson-nasa-1971-cartao",
+   "visto": true
+  }
+ },
+ "lotfia-el-nadi": {
+  "main": {
+   "arquivo": "Air views of Palestine. Flight from Gaza to Cairo via Ismalieh. Heliopolis. A general view showing the aerodrome of the Imperial Airways, Ltd. LOC matpc.15903.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.045,
+    0.0771,
+    0.7869,
+    0.6494
+   ],
+   "nota": "da conferência: tira as manchas",
+   "chave": "heliopolis-aerodromo-aereo-1932-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Air views of Palestine. Flight from Gaza to Cairo via Ismalieh. Large 'Hannibal' plane on Gaza aerodrome. Ready to take off for Heliopolis LOC matpc.15891.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.0136,
+    0.1535,
+    0.9864,
+    0.8941
+   ],
+   "chave": "aviao-hannibal-gaza-heliopolis-1932-recorte",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Air views of Palestine. Flight from Gaza to Cairo via Ismalieh. Heliopolis. A general view showing the aerodrome of the Imperial Airways, Ltd. LOC matpc.15903.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0.045,
+    0.0771,
+    0.7869,
+    0.7555
+   ],
+   "foco": 0,
+   "chave": "heliopolis-aerodromo-aereo-1932-cartao",
+   "visto": true
+  }
+ },
+ "mabel-purefoy-fitzgerald": {
+  "main": {
+   "arquivo": "Mill at the Camp Bird Mine, Ouray County, Colorado LCCN2017877627.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.0381,
+    0.1493,
+    0.9598,
+    0.8812
+   ],
+   "nota": "da conferência: tira a moldura do slide",
+   "chave": "camp-bird-mina-moinho-1940-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Looking down the valley toward Ouray from the Camp Bird Mine, Ouray County, Colorado. LCCN2017877624.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.0364,
+    0.1292,
+    0.953,
+    0.8602
+   ],
+   "chave": "camp-bird-vale-ouray-1940-recorte",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Mill at the Camp Bird Mine, Ouray County, Colorado LCCN2017877627.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0.055,
+    0.0896,
+    0.9429,
+    0.9254
+   ],
+   "foco": 0.5,
+   "chave": "camp-bird-mina-moinho-1940-cartao",
+   "visto": true
+  }
+ },
+ "patyegarang": {
+  "main": {
+   "arquivo": "Dawes Point, Sydney - 2025 3.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Dawes Point Sydney pre Sydney Harbour Bridge.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Dawes Point, Sydney - 2025 3.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 0.35,
+   "chave": "dawes-point-tarra-sydney-cartao",
+   "visto": true
+  }
+ },
+ "sheck-exley": {
+  "main": {
+   "arquivo": "Peacock Springs SP spring II02.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Wakulla Springs SP springs06.JPG",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Peacock Springs SP spring II02.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 0.5,
+   "chave": "peacock-springs-nascente-florida-cartao",
+   "visto": true
+  }
+ }
+}

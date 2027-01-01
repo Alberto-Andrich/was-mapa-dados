@@ -1,0 +1,76 @@
+O pai de Lotfia achava que menina não precisava de ensino secundário.
+Duas vezes por semana, sem ele saber, ela ia para o campo de pouso de Almaza, no Cairo, e subia num avião com três almofadas debaixo do corpo para alcançar os comandos.
+Ele só soube quando a filha já tinha a licença.
+Foi também o primeiro passageiro dela: sobrevoaram juntos as [[pirâmides|/destinations/pyramids-of-giza]].
+O telefone que pagou o avião
+Lotfia cresceu no Cairo, numa família de boa situação.
+O pai trabalhava na imprensa do governo.
+Quem a criou, contou ela, foi uma mulher que tinha sido escravizada e que, livre, escolheu ficar na casa.
+Dela recebeu “a melhor educação”.
+A mãe insistiu para que a filha fosse ao colégio americano.
+Em 1932, o Egito abriu uma escola de aviação.
+Lotfia procurou um jornalista famoso, Ahmed al-Sawi, e disse que queria voar.
+“Eu me perguntava por que os homens podiam voar e nós não”, lembrou aos quase 90 anos.
+Kamal Elwi, diretor da companhia aérea, viu nela uma boa propaganda e a aceitou.
+A mãe sabia, com medo, e não quis pagar.
+O pai não sabia.
+Lotfia virou secretária e telefonista da escola e comprou aulas de cinco ou dez minutos, conforme o dinheiro.
+Sessenta e sete dias
+A escola adaptou os pedais ao tamanho dela.
+O instrutor inglês, de sobrenome Carroll, dizia para ter paciência: se ela caísse, nenhuma outra mulher tentaria.
+No 67º dia de curso, ele achou que estava pronta.
+Lotfia fez a prova diante da imprensa e tirou a licença em 27 de setembro de 1933.
+“Senti que o mundo era meu”, disse do primeiro voo sozinha.
+“Pensei: liberdade.”
+A feminista Huda Shaarawi escreveu que ela tinha feito o Egito andar de cabeça erguida e juntou dinheiro para lhe dar um avião.
+Primeira a chegar, sem a vitória
+Em 19 de dezembro de 1933, Lotfia entrou na corrida internacional do Cairo a Alexandria.
+Num avião de um motor, a uns 160 quilômetros por hora, cruzou a chegada antes de todos.
+O júri não lhe deu a vitória: ela deixara de passar sobre uma das duas tendas que marcavam o percurso.
+Recebeu um prêmio de consolação de 200 libras e os parabéns do rei Fuad.
+Outras egípcias foram atrás dela, entre elas Linda Massoud, que se tornou instrutora, Blanche Fattoush e Aziza Moharram.
+Segundo o jornal Al-Ahram, a onda parou por volta de 1945.
+A primeira de onde?
+Muitos textos dizem que Lotfia foi a primeira mulher da África a tirar licença.
+Não foi.
+Vinte anos antes, em 1913, Ann Maria Bocciarelli já tinha a dela na África do Sul.
+Outros a chamam de segunda mulher do mundo a voar sozinha, o que também não se sustenta: a francesa Raymonde de Laroche tinha licença desde 1910, e a americana [[Bessie Coleman|/explorers/bessie-coleman]], desde 1921.
+O que fica é bastante.
+Ela foi a primeira do Egito e, pelo que dizem as fontes, a primeira do mundo árabe.
+Nasce no Cairo, em 29 de outubro.
+O Egito abre o aeroporto de Almaza.
+Tira a licença em setembro e corre até Alexandria em dezembro.
+Muda-se para Lausanne, na Suíça, onde se tratava.
+Conta a vida no documentário do egípcio Wageh George.
+Morre no Cairo.
+Lotfia El Nadi, também escrito Elnadi ou Al-Nadi
+29 de outubro de 1907, no Cairo
+2002, no Cairo, aos 94 ou 95 anos
+Aviadora
+Primeira egípcia com licença de piloto, em 1933
+Machucada na coluna e na cabeça, Lotfia parou de pilotar e foi se tratar na Suíça.
+Viveu em Lausanne e trabalhou numa loja de departamentos, onde atendia em árabe, francês e inglês.
+Na rua, no Egito, ouvia dizer que era uma heroína e que o avião tinha caído.
+“Se soubessem que foi uma escada”, brincava.
+Não casou, por escolha.
+Perto dos 80 anos, os amigos lhe deram de presente um voo num avião parecido com os de 1933.
+Em 2014, o Google festejou o aniversário dela no Egito.
+Perguntada por que quis voar, respondeu: “Eu queria ser livre”.
+Tirou a licença em 27 de setembro de 1933, a primeira de uma egípcia.
+Trabalhou na escola para pagar as aulas, e o pai não sabia.
+Chegou na frente na corrida de dezembro e não levou o primeiro prêmio.
+O acidente que a tirou dos ares.
+Al-Ahram fala em desastre aéreo nos anos 1950.
+Ela mesma, num documentário de 1996, disse rindo que caiu de uma escada, uns sete anos depois da licença.
+Se o jornalista al-Sawi ajudou ou se recusou.
+As duas versões circulam.
+O dia da morte, em 2002.
+O que teria feito como profissional.
+Ela não quis: “Se me obrigassem, eu teria detestado”.
+No mapa: o céu de Lotfia
+O campo de Almaza, as pirâmides que ela mostrou ao pai e a chegada da corrida de 1933.
+Mapa do norte do Egito com Almaza, Gizé e Alexandria
+Os voos de Lotfia El Nadi, 1933.
+[31.36, 30.09, 'Almaza, Cairo (escola de voo)', 'r']
+[31.13, 29.98, 'Pirâmides de Gizé', 'l']
+[29.92, 31.2, 'Alexandria (corrida de 1933)', 'r']

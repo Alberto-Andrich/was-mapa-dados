@@ -1,0 +1,87 @@
+Em 1º de janeiro de 1829, na segunda catarata do Nilo, Champollion escreveu a Paris para dizer que não havia nada a corrigir: o alfabeto dele funcionava.
+Tinha decifrado os hieróglifos seis anos antes, numa mesa na França, sem nunca ter pisado no Egito.
+Agora lia as paredes dos templos no lugar onde foram escritas.
+Não chegou lá sozinho, e levou consigo um pedaço do que foi estudar.
+O menino que sonhava em copta
+Filho de um livreiro de Figeac, foi educado sobretudo pelo irmão mais velho, Jacques-Joseph, em Grenoble.
+Ainda adolescente, estudava hebraico, árabe e siríaco.
+Aos 16 anos, defendeu diante da academia local que a língua dos antigos egípcios era parente do copta, usado nas igrejas cristãs do Egito.
+Estava certo.
+Em Paris, aprendeu a pronúncia com um padre copta, Youhanna Chiftichi.
+“Sonho em copta”, escreveu ao irmão.
+Em 1808, começou a trabalhar com uma cópia da [[Pedra de Roseta|/accidental-discoveries/rosetta-stone-fort]], que traz o mesmo decreto em hieróglifos, em demótico e em grego.
+A chave e quem ajudou a fazê-la
+Ele não partiu do zero.
+O sueco Johan David Åkerblad já tinha lido palavras do demótico em 1802.
+O inglês Thomas Young percebeu que o demótico misturava sinais de som e sinais de ideia.
+Em 1819, publicou valores de som para alguns hieróglifos do nome de Ptolomeu.
+Acertou parte e errou parte, e achava que os egípcios só escreviam sons em nomes estrangeiros.
+Champollion também errou.
+Em 1821, publicou que os sinais indicavam coisas, não sons, e depois tentou recolher o texto.
+Comparou então os nomes de Ptolomeu e Cleópatra e montou uma lista de sons.
+Em setembro de 1822, diante de cópias de inscrições de [[Abu Simbel|/destinations/abu-simbel]], reconheceu os nomes de Ramsés e Tutmés, faraós muito mais antigos que os gregos.
+A escrita era, desde cedo, uma mistura de sons e ideias.
+Em 27 de setembro de 1822, leu as conclusões na academia, em Paris.
+Young estava na sala e o elogiou.
+Depois se queixou de que o francês quase não o citava.
+Champollion nunca reconheceu a dívida.
+O Précis, de 1824, mostrou a diferença: Young tinha lido algumas palavras; ele tinha um sistema.
+Quase dezesseis meses no Egito
+Em 18 de agosto de 1828, desembarcou em Alexandria.
+Dirigia com o toscano Ippolito Rosellini uma expedição paga pela França e pela Toscana.
+Subiram o rio em dois barcos, com desenhistas a bordo.
+Em Saqqara, entendeu que uma estrela no fim de uma palavra não tinha som: avisava que se tratava de tempo.
+Em 26 de novembro, chegou a Abu Simbel, com a entrada de novo coberta de areia.
+Parou em Wadi Halfa, no atual Sudão.
+Na volta, ficou de março a setembro de 1829 em [[Tebas|/destinations/luxor-valley-of-the-kings]].
+O grupo morou no túmulo de Ramsés IV e copiou o que pôde.
+Trouxe cerca de 1.500 desenhos.
+Champollion se horrorizava com o saque dos monumentos e fez a sua parte dele.
+No túmulo de Séti I, mandou serrar da parede um painel de 2,26 metros de altura, apesar dos protestos de ingleses.
+Rosellini levou o par, hoje em Florença.
+Os dois diziam querer salvar cenas que se estragavam.
+Antes de partir, Champollion entregou ao governante Muhammad Ali um pedido de regras para escavações e para a saída de antiguidades.
+Nasce em Figeac, em 23 de dezembro.
+Fala na academia de Grenoble e vai estudar em Paris.
+Apoia Napoleão, perde o cargo e é mandado de volta a Figeac.
+Apresenta a leitura dos hieróglifos em 27 de setembro.
+Publica o Précis, com o sistema completo.
+Chega a Alexandria em 18 de agosto.
+Está em Wadi Halfa em 1º de janeiro e deixa o Egito em dezembro.
+Recebe no Collège de France uma cadeira criada para ele.
+Morre em Paris, em 4 de março, aos 41 anos.
+Jean-François Champollion, “o Jovem”
+23 de dezembro de 1790, em Figeac, França
+4 de março de 1832, em Paris
+Linguista e egiptólogo
+Apresentou a leitura dos hieróglifos em 27 de setembro de 1822
+Deu só três aulas no Collège de France antes de adoecer.
+Morreu de um derrame, com a gramática egípcia quase pronta.
+O irmão a publicou em partes, entre 1836 e 1841.
+O Egito restringiu a saída de antiguidades em 1835, e o pedido dele pode ter pesado.
+Coube a outro francês, [[Auguste Mariette|/explorers/auguste-mariette]], dirigir o serviço criado em 1858 para cuidar delas.
+Graças ao método de Champollion, reis, escribas e trabalhadores do Egito antigo voltaram a falar com as próprias palavras.
+A leitura dele estava certa.
+Em 1866, outro texto em duas línguas, o Decreto de Canopo, foi lido com o mesmo método.
+Young publicou antes dele alguns valores de som corretos.
+O painel de Séti I saiu do túmulo na expedição dele e está no Louvre.
+Quanto ele usou de Young.
+Disse que não tinha lido o inglês antes do texto de 1821.
+Há quem duvide das explicações dele.
+Se viu a nota em que William Bankes já apontava o nome de Cleópatra num obelisco.
+O desmaio.
+Diz a tradição que, em 14 de setembro de 1822, correu até o irmão, gritou que tinha conseguido e caiu sem sentidos.
+Não vimos documento da época.
+No mapa: de Figeac à segunda catarata
+Os lugares da vida dele e as principais paradas no Nilo.
+O caminho exato não está no mapa.
+Mapa do Mediterrâneo e do Nilo com Figeac, Grenoble, Paris, Alexandria, Saqqara, Tebas, Abu Simbel e Wadi Halfa
+Os lugares de Champollion, 1790–1832.
+[2.03, 44.61, 'Figeac', 'l']
+[5.72, 45.19, 'Grenoble', 'r']
+[2.35, 48.86, 'Paris', 'r']
+[29.92, 31.2, 'Alexandria', 'l']
+[31.22, 29.87, 'Saqqara', 'r']
+[32.6, 25.74, 'Tebas (Luxor)', 'r']
+[31.63, 22.34, 'Abu Simbel', 'l']
+[31.35, 21.8, 'Wadi Halfa', 'r']

@@ -1,0 +1,88 @@
+O mundo conhece Poon Lim por 133 dias: o tempo que ele passou sozinho numa jangada, no meio do Atlântico, durante a guerra.
+Mas ele viveu 72 anos.
+Nasceu numa aldeia da ilha de Hainan, no sul da China, serviu mesas em navios, foi achado por pescadores brasileiros, virou medalha e notícia.
+Depois fez o que pouca gente esperaria: voltou a trabalhar embarcado, até se aposentar.
+O filho do mestre de artes marciais
+O pai andava de povoado em povoado ensinando artes marciais.
+A família era do campo e tinha pouco.
+Em 1936, com 18 anos, o rapaz foi mandado para Hong Kong, então colônia britânica.
+Começou como aprendiz e, anos depois, assinou contrato com um cargueiro britânico, o Benlomond, como segundo taifeiro: servia as refeições da tripulação.
+Nos papéis, o nome dele aparece de dois jeitos.
+À chinesa, o sobrenome vem antes: Poon Lim.
+Nos Estados Unidos, virou Lim Poon.
+É a mesma pessoa.
+Cinquenta e quatro a bordo, um sobrevivente
+Em 23 de novembro de 1942, o submarino alemão U-172 acertou dois torpedos no Benlomond, a centenas de quilômetros da costa do Brasil.
+O navio sumiu em dois minutos.
+Das 54 pessoas a bordo, 53 morreram.
+A lista dos mortos traz muitos nomes chineses: foguistas, pintores, cozinheiros, como ele gente que quase nunca aparece nas histórias da guerra.
+Poon Lim nadava mal.
+Agarrou-se a uma tábua até achar uma jangada vazia.
+A água da chuva, o anzol, os peixes e as aves estão contados [[no texto sobre a jangada|/mishaps/poon-lim-raft]].
+Aqui fica o que ele disse décadas depois, numa entrevista de 1978: para não perder a cabeça, pensava nos pais e na infância em Hainan.
+E achava que estar sozinho tinha ajudado.
+Três dias com uma família do Pará
+No começo de abril de 1943, a água mudou de cor.
+Era sinal de terra.
+Um barco de pesca brasileiro o achou ao largo de Salinópolis, no Pará.
+Ele contou que viajou três dias com uma família de pescadores.
+Ninguém se entendia: eles falavam português, ele falava chinês.
+Em 8 de abril, desembarcou em Belém.
+Passou semanas no hospital.
+Depois voou para os Estados Unidos.
+Em Nova York, soube que o rei George VI lhe daria a Medalha do Império Britânico.
+Também mostrou à Marinha americana, com desenhos e objetos, como tinha resistido.
+O que ele aprendeu sozinho passou a ser ensinado a outros.
+Um herói à espera de um visto
+Até o fim da guerra, trabalhou como mecânico numa fábrica de motores de avião em Nova Jersey.
+Quis ficar no país, mas a cota para imigrantes chineses estava esgotada.
+Foi preciso uma lei feita para ele, com ajuda do senador Warren Magnuson.
+O presidente Truman a assinou em julho de 1947.
+A cidadania só saiu em 1952.
+E voltou aos navios.
+Trabalhou para a companhia United States Lines e chegou a chefe dos taifeiros.
+Morava no Brooklyn com a mulher e quatro filhos.
+Aposentou-se em 1983, quarenta anos depois do resgate.
+Nasce em Wenchang, Hainan, em 8 de março.
+Vai para Hong Kong e começa no mar.
+O Benlomond é afundado em 23 de novembro.
+É achado ao largo de Salinópolis e desembarca em Belém.
+Truman assina a lei que lhe abre caminho à cidadania.
+Torna-se cidadão dos Estados Unidos.
+Aposenta-se da United States Lines.
+Morre no Brooklyn, em 4 de janeiro.
+Poon Lim (潘濂; em mandarim, Pan Lian).
+Poon é o sobrenome
+8 de março de 1918, em Wenchang, ilha de Hainan, China
+4 de janeiro de 1991, no Brooklyn, Nova York, aos 72 anos
+Marinheiro, taifeiro e chefe de câmara
+Sobreviveu 133 dias sozinho numa jangada
+Quando lhe disseram que ninguém tinha durado tanto numa jangada, respondeu que esperava que ninguém precisasse bater aquela marca.
+Sozinho numa jangada, não se conhece quem tenha batido.
+Em barco aberto, sim: [[José Salvador Alvarenga|/survivors/jose-salvador-alvarenga]] ficou 438 dias à deriva no Pacífico.
+Poon Lim não buscou a aventura.
+Era um taifeiro a caminho do próximo porto.
+Talvez por isso a frase dele de 1978 valha tanto: “Somos todos parte da raça humana.”
+Quem o tirou da água não entendia uma palavra do que ele dizia, e o levou para casa.
+O Benlomond foi afundado pelo U-172 em 23 de novembro de 1942, e ele foi o único sobrevivente.
+Foi achado por brasileiros ao largo do Pará e recebeu a Medalha do Império Britânico.
+O nome dos pescadores.
+Várias fontes falam em três homens; ele falava numa família.
+O dia exato do resgate.
+Aparecem 4, 5 e 6 de abril.
+Usamos o dia 5, que está na entrevista dele de 1978 e que fecha a conta dos 133 dias.
+O tempo de hospital também varia.
+Por que um cargueiro que o viu não parou.
+Dizem que o tomaram por japonês, ou que temeram uma armadilha.
+Ninguém do navio contou a sua versão.
+No mapa: de Hainan ao Brooklyn
+O Benlomond vinha de Port Said, passou pela Cidade do Cabo e ia para Paramaribo e Nova York.
+Poon Lim chegou a Nova York, mas por outro caminho.
+Mapa do mundo com Hainan, Hong Kong, Cidade do Cabo, o lugar do naufrágio, Salinópolis e Nova York
+Os lugares de Poon Lim.
+[110.75, 19.61, 'Hainan', 'l']
+[114.17, 22.32, 'Hong Kong', 'r']
+[18.42, -33.92, 'Cidade do Cabo', 'r']
+[-38.75, 0.5, 'O Benlomond afunda', 'r']
+[-47.36, -0.61, 'Salinópolis', 'l']
+[-73.95, 40.65, 'Nova York', 'r']

@@ -1,0 +1,84 @@
+Um punhado de lama tirado do fundo do mar não parece grande coisa.
+Maria Klenova passou a vida provando o contrário.
+Com milhares de punhados, ela desenhou o chão do mar de Barents, no Ártico, e ajudou a criar uma ciência nova, a geologia do mar.
+Depois quis ir ao outro polo.
+Disseram que não havia lugar para mulheres.
+Ela pegou o telefone.
+A palestra de Nansen
+O pai era operário e vivia na Sibéria como deportado, depois de anos de trabalhos forçados por atividade revolucionária.
+A mãe trabalhava na área de saúde.
+Maria estudou medicina durante a guerra, em Moscou, Ecaterimburgo e Tomsk.
+Foi então que assistiu a palestras do norueguês Fridtjof Nansen, que contava das suas viagens polares.
+Trocou os hospitais pelas pedras.
+Formou-se em mineralogia na Universidade de Moscou, em 1924, e logo entrou para um instituto que tinha um navio no lugar de um prédio.
+Dez viagens no Persey
+O Persey era de madeira, andava devagar e levava cinco laboratórios.
+Maria fez nele dez viagens pelo Ártico e chegou a chefiar expedições.
+Com gelo em volta, insistia em seguir mais para o norte.
+Não era a única mulher: a geóloga Tatiana Gorshkova embarcara antes dela.
+O trabalho parecia simples.
+Descia-se um aparelho, subia um pouco de fundo, anotava-se o lugar.
+Ela criou um método único para medir e comparar tudo.
+Os dois barcos da região juntaram mais de 4 mil amostras, de mais de 2 mil pontos.
+Em 1933 saiu o que costuma ser apontado como o primeiro mapa completo do fundo do [[mar de Barents|/explorers/willem-barentsz]].
+Os pescadores usavam essas cartas, porque a rede rasga na pedra e desliza na lama.
+Um telefonema para a Antártida
+Queria comparar a lama do norte com a do sul.
+Nos anos 1940, tentou ir em navios baleeiros.
+Tinha licença, mas os capitães sempre achavam um jeito de deixá-la em terra.
+Em 1955, a União Soviética preparou a sua primeira expedição à [[Antártida|/world/antarctica]], e correu a decisão de não levar mulheres.
+O chefe científico explicou que a presença dela atrapalharia as conversas dos homens.
+Maria era professora, autora do manual que se usava na área, e tinha quase trinta anos de mar.
+Ligou para uma autoridade que conhecia havia duas décadas.
+O navio principal, o Ob, já partira, e ela foi no Lena.
+Trabalhou nos navios e na base Mirny, ainda em obras, e costuma ser citada como a primeira cientista a fazer pesquisa própria na Antártida.
+Os Estados Unidos ainda [[discutiam se mulheres podiam ir|/duel-of-ideas/dufek-jones-women-antarctica]].
+A cientista que não aceitava anestesia
+Um colega guardou esta história.
+Nos anos 1960, com mais de 60 anos, ela navegava pelo Atlântico tropical.
+Saiu de noite ao convés para ver as estrelas do sul, tropeçou num cabo e abriu a cabeça.
+Mandou o médico costurar sem anestesia e, na hora de sempre, estava ao microscópio, um pouco pálida.
+O caso ficou em segredo.
+Era dura nas discussões e vivia com pouco.
+Às escondidas, ajudava estudantes sem dinheiro.
+Nasce em Irkutsk, em 12 de agosto.
+Forma-se na Universidade de Moscou.
+Começa a trabalhar no navio Persey.
+Conclui o mapa do fundo do mar de Barents.
+É condecorada por mapas feitos para a marinha na guerra.
+Publica Geologia do Mar.
+Trabalha na Antártida.
+Sai Geologia do Oceano Atlântico, com V.
+M.
+Lavrov.
+Morre em Moscou, em 6 de agosto.
+Maria Vasilyevna Klenova (Мария Васильевна Клёнова; lê-se “Klionova”)
+12 de agosto de 1898 é a data mais citada, em Irkutsk, na Sibéria
+6 de agosto de 1976, em Moscou, aos 77 anos
+Geóloga marinha
+Mapeou o fundo do mar de Barents e pesquisou na Antártida
+O americano Francis Shepard publicou o seu manual no mesmo ano que ela e reconheceu que outra pessoa tinha levantado a bandeira antes.
+Conta-se que Maria o cumprimentou assim: “Você é o pai da geologia marinha, e eu sou a mãe.”
+Enquanto ela colhia lama no Ártico e no Atlântico, [[Marie Tharp|/explorers/marie-tharp]] desenhava em Nova York o relevo do oceano, proibida por anos de embarcar.
+De lados opostos da Guerra Fria, as duas mostraram que o fundo do mar também é um mapa.
+Ela trabalhou por anos no mar de Barents e dirigiu o laboratório de geologia do mar.
+Participou da primeira expedição soviética à Antártida, em 1955 e 1956.
+Em que navio ela fez cada trecho.
+Uns citam o Ob, outros contam que partiu no Lena.
+Quanto tempo ficou em terra.
+Às mulheres se pedia que não saíssem do navio.
+O dia do aniversário.
+Um colega conta que ela o festejava em 31 de agosto.
+O título de “primeira”.
+Outras mulheres pisaram na Antártida antes dela, e o que conta como pesquisa própria ainda se discute.
+No mapa: do Ártico à Antártida, passando pela Bahia
+Um monte submarino a uns 450 quilômetros a leste de Salvador leva o nome dela.
+Também um vale no fundo do mar perto da Groenlândia e uma cratera em Vênus.
+Mapa com Irkutsk, Moscou, o mar de Barents, a base Mirny, a ilha Macquarie e o monte submarino Klenova
+Os lugares de Maria Klenova.
+[104.28, 52.29, 'Irkutsk', 'r']
+[37.62, 55.75, 'Moscou', 'l']
+[38.0, 74.0, 'Mar de Barents', 'r']
+[93.01, -66.55, 'Mirny, Antártida', 'l']
+[158.9, -54.6, 'Ilha Macquarie', 'l']
+[-34.25, -13.02, 'Monte submarino Klenova', 'r']

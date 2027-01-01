@@ -1,0 +1,80 @@
+Cecilia Payne explorou sentada.
+O território dela eram milhares de placas de vidro guardadas em Harvard, cada uma com a luz de estrelas aberta em faixas.
+Com uma lupa de joalheiro, ela procurou ali o que os telescópios não mostravam: do que uma estrela é feita.
+Achou.
+Depois teve de esperar que os outros chegassem ao mesmo lugar.
+Três noites sem dormir
+O pai, advogado e músico, morreu quando ela tinha quatro anos.
+A mãe criou sozinha os três filhos.
+Numa escola religiosa de Londres que quase não ensinava ciência, Cecilia estudou por conta própria.
+Em 1918, mudou para outra escola e enfim teve boas aulas de física.
+Em 1919, ganhou uma bolsa que pagava tudo em Newnham, faculdade feminina de Cambridge, e foi cursar botânica, física e química.
+Na noite de 2 de dezembro de 1919, Arthur Eddington contou ali como tinha fotografado [[o eclipse daquele ano|/duel-of-ideas/newton-einstein-sobral-eclipse]] para testar a teoria de Einstein.
+Havia quatro mulheres na plateia.
+Cecilia voltou para o quarto e transcreveu a palestra inteira, palavra por palavra.
+“Por três noites, acho, não dormi”, contou.
+Trocou a botânica pela física.
+Nas aulas do laboratório, as mulheres tinham de sentar na primeira fila.
+O professor, Ernest Rutherford, abria com um “Senhoras e senhores”
+dirigido a ela, e os rapazes aplaudiam a piada.
+Terminou o curso em 1923.
+Cambridge só passou a dar diploma a mulheres em 1948.
+Um milhão de vezes mais
+Na Inglaterra, o caminho que restava era dar aula em escola.
+Harlow Shapley, diretor do observatório de Harvard, lhe ofereceu uma bolsa pequena, e em 1923 ela atravessou o Atlântico.
+Encontrou ali uma equipe de mulheres que em quatro décadas tinha classificado a luz de milhares de estrelas.
+Juntando essas placas à física nova dos átomos, do indiano Meghnad Saha, calculou quanto havia de cada elemento.
+Quase todos apareciam em proporções parecidas com as da Terra.
+O hidrogênio dava um milhão de vezes mais do que os metais.
+Henry Norris Russell, o astrônomo mais respeitado do país, respondeu que era “claramente impossível”.
+Payne publicou os números e escreveu que quase com certeza não eram reais.
+Em 1929, Russell chegou ao mesmo resultado por outro método e citou a tese.
+[[O duelo entre os dois|/duel-of-ideas/russell-payne-what-stars-are-made-of]] tem página própria aqui no portal.
+Mais tarde, ela não culpou ninguém: “A culpa foi minha por não ter insistido”.
+1933: a viagem que mudou a vida dela
+Depois de perder três amigos próximos em menos de um ano, saiu sozinha para visitar os observatórios do norte da Europa.
+Avisada de que nenhum governo poderia protegê-la, entrou na União Soviética e passou duas semanas em Pulkovo, perto de Leningrado.
+Viu fome e medo: as pessoas temiam até ser ouvidas.
+Num congresso em Göttingen, já sob o nazismo, um jovem astrônomo russo a procurou.
+Sergei Gaposchkin era refugiado, não tinha pátria e corria perigo.
+De volta aos Estados Unidos, Payne conseguiu um lugar para ele em Harvard e foi a Washington apressar o visto.
+Casaram em 1934 e tiveram três filhos.
+Juntos, mediram o brilho de estrelas variáveis em milhões de observações, tiradas das mesmas placas de vidro.
+Nasce em Wendover, em 10 de maio.
+Entra em Cambridge e ouve Eddington, em 2 de dezembro.
+Chega ao observatório de Harvard.
+Publica a tese sobre a composição das estrelas.
+Russell confirma o resultado.
+Torna-se cidadã americana.
+Viaja à União Soviética e à Alemanha e ajuda Sergei Gaposchkin a sair.
+É nomeada professora titular e chefia o departamento de astronomia.
+Morre em 7 de dezembro, aos 79 anos.
+Cecilia Helena Payne.
+Payne-Gaposchkin depois do casamento, em 1934
+10 de maio de 1900, em Wendover, Inglaterra
+7 de dezembro de 1979, em Cambridge, Massachusetts
+Astrônoma
+Mostrou em 1925 que o hidrogênio e o hélio dominam as estrelas
+O presidente de Harvard, Abbott Lawrence Lowell, avisou que “a senhorita Payne”
+não teria cargo na universidade enquanto ele mandasse.
+Ela só recebeu um título oficial em 1938.
+Em 2002, um retrato dela foi pendurado na sala da congregação, diante do dele.
+Ao receber um prêmio em 1976, disse que a recompensa do jovem cientista é a emoção de ser a primeira pessoa na história do mundo a ver ou entender alguma coisa.
+Como [[Marie Tharp|/explorers/marie-tharp]] com o fundo do mar, ela conheceu essa emoção e o preço de não ser ouvida.
+As estrelas são feitas sobretudo de hidrogênio e hélio.
+A tese de 1925 já trazia os números.
+Ela publicou uma ressalva contra o próprio resultado, depois da carta de Russell.
+O salário dela vinha da verba de equipamento, e as aulas não apareciam no catálogo de Harvard.
+Até que ponto a ressalva era dúvida dela ou pressão.
+Ela aceitou a culpa; outros contam que foi convencida.
+“A primeira professora de Harvard”, como se repete, é impreciso.
+O New York Times de 1956 foi exato: a primeira a virar professora titular pela promoção normal.
+No mapa: entre duas Cambridges
+Os lugares onde ela nasceu, estudou e trabalhou, e duas paradas da viagem de 1933.
+Mapa do Atlântico Norte com Wendover, Cambridge, Harvard, Pulkovo e Göttingen
+Os lugares de Cecilia Payne, 1900–1979.
+[-0.74, 51.76, 'Wendover', 'l']
+[0.12, 52.21, 'Cambridge (1919–1923)', 'r']
+[-71.13, 42.38, 'Harvard (1923–1979)', 'r']
+[30.33, 59.77, 'Pulkovo (1933)', 'r']
+[9.93, 51.53, 'Göttingen (1933)', 'r']

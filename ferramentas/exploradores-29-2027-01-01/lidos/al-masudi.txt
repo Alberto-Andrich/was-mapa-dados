@@ -1,0 +1,86 @@
+Os marinheiros de Omã diziam que as ondas do mar dos Zanj eram enfeitiçadas: altas como montanhas, com vales entre elas, e sem espuma.
+Um homem de Bagdá, de uns vinte anos, embarcou para a África Oriental.
+Voltou em 916 ou 917.
+Depois contou que conhecia muitos mares e que aquele era o mais perigoso.
+De quatro donos de navio que citou pelo nome, três se perderam nele.
+Rumo ao leste
+Ele nasceu em Bagdá, capital dos califas.
+A família descendia de um companheiro do profeta Maomé.
+Não sabemos quem pagava as viagens nem por que começaram.
+Talvez fizesse comércio, como tantos viajantes.
+Em 915 ou 916, estava em Basra e em Istakhr, perto das ruínas de Persépolis.
+Seguiu para o vale do Indo e viu Multan e Mansura, cidades de governo muçulmano, e a costa oeste da Índia até o golfo de Cambaia.
+Anotou elefantes, pavões, cocos e laranjas, e procurou saber em que acreditavam zoroastristas e hindus.
+O mar dos Zanj
+Zanj era o nome que os árabes davam aos povos da costa da África Oriental.
+Al-Masudi navegou de Sohar, em Omã, até a ilha de Qanbalu, que muitos pensam ser Pemba, vizinha de [[Zanzibar|/destinations/zanzibar]].
+Ali viviam muçulmanos e africanos de outras crenças.
+Os muçulmanos tinham tomado a ilha à força, mais de um século antes, e já falavam a língua dos Zanj.
+Ele contou que o rei se chamava Waqlimi, era escolhido para governar com justiça e perdia o trono e a vida se virasse tirano.
+Descreveu bois de carga, sorgo, bananas, mel e uma raiz parecida com o inhame.
+Disse que os Zanj falavam com elegância e tinham oradores que reuniam multidões.
+O marfim saía dali para Omã e, de lá, para a China e a Índia.
+Entre os indianos, virava cabo de punhal e peça de xadrez.
+No mesmo livro, repetiu de Galeno, médico grego, frases de desprezo contra os africanos.
+O que ele ouviu de perto é bem melhor do que o que copiou.
+O que viu e o que ouviu
+Viu Alepo, Tiberíades, Antioquia e Damasco.
+Navegou no Cáspio, perguntou a cada mercador e marinheiro que encontrou e concluiu que aquele mar não se ligava ao mar Negro, como muitos pensavam.
+Subiu o Nilo até a fronteira da Núbia.
+Da China, sabemos ao certo que ouviu: encontrou no golfo Pérsico Abu Zayd al-Sirafi, que recolhia histórias de marinheiros.
+Ele escreveu que navegou no mar da China e que viu o Ceilão, mas parte dos estudiosos duvida.
+Sobre o ouro de Sofala e sobre os elefantes de quatrocentos anos, passou adiante o que lhe contavam.
+Trinta volumes perdidos
+Nos últimos anos, viveu sobretudo em Fustat, no Egito.
+Tinha escrito uma história universal em trinta volumes e um resumo dela.
+As duas se perderam.
+Ficou o resumo do resumo, “Os prados de ouro”, com a criação do mundo, reis, mares, ventos, calendários e costumes de muitos povos.
+No fim do livro, comparou-se a um homem que acha pérolas de todas as cores e faz com elas um colar.
+Morreu em 956, pouco depois de terminar outra obra, em que revia o que sabia.
+Nasce em Bagdá, por volta deste ano.
+Viaja pela Pérsia, rumo à Índia.
+Navega de Qanbalu a Omã, na volta da África.
+Está em Tiberíades, na Palestina.
+Primeira visita registrada ao Egito.
+É deste ano a versão de “Os prados de ouro”
+que chegou até nós.
+Morre em Fustat, no Egito.
+Abu al-Hasan Ali ibn al-Husayn al-Masudi
+Por volta de 896, em Bagdá
+Setembro ou outubro de 956, em Fustat, hoje parte do Cairo
+Historiador, geógrafo e viajante
+Escreveu “Os prados de ouro”, história e geografia do mundo que conhecia
+Quatro séculos depois, o historiador Ibn Khaldun o chamou de mestre dos historiadores.
+Na Europa, ganhou o apelido de “Heródoto dos árabes”.
+Foi contemporâneo de [[Ibn Fadlan|/explorers/ibn-fadlan]], que descreveu os rus do Volga, e abriu caminho para geógrafos como [[Al-Idrisi|/explorers/al-idrisi]].
+Hoje o livro dele é uma das poucas janelas escritas para a costa africana do século 10.
+A outra é o chão: arqueólogos procuram ali o que ele viu do convés.
+Visitou Istakhr, Multan, Mansura e a costa oeste da Índia por volta de 915 e 916.
+Navegou entre Omã e a África Oriental e fez a volta em 916 ou 917.
+Escreveu “Os prados de ouro”
+e morreu em Fustat em 956.
+A ordem exata das viagens.
+As obras dão datas soltas.
+Onde ficava Qanbalu.
+Pemba é a hipótese mais citada.
+Algumas obras dizem Zanzibar.
+Como ele pagava as viagens.
+A viagem à China e ao Ceilão.
+Ele a afirma.
+Parte dos estudiosos não acredita.
+A América no mapa dele.
+Há quem veja o continente numa terra desconhecida do outro lado do oceano.
+Não há prova.
+No mapa: de Bagdá ao mar dos Zanj
+Só os trechos que os estudiosos aceitam, em linhas aproximadas.
+China e Ceilão ficaram de fora.
+Mapa do oceano Índico com as rotas de Bagdá à Índia e da África Oriental a Omã
+Viagens de Al-Masudi, 915–956.
+Qanbalu aparece em Pemba, a hipótese mais citada.
+[44.4, 33.3, 'Bagdá', 'l']
+[52.9, 29.98, 'Istakhr (915)', 'r']
+[71.47, 30.2, 'Multan', 'r']
+[72.62, 22.3, 'Cambaia', 'r']
+[56.74, 24.35, 'Sohar, Omã', 'r']
+[39.75, -5.17, 'Qanbalu (916)', 'r']
+[31.23, 30.0, 'Fustat (956)', 'l']

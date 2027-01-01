@@ -1,0 +1,85 @@
+Não sabemos quando nasceu, nem como morreu, nem temos certeza do nome.
+Sabemos como ela viajava.
+Há mais de 1.600 anos, uma mulher saiu do extremo oeste do Império Romano, atravessou o mundo mediterrâneo de ponta a ponta e passou anos no Oriente, com a Bíblia como guia.
+Perguntava tudo a todos.
+Depois sentou em Constantinopla e escreveu às amigas que tinham ficado em casa.
+A subida do Sinai
+O texto que temos começa no meio de uma frase, com ela já no deserto.
+Num sábado à tarde, chegou ao pé do [[Monte Sinai|/destinations/mount-sinai-saint-catherine]] e dormiu entre os monges que viviam ali.
+No domingo cedo, subiu.
+Não havia como ir montada.
+Escreveu que se sobe direto, como se fosse uma parede, e que não sentiu o cansaço, porque estava realizando um desejo.
+No alto havia uma igreja pequena.
+Os monges lhe deram frutas dos pomares que plantavam ao pé da montanha.
+Lá de cima lhe mostraram o Egito, o Mar Vermelho e a terra dos sarracenos, povos árabes do deserto.
+“Como sou muito curiosa”
+Ela tinha dinheiro e bons contatos.
+Bispos a recebiam, monges a guiavam, soldados romanos a acompanhavam de forte em forte nos trechos perigosos.
+Em cada lugar fazia o mesmo: uma oração, a leitura da passagem bíblica ligada ao lugar, um salmo.
+E perguntas.
+Admirava, mas não inventava.
+Do alto do monte Nebo, diante do Mar Morto, mostraram a ela onde teria ficado a mulher de Ló, transformada em estátua de sal.
+Egéria avisou às amigas que não viu estátua nenhuma, e que não podia enganá-las.
+Também reparava na gente.
+Contou que os moradores de Farã, no Sinai, punham marcas pelo caminho do deserto, e que de noite os camelos seguiam por elas.
+Em Jerusalém, anotou que o bispo falava grego e um padre traduzia para o siríaco, para todos entenderem.
+O caminho mais longo para casa
+Três anos depois de chegar a Jerusalém, resolveu voltar.
+Mas, em Antioquia, desviou para o leste.
+Cruzou o Eufrates de barco e achou que corria como o Ródano, só que maior.
+Em Edessa, hoje Şanlıurfa, na Turquia, o bispo a levou ao palácio antigo, onde viu fontes cheias de peixes enormes.
+Em Carras, mais adiante, perguntou por Ur, mas era terra dos persas, fechada aos romanos.
+Voltou pela Ásia Menor.
+No caminho reencontrou uma amiga, a diaconisa Martana, que conhecera em Jerusalém.
+Chegou enfim a [[Constantinopla|/destinations/istanbul]].
+Dali escreveu que ainda queria ir a Éfeso.
+É a última notícia que temos.
+Uma carta perdida por séculos
+No século 7, um monge do noroeste da atual Espanha, Valério do Bierzo, elogiou numa carta a coragem de uma viajante chamada Egéria.
+Depois, silêncio.
+Em 1884, o estudioso Gian Francesco Gamurrini achou em Arezzo, na Itália, uma cópia do século 11, sem começo nem fim e sem o nome da autora.
+Ele a atribuiu a outra mulher, Sílvia.
+Em 1903, Marius Férotin juntou as duas pontas.
+Data provável da chegada a Jerusalém.
+Está em Carras, na Mesopotâmia, em 23 de abril, pela conta mais aceita.
+Séc.
+7
+Valério do Bierzo elogia a viajante numa carta.
+Séc.
+11
+O relato é copiado, provavelmente em Monte Cassino.
+Gamurrini acha a cópia em Arezzo.
+Férotin liga o texto ao nome de Egéria.
+Egéria, também chamada Etéria ou Echéria
+Data desconhecida, século 4, talvez na Galécia, no noroeste da Península Ibérica
+Desconhecida
+Viajante e autora de um relato em latim
+Viajou anos pelo Oriente e descreveu o que viu
+O relato é lido por quem estuda a Jerusalém antiga, as festas cristãs e o latim falado, que já ia virando as línguas que usamos hoje.
+Mas o que prende é a voz.
+Ela chama as amigas de “luz dos meus olhos”
+e pede que se lembrem dela.
+Séculos depois, a Galiza, na mesma ponta do mundo, viraria destino de peregrinos, no [[Caminho de Santiago|/destinations/camino-de-santiago]].
+Egéria talvez tenha feito a viagem contrária: saiu de lá para ver o mundo dos livros com os próprios olhos.
+Uma mulher escreveu este relato em latim para um grupo de mulheres, a quem chama de irmãs.
+Ela esteve no Egito, no Sinai, em Jerusalém, na Mesopotâmia e em Constantinopla.
+Se era freira ou leiga.
+“Irmãs”
+era um modo comum de falar entre cristãs.
+Se chegou a Éfeso e se voltou para casa.
+Que viesse da Galécia e viajasse entre 381 e 384.
+É a opinião mais aceita, tirada de Valério e das datas de festas no texto.
+Em 1909, um estudioso propôs a Gália e o século 6.
+No mapa: de uma ponta à outra do império
+O bispo de Edessa disse a Egéria que ela vinha dos confins da terra.
+Os pontos mostram lugares citados no relato e a origem mais provável.
+O trajeto exato não é conhecido.
+Mapa do Mediterrâneo com a Galécia, Constantinopla, Antioquia, Edessa, Jerusalém, Alexandria e o Monte Sinai
+Os lugares de Egéria.
+[-8.0, 42.6, 'Galécia (provável origem)', 'r']
+[28.96, 41.01, 'Constantinopla', 'l']
+[36.16, 36.2, 'Antioquia', 'l']
+[38.79, 37.15, 'Edessa', 'r']
+[35.22, 31.78, 'Jerusalém', 'r']
+[29.9, 31.2, 'Alexandria', 'l']
+[33.97, 28.54, 'Monte Sinai', 'r']

@@ -1,0 +1,86 @@
+Há exploradores que nunca chegam aonde descobrem.
+Inge Lehmann explorou um lugar a mais de cinco mil quilômetros debaixo dos pés, onde ninguém irá.
+Fez isso em Copenhague, com lápis, cartões de papelão guardados em caixas de aveia e os tremores de terremotos distantes.
+Em 1936, num artigo com uma letra só no título, sugeriu que dentro do núcleo líquido da Terra havia outro.
+Tinha razão.
+Uma escola onde todos costuravam e jogavam bola
+Inge estudou na escola de Hanna Adler, tia do físico Niels Bohr.
+Meninos e meninas faziam as mesmas aulas, de costura a futebol.
+Só depois ela descobriu que o mundo não era assim.
+Em 1910, foi estudar matemática em Cambridge, onde as moças viviam cercadas de regras.
+Gostou mesmo assim.
+Voltou no ano seguinte exausta de tanto trabalhar e largou a universidade por anos.
+Nesse intervalo, foi calculista num escritório de seguros.
+Aprendeu a fazer contas longas sem errar.
+Formou-se em 1920, aos 32 anos.
+O barco que vinha uma vez por ano
+Em 1925, aos 37 anos, arranjou emprego com o geodesista Niels Erik Nørlund, que queria instalar aparelhos para medir terremotos.
+Inge não sabia nada de sismologia.
+Aprendeu depressa.
+Montou uma estação num velho forte de Copenhague e preparou os instrumentos de duas outras na Groenlândia: Ivittuut, na costa oeste, e Ittoqqortoormiit, na leste.
+Nesta, o único contato era um barco por ano.
+Durante décadas, uma das preocupações dela foi achar quem ficasse lá para cuidar do aparelho.
+Em 1928, virou chefe da sismologia dinamarquesa.
+Dizia ter sido, por 25 anos, a única pessoa da área no país.
+Um sinal onde devia haver silêncio
+Quando a terra treme, as ondas atravessam o planeta e chegam do outro lado.
+O núcleo líquido as desvia e deixa uma faixa de sombra, onde não deveria chegar nada.
+Mas chegava: sinais fracos, que quase todos tratavam como sobra.
+Em 17 de junho de 1929, um terremoto sacudiu a Nova Zelândia.
+Inge juntou os registros de estações de toda a Europa.
+Um primo mais novo se lembrava dela no jardim, num domingo de verão, diante de uma mesa cheia de caixas de aveia com os cartões dentro.
+Ela notou que o sinal era forte quando se media o movimento de cima para baixo.
+Não podia ser sobra.
+Algo lá dentro o desviava.
+O artigo se chamou P’, o nome dessas ondas.
+Ela foi prudente: escreveu que os dados não bastavam para provar, mas que um núcleo interno os explicava melhor.
+Beno Gutenberg, o homem que medira o núcleo, [[aceitou em pouco tempo|/duel-of-ideas/gutenberg-lehmann-earths-core]].
+Uma aposentadoria de muito trabalho
+Em 1952, ela era candidata a professora na Universidade de Copenhague.
+A comissão a julgou plenamente capaz.
+Bohr preferia outro nome, e no fim ninguém ficou com a vaga.
+Inge se aposentou no ano seguinte, aos 65.
+Foi então que passou a publicar mais.
+Trabalhou nos Estados Unidos e no Canadá, usando até os tremores de testes nucleares subterrâneos, e achou outra fronteira dentro da Terra, a uns 220 quilômetros de fundura.
+Leva o nome dela.
+No tempo livre, esquiava e subia montanhas.
+Nasce em Copenhague, em 13 de maio.
+Estuda em Cambridge por um ano.
+Forma-se na Universidade de Copenhague.
+Começa a trabalhar com terremotos.
+Assume a chefia da sismologia dinamarquesa.
+Publica P’ e propõe o núcleo interno.
+Aposenta-se e passa a pesquisar na América do Norte.
+Recebe a medalha William Bowie, a maior da União Geofísica Americana.
+Morre em Copenhague, em 21 de fevereiro.
+Inge Lehmann
+13 de maio de 1888, em Copenhague
+21 de fevereiro de 1993, em Copenhague, aos 104 anos
+Matemática e sismóloga
+Propôs, em 1936, o núcleo interno da Terra
+“Você devia saber com quantos homens incompetentes tive de competir, e em vão”, disse ela a um parente.
+Os prêmios vieram tarde, mas vieram.
+Desde 1997, uma medalha com o nome dela premia quem estuda o interior do planeta.
+A broca que foi mais fundo, no [[poço de Kola|/destinations/kola-superdeep-borehole]], parou aos 12 quilômetros.
+Tudo o que se sabe do centro da Terra ainda se aprende como ela aprendeu: escutando.
+Como [[Marie Tharp|/explorers/marie-tharp]], que desenhou o fundo do mar sem ir até lá, Inge explorou com papel.
+A Terra tem um núcleo interno.
+Um estudo de 1970, com aparelhos melhores, confirmou a fronteira.
+Ela foi a primeira a propor isso em artigo, em 1936, e já falava da ideia numa carta de 1932.
+Por que Nørlund a escolheu em 1925, se ela não era da área.
+O biógrafo só levanta hipóteses.
+Como exatamente o núcleo interno gira em relação ao resto do planeta.
+Os cientistas ainda discutem.
+Que o emprego tenha vindo por influência de Hanna Adler e Niels Bohr, cunhado de Nørlund.
+É palpite, sem documento.
+No mapa: do outro lado do mundo
+As estações de Inge ficavam quase do lado oposto da Nova Zelândia.
+Na faixa de sombra estavam outras, como Sverdlovsk e Irkutsk, na União Soviética, e foi ali que apareceu o sinal que não devia existir.
+Mapa do mundo com Copenhague, duas estações na Groenlândia, a Nova Zelândia, Nova York e a Califórnia
+Os lugares de Inge Lehmann.
+[12.57, 55.68, 'Copenhague', 'r']
+[-48.17, 61.21, 'Ivittuut', 'l']
+[-21.97, 70.49, 'Ittoqqortoormiit', 'r']
+[172.2, -41.7, 'Nova Zelândia (terremoto de 1929)', 'l']
+[-73.91, 41.0, 'Nova York (1952)', 'r']
+[-122.26, 37.87, 'Califórnia', 'r']

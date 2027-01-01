@@ -1,0 +1,86 @@
+Nos mapas do governo americano, em 1869, havia um vazio de 800 quilômetros onde hoje estão Utah e Arizona.
+John Wesley Powell, professor de geologia sem um braço, entrou nele de barco com nove homens.
+Três meses depois, saíram seis.
+A viagem o tornou famoso.
+O que veio em seguida diz mais sobre ele: voltou para ouvir os povos que viviam ali e passou o resto da vida dizendo ao seu país uma coisa que ninguém queria escutar.
+Dez homens e quatro barcos
+Desde menino, Powell colecionava plantas e pedras, e jovem ainda desceu o Mississippi num barco a remo.
+Na Guerra Civil, lutou pela União e perdeu o braço direito, na altura do cotovelo, na batalha de Shiloh.
+Voltou ao combate mesmo assim.
+Depois ensinou geologia em Illinois.
+Em 24 de maio de 1869, saiu de Green River, no Wyoming, com quatro barcos e nove companheiros, quase todos caçadores e veteranos.
+“Não sabíamos nada de barco”, contou o cozinheiro, Billy Hawkins.
+Em junho, uma corredeira do cânion de Lodore destruiu um dos barcos e levou um terço da comida.
+Em julho, o inglês Frank Goodman achou que já tinha tido emoção bastante e foi embora.
+A manhã da separação
+Em agosto, no fundo do [[Grand Canyon|/destinations/grand-canyon-national-park]], restavam farinha, maçã seca e café.
+No dia 27, pararam diante de uma corredeira que assustou a todos.
+Oramel Howland pediu a Powell que largassem o rio.
+O major passou a noite andando de um lado para o outro na areia e decidiu seguir.
+Na manhã de 28 de agosto, Howland, o irmão, Seneca, e William Dunn se despediram.
+Seneca queria ficar, mas não deixou o irmão.
+Powell lhes deu armas.
+Eles ajudaram a passar os barcos e pediram mais uma vez que os outros não fossem.
+Hawkins deixou pão para eles numa pedra.
+“São bons sujeitos como poucos”, escreveu George Bradley.
+Os seis que ficaram saíram do cânion no dia seguinte.
+Os três que subiram a parede nunca mais foram vistos pelos companheiros.
+Kapurats e os povos do cânion
+O vazio do mapa era a casa de muita gente: utes, paiutes do sul, havasupais, hualapais, hopis e outros.
+Powell tinha passado o inverno de 1868 entre os utes, aprendendo a língua.
+Chamavam-no de Kapurats, o que não tem um braço.
+Andava desarmado entre eles.
+Em 1870, com o guia mórmon Jacob Hamblin, encontrou os Shivwits, um grupo paiute.
+Segundo o relato de Powell, eles disseram ter matado os três homens por engano: tomaram-nos por mineiros que tinham assassinado uma mulher do outro lado do rio.
+Fumaram juntos, e ele não pediu castigo.
+Alguns duvidam dessa versão e culpam colonos mórmons.
+Não há prova.
+Os corpos não foram achados.
+Powell se interessou por línguas e costumes indígenas durante 30 anos e, em 1879, fundou o Bureau de Etnologia.
+Teve os preconceitos do seu tempo: às vezes fazia indígenas posarem com cocares que não eram deles.
+A conta da água
+Em 1871 e 1872, Powell repetiu a viagem com mais ciência e com fotógrafo.
+De 1881 em diante, dirigiu o Serviço Geológico dos Estados Unidos, até passar o cargo a [[Charles Walcott|/explorers/charles-doolittle-walcott]], em 1894.
+O Oeste, dizia ele, é seco.
+Não adiantava dar terra sem garantir água, e era preciso mapear os rios antes de abrir fazendas.
+O Congresso cortou o dinheiro dele em 1890.
+Em 1893, num encontro em Los Angeles, repetiu que não havia água para irrigar tudo.
+Foi vaiado até ter de parar.
+Nasce em Mount Morris, em 24 de março.
+Casa com Emma Dean.
+Perde o braço direito em Shiloh.
+Passa o inverno entre os utes e aprende a língua.
+Desce o Green e o Colorado, de 24 de maio a 30 de agosto.
+Encontra os Shivwits.
+Começa a segunda viagem pelo rio, que vai até 1872.
+Funda o Bureau de Etnologia.
+Assume a direção do Serviço Geológico dos Estados Unidos.
+É vaiado em Los Angeles ao dizer que não há água para todos.
+Morre no Maine, em 23 de setembro.
+John Wesley Powell
+24 de março de 1834, em Mount Morris, estado de Nova York
+23 de setembro de 1902, em Haven, no Maine
+Geólogo, etnólogo e diretor do Serviço Geológico dos Estados Unidos
+Desceu o Colorado pelo Grand Canyon em 1869
+Powell morreu em 1902 e foi enterrado no cemitério de Arlington.
+O barco com a cadeira amarrada no convés virou imagem clássica do Grand Canyon.
+Os Havasupais, Hualapais, Paiutes do Sul e Hopis continuam na região, e a aldeia Havasupai fica dentro do próprio cânion.
+E a conta da água, que ele tentou fazer no século 19, ainda não fecha no Oeste americano.
+O grupo atravessou o Grand Canyon de barco em 1869.
+Há diários de mais de um participante.
+Oramel e Seneca Howland e William Dunn saíram a pé em 28 de agosto, com armas e de comum acordo.
+Como morreram os três.
+A versão dos Shivwits vem do relato de Powell, e os corpos não foram achados.
+Se é de Dunn a inscrição com o nome dele e a data de 1869, numa pedra do monte Dellenbaugh.
+A morte pelas mãos de mórmons.
+A tese, de 1993, parte de uma carta de 1883, e outros historiadores a contestam.
+No mapa: do Wyoming ao fim do cânion
+Os pontos principais da viagem de 1869 e o encontro de 1870.
+O traçado do rio não está no mapa.
+Mapa do Oeste dos Estados Unidos com Green River, o cânion de Lodore, Separation Canyon, o lugar do encontro com os Shivwits e a foz do Virgin
+A viagem de Powell, 1869.
+[-109.47, 41.53, 'Green River (24/5/1869)', 'r']
+[-108.92, 40.6, 'Cânion de Lodore', 'r']
+[-113.57, 35.81, 'Separation Canyon (28/8)', 'r']
+[-113.14, 36.41, 'Encontro com os Shivwits (1870)', 'r']
+[-114.4, 36.15, 'Foz do Virgin (30/8)', 'l']

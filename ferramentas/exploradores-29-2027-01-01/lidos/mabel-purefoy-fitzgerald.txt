@@ -1,0 +1,95 @@
+No verão de 1911, quatro cientistas homens se instalaram no alto do Pikes Peak, no Colorado, com laboratório, cozinha e sorvete.
+A quinta pessoa da equipe ficou de fora.
+Mabel Purefoy FitzGerald pegou um aparelho de vidro e foi sozinha medir a respiração de quem vivia nas minas das montanhas.
+O chefe da expedição lhe escreveu depois: o trabalho dela tinha sido muito mais aventureiro que o deles.
+Uma aluna que não podia ser aluna
+Mabel era a caçula de sete irmãos.
+Os rapazes foram à escola; as moças estudaram em casa com uma governanta.
+Um dos irmãos estudou ciência em Oxford.
+Ela leu os livros por conta própria.
+Em 1895 morreram o pai e a mãe, e as irmãs se mudaram para Oxford.
+A escola de fisiologia era fechada às mulheres.
+O professor Francis Gotch abriu uma exceção, e Mabel assistiu às aulas dele.
+Depois passou anos ao microscópio.
+Um estudo sobre a medula espinhal levou cinco anos.
+Ela o chamou de teste de resistência.
+Em 1904, o fisiologista John Scott Haldane a ensinou a medir o gás carbônico dentro do pulmão.
+Mabel mediu a si mesma todos os dias, por mais de dois anos.
+Juntos, acharam os valores normais para homens, mulheres e crianças.
+O pico e a porta fechada
+Haldane montou em 1911 a expedição ao Pikes Peak, de 4.300 metros.
+Quando a equipe chegou ao Colorado, decidiu-se que não ficava bem nem era seguro uma mulher morar lá em cima com os homens.
+Costuma-se contar que ela nunca subiu.
+As cartas dela mostram outra coisa: foi ao cume num domingo, de trem, ficou cinco horas e fez medições em si mesma.
+Chegou azulada, com dor de cabeça, e desceu enjoada.
+Coube a ela todo o resto, abaixo do pico.
+Mabel planejou a rota, escreveu às minas pedindo licença e levou o próprio aparelho.
+Julho e agosto, de mina em mina
+Foram uns 700 quilômetros.
+Em Altman, um acampamento meio caído a 3.300 metros, todo mundo quis ser medido.
+Para chegar à mina Camp Bird, ela foi de diligência e depois a cavalo, enquanto os vidros subiam no teleférico do minério.
+Trabalhava nas pensões dos mineiros.
+Quase todos ficavam nervosos.
+No caminho da mina Tomboy, o cocheiro cochilava à beira do abismo.
+Mabel reclamou.
+Ele respondeu que só fechava os olhos para pensar na mãe.
+A última mina, a Lewis, ficava a 3.810 metros, três horas a cavalo por uma trilha íngreme, com o aparelho amarrado à sela.
+Ao todo, mediu 131 moradores em doze lugares.
+Eram mineiros, gerentes, cozinheiros e, quando aceitavam, as mulheres das famílias.
+Todos moravam ali havia pelo menos um ano.
+O que os números disseram
+Quanto mais alto o lugar, menos gás carbônico havia no pulmão: a pessoa respira mais, e isso dura a vida toda.
+A hemoglobina, que carrega o oxigênio no sangue, aumenta.
+As duas mudanças acompanham a altitude passo a passo.
+Quem está no alto reage à falta de oxigênio.
+Haldane se ofereceu para escrever o artigo por ela.
+Mabel preferiu fazer sozinha, e o texto demorou a sair.
+Foi Haldane quem achou justo publicar o estudo em separado: os homens do pico não tinham direito a dividir o crédito.
+Ele saiu em 1913, só com o nome dela.
+Mabel percebeu a própria falha: não tinha dados abaixo de 1.500 metros.
+Em 1913, foi às montanhas da Carolina do Norte e mediu mais 43 pessoas.
+O padrão era o mesmo.
+Uma década depois, outro britânico mediria gente nas alturas do Peru e provocaria [[uma briga científica|/duel-of-ideas/barcroft-monge-life-at-altitude]].
+Nasce em Preston Candover, em 3 de agosto.
+Assiste às aulas de fisiologia em Oxford, por exceção.
+Publica com Haldane os valores normais do ar do pulmão.
+Trabalha em Nova York e Toronto com uma bolsa Rockefeller.
+Percorre as minas do Colorado.
+Publica o estudo e mede gente na Carolina do Norte.
+Vai para Edimburgo, como patologista.
+Recebe o título de Oxford, em 14 de dezembro.
+Morre em Oxford, em 24 de agosto.
+Mabel Purefoy FitzGerald
+3 de agosto de 1872, em Preston Candover, Inglaterra
+24 de agosto de 1973, em Oxford, aos 101 anos
+Fisiologista e patologista clínica
+Mediu a respiração de quem vive na altitude
+Mabel queria ser médica.
+Aos 38 anos, pediu vaga em Cornell.
+Responderam que faltavam requisitos e que, na idade dela, era melhor ficar na pesquisa.
+Em 1915, com duas mil horas de aula e onze artigos, foi recusada em Nova York por causa das notas de álgebra.
+Trabalhou em Edimburgo até 1930 e voltou a Oxford para cuidar das irmãs.
+Foi esquecida.
+Redescoberta quase aos 90 anos, acompanhou pela televisão os homens na Lua.
+Em 1972, Oxford lhe ofereceu uma cerimônia discreta em casa.
+Ela quis a completa.
+Umas 200 pessoas foram vê-la entrar de beca, na cadeira de rodas, e o reitor admitiu: o título vinha com 75 anos de atraso.
+O calendário da viagem, mina por mina, de 8 de julho a 24 de agosto de 1911.
+O artigo de 1913 saiu na revista da Royal Society só com o nome dela.
+Recebeu o título de Master of Arts de Oxford em 14 de dezembro de 1972.
+Quanto ela andou de mula.
+Já idosa, ela falava das viagens de mula, e museus repetem; as anotações de 1911 citam trem, diligência e cavalo.
+Quem decidiu que ela não moraria no pico.
+O peso da recusa na carreira.
+Para o historiador Martin Goodman, ela parece ter superado a mágoa por ter ficado fora da universidade.
+No mapa: o Colorado de Mabel
+Os principais pontos da viagem de 1911, com a altitude.
+A rota não está no mapa.
+Mapa do Colorado com Denver, Colorado Springs, Pikes Peak, Victor, Ouray e Telluride
+A viagem de julho e agosto de 1911.
+[-104.99, 39.74, 'Denver (1.550 m)', 'r']
+[-104.82, 38.83, 'Colorado Springs (1.830 m)', 'r']
+[-105.04, 38.84, 'Pikes Peak (4.300 m)', 'l']
+[-105.14, 38.71, 'Victor (3.000 m)', 'l']
+[-107.67, 38.02, 'Ouray e Camp Bird (até 3.500 m)', 'r']
+[-107.81, 37.94, 'Telluride e mina Lewis (até 3.810 m)', 'l']
