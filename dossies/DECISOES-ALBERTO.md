@@ -1156,3 +1156,7 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 1/1/2027, 0h46: fazer os 26 mistérios (lista em ferramentas/series/misterios-26-ids.json), nessa ordem, sem parar; caso travado vai para o fim da fila; um assistente escreve e outro confere; autorizado abrir sites para isso.
 - 1/1/2027, 0h50 a 0h57: METAS, nesta ordem: mistérios 50; perrengues 100 (Claude escolhe); exploradores 500 (Claude escolhe; primeiro os 10 aprovados: Gil Eanes, René Caillié, Ludwig Leichhardt, Maria Graham, Spix, Saint-Hilaire, Burckhardt, Hester Stanhope, Alexine Tinne, Píteas); livros 520 (Claude escolhe). Regra: o que parar ou pedir autorização vai para o fim da fila e segue o próximo; ele autoriza quando aparecer.
 - 1/1/2027, 1h: PERGUNTA ABERTA: parques nacionais de Brasil (23 de 78 com guia) e EUA (23 de 63 ou 64) como quinta meta?
+- 1/1/2027, 1h18: SIM aos parques nacionais do Brasil e dos EUA em Destinos (quinta meta, depois dos livros), com a regra de não parar.
+- 1/1, 1h24: pediu diagnóstico do painel de visitas. Feito: as 617 visitas de 0h a 1h25 são quase todas de robô disfarçado. 1h31: SIM ao ajuste do painel (visita confirmada, nome dos "Outros") e a PREPARAR o freio de rajadas; ligar o freio só com novo sim.
+- 1/1, 1h37: não poupar os tokens da semana; usar até o limite e recomeçar depois.
+- FEITO (1/1, 1h41): os 26 mistérios no ar, total de 50, espelho e oficial, 4 línguas.

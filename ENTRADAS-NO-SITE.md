@@ -7,6 +7,32 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Widget de atualizações (19/12/2026):** cada linha daqui vira um item de `atualizacoes/atualizacoes.json`, lido pelo widget "Atualizações WAS" no iPhone do Alberto (workflow "Registro de atualizações", sozinho a cada push deste arquivo). Para sair bem no widget: comece a linha com `- DD/MM HHhMM · Seção · `, ponha logo depois uma frase curta e clara sobre o que mudou, diga "espelho publicado" quando publicar e inclua o endereço da página (/explorers/slug).
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 01/01 · Mistérios sem Resposta · Passo Dyatlov: o que tirou nove esquiadores da barraca? · /unsolved-mysteries/dyatlov-pass-1959 · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · Joshua Slocum: onde foi parar o homem que deu a volta ao mundo sozinho? · /unsolved-mysteries/joshua-slocum-1909 · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · Saint-Exupéry: acharam o avião. Por que ele caiu? · /unsolved-mysteries/saint-exupery-1944 · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · Everett Ruess: o artista que entrou no cânion e não saiu · /unsolved-mysteries/everett-ruess-1934 · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · Michael Rockefeller: ele chegou à costa dos Asmat? · /unsolved-mysteries/michael-rockefeller-1961 · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · Peng Jiamu: o cientista que foi buscar água · /unsolved-mysteries/peng-jiamu-lop-nur-1980 · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · Ilhas Flannan: os três faroleiros que sumiram · /unsolved-mysteries/flannan-isles-lighthouse-1900 · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · Onde está o túmulo de John Franklin? · /unsolved-mysteries/franklin-grave · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · Waratah: o vapor que sumiu com 211 pessoas · /unsolved-mysteries/ss-waratah-1909 · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · Le Griffon: o navio perdido de La Salle · /unsolved-mysteries/le-griffon-1679 · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · Guanahani: em que ilha Colombo desembarcou? · /unsolved-mysteries/columbus-guanahani-1492 · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · O corpo de Fernão de Magalhães · /unsolved-mysteries/magellan-body-mactan · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · Dom Sebastião: quem está no túmulo? · /unsolved-mysteries/king-sebastian-tomb · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · O túmulo de Gengis Khan · /unsolved-mysteries/genghis-khan-tomb · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · O túmulo de Cleópatra e Marco Antônio · /unsolved-mysteries/cleopatra-antony-tomb · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · Onde está o túmulo de Alexandre, o Grande? · /unsolved-mysteries/alexander-great-tomb · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · Onde ficava a terra de Punt? · /unsolved-mysteries/land-of-punt · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · Para que serviam as linhas de Nazca? · /unsolved-mysteries/nazca-lines-purpose · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · Pedra Furada: quando chegou gente às Américas? · /unsolved-mysteries/pedra-furada-first-americans · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · Planície dos Jarros: quem fez os jarros de pedra do Laos? · /unsolved-mysteries/plain-of-jars · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · As esferas de pedra da Costa Rica: o que queriam dizer? · /unsolved-mysteries/costa-rica-stone-spheres · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · O manuscrito Voynich: o que está escrito ali? · /unsolved-mysteries/voynich-manuscript · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · A escrita do Indo: o que dizem os selos? · /unsolved-mysteries/indus-script · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · Quipus: os nós dos incas contavam histórias? · /unsolved-mysteries/inca-khipu · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · Tunguska, 1908: o que explodiu no céu da Sibéria? · /unsolved-mysteries/tunguska-1908 · alimenta: série, menu, busca
+- 01/01 · Mistérios sem Resposta · Onde nascem os tubarões-baleia? · /unsolved-mysteries/whale-shark-nurseries · alimenta: série, menu, busca
 - 01/01 · Perrengues · O telescópio que perdeu o foco no eclipse · /mishaps/sobral-eclipse-focus · alimenta: série, menu, home
 - 01/01 · Perrengues · Mirou Paris, pousou no pasto · /mishaps/earhart-culmore-pasture · alimenta: série, menu, home
 - 01/01 · Perrengues · Dois dias na corda, debaixo de raios · /mishaps/gertrude-bell-finsteraarhorn · alimenta: série, menu, home
