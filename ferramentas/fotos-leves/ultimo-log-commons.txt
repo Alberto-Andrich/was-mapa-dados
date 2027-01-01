@@ -1,9 +1,10 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 3496 erros: 0
-lista: 1733; faltam: 3
+novas: 0 prontas: 3500 erros: 0
+lista: 1735; faltam: 4
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Rivier_in_het_Asmat-gebied_in_het_bisdom_Agats__KITLV_D904-cab049d2 (1920, 1243)
-novas: 1 prontas: 3497 erros: 2
+ok Mongolia__35352880322_-d8d09179 (1920, 1440)
+ok Taposiris_Magna_Temple_01-338c5611 (1920, 1280)
+novas: 2 prontas: 3502 erros: 2
