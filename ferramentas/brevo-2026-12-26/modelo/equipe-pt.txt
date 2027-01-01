@@ -38,5 +38,8 @@ Você recebe este e-mail porque faz parte da equipe da WAS.
 Cancelar a inscrição:
 {{ unsubscribe }}
 
+Política de Privacidade:
+https://www.worldadventuresociety.org/about/privacy
+
 World Adventure Society
 Rua Professor Estevão Pinto, 680 / 201-C, Serra, Belo Horizonte, MG, 30220-060, Brasil
