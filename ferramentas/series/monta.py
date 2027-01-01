@@ -50,7 +50,7 @@ if __name__=='__main__':
     it=[]
     for l in L:
         assert len(d['seo_t'][l])<=65,(l,len(d['seo_t'][l])); assert len(d['seo_d'][l])<=160,(l,len(d['seo_d'][l])); assert len(d['resumo'][l])<=300,(l,len(d['resumo'][l]))
-        fd={'name':d['nome'][l],'slug':d['slug'],'chapeu':f"{s['nome'][l]} · {d['onde'][l]}",'resumo':d['resumo'][l],'titulo-seo':d['seo_t'][l],'descricao-seo':d['seo_d'][l],'corpo':corpo(d,l,s),'quando':d['quando'][l],'onde':d['onde'][l],'foto-do-worker':W+d['foto']['chave']+'-1600.webp','foto-de-compartilhamento-worker':W+d['foto']['chave']+'-1600.webp','atualizado-em':(d.get('atualizado') or d.get('publicado','2026-12-24'))+'T'+d.get('hora','12:00')+':00.000Z'}
+        fd={'name':d['nome'][l],'slug':d['slug'],'chapeu':f"{s['nome'][l]} · {d['onde'][l]}",'resumo':d['resumo'][l],'titulo-seo':d['seo_t'][l],'descricao-seo':d['seo_d'][l],'corpo':corpo(d,l,s),'quando':d['quando'][l],'onde':d['onde'][l],'foto-do-worker':W+d['foto'].get('cartao',d['foto']['chave'])+'-1600.webp','foto-de-compartilhamento-worker':W+d['foto']['chave']+'-1600.webp','atualizado-em':(d.get('atualizado') or d.get('publicado','2026-12-24'))+'T'+d.get('hora','12:00')+':00.000Z'}
         if S=='misterios': fd['selo']=selo(d,l)
         it.append({'id':d['id'],'cmsLocaleId':LOC[l],'fieldData':fd}); print(l,len(fd['corpo']))
     json.dump({'colecao':s['col'],'itens':it},open(f'{SAI}/serie-{n}.json','w'),ensure_ascii=False)
