@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T17:32:57Z",
+ "at": "2027-01-01T02:15:12Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 0,
+ "hoje": 12,
  "dias": {
-  "2026-12-31": 0,
+  "2026-12-31": 12,
   "2026-12-30": 0,
   "2026-12-29": 32,
   "2026-12-28": 25,
@@ -20,6 +20,102 @@
   "2026-12-18": 41
  },
  "itens": [
+  {
+   "t": "2026-12-31T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Sinal Wow!",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/wow-signal-1977",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-31T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Mary Celeste",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/mary-celeste-1872",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-31T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Voo 19",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/flight-19-1945",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-31T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Roanoke",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/roanoke-lost-colony",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-31T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Nórdicos da Groenlândia",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/norse-greenland-end",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-31T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Rongorongo",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/rongorongo-rapa-nui",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-31T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Baychimo",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/ss-baychimo-ghost-ship",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-31T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Flor de la Mar",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/flor-de-la-mar-1511",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-31T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Leichhardt",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/leichhardt-expedition-1848",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-31T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Irmãos Vivaldi",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/vivaldi-brothers-1291",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-31T12:00-03:00",
+   "hora": false,
+   "secao": "Radar",
+   "titulo": "Yosemite e Vale da Morte",
+   "link": "https://was-mirror.webflow.io/radar/california-new-year-storm-parks-2026",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-31T12:00-03:00",
+   "hora": false,
+   "secao": "Radar",
+   "titulo": "Indonésia",
+   "link": "https://was-mirror.webflow.io/radar/indonesia-java-bali-marine-conservation-plan",
+   "publicado": false
+  },
   {
    "t": "2026-12-29T12:00-03:00",
    "hora": false,
@@ -242,102 +338,6 @@
    "secao": "Heróis Invisíveis",
    "titulo": "Adela Breton",
    "link": "https://was-mirror.webflow.io/explorers/adela-breton",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Heróis Invisíveis",
-   "titulo": "Frances Anne Hopkins",
-   "link": "https://was-mirror.webflow.io/explorers/frances-anne-hopkins",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Duelo de ideias",
-   "titulo": "Duelo de ideias 49 duelos novos, total de 100",
-   "link": "https://was-mirror.webflow.io/duel-of-ideas",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Aventureiros WAS",
-   "titulo": "Celso Cavallini",
-   "link": "https://was-mirror.webflow.io/aventureiros-e-exploradores/celso-cavallini",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Mapa da aventura",
-   "titulo": "Camada Grandes reportagens, 17 reportagens e 117 lugares",
-   "link": "https://was-mirror.webflow.io/world/adventure-map",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Ernst Haeckel",
-   "link": "https://was-mirror.webflow.io/explorers/ernst-haeckel",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Nikolai Miklouho-Maclay",
-   "link": "https://was-mirror.webflow.io/explorers/nikolai-miklouho-maclay",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Serpa Pinto",
-   "link": "https://was-mirror.webflow.io/explorers/alexandre-de-serpa-pinto",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Hermenegildo Capelo",
-   "link": "https://was-mirror.webflow.io/explorers/hermenegildo-capelo",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Roberto Ivens",
-   "link": "https://was-mirror.webflow.io/explorers/roberto-ivens",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "La Condamine",
-   "link": "https://was-mirror.webflow.io/explorers/charles-marie-de-la-condamine",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Maupertuis",
-   "link": "https://was-mirror.webflow.io/explorers/pierre-louis-maupertuis",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Joseph Dalton Hooker",
-   "link": "https://was-mirror.webflow.io/explorers/joseph-dalton-hooker",
    "publicado": false
   }
  ]
