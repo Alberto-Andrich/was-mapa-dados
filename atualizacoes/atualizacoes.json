@@ -1,10 +1,10 @@
 {
- "at": "2027-01-01T03:50:28Z",
+ "at": "2027-01-01T04:43:43Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 5,
+ "hoje": 31,
  "dias": {
-  "2027-01-01": 5,
+  "2027-01-01": 31,
   "2026-12-31": 17,
   "2026-12-30": 0,
   "2026-12-29": 32,
@@ -20,6 +20,214 @@
   "2026-12-19": 86
  },
  "itens": [
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Passo Dyatlov",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/dyatlov-pass-1959",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Joshua Slocum",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/joshua-slocum-1909",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Saint-Exupéry",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/saint-exupery-1944",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Everett Ruess",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/everett-ruess-1934",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Michael Rockefeller",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/michael-rockefeller-1961",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Peng Jiamu",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/peng-jiamu-lop-nur-1980",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Ilhas Flannan",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/flannan-isles-lighthouse-1900",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Onde está o túmulo de John Franklin?",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/franklin-grave",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Waratah",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/ss-waratah-1909",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Le Griffon",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/le-griffon-1679",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Guanahani",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/columbus-guanahani-1492",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "O corpo de Fernão de Magalhães",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/magellan-body-mactan",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Dom Sebastião",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/king-sebastian-tomb",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "O túmulo de Gengis Khan",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/genghis-khan-tomb",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "O túmulo de Cleópatra e Marco Antônio",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/cleopatra-antony-tomb",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Onde está o túmulo de Alexandre, o Grande?",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/alexander-great-tomb",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Onde ficava a terra de Punt?",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/land-of-punt",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Para que serviam as linhas de Nazca?",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/nazca-lines-purpose",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Pedra Furada",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/pedra-furada-first-americans",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Planície dos Jarros",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/plain-of-jars",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "As esferas de pedra da Costa Rica",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/costa-rica-stone-spheres",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "O manuscrito Voynich",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/voynich-manuscript",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "A escrita do Indo",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/indus-script",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Quipus",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/inca-khipu",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Tunguska, 1908",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/tunguska-1908",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Mistérios sem Resposta",
+   "titulo": "Onde nascem os tubarões-baleia?",
+   "link": "https://was-mirror.webflow.io/unsolved-mysteries/whale-shark-nurseries",
+   "publicado": false
+  },
   {
    "t": "2027-01-01T12:00-03:00",
    "hora": false,
@@ -130,214 +338,6 @@
    "secao": "Mistérios sem Resposta",
    "titulo": "Roanoke",
    "link": "https://was-mirror.webflow.io/unsolved-mysteries/roanoke-lost-colony",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-31T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Nórdicos da Groenlândia",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/norse-greenland-end",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-31T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Rongorongo",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/rongorongo-rapa-nui",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-31T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Baychimo",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/ss-baychimo-ghost-ship",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-31T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Flor de la Mar",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/flor-de-la-mar-1511",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-31T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Leichhardt",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/leichhardt-expedition-1848",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-31T12:00-03:00",
-   "hora": false,
-   "secao": "Mistérios sem Resposta",
-   "titulo": "Irmãos Vivaldi",
-   "link": "https://was-mirror.webflow.io/unsolved-mysteries/vivaldi-brothers-1291",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-31T12:00-03:00",
-   "hora": false,
-   "secao": "Radar",
-   "titulo": "Yosemite e Vale da Morte",
-   "link": "https://was-mirror.webflow.io/radar/california-new-year-storm-parks-2026",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-31T12:00-03:00",
-   "hora": false,
-   "secao": "Radar",
-   "titulo": "Indonésia",
-   "link": "https://was-mirror.webflow.io/radar/indonesia-java-bali-marine-conservation-plan",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Plantão",
-   "titulo": "Destaques do Plantão",
-   "link": "https://was-mirror.webflow.io/world/news-highlights",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Plantão",
-   "titulo": "Notícias anteriores",
-   "link": "https://was-mirror.webflow.io/world/news-archive",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Onças de Porto Jofre",
-   "link": "https://was-mirror.webflow.io/destinations/porto-jofre-jaguars",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Chimpanzés de Gombe",
-   "link": "https://was-mirror.webflow.io/destinations/gombe-chimpanzees",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Lêmures de Andasibe",
-   "link": "https://was-mirror.webflow.io/destinations/andasibe-indri-lemurs",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Relatos",
-   "titulo": "Soterrados no gelo da Antártica",
-   "link": "https://was-mirror.webflow.io/world/buried-in-antarctic-ice",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Exploradores",
-   "titulo": "Mestres do conhecimento",
-   "link": "https://was-mirror.webflow.io/world/masters",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Henrique Morize",
-   "link": "https://was-mirror.webflow.io/explorers/henrique-morize",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Llewellyn Ivor Price",
-   "link": "https://was-mirror.webflow.io/explorers/llewellyn-ivor-price",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Charles Doolittle Walcott",
-   "link": "https://was-mirror.webflow.io/explorers/charles-doolittle-walcott",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Barnum Brown",
-   "link": "https://was-mirror.webflow.io/explorers/barnum-brown",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Jules Janssen",
-   "link": "https://was-mirror.webflow.io/explorers/jules-janssen",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Jennifer Clack",
-   "link": "https://was-mirror.webflow.io/explorers/jennifer-clack",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Kathryn Sullivan",
-   "link": "https://was-mirror.webflow.io/explorers/kathryn-sullivan",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "William Lambton",
-   "link": "https://was-mirror.webflow.io/explorers/william-lambton",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Ang Rita Sherpa",
-   "link": "https://was-mirror.webflow.io/explorers/ang-rita-sherpa",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Yeda Pessoa de Castro",
-   "link": "https://was-mirror.webflow.io/explorers/yeda-pessoa-de-castro",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-29T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Kamoya Kimeu",
-   "link": "https://was-mirror.webflow.io/explorers/kamoya-kimeu",
    "publicado": false
   }
  ]
