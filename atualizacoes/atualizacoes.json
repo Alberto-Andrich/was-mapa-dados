@@ -1,10 +1,10 @@
 {
- "at": "2027-01-01T17:10:22Z",
+ "at": "2027-01-01T17:56:40Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2027-01-01": 261,
+  "2027-01-01": 271,
   "2026-12-31": 17,
   "2026-12-30": 0,
   "2026-12-29": 32,
@@ -20,6 +20,86 @@
   "2026-12-19": 86
  },
  "itens": [
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Serra do Gandarela",
+   "link": "https://was-mirror.webflow.io/destinations/serra-do-gandarela-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Albardão",
+   "link": "https://was-mirror.webflow.io/destinations/albardao-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Serra do Itajaí",
+   "link": "https://was-mirror.webflow.io/destinations/serra-do-itajai-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Montanhas do Tumucumaque",
+   "link": "https://was-mirror.webflow.io/destinations/tumucumaque-mountains-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Sempre-Vivas",
+   "link": "https://was-mirror.webflow.io/destinations/sempre-vivas-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Biscayne",
+   "link": "https://was-mirror.webflow.io/destinations/biscayne-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "North Cascades",
+   "link": "https://was-mirror.webflow.io/destinations/north-cascades-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Wrangell-St",
+   "link": "https://was-mirror.webflow.io/destinations/wrangell-st-elias-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Voyageurs",
+   "link": "https://was-mirror.webflow.io/destinations/voyageurs-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Isle Royale",
+   "link": "https://was-mirror.webflow.io/destinations/isle-royale-national-park",
+   "publicado": false
+  },
   {
    "t": "2027-01-01T12:00-03:00",
    "hora": false,
@@ -258,86 +338,6 @@
    "secao": "Destinos",
    "titulo": "Big Bend",
    "link": "https://was-mirror.webflow.io/destinations/big-bend-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Eugenie Clark",
-   "link": "https://was-mirror.webflow.io/explorers/eugenie-clark",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Anna Mani",
-   "link": "https://was-mirror.webflow.io/explorers/anna-mani",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Wangari Maathai",
-   "link": "https://was-mirror.webflow.io/explorers/wangari-maathai",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Sophia Hinerangi",
-   "link": "https://was-mirror.webflow.io/explorers/sophia-hinerangi",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Gan Ying",
-   "link": "https://was-mirror.webflow.io/explorers/gan-ying",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Otto Lilienthal",
-   "link": "https://was-mirror.webflow.io/explorers/otto-lilienthal",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Nuno Tristão",
-   "link": "https://was-mirror.webflow.io/explorers/nuno-tristao",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Aziz Ab’Sáber",
-   "link": "https://was-mirror.webflow.io/explorers/aziz-ab-saber",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Guilherme de Rubruck",
-   "link": "https://was-mirror.webflow.io/explorers/william-of-rubruck",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Adelmar Coimbra-Filho",
-   "link": "https://was-mirror.webflow.io/explorers/adelmar-coimbra-filho",
    "publicado": false
   }
  ]
