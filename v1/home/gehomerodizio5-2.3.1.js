@@ -1,4 +1,4 @@
-/* gehomerodizio5 2.3.0 (31/12/2026, 21h44, pedido do Alberto): retratos com a cabeça inteira, um pequeno respiro em cima e o rosto enchendo mais o quadro. Medidas: ferramentas/cortes/exploradores-home.py. Desfazer: voltar para 2.2.0. */
+/* gehomerodizio5 2.3.1 (31/12/2026, 21h44, pedido do Alberto): retratos com a cabeça inteira, um pequeno respiro em cima e o rosto enchendo mais o quadro. Medidas: ferramentas/cortes/exploradores-home.py. Desfazer: voltar para 2.2.0. */
 /* gehomerodizio5 2.2.0 (18/12/2026, 23h40, item técnico "Home: Grandes exploradores some quando o carregamento falha"):
    a 2.1.0 esperava só 3 s pelo Worker e, sem cards fixos no HTML, escondia a seção. Agora: espera até 8 s, tenta de novo 1 vez
    (depois de 1,5 s) e, se ainda falhar, usa a última lista boa guardada no navegador (localStorage, por língua). Só esconde se não houver nada.
@@ -30,7 +30,7 @@ function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&
 function chave(u){var b;try{b=decodeURIComponent(u.split('/').pop())}catch(e){return ''}return b.replace(/\.[A-Za-z0-9]+$/,'').replace(/[^A-Za-z0-9_-]/g,'_')}
 /* 2.3.0: recorte medido pelo rosto (ge-cortes): [x0, y0, largura] em fração da foto, quadro 1:1 */
 var CO={};
-function recorta(im,c){var q=document.createElement('span');q.className='ge-q';q.setAttribute('data-rosto','nao');q.style.cssText='position:relative;display:block;width:100%;aspect-ratio:1/1;overflow:hidden';im.parentNode.insertBefore(q,im);q.appendChild(im);
+function recorta(im,c){var q=document.createElement('span');q.className='dw-card-img ge-quadrada ge-q';q.setAttribute('data-rosto','nao');q.style.cssText='position:relative;display:block;overflow:hidden';im.className='';im.parentNode.insertBefore(q,im);q.appendChild(im);
  im.style.cssText='position:absolute;display:block;max-width:none;margin:0;aspect-ratio:auto;object-fit:fill;width:'+(100/c[2])+'%;height:auto;left:'+(-100*c[0]/c[2])+'%;top:0;transform:translateY('+(-100*c[1])+'%)'}
 function card(it,cred){var d=document.createElement('div');d.className='dw-card';var k=chave(it.f);
  d.innerHTML='<a href="'+PF+'/explorers/'+esc(it.s)+'" class="dw-card-link w-inline-block"><img class="dw-card-img ge-quadrada" loading="lazy" alt="'+esc(it.alt||it.n)+'">'+(cred?'<div class="ge-cred">'+esc(cred)+'</div>':'')+'<div class="dw-kicker">'+esc(it.k)+'</div><h3 class="dw-card-h">'+esc(it.n)+'</h3><p class="dw-card-p">'+esc(it.r)+'</p><div class="dw-card-more">'+esc(MAIS)+'</div></a>';

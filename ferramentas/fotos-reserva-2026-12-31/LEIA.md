@@ -13,5 +13,5 @@ Ao gerar de novo o índice da busca, conferir as imagens de `/world/adventure-in
 7. **Home (20h40):** rodizio-capas-2.7.0 troca o painel do Thistlegorm pelo do Tavurvur. **Radar:** 1.0.17 = 1.0.15 do chat do Radar + "há X dias". A 1.0.15 saiu em dobro de dois chats e quebrou o Radar entre 20h e 20h40: antes de criar versão nova, `git pull` e ver se o número já existe.
 8. **Calendário da home no celular (21h30):** neste-dia-1.1.9 (colunas minmax) pelo home-registrados-1.0.3.
 9. **Destinos da home em telas de 320 a 390 px (21h32):** destinos-atlas-1.0.45.
-10. **Recordes (21h41):** recordes-1.0.4 enquadra a Artemis II com as quatro cabeças. **Exploradores na home (21h43 a 21h46):** gehomerodizio5-2.3.0 + ge-cortes-1.0.0.json.
+10. **Recordes (21h41):** recordes-1.0.4 enquadra a Artemis II com as quatro cabeças. **Exploradores na home (21h43 a 21h46):** gehomerodizio5-2.3.1 + ge-cortes-1.0.0.json.
     REGRA DO ALBERTO PARA RETRATOS: busto até a altura do peito, nunca só o rosto, sempre com um pequeno respiro acima da cabeça. Gerador: ferramentas/cortes/exploradores-home.py.

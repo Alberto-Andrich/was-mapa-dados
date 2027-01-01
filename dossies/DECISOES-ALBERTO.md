@@ -1146,3 +1146,5 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 31/12, 20h59: PORTAL ABERTO. Conferido às 21h01 nas 4 línguas.
 - 31/12, 21h46: REGRA de enquadramento de retratos: como um busto, até a altura do peito, não só o rosto, e sempre com um pequeno respiro acima da cabeça. Aplicada na faixa Grandes exploradores da home.
 - 31/12, 21h45: Mistérios sem Resposta deve chegar a pelo menos 50; 10 sugestões enviadas para ele escolher os próximos 5.
+- 31/12, 21h47 a 21h52: Mistérios: fazer já Wow!, Mary Celeste, Voo 19, Vivaldi e Leichhardt; depois Roanoke, nórdicos da Groenlândia, rongorongo, Baychimo e Flor de la Mar. Conferência por assistente que nunca viu o material. Espelho e oficial.
+- 31/12, 21h52: o selo vermelho "novo" no menu volta, só para material que entrar depois da abertura.
