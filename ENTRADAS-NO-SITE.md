@@ -7,6 +7,40 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Widget de atualizações (19/12/2026):** cada linha daqui vira um item de `atualizacoes/atualizacoes.json`, lido pelo widget "Atualizações WAS" no iPhone do Alberto (workflow "Registro de atualizações", sozinho a cada push deste arquivo). Para sair bem no widget: comece a linha com `- DD/MM HHhMM · Seção · `, ponha logo depois uma frase curta e clara sobre o que mudou, diga "espelho publicado" quando publicar e inclua o endereço da página (/explorers/slug).
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 01/01 · Grandes exploradores · Gil Eanes · /explorers/gil-eanes · perfil novo, 4 línguas; já em: mini-mapa v155, guias, categorias (cat-12), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · René Caillié · /explorers/rene-caillie · perfil novo, 4 línguas; já em: mini-mapa v155, guias, categorias (cat-12), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Ludwig Leichhardt · /explorers/ludwig-leichhardt · perfil novo, 4 línguas; já em: mini-mapa v155, guias, categorias (cat-12), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Maria Graham · /explorers/maria-graham · perfil novo, 4 línguas; já em: mini-mapa v155, guias, categorias (cat-12), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Johann Baptist von Spix · /explorers/johann-baptist-von-spix · perfil novo, 4 línguas; já em: mini-mapa v155, guias, categorias (cat-12), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Auguste de Saint-Hilaire · /explorers/auguste-de-saint-hilaire · perfil novo, 4 línguas; já em: mini-mapa v155, guias, categorias (cat-12), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Johann Ludwig Burckhardt · /explorers/johann-ludwig-burckhardt · perfil novo, 4 línguas; já em: mini-mapa v155, guias, categorias (cat-12), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Hester Stanhope · /explorers/hester-stanhope · perfil novo, 4 línguas; já em: mini-mapa v155, guias, categorias (cat-12), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Alexine Tinne · /explorers/alexine-tinne · perfil novo, 4 línguas; já em: mini-mapa v155, guias, categorias (cat-12), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Píteas · /explorers/pytheas · perfil novo, 4 línguas; já em: mini-mapa v155, categorias (cat-12), mapa dos exploradores, linha do tempo, ligador
+- 01/01 · Perrengues · O enviado que todo mundo mandava embora · /mishaps/wenamun-stolen-gold · alimenta: série, menu, home
+- 01/01 · Perrengues · Seis tentativas para atravessar um mar · /mishaps/ganjin-six-tries-to-japan · alimenta: série, menu, home
+- 01/01 · Perrengues · A peregrina que ninguém queria na mesa · /mishaps/margery-kempe-ditched-pilgrim · alimenta: série, menu, home
+- 01/01 · Perrengues · O astrônomo preso como pirata no Recife · /mishaps/halley-pirate-in-recife · alimenta: série, menu, home
+- 01/01 · Perrengues · Chegaram a Macau e passaram por cima · /mishaps/patria-overflew-macau · alimenta: série, menu, home
+- 01/01 · Perrengues · A bola de aço que voltou cheia d’água · /mishaps/beebe-flooded-bathysphere · alimenta: série, menu, home
+- 01/01 · Perrengues · Sem escova, com a nave virada para o lado errado · /mishaps/tereshkova-wrong-way-home · alimenta: série, menu, home
+- 01/01 · Perrengues · Raio na subida, martelada na câmera · /mishaps/apollo-12-lightning-and-hammer · alimenta: série, menu, home
+- 01/01 · Perrengues · Puxada pelos tornozelos para fora da avalanche · /mishaps/tabei-avalanche-by-the-ankles · alimenta: série, menu, home
+- 01/01 · Biblioteca · Relato de un náufrago · /indicacoes-de-literatura/relato-de-un-naufrago · alimenta: biblioteca, busca, perfis
+- 01/01 · Biblioteca · Los cuarenta bramadores · /indicacoes-de-literatura/los-cuarenta-bramadores · alimenta: biblioteca, busca, perfis
+- 01/01 · Biblioteca · O turista aprendiz · /indicacoes-de-literatura/o-turista-aprendiz · alimenta: biblioteca, busca, perfis
+- 01/01 · Biblioteca · Rondônia · /indicacoes-de-literatura/rondonia · alimenta: biblioteca, busca, perfis
+- 01/01 · Biblioteca · In Search of Flowers of the Amazon Forests · /indicacoes-de-literatura/in-search-of-flowers-of-the-amazon-forests · alimenta: biblioteca, busca, perfis
+- 01/01 · Biblioteca · Unbowed · /indicacoes-de-literatura/unbowed · alimenta: biblioteca, busca, perfis
+- 01/01 · Biblioteca · Oku no Hosomichi · /indicacoes-de-literatura/oku-no-hosomichi · alimenta: biblioteca, busca, perfis
+- 01/01 · Biblioteca · Gorillas in the Mist · /indicacoes-de-literatura/gorillas-in-the-mist · alimenta: biblioteca, busca, perfis
+- 01/01 · Biblioteca · Tracks · /indicacoes-de-literatura/tracks · alimenta: biblioteca, busca, perfis
+- 01/01 · Biblioteca · Hidden Figures · /indicacoes-de-literatura/hidden-figures · alimenta: biblioteca, busca, perfis
+- 01/01 · Biblioteca · Voyage d’une Parisienne à Lhassa · /indicacoes-de-literatura/voyage-dune-parisienne-a-lhassa · alimenta: biblioteca, busca, perfis
+- 01/01 · Biblioteca · The Coldest March · /indicacoes-de-literatura/the-coldest-march · alimenta: biblioteca, busca, perfis
+- 01/01 · Biblioteca · Les Conquérants de l’inutile · /indicacoes-de-literatura/les-conquerants-de-linutile · alimenta: biblioteca, busca, perfis
+- 01/01 · Biblioteca · The Right Stuff · /indicacoes-de-literatura/the-right-stuff · alimenta: biblioteca, busca, perfis
+- 01/01 · Grandes exploradores · Ida Pfeiffer, o ataque em Petrópolis (1846) · /explorers/ida-pfeiffer · perfil ampliado, 4 línguas
 - 01/01 · Perrengues · O balão que não queria descer · /mishaps/piccard-kipfer-stratosphere · alimenta: série, menu, home
 - 01/01 · Perrengues · O dia que sumiu do calendário · /mishaps/victoria-lost-day · alimenta: série, menu, home
 - 01/01 · Perrengues · O balão que ameaçou as cortinas do rei · /mishaps/gusmao-balloon-curtains · alimenta: série, menu, home

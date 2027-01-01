@@ -697,6 +697,33 @@
    "fr": "Descendit à 136 m en apnée, en poids constant, en 2023"
   }
  },
+ "alexine-tinne": {
+  "nasc_ano": 1835,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1869,
+   "aprox": false,
+   "lugar": {
+    "pt": "A oeste de Murzuq",
+    "en": "West of Murzuq",
+    "es": "Al oeste de Murzuq",
+    "fr": "À l’ouest de Mourzouq"
+   },
+   "pais": {
+    "pt": "Líbia",
+    "en": "Libya",
+    "es": "Libia",
+    "fr": "Libye"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Chegou a Gondokoro, no Nilo Branco, em 1862 e fotografou o lugar",
+   "en": "Reached Gondokoro, on the White Nile, in 1862 and photographed it",
+   "es": "Llegó a Gondokoro, en el Nilo Blanco, en 1862 y lo fotografió",
+   "fr": "Atteignit Gondokoro, sur le Nil Blanc, en 1862 et le photographia"
+  }
+ },
  "alfred-russel-wallace": {
   "nasc_ano": 1823,
   "nasc_aprox": false,
@@ -1131,6 +1158,28 @@
    "en": "Guiding the desert crossing to Aqaba in 1917 and leading the charge at Aba el Lissan",
    "es": "Guiar la travesía del desierto hasta Áqaba, en 1917, y encabezar la carga de Aba el Lissan",
    "fr": "Guider la traversée du désert jusqu’à Aqaba, en 1917, et mener la charge d’Aba el Lissan"
+  }
+ },
+ "auguste-de-saint-hilaire": {
+  "nasc_ano": 1779,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1853,
+   "aprox": false,
+   "lugar": null,
+   "pais": {
+    "pt": "França",
+    "en": "France",
+    "es": "Francia",
+    "fr": "France"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Percorreu o Brasil por seis anos e descreveu a sua flora",
+   "en": "Travelled through Brazil for six years and described its flora",
+   "es": "Recorrió Brasil durante seis años y describió su flora",
+   "fr": "Parcourut le Brésil pendant six ans et décrivit sa flore"
   }
  },
  "auguste-mariette": {
@@ -3660,6 +3709,33 @@
    "fr": "Guida des expéditions dans le Karakoram et en Asie centrale et raconta cette vie dans un livre"
   }
  },
+ "gil-eanes": {
+  "nasc_ano": {
+   "pt": "desconhecida",
+   "en": "unknown",
+   "es": "desconocida",
+   "fr": "inconnue"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "depois de 1445",
+    "en": "after 1445",
+    "es": "después de 1445",
+    "fr": "après 1445"
+   },
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Passou o cabo Bojador, na costa do Saara, em 1434",
+   "en": "Passed Cape Bojador, on the Saharan coast, in 1434",
+   "es": "Pasó el cabo Bojador, en la costa del Sáhara, en 1434",
+   "fr": "Passa le cap Bojador, sur la côte du Sahara, en 1434"
+  }
+ },
  "gil-gonzalez-davila": {
   "nasc_ano": 1480,
   "nasc_aprox": true,
@@ -4102,6 +4178,33 @@
    "en": "Travelled through the southeast of today’s United States and crossed the Mississippi River, in 1541",
    "es": "Recorrió el sudeste de los actuales Estados Unidos y cruzó el río Misisipi, en 1541",
    "fr": "Parcourut le sud-est des États-Unis actuels et traversa le Mississippi, en 1541"
+  }
+ },
+ "hester-stanhope": {
+  "nasc_ano": 1776,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1839,
+   "aprox": false,
+   "lugar": {
+    "pt": "Joun",
+    "en": "Joun",
+    "es": "Joun",
+    "fr": "Joun"
+   },
+   "pais": {
+    "pt": "Líbano",
+    "en": "Lebanon",
+    "es": "Líbano",
+    "fr": "Liban"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Entrou em Palmira com uma escolta beduína, em 1813",
+   "en": "Entered Palmyra with a Bedouin escort, in 1813",
+   "es": "Entró en Palmira con una escolta beduina, en 1813",
+   "fr": "Entra à Palmyre avec une escorte bédouine, en 1813"
   }
  },
  "hiram-bingham": {
@@ -4928,6 +5031,60 @@
    "en": "Commanded the Jahú across the South Atlantic on 28 April 1927",
    "es": "Mandó el Jahú en la travesía del Atlántico Sur, el 28 de abril de 1927",
    "fr": "Commanda le Jahú lors de la traversée de l’Atlantique Sud, le 28 avril 1927"
+  }
+ },
+ "johann-baptist-von-spix": {
+  "nasc_ano": 1781,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1826,
+   "aprox": false,
+   "lugar": {
+    "pt": "Munique",
+    "en": "Munich",
+    "es": "Múnich",
+    "fr": "Munich"
+   },
+   "pais": {
+    "pt": "Alemanha",
+    "en": "Germany",
+    "es": "Alemania",
+    "fr": "Allemagne"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Estudou a fauna do Brasil, do Rio de Janeiro a Tabatinga",
+   "en": "Studied the animals of Brazil, from Rio de Janeiro to Tabatinga",
+   "es": "Estudió la fauna de Brasil, de Río de Janeiro a Tabatinga",
+   "fr": "Étudia la faune du Brésil, de Rio de Janeiro à Tabatinga"
+  }
+ },
+ "johann-ludwig-burckhardt": {
+  "nasc_ano": 1784,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1817,
+   "aprox": false,
+   "lugar": {
+    "pt": "Cairo",
+    "en": "Cairo",
+    "es": "El Cairo",
+    "fr": "Le Caire"
+   },
+   "pais": {
+    "pt": "Egito",
+    "en": "Egypt",
+    "es": "Egipto",
+    "fr": "Égypte"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Fez a Europa conhecer Petra, em 1812, e Abu Simbel, em 1813",
+   "en": "Made Petra, in 1812, and Abu Simbel, in 1813, known to Europe",
+   "es": "Dio a conocer a Europa Petra, en 1812, y Abu Simbel, en 1813",
+   "fr": "Fit connaître à l’Europe Pétra, en 1812, et Abou Simbel, en 1813"
   }
  },
  "johannes-rebmann": {
@@ -5905,6 +6062,33 @@
    "fr": "Il dirigea la cartographie de la côte nord-est du Groenland"
   }
  },
+ "ludwig-leichhardt": {
+  "nasc_ano": 1813,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "depois de abril de 1848",
+    "en": "after April 1848",
+    "es": "después de abril de 1848",
+    "fr": "après avril 1848"
+   },
+   "aprox": false,
+   "lugar": {
+    "pt": "Desaparecido no interior da Austrália",
+    "en": "Disappeared in inland Australia",
+    "es": "Desaparecido en el interior de Australia",
+    "fr": "Disparu à l’intérieur de l’Australie"
+   },
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Foi por terra até Port Essington, no norte da Austrália, em 1844 e 1845",
+   "en": "Travelled overland to Port Essington, in northern Australia, in 1844 and 1845",
+   "es": "Fue por tierra hasta Port Essington, en el norte de Australia, en 1844 y 1845",
+   "fr": "Gagna Port Essington, au nord de l’Australie, par voie de terre en 1844 et 1845"
+  }
+ },
  "luigi-balugani": {
   "nasc_ano": 1737,
   "nasc_aprox": false,
@@ -6128,6 +6312,33 @@
    "en": "First Brazilian in space, aboard the International Space Station, in 2006",
    "es": "Primer brasileño en el espacio, en la Estación Espacial Internacional, en 2006",
    "fr": "Premier Brésilien dans l’espace, à bord de la Station spatiale internationale, en 2006"
+  }
+ },
+ "maria-graham": {
+  "nasc_ano": 1785,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1842,
+   "aprox": false,
+   "lugar": {
+    "pt": "Londres",
+    "en": "London",
+    "es": "Londres",
+    "fr": "Londres"
+   },
+   "pais": {
+    "pt": "Reino Unido",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fr": "Royaume-Uni"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Escreveu os diários do Brasil e do Chile, publicados em 1824",
+   "en": "Wrote the journals of Brazil and Chile, published in 1824",
+   "es": "Escribió los diarios de Brasil y de Chile, publicados en 1824",
+   "fr": "Écrivit les journaux du Brésil et du Chili, publiés en 1824"
   }
  },
  "maria-reiche": {
@@ -7591,6 +7802,33 @@
    "fr": "La Géographie, avec les coordonnées d’environ 8 000 lieux du monde connu"
   }
  },
+ "pytheas": {
+  "nasc_ano": {
+   "pt": "século 4 a.C.",
+   "en": "4th century BC",
+   "es": "siglo IV a. C.",
+   "fr": "IVe siècle av. J.-C."
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "desconhecida",
+    "en": "unknown",
+    "es": "desconocida",
+    "fr": "inconnue"
+   },
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Fez o mais antigo relato conhecido de uma viagem à Grã-Bretanha",
+   "en": "Wrote the earliest known account of a voyage to Britain",
+   "es": "Hizo el relato más antiguo conocido de un viaje a Gran Bretaña",
+   "fr": "Fit le plus ancien récit connu d’un voyage en Grande-Bretagne"
+  }
+ },
  "rabban-bar-sauma": {
   "nasc_ano": 1220,
   "nasc_aprox": true,
@@ -7682,6 +7920,33 @@
    "en": "Climbed the 14 peaks above 8,000 m, without oxygen, by 1986; on Everest, with Peter Habeler",
    "es": "Subió las 14 montañas de más de 8.000 m, sin oxígeno, hasta 1986; en el Everest, con Peter Habeler",
    "fr": "Gravit les 14 sommets de plus de 8 000 m, sans oxygène, jusqu’en 1986 ; à l’Everest, avec Peter Habeler"
+  }
+ },
+ "rene-caillie": {
+  "nasc_ano": 1799,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1838,
+   "aprox": false,
+   "lugar": {
+    "pt": "La Gripperie-Saint-Symphorien",
+    "en": "La Gripperie-Saint-Symphorien",
+    "es": "La Gripperie-Saint-Symphorien",
+    "fr": "La Gripperie-Saint-Symphorien"
+   },
+   "pais": {
+    "pt": "França",
+    "en": "France",
+    "es": "Francia",
+    "fr": "France"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Primeiro europeu a voltar de Tombuctu com um relato, em 1828",
+   "en": "First European to return from Timbuktu with an account, in 1828",
+   "es": "Primer europeo que volvió de Tombuctú con un relato, en 1828",
+   "fr": "Premier Européen revenu de Tombouctou avec un récit, en 1828"
   }
  },
  "richard-burton": {

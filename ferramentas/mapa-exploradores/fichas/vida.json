@@ -2651,6 +2651,184 @@
    }
   }
  ],
+ "alexine-tinne": [
+  {
+   "lon": 32.53,
+   "lat": 15.6,
+   "nome": {
+    "pt": "Cartum",
+    "en": "Khartoum",
+    "es": "Jartum",
+    "fr": "Khartoum"
+   },
+   "data": {
+    "pt": "1862–1864",
+    "en": "1862–1864",
+    "es": "1862–1864",
+    "fr": "1862–1864"
+   },
+   "texto": {
+    "pt": "Ponto de partida das duas viagens pelo Nilo. A tia Adriana morreu na cidade, em 1864.",
+    "en": "The starting point of both Nile journeys. Her aunt Adriana died in the city in 1864.",
+    "es": "Punto de partida de los dos viajes por el Nilo. Su tía Adriana murió en la ciudad en 1864.",
+    "fr": "Point de départ des deux voyages sur le Nil. Sa tante Adriana y mourut en 1864."
+   }
+  },
+  {
+   "lon": 31.66,
+   "lat": 4.9,
+   "nome": {
+    "pt": "Gondokoro",
+    "en": "Gondokoro",
+    "es": "Gondokoro",
+    "fr": "Gondokoro"
+   },
+   "data": {
+    "pt": "Setembro de 1862",
+    "en": "September 1862",
+    "es": "Septiembre de 1862",
+    "fr": "Septembre 1862"
+   },
+   "texto": {
+    "pt": "Chegou com a mãe e a tia e fotografou a aldeia, na terra dos bari.",
+    "en": "She arrived with her mother and aunt and photographed the village, in the land of the Bari.",
+    "es": "Llegó con su madre y su tía y fotografió la aldea, en tierra de los bari.",
+    "fr": "Elle y arriva avec sa mère et sa tante et photographia le village, sur la terre des Bari."
+   }
+  },
+  {
+   "lon": 28.0,
+   "lat": 7.7,
+   "nome": {
+    "pt": "Wau",
+    "en": "Wau",
+    "es": "Wau",
+    "fr": "Wau"
+   },
+   "data": {
+    "pt": "1863",
+    "en": "1863",
+    "es": "1863",
+    "fr": "1863"
+   },
+   "texto": {
+    "pt": "Na região do rio das Gazelas, a chuva e a febre pararam a expedição. A mãe dela morreu em julho. Ponto aproximado.",
+    "en": "In the Gazelle River region, rain and fever stopped the expedition. Her mother died in July. Approximate point.",
+    "es": "En la región del río de las Gacelas, la lluvia y la fiebre detuvieron la expedición. Su madre murió en julio. Punto aproximado.",
+    "fr": "Dans la région du fleuve des Gazelles, la pluie et la fièvre arrêtèrent l’expédition. Sa mère mourut en juillet. Point approximatif."
+   }
+  },
+  {
+   "lon": 31.24,
+   "lat": 30.04,
+   "nome": {
+    "pt": "Cairo",
+    "en": "Cairo",
+    "es": "El Cairo",
+    "fr": "Le Caire"
+   },
+   "data": {
+    "pt": "1864–1865",
+    "en": "1864–1865",
+    "es": "1864–1865",
+    "fr": "1864–1865"
+   },
+   "texto": {
+    "pt": "Viveu aqui depois das mortes da viagem. Não voltou para casa.",
+    "en": "She lived here after the deaths of the journey. She did not go home.",
+    "es": "Vivió aquí después de las muertes del viaje. No volvió a casa.",
+    "fr": "Elle vécut ici après les morts du voyage. Elle ne rentra pas chez elle."
+   }
+  },
+  {
+   "lon": 3.06,
+   "lat": 36.75,
+   "nome": {
+    "pt": "Argel",
+    "en": "Algiers",
+    "es": "Argel",
+    "fr": "Alger"
+   },
+   "data": {
+    "pt": "1866",
+    "en": "1866",
+    "es": "1866",
+    "fr": "1866"
+   },
+   "texto": {
+    "pt": "Chegou no seu barco, De Meeuw, a gaivota.",
+    "en": "She arrived on her own boat, De Meeuw, the seagull.",
+    "es": "Llegó en su barco, De Meeuw, la gaviota.",
+    "fr": "Elle y arriva sur son bateau, De Meeuw, la mouette."
+   }
+  },
+  {
+   "lon": 13.19,
+   "lat": 32.89,
+   "nome": {
+    "pt": "Trípoli",
+    "en": "Tripoli",
+    "es": "Trípoli",
+    "fr": "Tripoli"
+   },
+   "data": {
+    "pt": "30 de janeiro de 1869",
+    "en": "30 January 1869",
+    "es": "30 de enero de 1869",
+    "fr": "30 janvier 1869"
+   },
+   "texto": {
+    "pt": "Saiu para o Saara com 76 camelos, árabes, africanos e dois marinheiros holandeses.",
+    "en": "She set out for the Sahara with 76 camels, Arabs, Africans and two Dutch sailors.",
+    "es": "Salió hacia el Sáhara con 76 camellos, árabes, africanos y dos marineros holandeses.",
+    "fr": "Elle partit pour le Sahara avec 76 chameaux, des Arabes, des Africains et deux marins néerlandais."
+   }
+  },
+  {
+   "lon": 13.92,
+   "lat": 25.91,
+   "nome": {
+    "pt": "Murzuq",
+    "en": "Murzuq",
+    "es": "Murzuq",
+    "fr": "Mourzouq"
+   },
+   "data": {
+    "pt": "1869",
+    "en": "1869",
+    "es": "1869",
+    "fr": "1869"
+   },
+   "texto": {
+    "pt": "Encontrou o alemão Gustav Nachtigal e adoeceu. Partiu para o oeste em 21 de julho.",
+    "en": "She met the German Gustav Nachtigal and fell ill. She left for the west on 21 July.",
+    "es": "Conoció al alemán Gustav Nachtigal y enfermó. Salió hacia el oeste el 21 de julio.",
+    "fr": "Elle rencontra l’Allemand Gustav Nachtigal et tomba malade. Elle partit vers l’ouest le 21 juillet."
+   }
+  },
+  {
+   "lon": 12.9,
+   "lat": 26.3,
+   "nome": {
+    "pt": "A oeste de Murzuq",
+    "en": "West of Murzuq",
+    "es": "Al oeste de Murzuq",
+    "fr": "À l’ouest de Mourzouq"
+   },
+   "data": {
+    "pt": "1º de agosto de 1869",
+    "en": "1 August 1869",
+    "es": "1 de agosto de 1869",
+    "fr": "1er août 1869"
+   },
+   "texto": {
+    "pt": "Foi morta com Oostmans e Jacobse. As testemunhas se contradizem, e ninguém foi punido. Ponto aproximado.",
+    "en": "She was killed along with Oostmans and Jacobse. The witnesses contradict each other, and no one was punished. Approximate point.",
+    "es": "La mataron junto con Oostmans y Jacobse. Los testigos se contradicen y nadie fue castigado. Punto aproximado.",
+    "fr": "Elle fut tuée avec Oostmans et Jacobse. Les témoins se contredisent, et personne ne fut puni. Point approximatif."
+   }
+  }
+ ],
  "alfred-russel-wallace": [
   {
    "lon": -48.504,
@@ -4532,6 +4710,228 @@
     "en": "In 1921 Auda was among the first chiefs to pledge allegiance to Emir Abdullah, founder of Transjordan.",
     "es": "En 1921 Auda estuvo entre los primeros jefes en jurar lealtad al emir Abdalá, fundador de Transjordania.",
     "fr": "En 1921, Auda fut parmi les premiers chefs à prêter allégeance à l’émir Abdallah, fondateur de la Transjordanie."
+   }
+  }
+ ],
+ "auguste-de-saint-hilaire": [
+  {
+   "lon": -43.2,
+   "lat": -22.91,
+   "nome": {
+    "pt": "Rio de Janeiro",
+    "en": "Rio de Janeiro",
+    "es": "Río de Janeiro",
+    "fr": "Rio de Janeiro"
+   },
+   "data": {
+    "pt": "1º de junho de 1816",
+    "en": "1 June 1816",
+    "es": "1 de junio de 1816",
+    "fr": "1er juin 1816"
+   },
+   "texto": {
+    "pt": "Chegou com o duque de Luxemburgo. Voltava sempre para cá, onde guardava as coleções.",
+    "en": "He arrived with the Duke of Luxembourg. He always came back here, where he kept his collections.",
+    "es": "Llegó con el duque de Luxemburgo. Siempre volvía aquí, donde guardaba las colecciones.",
+    "fr": "Il y arriva avec le duc de Luxembourg. Il revenait toujours ici, où il gardait ses collections."
+   }
+  },
+  {
+   "lon": -43.5,
+   "lat": -20.39,
+   "nome": {
+    "pt": "Ouro Preto",
+    "en": "Ouro Preto",
+    "es": "Ouro Preto",
+    "fr": "Ouro Preto"
+   },
+   "data": {
+    "pt": "Viagem de 1816 a 1818",
+    "en": "Journey of 1816 to 1818",
+    "es": "Viaje de 1816 a 1818",
+    "fr": "Voyage de 1816 à 1818"
+   },
+   "texto": {
+    "pt": "Escreveu que os escravizados morriam nos desabamentos das minas.",
+    "en": "He wrote that enslaved people died when the mines caved in.",
+    "es": "Escribió que los esclavizados morían en los derrumbes de las minas.",
+    "fr": "Il écrivit que les esclaves mouraient dans les éboulements des mines."
+   }
+  },
+  {
+   "lon": -41.0,
+   "lat": -16.43,
+   "nome": {
+    "pt": "Jequitinhonha",
+    "en": "Jequitinhonha",
+    "es": "Jequitinhonha",
+    "fr": "Jequitinhonha"
+   },
+   "data": {
+    "pt": "1817",
+    "en": "1817",
+    "es": "1817",
+    "fr": "1817"
+   },
+   "texto": {
+    "pt": "Passou uns quinze dias entre os botocudos. Firmiano, um rapaz desse povo, seguiu viagem com ele.",
+    "en": "He spent about a fortnight among the Botocudo. Firmiano, a young man of that people, travelled on with him.",
+    "es": "Pasó unos quince días entre los botocudos. Firmiano, un joven de ese pueblo, siguió viaje con él.",
+    "fr": "Il passa une quinzaine de jours chez les Botocudos. Firmiano, un jeune de ce peuple, poursuivit le voyage avec lui."
+   }
+  },
+  {
+   "lon": -40.31,
+   "lat": -20.32,
+   "nome": {
+    "pt": "Vitória",
+    "en": "Vitória",
+    "es": "Vitória",
+    "fr": "Vitória"
+   },
+   "data": {
+    "pt": "1818",
+    "en": "1818",
+    "es": "1818",
+    "fr": "1818"
+   },
+   "texto": {
+    "pt": "Foi pelo litoral até o Espírito Santo e o rio Doce.",
+    "en": "He followed the coast to Espírito Santo and the Doce River.",
+    "es": "Fue por el litoral hasta Espírito Santo y el río Doce.",
+    "fr": "Il suivit la côte jusqu’à l’Espírito Santo et au rio Doce."
+   }
+  },
+  {
+   "lon": -46.52,
+   "lat": -20.31,
+   "nome": {
+    "pt": "Casca d’Anta",
+    "en": "Casca d’Anta",
+    "es": "Casca d’Anta",
+    "fr": "Casca d’Anta"
+   },
+   "data": {
+    "pt": "1819",
+    "en": "1819",
+    "es": "1819",
+    "fr": "1819"
+   },
+   "texto": {
+    "pt": "Viu a grande queda do São Francisco, na Serra da Canastra, e a deu como origem do rio.",
+    "en": "He saw the great falls of the São Francisco, in the Serra da Canastra, and took them for the source of the river.",
+    "es": "Vio la gran cascada del São Francisco, en la Serra da Canastra, y la dio como origen del río.",
+    "fr": "Il vit la grande chute du São Francisco, dans la Serra da Canastra, et la donna pour la source du fleuve."
+   }
+  },
+  {
+   "lon": -50.14,
+   "lat": -15.93,
+   "nome": {
+    "pt": "Goiás",
+    "en": "Goiás",
+    "es": "Goiás",
+    "fr": "Goiás"
+   },
+   "data": {
+    "pt": "1819",
+    "en": "1819",
+    "es": "1819",
+    "fr": "1819"
+   },
+   "texto": {
+    "pt": "Chegou à cidade vindo de Araxá e Paracatu. Não o deixaram entrar em Mato Grosso.",
+    "en": "He reached the town by way of Araxá and Paracatu. He was not allowed into Mato Grosso.",
+    "es": "Llegó a la ciudad desde Araxá y Paracatu. No lo dejaron entrar en Mato Grosso.",
+    "fr": "Il atteignit la ville par Araxá et Paracatu. On ne le laissa pas entrer au Mato Grosso."
+   }
+  },
+  {
+   "lon": -46.63,
+   "lat": -23.55,
+   "nome": {
+    "pt": "São Paulo",
+    "en": "São Paulo",
+    "es": "São Paulo",
+    "fr": "São Paulo"
+   },
+   "data": {
+    "pt": "1819 e 1822",
+    "en": "1819 and 1822",
+    "es": "1819 y 1822",
+    "fr": "1819 et 1822"
+   },
+   "texto": {
+    "pt": "Esteve aqui duas vezes. Em 2015, botânicos refizeram o trecho paulista da viagem de 1822.",
+    "en": "He was here twice. In 2015 botanists retraced the São Paulo stretch of the 1822 journey.",
+    "es": "Estuvo aquí dos veces. En 2015, unos botánicos rehicieron el tramo paulista del viaje de 1822.",
+    "fr": "Il y vint deux fois. En 2015, des botanistes refirent le tronçon pauliste du voyage de 1822."
+   }
+  },
+  {
+   "lon": -51.22,
+   "lat": -30.03,
+   "nome": {
+    "pt": "Porto Alegre",
+    "en": "Porto Alegre",
+    "es": "Porto Alegre",
+    "fr": "Porto Alegre"
+   },
+   "data": {
+    "pt": "1820",
+    "en": "1820",
+    "es": "1820",
+    "fr": "1820"
+   },
+   "texto": {
+    "pt": "Passou por aqui na grande viagem pelo Sul.",
+    "en": "He came through on his great journey across the south.",
+    "es": "Pasó por aquí en el gran viaje por el sur.",
+    "fr": "Il y passa lors de son grand voyage dans le Sud."
+   }
+  },
+  {
+   "lon": -56.19,
+   "lat": -34.9,
+   "nome": {
+    "pt": "Montevidéu",
+    "en": "Montevideo",
+    "es": "Montevideo",
+    "fr": "Montevideo"
+   },
+   "data": {
+    "pt": "Novembro de 1820",
+    "en": "November 1820",
+    "es": "Noviembre de 1820",
+    "fr": "Novembre 1820"
+   },
+   "texto": {
+    "pt": "Ficou um mês e depois subiu o rio Uruguai.",
+    "en": "He stayed a month and then went up the Uruguay River.",
+    "es": "Se quedó un mes y después remontó el río Uruguay.",
+    "fr": "Il y resta un mois, puis remonta le fleuve Uruguay."
+   }
+  },
+  {
+   "lon": -54.55,
+   "lat": -28.55,
+   "nome": {
+    "pt": "Missões",
+    "en": "Missions",
+    "es": "Misiones",
+    "fr": "Missions"
+   },
+   "data": {
+    "pt": "1821",
+    "en": "1821",
+    "es": "1821",
+    "fr": "1821"
+   },
+   "texto": {
+    "pt": "A caminho daqui, ele, o caçador José Mariano e um soldado comeram mel de uma vespa e quase morreram. Ponto aproximado.",
+    "en": "On the way here, he, the hunter José Mariano and a soldier ate the honey of a wasp and almost died. Approximate point.",
+    "es": "Camino de aquí, él, el cazador José Mariano y un soldado comieron miel de una avispa y casi murieron. Punto aproximado.",
+    "fr": "En chemin, lui, le chasseur José Mariano et un soldat mangèrent du miel de guêpe et faillirent mourir. Point approximatif."
    }
   }
  ],
@@ -14922,6 +15322,118 @@
    }
   }
  ],
+ "gil-eanes": [
+  {
+   "lon": -8.67,
+   "lat": 37.1,
+   "nome": {
+    "pt": "Lagos",
+    "en": "Lagos",
+    "es": "Lagos",
+    "fr": "Lagos"
+   },
+   "data": {
+    "pt": "8 de agosto de 1444",
+    "en": "8 August 1444",
+    "es": "8 de agosto de 1444",
+    "fr": "8 août 1444"
+   },
+   "texto": {
+    "pt": "A terra dele, segundo Zurara. Num campo fora da vila, 235 cativos foram repartidos: pais separados dos filhos, mulheres dos maridos.",
+    "en": "His home town, according to Zurara. In a field outside it, 235 captives were shared out: fathers parted from sons, wives from husbands.",
+    "es": "Su tierra, según Zurara. En un campo fuera de la villa repartieron a 235 cautivos: separaron a padres de hijos y a mujeres de maridos.",
+    "fr": "Sa ville, selon Zurara. Dans un champ hors des murs, 235 captifs furent partagés : pères séparés des fils, femmes des maris."
+   }
+  },
+  {
+   "lon": -15.5,
+   "lat": 28.2,
+   "nome": {
+    "pt": "Canárias",
+    "en": "Canary Islands",
+    "es": "Canarias",
+    "fr": "Canaries"
+   },
+   "data": {
+    "pt": "1433",
+    "en": "1433",
+    "es": "1433",
+    "fr": "1433"
+   },
+   "texto": {
+    "pt": "Capturou moradores das ilhas e voltou sem tentar o cabo. Foram vendidos em Portugal.",
+    "en": "He captured islanders and went back without trying the cape. They were sold in Portugal.",
+    "es": "Capturó a habitantes de las islas y volvió sin intentar el cabo. Los vendieron en Portugal.",
+    "fr": "Il captura des habitants des îles et revint sans tenter le cap. Ils furent vendus au Portugal."
+   }
+  },
+  {
+   "lon": -14.5,
+   "lat": 26.13,
+   "nome": {
+    "pt": "Cabo Bojador",
+    "en": "Cape Bojador",
+    "es": "Cabo Bojador",
+    "fr": "Cap Bojador"
+   },
+   "data": {
+    "pt": "1434",
+    "en": "1434",
+    "es": "1434",
+    "fr": "1434"
+   },
+   "texto": {
+    "pt": "Passou o cabo numa barca, desceu num bote e achou a terra vazia. Trouxe as rosas de Santa Maria como prova.",
+    "en": "He passed the cape in a small ship, went ashore in a boat and found the land empty. He brought back the roses of Saint Mary as proof.",
+    "es": "Pasó el cabo en una barca, bajó en un bote y halló la tierra vacía. Trajo las rosas de Santa María como prueba.",
+    "fr": "Il passa le cap sur une barca, débarqua en canot et trouva la terre vide. Il rapporta les roses de sainte Marie comme preuve."
+   }
+  },
+  {
+   "lon": -14.95,
+   "lat": 24.83,
+   "nome": {
+    "pt": "Angra dos Ruivos",
+    "en": "Angra dos Ruivos",
+    "es": "Angra dos Ruivos",
+    "fr": "Angra dos Ruivos"
+   },
+   "data": {
+    "pt": "1435",
+    "en": "1435",
+    "es": "1435",
+    "fr": "1435"
+   },
+   "texto": {
+    "pt": "Com Baldaia, viu na areia pegadas de homens e de camelos. Havia gente ali. Ponto aproximado.",
+    "en": "With Baldaia, he saw the footprints of men and camels in the sand. People did live there. Approximate point.",
+    "es": "Con Baldaia, vio en la arena huellas de hombres y de camellos. Allí había gente. Punto aproximado.",
+    "fr": "Avec Baldaia, il vit dans le sable des traces d’hommes et de chameaux. Il y avait bien des habitants. Point approximatif."
+   }
+  },
+  {
+   "lon": -16.35,
+   "lat": 19.9,
+   "nome": {
+    "pt": "Tider",
+    "en": "Tider",
+    "es": "Tider",
+    "fr": "Tider"
+   },
+   "data": {
+    "pt": "1444 e 1445",
+    "en": "1444 and 1445",
+    "es": "1444 y 1445",
+    "fr": "1444 et 1445"
+   },
+   "texto": {
+    "pt": "Participou dos dois ataques à ilha. No segundo, levou a bandeira da cruzada. Os moradores defenderam a sua terra. Ponto aproximado.",
+    "en": "He took part in both attacks on the island. In the second he carried the crusade banner. The islanders defended their land. Approximate point.",
+    "es": "Participó en los dos ataques a la isla. En el segundo llevó la bandera de la cruzada. Los isleños defendieron su tierra. Punto aproximado.",
+    "fr": "Il prit part aux deux attaques de l’île. À la seconde, il porta la bannière de la croisade. Les habitants défendirent leur terre. Point approximatif."
+   }
+  }
+ ],
  "gil-gonzalez-davila": [
   {
    "lon": -69.88,
@@ -16801,6 +17313,162 @@
     "en": "De Soto died of fever on the banks of the Mississippi.",
     "es": "De Soto murió de fiebre a orillas del Misisipi.",
     "fr": "De Soto mourut de fièvre au bord du Mississippi."
+   }
+  }
+ ],
+ "hester-stanhope": [
+  {
+   "lon": 28.98,
+   "lat": 41.01,
+   "nome": {
+    "pt": "Constantinopla",
+    "en": "Constantinople",
+    "es": "Constantinopla",
+    "fr": "Constantinople"
+   },
+   "data": {
+    "pt": "1810–1811",
+    "en": "1810–1811",
+    "es": "1810–1811",
+    "fr": "1810–1811"
+   },
+   "texto": {
+    "pt": "Uma das primeiras paradas. Viajava com o médico Charles Meryon e com Michael Bruce.",
+    "en": "One of the first stops. She travelled with her doctor, Charles Meryon, and with Michael Bruce.",
+    "es": "Una de las primeras paradas. Viajaba con el médico Charles Meryon y con Michael Bruce.",
+    "fr": "L’une des premières étapes. Elle voyageait avec le médecin Charles Meryon et avec Michael Bruce."
+   }
+  },
+  {
+   "lon": 28.22,
+   "lat": 36.44,
+   "nome": {
+    "pt": "Rodes",
+    "en": "Rhodes",
+    "es": "Rodas",
+    "fr": "Rhodes"
+   },
+   "data": {
+    "pt": "1811",
+    "en": "1811",
+    "es": "1811",
+    "fr": "1811"
+   },
+   "texto": {
+    "pt": "O navio naufragou perto da ilha, e ela perdeu quase tudo. Passou a usar roupas de homem turco. Ponto aproximado.",
+    "en": "Her ship was wrecked near the island and she lost almost everything. From then on she wore the clothes of a Turkish man. Approximate point.",
+    "es": "El barco naufragó cerca de la isla y ella perdió casi todo. Desde entonces usó ropa de hombre turco. Punto aproximado.",
+    "fr": "Son navire fit naufrage près de l’île et elle perdit presque tout. Elle porta dès lors des habits d’homme turc. Point approximatif."
+   }
+  },
+  {
+   "lon": 31.24,
+   "lat": 30.04,
+   "nome": {
+    "pt": "Cairo",
+    "en": "Cairo",
+    "es": "El Cairo",
+    "fr": "Le Caire"
+   },
+   "data": {
+    "pt": "1812",
+    "en": "1812",
+    "es": "1812",
+    "fr": "1812"
+   },
+   "texto": {
+    "pt": "Chegou ao Egito depois do naufrágio.",
+    "en": "She reached Egypt after the shipwreck.",
+    "es": "Llegó a Egipto después del naufragio.",
+    "fr": "Elle gagna l’Égypte après le naufrage."
+   }
+  },
+  {
+   "lon": 36.29,
+   "lat": 33.51,
+   "nome": {
+    "pt": "Damasco",
+    "en": "Damascus",
+    "es": "Damasco",
+    "fr": "Damas"
+   },
+   "data": {
+    "pt": "1812",
+    "en": "1812",
+    "es": "1812",
+    "fr": "1812"
+   },
+   "texto": {
+    "pt": "Entrou na cidade a cavalo e sem véu.",
+    "en": "She rode into the city on horseback and unveiled.",
+    "es": "Entró en la ciudad a caballo y sin velo.",
+    "fr": "Elle entra dans la ville à cheval et sans voile."
+   }
+  },
+  {
+   "lon": 38.27,
+   "lat": 34.55,
+   "nome": {
+    "pt": "Palmira",
+    "en": "Palmyra",
+    "es": "Palmira",
+    "fr": "Palmyre"
+   },
+   "data": {
+    "pt": "Março de 1813",
+    "en": "March 1813",
+    "es": "Marzo de 1813",
+    "fr": "Mars 1813"
+   },
+   "texto": {
+    "pt": "Foi guiada por Nasar, sob a proteção paga dos anaza. O povo a recebeu com tambores e bandeiras.",
+    "en": "Nasar guided her, under the paid protection of the Anaza. The townspeople met her with drums and flags.",
+    "es": "La guió Nasar, bajo la protección pagada de los anaza. La gente la recibió con tambores y banderas.",
+    "fr": "Nasar la guida, sous la protection payée des Anaza. Les habitants l’accueillirent avec tambours et drapeaux."
+   }
+  },
+  {
+   "lon": 34.55,
+   "lat": 31.66,
+   "nome": {
+    "pt": "Ascalon",
+    "en": "Ashkelon",
+    "es": "Ascalón",
+    "fr": "Ascalon"
+   },
+   "data": {
+    "pt": "Abril de 1815",
+    "en": "April 1815",
+    "es": "Abril de 1815",
+    "fr": "Avril 1815"
+   },
+   "texto": {
+    "pt": "Procurou ouro com uns cem trabalhadores por dia, sem pagamento. Mandou quebrar a estátua que apareceu.",
+    "en": "She looked for gold with some hundred workers a day, all unpaid. She had the statue they found broken up.",
+    "es": "Buscó oro con unos cien trabajadores al día, sin pago. Mandó romper la estatua que apareció.",
+    "fr": "Elle chercha de l’or avec une centaine d’ouvriers par jour, sans paie. Elle fit briser la statue mise au jour."
+   }
+  },
+  {
+   "lon": 35.45,
+   "lat": 33.57,
+   "nome": {
+    "pt": "Joun",
+    "en": "Joun",
+    "es": "Joun",
+    "fr": "Joun"
+   },
+   "data": {
+    "pt": "Até 1839",
+    "en": "Until 1839",
+    "es": "Hasta 1839",
+    "fr": "Jusqu’en 1839"
+   },
+   "texto": {
+    "pt": "A casa foi abrigo de muitos refugiados. Morreu aqui em 23 de junho de 1839, endividada.",
+    "en": "Her house sheltered many refugees. She died here on 23 June 1839, in debt.",
+    "es": "Su casa fue refugio de mucha gente. Murió aquí el 23 de junio de 1839, endeudada.",
+    "fr": "Sa maison abrita de nombreux réfugiés. Elle mourut ici le 23 juin 1839, endettée."
    }
   }
  ],
@@ -20011,6 +20679,362 @@
     "en": "End of the journey, on the Santo Amaro reservoir, now Guarapiranga.",
     "es": "Fin del viaje, en el embalse de Santo Amaro, hoy Guarapiranga.",
     "fr": "Fin du voyage, sur le lac de barrage de Santo Amaro, aujourd’hui Guarapiranga."
+   }
+  }
+ ],
+ "johann-baptist-von-spix": [
+  {
+   "lon": -43.19,
+   "lat": -22.91,
+   "nome": {
+    "pt": "Rio de Janeiro",
+    "en": "Rio de Janeiro",
+    "es": "Río de Janeiro",
+    "fr": "Rio de Janeiro"
+   },
+   "data": {
+    "pt": "15 de julho de 1817",
+    "en": "15 July 1817",
+    "es": "15 de julio de 1817",
+    "fr": "15 juillet 1817"
+   },
+   "texto": {
+    "pt": "Chegou com Martius, no tempo do casamento da arquiduquesa Leopoldina com dom Pedro.",
+    "en": "He arrived with Martius, at the time of Archduchess Leopoldina’s marriage to Dom Pedro.",
+    "es": "Llegó con Martius, en tiempos de la boda de la archiduquesa Leopoldina con don Pedro.",
+    "fr": "Il y arriva avec Martius, au temps du mariage de l’archiduchesse Léopoldine avec dom Pedro."
+   }
+  },
+  {
+   "lon": -43.5,
+   "lat": -20.39,
+   "nome": {
+    "pt": "Ouro Preto",
+    "en": "Ouro Preto",
+    "es": "Ouro Preto",
+    "fr": "Ouro Preto"
+   },
+   "data": {
+    "pt": "Entre 1817 e 1818",
+    "en": "Between 1817 and 1818",
+    "es": "Entre 1817 y 1818",
+    "fr": "Entre 1817 et 1818"
+   },
+   "texto": {
+    "pt": "Os dois passaram pelas minas a caminho do rio São Francisco.",
+    "en": "The two men went through the mines on the way to the São Francisco River.",
+    "es": "Los dos pasaron por las minas camino del río São Francisco.",
+    "fr": "Les deux hommes traversèrent les mines en allant vers le São Francisco."
+   }
+  },
+  {
+   "lon": -38.51,
+   "lat": -12.97,
+   "nome": {
+    "pt": "Salvador",
+    "en": "Salvador",
+    "es": "Salvador",
+    "fr": "Salvador"
+   },
+   "data": {
+    "pt": "Novembro de 1818",
+    "en": "November 1818",
+    "es": "Noviembre de 1818",
+    "fr": "Novembre 1818"
+   },
+   "texto": {
+    "pt": "Daqui cruzaram a caatinga, o Piauí e o Maranhão, com sede e febre.",
+    "en": "From here they crossed the caatinga, Piauí and Maranhão, suffering thirst and fever.",
+    "es": "De aquí cruzaron la caatinga, Piauí y Maranhão, con sed y fiebre.",
+    "fr": "D’ici, ils traversèrent la caatinga, le Piauí et le Maranhão, dans la soif et la fièvre."
+   }
+  },
+  {
+   "lon": -40.5,
+   "lat": -9.42,
+   "nome": {
+    "pt": "Juazeiro",
+    "en": "Juazeiro",
+    "es": "Juazeiro",
+    "fr": "Juazeiro"
+   },
+   "data": {
+    "pt": "Abril de 1819",
+    "en": "April 1819",
+    "es": "Abril de 1819",
+    "fr": "Avril 1819"
+   },
+   "texto": {
+    "pt": "Perto daqui colheu a ararinha-azul. Pensou que fosse uma arara já conhecida.",
+    "en": "Near here he collected the little blue macaw now named after him. He took it for a macaw already known.",
+    "es": "Cerca de aquí recogió el guacamayo azul que hoy lleva su nombre. Creyó que era uno ya conocido.",
+    "fr": "Près d’ici, il recueillit le petit ara bleu qui porte aujourd’hui son nom. Il crut à un ara déjà connu."
+   }
+  },
+  {
+   "lon": -48.5,
+   "lat": -1.46,
+   "nome": {
+    "pt": "Belém",
+    "en": "Belém",
+    "es": "Belém",
+    "fr": "Belém"
+   },
+   "data": {
+    "pt": "Junho de 1820",
+    "en": "June 1820",
+    "es": "Junio de 1820",
+    "fr": "Juin 1820"
+   },
+   "texto": {
+    "pt": "Embarcou para a Europa com Martius e quatro crianças e jovens indígenas. Dois morreram no mar.",
+    "en": "He sailed for Europe with Martius and four Indigenous children and young people. Two died at sea.",
+    "es": "Embarcó hacia Europa con Martius y cuatro niños y jóvenes indígenas. Dos murieron en el mar.",
+    "fr": "Il embarqua pour l’Europe avec Martius et quatre enfants et jeunes autochtones. Deux moururent en mer."
+   }
+  },
+  {
+   "lon": -60.02,
+   "lat": -3.12,
+   "nome": {
+    "pt": "Manaus",
+    "en": "Manaus",
+    "es": "Manaos",
+    "fr": "Manaus"
+   },
+   "data": {
+    "pt": "1819",
+    "en": "1819",
+    "es": "1819",
+    "fr": "1819"
+   },
+   "texto": {
+    "pt": "Passou pelo vilarejo que então se chamava Barra do Rio Negro. Depois explorou o rio Negro até Barcelos.",
+    "en": "He passed through the village then called Barra do Rio Negro. Later he explored the Rio Negro as far as Barcelos.",
+    "es": "Pasó por la aldea que entonces se llamaba Barra do Rio Negro. Después exploró el río Negro hasta Barcelos.",
+    "fr": "Il passa par le village alors appelé Barra do Rio Negro. Plus tard, il explora le rio Negro jusqu’à Barcelos."
+   }
+  },
+  {
+   "lon": -69.94,
+   "lat": -4.25,
+   "nome": {
+    "pt": "Tabatinga",
+    "en": "Tabatinga",
+    "es": "Tabatinga",
+    "fr": "Tabatinga"
+   },
+   "data": {
+    "pt": "9 de janeiro de 1820",
+    "en": "9 January 1820",
+    "es": "9 de enero de 1820",
+    "fr": "9 janvier 1820"
+   },
+   "texto": {
+    "pt": "Chegou à fronteira do Peru, subindo o Solimões sem Martius. Os barcos eram remados por indígenas.",
+    "en": "He reached the border of Peru, going up the Solimões without Martius. Indigenous people rowed the boats.",
+    "es": "Llegó a la frontera del Perú, remontando el Solimões sin Martius. Los indígenas remaban los barcos.",
+    "fr": "Il atteignit la frontière du Pérou en remontant le Solimões sans Martius. Des autochtones ramaient."
+   }
+  }
+ ],
+ "johann-ludwig-burckhardt": [
+  {
+   "lon": 37.16,
+   "lat": 36.2,
+   "nome": {
+    "pt": "Alepo",
+    "en": "Aleppo",
+    "es": "Alepo",
+    "fr": "Alep"
+   },
+   "data": {
+    "pt": "1809–1812",
+    "en": "1809–1812",
+    "es": "1809–1812",
+    "fr": "1809–1812"
+   },
+   "texto": {
+    "pt": "Passou aqui a maior parte de dois anos, aprendendo árabe com o nome de Ibrahim.",
+    "en": "He spent most of two years here, learning Arabic under the name of Ibrahim.",
+    "es": "Pasó aquí la mayor parte de dos años, aprendiendo árabe con el nombre de Ibrahim.",
+    "fr": "Il passa ici la plus grande partie de deux ans à apprendre l’arabe, sous le nom d’Ibrahim."
+   }
+  },
+  {
+   "lon": 38.27,
+   "lat": 34.55,
+   "nome": {
+    "pt": "Palmira",
+    "en": "Palmyra",
+    "es": "Palmira",
+    "fr": "Palmyre"
+   },
+   "data": {
+    "pt": "1810",
+    "en": "1810",
+    "es": "1810",
+    "fr": "1810"
+   },
+   "texto": {
+    "pt": "Visitou as ruínas numa das viagens pelo deserto.",
+    "en": "He visited the ruins on one of his desert journeys.",
+    "es": "Visitó las ruinas en uno de sus viajes por el desierto.",
+    "fr": "Il visita les ruines lors d’un de ses voyages dans le désert."
+   }
+  },
+  {
+   "lon": 35.44,
+   "lat": 30.33,
+   "nome": {
+    "pt": "Petra",
+    "en": "Petra",
+    "es": "Petra",
+    "fr": "Pétra"
+   },
+   "data": {
+    "pt": "22 de agosto de 1812",
+    "en": "22 August 1812",
+    "es": "22 de agosto de 1812",
+    "fr": "22 août 1812"
+   },
+   "texto": {
+    "pt": "Disse que ia sacrificar uma cabra no túmulo de Aarão. Um guia de Eldji, sem nome no livro, o levou entre os paredões.",
+    "en": "He said he was going to sacrifice a goat at Aaron’s tomb. A guide from Eldji, unnamed in his book, led him between the cliffs.",
+    "es": "Dijo que iba a sacrificar una cabra en la tumba de Aarón. Un guía de Eldji, sin nombre en el libro, lo llevó entre los paredones.",
+    "fr": "Il dit qu’il allait sacrifier une chèvre au tombeau d’Aaron. Un guide d’Eldji, sans nom dans son livre, le mena entre les parois."
+   }
+  },
+  {
+   "lon": 31.24,
+   "lat": 30.04,
+   "nome": {
+    "pt": "Cairo",
+    "en": "Cairo",
+    "es": "El Cairo",
+    "fr": "Le Caire"
+   },
+   "data": {
+    "pt": "1812–1817",
+    "en": "1812–1817",
+    "es": "1812–1817",
+    "fr": "1812–1817"
+   },
+   "texto": {
+    "pt": "Esperou aqui a caravana para o Níger, que não saía. Morreu na noite de 15 de outubro de 1817, aos 32 anos.",
+    "en": "Here he waited for the caravan to the Niger, which never left. He died on the night of 15 October 1817, aged 32.",
+    "es": "Aquí esperó la caravana hacia el Níger, que no salía. Murió la noche del 15 de octubre de 1817, a los 32 años.",
+    "fr": "Il attendit ici la caravane du Niger, qui ne partait pas. Il mourut dans la nuit du 15 octobre 1817, à 32 ans."
+   }
+  },
+  {
+   "lon": 31.63,
+   "lat": 22.34,
+   "nome": {
+    "pt": "Abu Simbel",
+    "en": "Abu Simbel",
+    "es": "Abu Simbel",
+    "fr": "Abou Simbel"
+   },
+   "data": {
+    "pt": "22 de março de 1813",
+    "en": "22 March 1813",
+    "es": "22 de marzo de 1813",
+    "fr": "22 mars 1813"
+   },
+   "texto": {
+    "pt": "Ia embora quando viu quatro estátuas enormes quase sumidas na areia. Não conseguiu entrar.",
+    "en": "He was leaving when he saw four huge statues almost lost in the sand. He could not get in.",
+    "es": "Ya se iba cuando vio cuatro estatuas enormes casi perdidas en la arena. No pudo entrar.",
+    "fr": "Il allait partir quand il vit quatre statues énormes presque perdues dans le sable. Il ne put entrer."
+   }
+  },
+  {
+   "lon": 33.43,
+   "lat": 16.69,
+   "nome": {
+    "pt": "Shendi",
+    "en": "Shendi",
+    "es": "Shendi",
+    "fr": "Shendi"
+   },
+   "data": {
+    "pt": "1814",
+    "en": "1814",
+    "es": "1814",
+    "fr": "1814"
+   },
+   "texto": {
+    "pt": "Num grande mercado de escravizados, comprou um menino de cerca de 14 anos. Não diz o nome dele no livro.",
+    "en": "At a great slave market he bought a boy of about 14. His book does not give the boy’s name.",
+    "es": "En un gran mercado de esclavizados compró a un muchacho de unos 14 años. En el libro no dice su nombre.",
+    "fr": "Sur un grand marché aux esclaves, il acheta un garçon d’environ 14 ans. Son livre ne donne pas son nom."
+   }
+  },
+  {
+   "lon": 37.33,
+   "lat": 19.11,
+   "nome": {
+    "pt": "Suakin",
+    "en": "Suakin",
+    "es": "Suakin",
+    "fr": "Souakin"
+   },
+   "data": {
+    "pt": "1814",
+    "en": "1814",
+    "es": "1814",
+    "fr": "1814"
+   },
+   "texto": {
+    "pt": "Chegou ao mar Vermelho com o menino e seguiu para Jidá, onde o vendeu.",
+    "en": "He reached the Red Sea with the boy and went on to Jeddah, where he sold him.",
+    "es": "Llegó al mar Rojo con el muchacho y siguió a Yeda, donde lo vendió.",
+    "fr": "Il atteignit la mer Rouge avec le garçon et gagna Djeddah, où il le vendit."
+   }
+  },
+  {
+   "lon": 39.83,
+   "lat": 21.42,
+   "nome": {
+    "pt": "Meca",
+    "en": "Mecca",
+    "es": "La Meca",
+    "fr": "La Mecque"
+   },
+   "data": {
+    "pt": "Fim de 1814",
+    "en": "Late 1814",
+    "es": "Finales de 1814",
+    "fr": "Fin 1814"
+   },
+   "texto": {
+    "pt": "Fez a peregrinação entre dezenas de milhares de fiéis e recebeu um certificado em nome de Ibrahim.",
+    "en": "He made the pilgrimage among tens of thousands of the faithful and received a certificate in the name of Ibrahim.",
+    "es": "Hizo la peregrinación entre decenas de miles de fieles y recibió un certificado a nombre de Ibrahim.",
+    "fr": "Il fit le pèlerinage parmi des dizaines de milliers de fidèles et reçut un certificat au nom d’Ibrahim."
+   }
+  },
+  {
+   "lon": 39.61,
+   "lat": 24.47,
+   "nome": {
+    "pt": "Medina",
+    "en": "Medina",
+    "es": "Medina",
+    "fr": "Médine"
+   },
+   "data": {
+    "pt": "1815",
+    "en": "1815",
+    "es": "1815",
+    "fr": "1815"
+   },
+   "texto": {
+    "pt": "Passou meses de cama, com febre.",
+    "en": "He spent months in bed with fever.",
+    "es": "Pasó meses en cama, con fiebre.",
+    "fr": "Il resta des mois alité, fiévreux."
    }
   }
  ],
@@ -23830,6 +24854,118 @@
    }
   }
  ],
+ "ludwig-leichhardt": [
+  {
+   "lon": 151.21,
+   "lat": -33.87,
+   "nome": {
+    "pt": "Sydney",
+    "en": "Sydney",
+    "es": "Sídney",
+    "fr": "Sydney"
+   },
+   "data": {
+    "pt": "14 de fevereiro de 1842",
+    "en": "14 February 1842",
+    "es": "14 de febrero de 1842",
+    "fr": "14 février 1842"
+   },
+   "texto": {
+    "pt": "Chegou querendo conhecer o interior. Todos o chamavam de doutor, embora ele não tivesse diploma.",
+    "en": "He arrived eager to see the interior. Everyone called him doctor, although he had no degree.",
+    "es": "Llegó con ganas de conocer el interior. Todos lo llamaban doctor, aunque no tenía título.",
+    "fr": "Il arriva, désireux de connaître l’intérieur. Tous l’appelaient docteur, bien qu’il n’eût aucun diplôme."
+   }
+  },
+  {
+   "lon": 151.23,
+   "lat": -26.96,
+   "nome": {
+    "pt": "Jimbour",
+    "en": "Jimbour",
+    "es": "Jimbour",
+    "fr": "Jimbour"
+   },
+   "data": {
+    "pt": "1º de outubro de 1844",
+    "en": "1 October 1844",
+    "es": "1 de octubre de 1844",
+    "fr": "1er octobre 1844"
+   },
+   "texto": {
+    "pt": "Saiu da fazenda com nove companheiros, 17 cavalos e 16 bois. Harry Brown e Charley Fisher iam à frente e achavam água.",
+    "en": "He left the station with nine companions, 17 horses and 16 bullocks. Harry Brown and Charley Fisher went ahead and found water.",
+    "es": "Salió de la finca con nueve compañeros, 17 caballos y 16 reses. Harry Brown y Charley Fisher iban delante y hallaban agua.",
+    "fr": "Il quitta le domaine avec neuf compagnons, 17 chevaux et 16 bovins. Harry Brown et Charley Fisher allaient devant et trouvaient l’eau."
+   }
+  },
+  {
+   "lon": 141.8,
+   "lat": -15.9,
+   "nome": {
+    "pt": "Perto do rio Nassau",
+    "en": "Near the Nassau River",
+    "es": "Cerca del río Nassau",
+    "fr": "Près de la rivière Nassau"
+   },
+   "data": {
+    "pt": "28 de junho de 1845",
+    "en": "28 June 1845",
+    "es": "28 de junio de 1845",
+    "fr": "28 juin 1845"
+   },
+   "texto": {
+    "pt": "Moradores atacaram o acampamento à noite. John Gilbert morreu, e também um dos atacantes. Ponto aproximado.",
+    "en": "Local people attacked the camp at night. John Gilbert was killed, and so was one of the attackers. Approximate point.",
+    "es": "Habitantes de la región atacaron el campamento de noche. Murieron John Gilbert y uno de los atacantes. Punto aproximado.",
+    "fr": "Des habitants attaquèrent le camp la nuit. John Gilbert mourut, ainsi que l’un des assaillants. Point approximatif."
+   }
+  },
+  {
+   "lon": 132.15,
+   "lat": -11.36,
+   "nome": {
+    "pt": "Port Essington",
+    "en": "Port Essington",
+    "es": "Port Essington",
+    "fr": "Port Essington"
+   },
+   "data": {
+    "pt": "17 de dezembro de 1845",
+    "en": "17 December 1845",
+    "es": "17 de diciembre de 1845",
+    "fr": "17 décembre 1845"
+   },
+   "texto": {
+    "pt": "Chegou quando em Sydney já o davam por morto. Antes, moradores aborígenes deram comida ao grupo e mostraram o caminho.",
+    "en": "He arrived when Sydney had given him up for dead. Before that, Aboriginal people had fed the party and shown it the way.",
+    "es": "Llegó cuando en Sídney ya lo daban por muerto. Antes, los aborígenes dieron comida al grupo y le mostraron el camino.",
+    "fr": "Il arriva alors qu’à Sydney on le croyait mort. Auparavant, des Aborigènes avaient nourri le groupe et montré le chemin."
+   }
+  },
+  {
+   "lon": 148.6,
+   "lat": -26.6,
+   "nome": {
+    "pt": "Mount Abundance",
+    "en": "Mount Abundance",
+    "es": "Mount Abundance",
+    "fr": "Mount Abundance"
+   },
+   "data": {
+    "pt": "4 de abril de 1848",
+    "en": "4 April 1848",
+    "es": "4 de abril de 1848",
+    "fr": "4 avril 1848"
+   },
+   "texto": {
+    "pt": "Escreveu daqui a última carta conhecida. Depois, ninguém mais viu o grupo.",
+    "en": "His last known letter was written here. After that, no one saw the party again.",
+    "es": "Desde aquí escribió la última carta conocida. Después, nadie volvió a ver al grupo.",
+    "fr": "Il écrivit d’ici sa dernière lettre connue. Ensuite, personne ne revit le groupe."
+   }
+  }
+ ],
  "luigi-balugani": [
   {
    "lon": 12.5,
@@ -24859,6 +25995,162 @@
     "en": "Return to Earth on Soyuz TMA-7, in the steppes of Kazakhstan, after about ten days in space.",
     "es": "Regreso a la Tierra en la Soyuz TMA-7, en las estepas de Kazajistán, tras unos diez días en el espacio.",
     "fr": "Retour sur Terre à bord du Soyouz TMA-7, dans les steppes du Kazakhstan, après une dizaine de jours dans l’espace."
+   }
+  }
+ ],
+ "maria-graham": [
+  {
+   "lon": 72.83,
+   "lat": 18.95,
+   "nome": {
+    "pt": "Bombaim",
+    "en": "Bombay",
+    "es": "Bombay",
+    "fr": "Bombay"
+   },
+   "data": {
+    "pt": "1809",
+    "en": "1809",
+    "es": "1809",
+    "fr": "1809"
+   },
+   "texto": {
+    "pt": "Chegou com o pai e, em dezembro, casou com Thomas Graham. Da Índia saiu o primeiro diário.",
+    "en": "She arrived with her father and, in December, married Thomas Graham. Her first journal came out of India.",
+    "es": "Llegó con su padre y, en diciembre, se casó con Thomas Graham. De la India salió su primer diario.",
+    "fr": "Elle y arriva avec son père et, en décembre, épousa Thomas Graham. De l’Inde naquit son premier journal."
+   }
+  },
+  {
+   "lon": 12.5,
+   "lat": 41.9,
+   "nome": {
+    "pt": "Roma",
+    "en": "Rome",
+    "es": "Roma",
+    "fr": "Rome"
+   },
+   "data": {
+    "pt": "1819",
+    "en": "1819",
+    "es": "1819",
+    "fr": "1819"
+   },
+   "texto": {
+    "pt": "Passou meses nas montanhas perto da cidade. Daí saiu outro livro.",
+    "en": "She spent months in the mountains near the city. Another book came out of it.",
+    "es": "Pasó meses en las montañas cercanas a la ciudad. De ahí salió otro libro.",
+    "fr": "Elle passa des mois dans les montagnes proches de la ville. Un autre livre en sortit."
+   }
+  },
+  {
+   "lon": -34.87,
+   "lat": -8.05,
+   "nome": {
+    "pt": "Recife",
+    "en": "Recife",
+    "es": "Recife",
+    "fr": "Recife"
+   },
+   "data": {
+    "pt": "Setembro de 1821",
+    "en": "September 1821",
+    "es": "Septiembre de 1821",
+    "fr": "Septembre 1821"
+   },
+   "texto": {
+    "pt": "Achou a cidade cercada. Saiu a cavalo e visitou o acampamento dos patriotas.",
+    "en": "She found the city under siege. She rode out and visited the patriots’ camp.",
+    "es": "Encontró la ciudad sitiada. Salió a caballo y visitó el campamento de los patriotas.",
+    "fr": "Elle trouva la ville assiégée. Elle sortit à cheval et visita le camp des patriotes."
+   }
+  },
+  {
+   "lon": -38.51,
+   "lat": -12.97,
+   "nome": {
+    "pt": "Salvador",
+    "en": "Salvador",
+    "es": "Salvador",
+    "fr": "Salvador"
+   },
+   "data": {
+    "pt": "Outubro de 1821",
+    "en": "October 1821",
+    "es": "Octubre de 1821",
+    "fr": "Octobre 1821"
+   },
+   "texto": {
+    "pt": "Viu o mercado de escravizados e fez contas: num só ano, 76 navios negreiros tinham saído dali.",
+    "en": "She saw the slave market and did the sums: in a single year, 76 slave ships had sailed from here.",
+    "es": "Vio el mercado de esclavizados e hizo cuentas: en un solo año habían salido de allí 76 barcos negreros.",
+    "fr": "Elle vit le marché aux esclaves et fit ses comptes : en une seule année, 76 navires négriers en étaient partis."
+   }
+  },
+  {
+   "lon": -71.62,
+   "lat": -33.04,
+   "nome": {
+    "pt": "Valparaíso",
+    "en": "Valparaíso",
+    "es": "Valparaíso",
+    "fr": "Valparaíso"
+   },
+   "data": {
+    "pt": "1822",
+    "en": "1822",
+    "es": "1822",
+    "fr": "1822"
+   },
+   "texto": {
+    "pt": "Chegou viúva e alugou uma casinha no Almendral. Em 19 de novembro, viu o terremoto em Quintero, ao norte daqui.",
+    "en": "She arrived a widow and rented a small house in the Almendral. On 19 November she lived through the earthquake at Quintero, to the north.",
+    "es": "Llegó viuda y alquiló una casita en el Almendral. El 19 de noviembre vivió el terremoto en Quintero, al norte de aquí.",
+    "fr": "Elle y arriva veuve et loua une petite maison à l’Almendral. Le 19 novembre, elle vécut le séisme à Quintero, au nord d’ici."
+   }
+  },
+  {
+   "lon": -43.19,
+   "lat": -22.91,
+   "nome": {
+    "pt": "Rio de Janeiro",
+    "en": "Rio de Janeiro",
+    "es": "Río de Janeiro",
+    "fr": "Rio de Janeiro"
+   },
+   "data": {
+    "pt": "1821–1825",
+    "en": "1821–1825",
+    "es": "1821–1825",
+    "fr": "1821–1825"
+   },
+   "texto": {
+    "pt": "Recebeu a visita de Maria Quitéria e foi professora da princesa por poucas semanas. Colheu plantas até o alto do Corcovado.",
+    "en": "Maria Quitéria came to see her, and for a few weeks she taught the princess. She collected plants up to the top of Corcovado.",
+    "es": "Recibió la visita de Maria Quitéria y fue profesora de la princesa unas semanas. Recogió plantas hasta lo alto del Corcovado.",
+    "fr": "Elle reçut la visite de Maria Quitéria et fut quelques semaines professeure de la princesse. Elle récolta des plantes jusqu’au sommet du Corcovado."
+   }
+  },
+  {
+   "lon": -0.19,
+   "lat": 51.51,
+   "nome": {
+    "pt": "Londres",
+    "en": "London",
+    "es": "Londres",
+    "fr": "Londres"
+   },
+   "data": {
+    "pt": "1842",
+    "en": "1842",
+    "es": "1842",
+    "fr": "1842"
+   },
+   "texto": {
+    "pt": "Morreu aqui. Uma doença a tinha deixado inválida desde 1831, mas ela seguiu escrevendo.",
+    "en": "She died here. Illness had left her an invalid since 1831, but she went on writing.",
+    "es": "Murió aquí. Una enfermedad la había dejado inválida desde 1831, pero siguió escribiendo.",
+    "fr": "Elle mourut ici. Une maladie l’avait rendue invalide depuis 1831, mais elle continua d’écrire."
    }
   }
  ],
@@ -30256,6 +31548,30 @@
    }
   }
  ],
+ "pytheas": [
+  {
+   "lon": 5.37,
+   "lat": 43.3,
+   "nome": {
+    "pt": "Massália (Marselha)",
+    "en": "Massalia (Marseille)",
+    "es": "Masalia (Marsella)",
+    "fr": "Massalia (Marseille)"
+   },
+   "data": {
+    "pt": "Século 4 a.C.",
+    "en": "4th century BC",
+    "es": "Siglo 4 a. C.",
+    "fr": "4e siècle av. J.-C."
+   },
+   "texto": {
+    "pt": "A cidade dele. Mediu aqui a sombra do Sol no solstício. A conta dá uns 43 graus, quase o valor de hoje.",
+    "en": "His home city. Here he measured the Sun’s shadow at the solstice. It works out at about 43 degrees, almost today’s value.",
+    "es": "Su ciudad. Aquí midió la sombra del Sol en el solsticio. La cuenta da unos 43 grados, casi el valor de hoy.",
+    "fr": "Sa ville. Il y mesura l’ombre du Soleil au solstice. Le calcul donne environ 43 degrés, presque la valeur actuelle."
+   }
+  }
+ ],
  "rabban-bar-sauma": [
   {
    "lon": 79.9,
@@ -30569,6 +31885,162 @@
     "en": "His 14th and last eight-thousander, on 16 October 1986: the first person to climb them all.",
     "es": "Su 14.º y último ochomil, el 16 de octubre de 1986: el primero en subirlos todos.",
     "fr": "Son 14e et dernier huit-mille, le 16 octobre 1986 : le premier à les gravir tous."
+   }
+  }
+ ],
+ "rene-caillie": [
+  {
+   "lon": -14.3,
+   "lat": 10.93,
+   "nome": {
+    "pt": "Kakondy, perto de Boké",
+    "en": "Kakondy, near Boké",
+    "es": "Kakondy, cerca de Boké",
+    "fr": "Kakondy, près de Boké"
+   },
+   "data": {
+    "pt": "19 de abril de 1827",
+    "en": "19 April 1827",
+    "es": "19 de abril de 1827",
+    "fr": "19 avril 1827"
+   },
+   "texto": {
+    "pt": "Saiu a pé com mercadores mandingas. Dizia ser Abdallahi, um egípcio que voltava para casa.",
+    "en": "He set out on foot with Mandinka merchants. He said he was Abdallahi, an Egyptian on his way home.",
+    "es": "Salió a pie con mercaderes mandingas. Decía ser Abdallahi, un egipcio que volvía a casa.",
+    "fr": "Il partit à pied avec des marchands mandingues. Il disait être Abdallahi, un Égyptien qui rentrait chez lui."
+   }
+  },
+  {
+   "lon": -7.32,
+   "lat": 9.55,
+   "nome": {
+    "pt": "Tiémé",
+    "en": "Tiémé",
+    "es": "Tiémé",
+    "fr": "Tiémé"
+   },
+   "data": {
+    "pt": "Desde 3 de agosto de 1827",
+    "en": "From 3 August 1827",
+    "es": "Desde el 3 de agosto de 1827",
+    "fr": "À partir du 3 août 1827"
+   },
+   "texto": {
+    "pt": "Ficou cinco meses, com escorbuto. Foi salvo pela mãe de Baba, o dono da casa, e por outra mulher que entendia de remédios.",
+    "en": "He stayed five months, with scurvy. He was saved by the mother of Baba, his host, and by another woman who knew about remedies.",
+    "es": "Se quedó cinco meses, con escorbuto. Lo salvaron la madre de Baba, el dueño de la casa, y otra mujer que entendía de remedios.",
+    "fr": "Il y resta cinq mois, malade du scorbut. Il fut sauvé par la mère de Baba, son hôte, et par une autre femme qui connaissait les remèdes."
+   }
+  },
+  {
+   "lon": -4.55,
+   "lat": 13.91,
+   "nome": {
+    "pt": "Djenné",
+    "en": "Djenné",
+    "es": "Djenné",
+    "fr": "Djenné"
+   },
+   "data": {
+    "pt": "Março de 1828",
+    "en": "March 1828",
+    "es": "Marzo de 1828",
+    "fr": "Mars 1828"
+   },
+   "texto": {
+    "pt": "Dali desceu o Níger num barco que levava também pessoas escravizadas, com os pés feridos pelas correntes.",
+    "en": "From here he went down the Niger in a boat that also carried enslaved people, their feet wounded by chains.",
+    "es": "De allí bajó el Níger en un barco que llevaba también a personas esclavizadas, con los pies heridos por las cadenas.",
+    "fr": "De là, il descendit le Niger sur un bateau qui transportait aussi des personnes réduites en esclavage, les pieds blessés par les chaînes."
+   }
+  },
+  {
+   "lon": -3.0,
+   "lat": 16.77,
+   "nome": {
+    "pt": "Tombuctu",
+    "en": "Timbuktu",
+    "es": "Tombuctú",
+    "fr": "Tombouctou"
+   },
+   "data": {
+    "pt": "20 de abril a 4 de maio de 1828",
+    "en": "20 April to 4 May 1828",
+    "es": "Del 20 de abril al 4 de mayo de 1828",
+    "fr": "Du 20 avril au 4 mai 1828"
+   },
+   "texto": {
+    "pt": "Ficou na casa de Sidi Abdallahi Chebir. Desenhou a grande mesquita com o papel escondido sob a roupa.",
+    "en": "He stayed in the house of Sidi Abdallahi Chebir. He drew the great mosque with the paper hidden under his clothes.",
+    "es": "Se alojó en casa de Sidi Abdallahi Chebir. Dibujó la gran mezquita con el papel escondido bajo la ropa.",
+    "fr": "Il logea chez Sidi Abdallahi Chebir. Il dessina la grande mosquée, le papier caché sous ses vêtements."
+   }
+  },
+  {
+   "lon": -3.53,
+   "lat": 18.9,
+   "nome": {
+    "pt": "Araouane",
+    "en": "Araouane",
+    "es": "Araouane",
+    "fr": "Araouane"
+   },
+   "data": {
+    "pt": "Maio de 1828",
+    "en": "May 1828",
+    "es": "Mayo de 1828",
+    "fr": "Mai 1828"
+   },
+   "texto": {
+    "pt": "A caravana cresceu para 1.400 camelos e 400 homens. Quem mais sofreu de sede foram as crianças escravizadas.",
+    "en": "The caravan grew to 1,400 camels and 400 men. Those who suffered most from thirst were the enslaved children.",
+    "es": "La caravana creció hasta 1.400 camellos y 400 hombres. Quienes más sufrieron la sed fueron los niños esclavizados.",
+    "fr": "La caravane grossit jusqu’à 1 400 chameaux et 400 hommes. Ceux qui souffrirent le plus de la soif furent les enfants esclaves."
+   }
+  },
+  {
+   "lon": -5.0,
+   "lat": 34.03,
+   "nome": {
+    "pt": "Fez",
+    "en": "Fez",
+    "es": "Fez",
+    "fr": "Fès"
+   },
+   "data": {
+    "pt": "12 de agosto de 1828",
+    "en": "12 August 1828",
+    "es": "12 de agosto de 1828",
+    "fr": "12 août 1828"
+   },
+   "texto": {
+    "pt": "Chegou depois de atravessar o Saara.",
+    "en": "He arrived after crossing the Sahara.",
+    "es": "Llegó después de cruzar el Sáhara.",
+    "fr": "Il y arriva après avoir traversé le Sahara."
+   }
+  },
+  {
+   "lon": -5.81,
+   "lat": 35.76,
+   "nome": {
+    "pt": "Tânger",
+    "en": "Tangier",
+    "es": "Tánger",
+    "fr": "Tanger"
+   },
+   "data": {
+    "pt": "7 de setembro de 1828",
+    "en": "7 September 1828",
+    "es": "7 de septiembre de 1828",
+    "fr": "7 septembre 1828"
+   },
+   "texto": {
+    "pt": "Chegou à noite, em farrapos. O vice-cônsul francês, Delaporte, o escondeu em casa e cuidou dele.",
+    "en": "He arrived at night, in rags. The French vice-consul, Delaporte, hid him at home and took care of him.",
+    "es": "Llegó de noche, en harapos. El vicecónsul francés, Delaporte, lo escondió en su casa y lo cuidó.",
+    "fr": "Il arriva la nuit, en haillons. Le vice-consul français, Delaporte, le cacha chez lui et le soigna."
    }
   }
  ],

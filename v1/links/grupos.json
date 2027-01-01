@@ -1,6 +1,9 @@
 {
  "_leia": "Grupos e casais (regra de ouro do Alberto 04/12/2026): cada membro citado, junto ou separado, leva ao mesmo destino. Lido pelo xclinks1 1.0.3 e somado à tabela #xc-var de /dados-lugares. Mudar aqui = só push (sem mexer no Webflow). 18/12/2026 (WAS Inicial 21): os perfis conjuntos antigos foram separados; os nomes da equipe de Stuck (1913) levam a /explorers/hudson-stuck e a expressão \"Lewis e Clark\" a /explorers/meriwether-lewis (antes iam para harper-and-stuck e lewis-and-clark, pela tabela #xc-var de /dados-lugares). 19/12/2026 (WAS Inicial 26): \"Susi e Chuma\" leva a /explorers/james-chuma e \"Nain Singh e Kintup\" a /explorers/nain-singh (os perfis conjuntos antigos susi-and-chuma e nain-singh-and-kintup viraram rascunho). 19/12/2026 (WAS Inicial 48): campo \"o\" = correções globais (nome exato -> endereço), aplicadas pelo xclinks1 1.0.4 por cima da tabela #xc-var (que manda \"Svalbard\"/\"Spitsbergen\" para /mundo-was/o-salto); só vale se o endereço existir em /dados-lugares.",
- "v": {"/aventureiros-e-exploradores/igor-bely":["Igor Bely"],
+ "v": {
+  "/aventureiros-e-exploradores/igor-bely": [
+   "Igor Bely"
+  ],
   "/aventureiros-e-exploradores/roy-rudnick-e-michelle-weiss": [
    "Roy Rudnick e Michelle Weiss",
    "Roy Rudnick and Michelle Weiss",
@@ -462,6 +465,56 @@
   ],
   "/explorers/frances-anne-hopkins": [
    "Frances Hopkins"
+  ],
+  "/explorers/gil-eanes": [
+   "Gil Eannes"
+  ],
+  "/explorers/rene-caillie": [
+   "Caillié",
+   "René Caillé",
+   "René-Auguste Caillié"
+  ],
+  "/explorers/ludwig-leichhardt": [
+   "Friedrich Ludwig Leichhardt",
+   "Friedrich Wilhelm Ludwig Leichhardt"
+  ],
+  "/explorers/maria-graham": [
+   "Maria Callcott",
+   "Lady Callcott",
+   "Maria Dundas Graham"
+  ],
+  "/explorers/johann-baptist-von-spix": [
+   "Johann Baptist Spix",
+   "Johann Baptist Ritter von Spix",
+   "Spix"
+  ],
+  "/explorers/auguste-de-saint-hilaire": [
+   "Auguste de St. Hilaire",
+   "Auguste Saint-Hilaire",
+   "Augustin Saint-Hilaire"
+  ],
+  "/explorers/johann-ludwig-burckhardt": [
+   "John Lewis Burckhardt",
+   "Jean Louis Burckhardt",
+   "Jean-Louis Burckhardt"
+  ],
+  "/explorers/hester-stanhope": [
+   "Lady Hester Stanhope",
+   "Lady Hester Lucy Stanhope"
+  ],
+  "/explorers/alexine-tinne": [
+   "Alexandrine Tinne",
+   "Alexandrine Tinné",
+   "Alexine Tinné"
+  ],
+  "/explorers/pytheas": [
+   "Pytheas",
+   "Píteas",
+   "Piteas",
+   "Pythéas",
+   "Píteas de Massália",
+   "Pytheas of Massalia",
+   "Pytheas of Marseille"
   ]
  },
  "o": {
