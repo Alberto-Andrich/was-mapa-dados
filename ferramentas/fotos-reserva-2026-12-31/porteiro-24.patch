@@ -1,0 +1,14 @@
+diff --git a/worker/porteiro.js b/worker/porteiro.js
+index 0a47afa7..1a17b657 100644
+--- a/worker/porteiro.js
++++ b/worker/porteiro.js
+@@ -517,6 +517,9 @@ export async function pagina(req, url, ctx, agora = Date.now(), cofre = globalTh
+   let velha;
+   try { velha = await cofre.match(new Request(limpa.href)); } catch (e) { return fetch(req); }
+   const idade = velha ? agora - Number(velha.headers.get('x-was-hora')) : Infinity;
++  // 1/1/2027 (missão tráfego, com o sim do Alberto às 11h40): robô aceita cópia mais velha. Google e Bing, até 6 horas; os outros, até 24. Gente continua com 10 minutos. Desfazer: tirar as duas linhas abaixo.
++  const quem = req.headers.get('user-agent') || '';
++  if (ROBO.test(quem) && idade < (/googlebot|bingbot|google-inspection/i.test(quem) ? 21600 : 86400) * 1000) return marca(velha, 'guardada');
+   if (idade < VALE * 1000) return marca(velha, 'guardada');
+   if (idade < FOLGA * 1000 && ctx && ctx.waitUntil) {
+     if (!(agora - REFAZENDO.get(limpa.href) < 30000)) { // um pedido por vez para cada página
