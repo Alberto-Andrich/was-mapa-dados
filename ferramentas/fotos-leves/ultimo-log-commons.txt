@@ -1,12 +1,8 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 4344 erros: 0
-lista: 2348; faltam: 6
+novas: 0 prontas: 4349 erros: 0
+lista: 2348; faltam: 2
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Flor_do_aguap___Eichhornia_azurea___Parque_Nacional_do_Aragu-bc622929 (1920, 1280)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Parque_Estadual_do_Jalap_o_Raphael_Coelho__01_-daef2c3b (1920, 1105)
-ok Parque_Nacional_Marinho_das_Ilhas_dos_Currais_-_Pablo_Guilhe-b4fca9e1 (1920, 3413)
-ok Vista_do_Parque_Nacional_do_Araguaia-4c20f2d2 (1920, 1280)
-novas: 4 prontas: 4348 erros: 2
+novas: 0 prontas: 4349 erros: 2
