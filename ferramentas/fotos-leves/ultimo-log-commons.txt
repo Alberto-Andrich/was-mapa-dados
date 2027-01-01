@@ -1,10 +1,13 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 3454 erros: 0
-lista: 1704; faltam: 4
-ok Corbeta_Uruguay_en_la_d_rsena_norte_-_1903-9b215011 (1172, 700)
+novas: 0 prontas: 3461 erros: 0
+lista: 1709; faltam: 7
+ok Comiss_o_Brasileira__1919_-41bad1cb (1920, 1437)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
+ok ISS-32_American_EVA_Sunita_Williams_and_Akihiko_Hoshide-df152185 (1920, 1275)
+ok Lockheed_Vega_5B_of_Amelia_Earhart_c1932-c1461244 (1920, 915)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Oenocarpus_bacaba_Wallace_1853-5a8555b8 (960, 1650)
-novas: 2 prontas: 3456 erros: 2
+ok Rhododendron_pontica-tr-12b510aa (1920, 1440)
+ok The_Fun_of_It-frontispiece-Amelia_Earhart-8a220c93 (1920, 2584)
+novas: 5 prontas: 3466 erros: 2
