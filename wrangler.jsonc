@@ -16,6 +16,6 @@
   ],
   "assets": { "directory": "./", "binding": "ASSETS" },
   // Contagem de visitas (26/12/2026). NÃO apagar estas duas linhas para desligar: usar LIGADA = false em worker/contagem.js
-  "durable_objects": { "bindings": [{ "name": "CONTAS", "class_name": "ContagemWAS" }] },
-  "migrations": [{ "tag": "contagem-1", "new_sqlite_classes": ["ContagemWAS"] }]
+  "durable_objects": { "bindings": [{ "name": "CONTAS", "class_name": "ContagemWAS" }, { "name": "BOASVINDAS", "class_name": "BoasVindasWAS" }] },
+  "migrations": [{ "tag": "contagem-1", "new_sqlite_classes": ["ContagemWAS"] }, { "tag": "boas-vindas-1", "new_sqlite_classes": ["BoasVindasWAS"] }]
 }
