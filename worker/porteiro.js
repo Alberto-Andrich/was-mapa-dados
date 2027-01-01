@@ -471,7 +471,7 @@ const SCRIPTS_NOVOS = [['mini-mapa-reportagens-v8.js', 'mini-mapa-reportagens-v9
   ['perfil-livros-explorador-1.0.6.js', 'perfil-livros-explorador-1.0.7.js', 'sha384-sAe+oxF//koO7jl03pXUL3mA4e5minRXCyCn5K+Z4TJTPoCfIsOMaAHCh+zqoJw1'],
   ['reportagem-livros-1.0.5.js', 'reportagem-livros-1.0.6.js', 'sha384-EgSgF3pClUhgL+1vsZZPWiQfNmFpme/WgNIjqtwwwQQAK4ptexk+kPAAwKu5fLC6'],
   ['bib-complemento-1.0.5.js', 'bib-complemento-1.0.6.js', 'sha384-mAPBRXole/BVKiyQgWuHb70J6T6SMtYu5WObXUhOTUNo+8wJArAqiSGh3uwIsAfL'],
-  ['menu-3.88.js', 'menu-3.93.js', ''],
+  ['menu-3.88.js', 'menu-3.94.js', ''],
   ['home-registrados-1.0.2.js', 'home-registrados-1.0.3.js', 'sha384-JpqCUcjjnRgua7yiKSgJWr6Y95ufUnVF39ejgPpztUTAeXhy6ZEyBHyEh3+EKMUL'],
   ['destinos-atlas-1.0.44.js', 'destinos-atlas-1.0.45.js', ''],
   ['recordes-1.0.3.js', 'recordes-1.0.5.js', 'sha384-slH+EvTENxCRjHb1SNogbpU2Rx1oVOeSV0hHCTZnUkEI9arYE9EsHdGutwbdF25s'],
