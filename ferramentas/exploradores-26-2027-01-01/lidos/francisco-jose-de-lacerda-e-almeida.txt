@@ -1,0 +1,88 @@
+Ele media o mundo pelas estrelas.
+Em dez anos de canoa, Lacerda e Almeida pôs no mapa rios que iam do Pará a São Paulo.
+Depois Lisboa lhe pediu algo maior: abrir um caminho por dentro da África, de um oceano ao outro.
+Ele partiu de Tete, em Moçambique, em 3 de julho de 1798.
+Três meses e meio depois, estava morto.
+Quem conhecia o caminho eram os africanos, e muitos dos que levavam a carga iam à força.
+Dez anos de rio
+Filho de um boticário português e de uma paulista, estudou matemática em Coimbra, na mesma geração de [[Alexandre Rodrigues Ferreira|/explorers/alexandre-rodrigues-ferreira]].
+Em janeiro de 1780, embarcou para Belém.
+Portugal e Espanha tinham assinado um tratado, e era preciso dizer onde acabava uma colônia e começava a outra.
+Com o colega mineiro Antônio Pires da Silva Pontes, subiu até Vila Bela, no Mato Grosso.
+Mediu latitudes e longitudes nas bacias do Guaporé e do Paraguai.
+Passou por Cuiabá e chegou a São Paulo pelos rios.
+Saiu de lá com a saúde gasta e com diários cheios de números, impressos só em 1841.
+Em Lisboa, virou professor da academia da Marinha.
+O governador precisa de braços
+Em 1797, a Coroa o nomeou governador dos Rios de Sena, no vale do Zambeze.
+A missão era ligar Moçambique a Angola por terra, pelo comércio, pela posse e pela fé.
+A esposa dele adoeceu e morreu logo no começo.
+Ninguém em Tete sabia lhe dizer o caminho.
+A resposta veio do interior: enviados do rei do Cazembe chegaram à vila e descreveram a estrada.
+Foi com eles que ele desenhou o mapa.
+Para a carga, mandou tomar escravizados dos senhores, em nome da Coroa.
+Casou-se também, em segredo, com a sobrinha de dona Francisca Josefa de Moura e Menezes, dona de cerca de 2 mil pessoas escravizadas.
+Um morador escreveu que o motivo era esse.
+Noites de fuga
+A gente fugia no escuro.
+Trinta no segundo dia, 34 no quarto.
+Em 10 de julho, ele anotou que 52 tinham ido embora de noite, e logo soube de mais 37.
+Comparou-se a um navio que joga carga ao mar para não afundar.
+O diário xinga muito esses homens.
+Meses antes, porém, ele os tinha chamado de “fortíssimos, robustos, e de uma paciência e sofrimento incríveis”.
+E o próprio diário mostra o que eles faziam: recusavam marchar sem água por perto, cobravam o que lhes era devido e sabiam onde dormir.
+Para o historiador Manuel Pimenta Pires, Lacerda não soube ouvir.
+Confiou nos livros e desprezou quem morava ali.
+À porta do rei
+O Cazembe não era um vazio no mapa.
+Era um reino rico em peixe e cobre, com comércio próprio.
+Os portugueses calculavam que podia juntar 20 mil homens armados.
+O rei decidia quem passava.
+As febres não o largavam.
+Em 2 de outubro, três enviados do rei vieram com presentes e pediram que ele visitasse antes os túmulos reais.
+É a última linha conhecida da mão dele.
+Morreu duas semanas depois.
+O padre Francisco João Pinto assumiu o comando, ficou meses negociando e voltou a Tete sem licença para seguir até Angola.
+É batizado em São Paulo, em 22 de agosto.
+Recebe o grau de doutor em Coimbra.
+Embarca para Belém, na comissão de limites.
+Encerra a viagem em São Paulo e volta a Portugal.
+É nomeado governador dos Rios de Sena.
+Parte de Tete em 3 de julho e morre em outubro.
+Sai em São Paulo o diário das viagens pelo Brasil.
+Burton publica em Londres parte do diário da África, traduzida.
+Francisco José de Lacerda e Almeida
+Agosto de 1753, em São Paulo.
+Foi batizado no dia 22
+17 ou 18 de outubro de 1798, no reino do Cazembe, na atual Zâmbia, aos 45 anos
+Matemático, astrônomo e governador dos Rios de Sena
+Tentou em 1798 a travessia da África com instrumentos de astronomia
+Em 1832, o major António Gamito visitou o Cazembe e viu o túmulo que o rei tinha mandado erguer para o visitante morto.
+A travessia coube a outros.
+Saindo de Angola em 1802, [[Pedro João Baptista|/explorers/pedro-joao-baptista]] e Amaro José, dois homens negros a serviço de um comerciante, passaram pelo Cazembe e chegaram a Tete em 1811.
+[[Livingstone|/explorers/david-livingstone]] veio meio século depois deles.
+No Brasil, o nome ficou na cidade de Pontes e Lacerda, no Mato Grosso.
+No século 20, a propaganda colonial portuguesa o pintou como herói da ciência.
+Os diários contam algo mais útil: o quanto um homem de muito estudo dependeu de gente que ele mal enxergava.
+Ele partiu de Tete em julho de 1798 e morreu em outubro, na terra do Cazembe, sem chegar a Angola.
+Parte dos carregadores era escravizada e foi tomada à força dos senhores.
+Os diários se salvaram.
+O da África está na Biblioteca Nacional, no Rio de Janeiro.
+Se ele chegou a ver o rei.
+A Wikipédia em português diz que foi recebido como irmão.
+A Biographie Coloniale Belge diz que morreu perto, sem entrar na capital.
+O dia exato da morte: 17 ou 18 de outubro.
+Os nomes dos carregadores.
+Não os achamos nas fontes lidas.
+“O descobridor do Cazembe.”
+O reino existia havia mais de meio século e já negociava com mercadores vindos de Moçambique.
+No mapa: dois continentes
+São Paulo, onde nasceu; Belém e Vila Bela, os anos de rio; Lisboa, a academia; Tete, a partida; e o Cazembe, onde morreu.
+Mapa do Atlântico Sul com São Paulo, Belém, Vila Bela, Lisboa, Tete e Cazembe
+Os lugares de Lacerda e Almeida, 1753–1798.
+[-46.63, -23.55, 'São Paulo (1753)', 'r']
+[-48.5, -1.45, 'Belém (1780)', 'r']
+[-59.95, -15.01, 'Vila Bela', 'l']
+[-9.14, 38.72, 'Lisboa', 'r']
+[33.59, -16.16, 'Tete (1798)', 'r']
+[28.75, -9.8, 'Cazembe (1798)', 'l']

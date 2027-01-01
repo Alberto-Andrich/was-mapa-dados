@@ -1,0 +1,84 @@
+O túmulo já estava pronto, com a porta cercada de texto.
+Então chegou uma carta do rei.
+Harkhuf mandou alisar mais um pedaço de rocha, na ponta direita da fachada, e copiar tudo ali, palavra por palavra.
+O rei se chamava Pepi II e era uma criança.
+Queria que Harkhuf viesse logo.
+E pedia cuidado, muito cuidado, com uma pessoa que vinha no barco.
+O ofício da família
+Elefantina é uma ilha no Nilo, na altura das primeiras corredeiras.
+Ali acabava o Egito.
+Os nobres do lugar conheciam as estradas do sul, e era deles que o rei precisava.
+Na primeira viagem, no reinado de Merenré, Harkhuf foi com o pai, Iri, para “abrir a estrada”
+até Yam.
+Levaram sete meses.
+Na segunda, foi sozinho, por outro caminho, e levou oito.
+Anotou que nenhum chefe de caravana tinha feito aquilo antes.
+Ele gosta de dizer isso.
+Quase tudo o que se sabe dele vem dessa fachada, virada para o rio.
+Quem passa de barco é convidado a dizer uma oração e desejar mil pães e mil jarras de cerveja ao morto.
+Quem entra sem respeito recebe outro aviso: Harkhuf vai agarrá-lo como se agarra uma ave.
+Uma guerra no meio do caminho
+Na terceira viagem, o chefe de Yam não estava em casa.
+Tinha saído para combater os Temeh, gente do deserto a oeste, “até o canto ocidental do céu”.
+Harkhuf foi atrás.
+Alcançou o homem e o acalmou.
+Ele não conta como.
+O relato da volta tem falhas na pedra, mas o principal se lê.
+Vinham 300 burros carregados de incenso, ébano, óleo, peles de leopardo e marfim.
+Três terras da Núbia estavam sob um só chefe, e a caravana precisava passar por ali.
+Mas soldados de Yam iam junto, muitos.
+O chefe viu, pesou e achou melhor ajudar.
+Deu bois, deu animais menores e mostrou a trilha das montanhas.
+Camelo não havia: só chegou ao Egito muitos séculos depois.
+Cada litro de água do deserto andava no lombo de um burro.
+[[A viagem passo a passo|/historic-expeditions/harkhuf-yam-expeditions]] tem página própria na WAS.
+A pessoa no barco
+Na quarta viagem, já com Pepi II no trono, Harkhuf escreveu que trazia um homem de baixa estatura que sabia “as danças do deus”.
+O menino respondeu.
+Venha já para a corte.
+Ponha gente boa dos dois lados dele no barco, para que não caia na água.
+À noite, gente boa dormindo em volta.
+“Verifique dez vezes por noite.”
+Queria ver aquele dançarino mais do que todos os presentes do Sinai e de Punt.
+Em 1906, o egiptólogo James Henry Breasted disse que era a única carta real completa que restava do Antigo Império.
+Ela faz sorrir, mas guarda um silêncio.
+Diz que o dançarino vinha da “terra dos espíritos”.
+Não diz o nome dele, nem se quis ir.
+Para a corte, era um presente.
+Para ele, era uma viagem talvez sem volta.
+Primeira viagem a Yam, com o pai.
+As datas variam com a cronologia.
+Ano 2 de Pepi II: a carta do rei.
+O italiano Ernesto Schiaparelli publica o texto do túmulo.
+O nome de Yam aparece numa rocha do Jebel Uweinat.
+Harkhuf.
+Também se escreve Herkhuf ou Horkhuf
+Data e lugar desconhecidos.
+Viveu em Elefantina, no sul do Egito
+Data desconhecida.
+Túmulo em Qubbet el-Hawa, Assuã
+Governador, sacerdote e chefe de caravana
+Foi quatro vezes à terra de Yam e deixou o relato em pedra
+Quase tudo o que se sabe do comércio do Egito com a Núbia naquele tempo passa por essa parede.
+Ela também é propaganda: Harkhuf escrevia para os deuses e para quem passasse no rio.
+Perto das viagens, garante que deu pão a quem tinha fome e roupa a quem estava nu, e que atravessou de barco quem não tinha barco.
+Os destinos dele seguem sem endereço certo, como [[a terra de Punt|/unsolved-mysteries/land-of-punt]], que a carta do rei também cita.
+O túmulo existe, em Assuã, e o texto ainda pode ser lido nas partes inteiras.
+Ele serviu a dois reis, Merenré e Pepi II.
+Onde ficava Yam.
+Uns dizem o vale do Nilo, no Sudão.
+Outros, o deserto a oeste, depois que o nome apareceu em 2007 numa rocha do Jebel Uweinat.
+Se o dançarino chegou à corte.
+O texto acaba na carta.
+O que a gente de Yam contava de Harkhuf.
+Que ele tenha sido o primeiro explorador da História.
+É o primeiro cujo relato detalhado chegou até nós, e mesmo isso depende do que se chama de relato.
+No mapa: de Elefantina para o sul
+Yam não está marcada, porque ninguém sabe onde era.
+Estão dois lugares que entram na discussão.
+Mapa do Egito e do Sudão com Elefantina, Mênfis, o Jebel Uweinat e Kerma
+O mundo de Harkhuf, século 23 a.C.
+[32.89, 24.09, 'Elefantina, hoje Assuã', 'r']
+[31.25, 29.85, 'Mênfis, a corte', 'r']
+[25.0, 21.9, 'Jebel Uweinat: o nome Yam na pedra', 'l']
+[30.41, 19.6, 'Kerma, um dos lugares propostos', 'r']

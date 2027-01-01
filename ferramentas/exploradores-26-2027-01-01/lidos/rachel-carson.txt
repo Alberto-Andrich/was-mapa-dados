@@ -1,0 +1,78 @@
+Rachel Carson cresceu numa fazenda a centenas de quilômetros da costa e sonhava com o oceano sem nunca ter visto um.
+Só o conheceu aos 22 anos.
+Virou bióloga e passou a vida explicando o mar a quem não podia descer até ele.
+Já famosa, e adoecendo no caminho, escreveu um livro sobre outra coisa: os venenos que as pessoas espalhavam sem pensar.
+Foi o que mudou as leis.
+O mar visto da fazenda
+Aos 8 anos, ela já escrevia histórias de bichos.
+Aos 10, publicou a primeira numa revista infantil.
+Entrou na faculdade para estudar letras e trocou para biologia.
+No verão de 1929, um curso a levou a Woods Hole, um laboratório à beira do Atlântico.
+Foi o primeiro encontro longo com o mar, e com os livros sobre ele.
+Fez mestrado em zoologia na Universidade Johns Hopkins.
+O doutorado ficou pelo caminho: era a Grande Depressão, e a família precisava de dinheiro.
+O pai morreu em 1935.
+Dois anos depois morreu a irmã, e Rachel passou a sustentar a mãe e duas sobrinhas.
+Peixes no rádio, oceano no papel
+O Departamento de Pesca do governo precisava de alguém que soubesse falar de peixe sem dar sono.
+Carson escreveu 52 programas curtos de rádio.
+Em 1936, fez o concurso, tirou a melhor nota e foi a segunda mulher contratada ali para um cargo científico.
+Ficou dezesseis anos.
+Um texto que o chefe achou bom demais para um folheto saiu numa grande revista e abriu a porta dos livros.
+O Mar que nos Cerca, de 1951, ficou 86 semanas na lista dos mais vendidos do New York Times.
+Com o dinheiro, ela largou o emprego e passou a ter uma casa no litoral do Maine.
+Ali andava pelas poças da maré baixa com o ilustrador Bob Hines, para o livro seguinte.
+Ao lado morava Dorothy Freeman, a grande afeição da vida dela.
+Trocaram cerca de 900 cartas.
+Uma primavera sem pássaros
+Nos anos 1950, aviões pulverizavam florestas e lavouras com DDT e outros venenos novos.
+Carson juntou durante quatro anos relatos de biólogos, médicos e moradores.
+Um dos casos era o do rio Miramichi, no Canadá, onde os filhotes de salmão sumiram depois de um voo.
+Enquanto escrevia, descobriu que tinha câncer.
+Escondeu a doença, para que não a usassem contra o livro.
+Primavera Silenciosa saiu em 27 de setembro de 1962.
+A indústria química ameaçou processos e zombou dela.
+Ela não pedia o fim de todos os venenos.
+Pedia que se usasse o mínimo, sabendo o que se fazia.
+Em maio de 1963, os cientistas que aconselhavam o presidente Kennedy lhe deram razão no principal.
+A briga inteira está no nosso [[duelo sobre o DDT|/duel-of-ideas/carson-white-stevens-ddt]].
+Nasce em Springdale, em 27 de maio.
+Conhece o mar em Woods Hole.
+É contratada pelo Departamento de Pesca.
+Publica Sob o Mar-Vento, o primeiro livro.
+Vende pouco.
+Sai O Mar que nos Cerca.
+Publica Beira-Mar.
+Sai Primavera Silenciosa, em 27 de setembro.
+Fala na televisão e depõe no Senado.
+Morre em casa, em 14 de abril.
+Rachel Louise Carson
+27 de maio de 1907, em Springdale, Pensilvânia, Estados Unidos
+14 de abril de 1964, em Silver Spring, Maryland, aos 56 anos
+Bióloga marinha e escritora
+Escreveu O Mar que nos Cerca e Primavera Silenciosa
+Em 1970, os Estados Unidos criaram a sua agência de proteção ambiental.
+Em 1972, cancelaram quase todos os usos do DDT no país.
+Uma reserva de vida silvestre na costa do Maine leva o nome dela.
+Em 1980, o presidente Jimmy Carter lhe deu, depois de morta, a Medalha da Liberdade.
+Ela temia ser lembrada pelo livro dos venenos, e não pelo amor ao mar.
+Parte das cinzas dela foi espalhada por Dorothy Freeman nas pedras da costa do Maine.
+Para conhecê-la, comece por [[Primavera Silenciosa|/indicacoes-de-literatura/primavera-silenciosa]] e depois volte à água, com [[Sylvia Earle|/explorers/sylvia-earle]], outra bióloga que desceu para ver.
+Ela trabalhou para o governo como bióloga e redatora, de 1936 a 1952.
+O Mar que nos Cerca ganhou o National Book Award de 1952.
+Em 1963, o relatório dos conselheiros do presidente apoiou o principal de Primavera Silenciosa.
+O que diziam as cartas que ela e Dorothy Freeman destruíram, centenas delas.
+Que livro viria depois.
+Antes, ela tinha planejado um sobre a evolução.
+“Carson queria proibir todos os venenos.”
+O livro não diz isso.
+Ele aconselha pulverizar o mínimo possível, também para que os insetos não fiquem resistentes.
+No mapa: da fazenda à maré
+Springdale, a fazenda; Woods Hole, o primeiro mar; Southport, as poças do Maine; Silver Spring, onde escreveu Primavera Silenciosa e morreu; e o Miramichi, o rio dos salmões.
+Mapa do nordeste da América do Norte com Springdale, Woods Hole, Southport, Silver Spring e o rio Miramichi
+Os lugares de Rachel Carson, 1907–1964.
+[-79.78, 40.54, 'Springdale (1907)', 'l']
+[-70.67, 41.53, 'Woods Hole (1929)', 'r']
+[-77.03, 39.0, 'Silver Spring (1964)', 'l']
+[-69.67, 43.82, 'Southport, Maine', 'r']
+[-65.5, 47.03, 'Rio Miramichi', 'r']

@@ -1,0 +1,98 @@
+{
+ "data": "2027-01-01",
+ "hora": 14,
+ "lotes": {
+  "A": [
+   "lucy-walker",
+   "alexander-mackenzie",
+   "vilhjalmur-stefansson",
+   "raymonde-de-laroche",
+   "dian-fossey",
+   "phanthog",
+   "bertha-lutz",
+   "florence-baker",
+   "gudrid-thorbjarnardottir",
+   "harkhuf",
+   "ipiirvik",
+   "jean-de-lery",
+   "johanna-dobereiner",
+   "john-ross",
+   "matthew-flinders",
+   "nawang-gombu"
+  ],
+  "B": [
+   "alain-bombard",
+   "amy-johnson",
+   "antonio-raposo-tavares",
+   "edith-ronne",
+   "francisco-jose-de-lacerda-e-almeida",
+   "ibn-al-haytham",
+   "lois-jones",
+   "luis-valcarcel",
+   "rachel-carson",
+   "wu-lien-teh"
+  ]
+ },
+ "pastas": {
+  "lote4": [
+   "lucy-walker",
+   "alexander-mackenzie",
+   "vilhjalmur-stefansson",
+   "raymonde-de-laroche",
+   "dian-fossey",
+   "phanthog"
+  ]
+ },
+ "lugares": {
+  "lucy-walker": [
+   "matterhorn-zermatt",
+   "mont-blanc-chamonix"
+  ],
+  "dian-fossey": [
+   "gombe-chimpanzees",
+   "virunga-national-park",
+   "volcanoes-national-park"
+  ],
+  "phanthog": [
+   "lhasa-potala-palace",
+   "mount-everest"
+  ],
+  "bertha-lutz": [
+   "itatiaia-national-park",
+   "serra-dos-orgaos-national-park",
+   "tijuca-national-park"
+  ],
+  "john-ross": [
+   "northwest-passage"
+  ],
+  "nawang-gombu": [
+   "mount-everest"
+  ],
+  "edith-ronne": [
+   "antarctic-peninsula"
+  ],
+  "luis-valcarcel": [
+   "cusco-sacred-valley"
+  ]
+ },
+ "duvida": {
+  "lucy-walker": {
+   "jungfrau-lauterbrunnen": "subiu o Eiger, o Mönch e o Jungfrau, mas o texto não tem link para o guia"
+  },
+  "vilhjalmur-stefansson": {
+   "wrangel-island": "ele mandou os outros e não foi"
+  },
+  "gudrid-thorbjarnardottir": {
+   "lanse-aux-meadows": "o texto diz que não se sabe se Gudrid esteve ali; o link de ida está no texto"
+  },
+  "jean-de-lery": {
+   "tijuca-national-park": "só um botão leva ao guia; o texto não fala da floresta"
+  },
+  "antonio-raposo-tavares": {
+   "jesuit-missions-of-the-guarani": "ele atacou e escravizou guaranis das missões; aparecer como explorador que passou por ali é decisão do dono. As ruínas do guia são posteriores aos ataques"
+  },
+  "luis-valcarcel": {
+   "machu-picchu": "cobrou as peças; o texto não diz que ele esteve lá"
+  }
+ }
+}

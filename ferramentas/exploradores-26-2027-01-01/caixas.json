@@ -1,0 +1,870 @@
+{
+ "_leia": "Caixa = frações da imagem (esquerda, topo, direita, base). tipo: inteira (sem arquivo novo); corte; tres2 (3:2 dentro da caixa; foco 0 = encosta em cima ou à esquerda, 1 = embaixo ou à direita); fundo (3:2 com as laterais desfocadas, ou da cor do papel se claro); ar (corte + faixa da cor do fundo no alto). ar = quanto somar em cima, em fração da altura cortada. origem = a foto vem desta chave, e não da chave do Commons. alta = mesma caixa, pedida do original (RECORTES-EM-ALTA.txt); quando <alta>-1600.webp chega, ela é usada sozinha e precisa ser olhada de novo (visto_alta). troca = caixas de uma foto que só vale se chegar (ver TROCA, em ajustes.py). visto = alguém olhou o resultado: só true libera a gravação.",
+ "lucy-walker": {
+  "main": {
+   "arquivo": "The Club-Room of Zermatt in 1864 by Edward Whymper.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Matterhorn from Domhütte - 2.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "The Club-Room of Zermatt in 1864 by Edward Whymper.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0.4003,
+    0.2268,
+    0.9677,
+    0.7889
+   ],
+   "chave": "lucy-walker-zermatt-1864-cartao",
+   "visto": true,
+   "foco": 0,
+   "nota": "Lucy junto à porta, com os guias"
+  },
+  "troca": {
+   "main": {
+    "arquivo": "lucy-walker-retrato-1871",
+    "tipo": "inteira",
+    "visto": false,
+    "nota": "prancha do Alpine Journal, 1917, sem o fio preto da borda"
+   },
+   "card": {
+    "arquivo": "lucy-walker-retrato-1871",
+    "tipo": "fundo",
+    "origem": "lucy-walker-retrato-1871",
+    "caixa": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "claro": true,
+    "chave": "lucy-walker-retrato-1871-cartao",
+    "visto": false
+   }
+  }
+ },
+ "alexander-mackenzie": {
+  "main": {
+   "arquivo": "Alexander Mackenzie (3640894615).jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.0888,
+    0.0283,
+    0.9112,
+    0.7433
+   ],
+   "chave": "alexander-mackenzie-gravura-busto",
+   "visto": true,
+   "nota": "busto da conferência"
+  },
+  "sec": {
+   "arquivo": "A map of America, between the latitudes 40 and 70, and longitudes 45 and 180 West, exhibiting Mackenzie's track from Montreal to Fort Chipewyan and from thence to the North Sea in 1789, and to the (13407179855).jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Alexander Mackenzie (3640894615).jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.0888,
+    0.0283,
+    0.9112,
+    0.7433
+   ],
+   "chave": "alexander-mackenzie-gravura-cartao",
+   "visto": true
+  }
+ },
+ "vilhjalmur-stefansson": {
+  "main": {
+   "arquivo": "Vilhjalmur Stefansson.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.2724,
+    0.0,
+    0.8804,
+    0.3811
+   ],
+   "chave": "vilhjalmur-stefansson-1913-busto",
+   "visto": true,
+   "nota": "busto da conferência",
+   "alta": "vilhjalmur-stefansson-busto-alta",
+   "visto_alta": true
+  },
+  "sec": {
+   "arquivo": "FMIB 41173 Karluk in the Ice-Pack - 'The snow formed a blanket on the ice and later on its melting and freezing cemented the ice snugly.jpeg",
+   "tipo": "corte",
+   "caixa": [
+    0.039,
+    0.035,
+    0.971,
+    0.851
+   ],
+   "chave": "karluk-gelo-1913-recorte",
+   "visto": true,
+   "nota": "tira a legenda impressa e a margem"
+  },
+  "card": {
+   "arquivo": "Vilhjalmur Stefansson.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.2724,
+    0.0,
+    0.8804,
+    0.3811
+   ],
+   "chave": "vilhjalmur-stefansson-1913-cartao",
+   "visto": true,
+   "alta": "vilhjalmur-stefansson-busto-alta",
+   "visto_alta": true
+  }
+ },
+ "raymonde-de-laroche": {
+  "main": {
+   "arquivo": "Mme. Delaroche (i.e., de Laroche) LCCN2014700874.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.3555,
+    0.1519,
+    0.7134,
+    0.4109
+   ],
+   "chave": "raymonde-de-laroche-1910-busto",
+   "visto": true,
+   "nota": "busto da conferência",
+   "alta": "raymonde-de-laroche-busto-alta",
+   "visto_alta": true
+  },
+  "sec": {
+   "arquivo": "Mme Delaroche sur Farman, 1919 - btv1b532420014.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.0577,
+    0.216,
+    0.9404,
+    0.8663
+   ],
+   "chave": "raymonde-de-laroche-farman-1919-recorte",
+   "visto": true,
+   "nota": "da conferência: hélice e pés inteiros"
+  },
+  "card": {
+   "arquivo": "Mme. Delaroche (i.e., de Laroche) LCCN2014700874.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.3555,
+    0.1519,
+    0.7134,
+    0.4109
+   ],
+   "chave": "raymonde-de-laroche-1910-cartao",
+   "visto": true,
+   "alta": "raymonde-de-laroche-busto-alta",
+   "visto_alta": true
+  }
+ },
+ "dian-fossey": {
+  "main": {
+   "arquivo": "Dian Fossey's cabin.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Dian Fossey's cabin.jpg",
+   "tipo": "inteira",
+   "visto": true,
+   "nota": "a foto já é 3:2"
+  }
+ },
+ "phanthog": {
+  "main": {
+   "arquivo": "Everest North Face toward Base Camp Tibet Luca Galuzzi 2006.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Munztagh Ata.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Everest North Face toward Base Camp Tibet Luca Galuzzi 2006.jpg",
+   "tipo": "inteira",
+   "visto": true,
+   "nota": "a foto já é 3:2"
+  }
+ },
+ "bertha-lutz": {
+  "main": {
+   "arquivo": "Bertha Lutz 1925.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.2196,
+    0.0907,
+    0.8404,
+    0.5947
+   ],
+   "chave": "bertha-lutz-1925-busto",
+   "visto": true,
+   "nota": "busto da conferência"
+  },
+  "sec": {
+   "arquivo": "Dendropsophus berthalutzae - Henrique Nogueira - 601511693.jpeg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Bertha Lutz 1925.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.2196,
+    0.0907,
+    0.8404,
+    0.5947
+   ],
+   "chave": "bertha-lutz-1925-cartao",
+   "visto": true
+  }
+ },
+ "florence-baker": {
+  "main": {
+   "arquivo": "Baker, Lady Florence, Maull & Co., BNF Gallica.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.202,
+    0.0705,
+    0.7962,
+    0.494
+   ],
+   "chave": "florence-baker-1875-busto",
+   "visto": true,
+   "nota": "busto da conferência"
+  },
+  "sec": {
+   "arquivo": "Murchison Falls, Ansicht unterhalb der Wasserfälle.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Baker, Lady Florence, Maull & Co., BNF Gallica.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.202,
+    0.0705,
+    0.7962,
+    0.494
+   ],
+   "chave": "florence-baker-1875-cartao",
+   "visto": true
+  }
+ },
+ "gudrid-thorbjarnardottir": {
+  "main": {
+   "arquivo": "Turf houses in Glaumbær open-air museum, Iceland, 20240715 1435 0940.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Norse settlement, L'Anse aux Meadows, NL.JPG",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Turf houses in Glaumbær open-air museum, Iceland, 20240715 1435 0940.jpg",
+   "tipo": "inteira",
+   "visto": true,
+   "nota": "a foto já é 3:2"
+  }
+ },
+ "harkhuf": {
+  "main": {
+   "arquivo": "Flickr - schmuela - IMG 6388.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.3858,
+    0.1313,
+    0.8833,
+    0.5038
+   ],
+   "chave": "harkhuf-relevo-busto",
+   "visto": true,
+   "nota": "600 px de lado no original: não há versão maior"
+  },
+  "sec": {
+   "arquivo": "Flickr - schmuela - IMG 6384.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.15,
+    0,
+    0.8,
+    1
+   ],
+   "chave": "harkhuf-fachada-recorte",
+   "visto": true,
+   "nota": "tira os dois visitantes"
+  },
+  "card": {
+   "arquivo": "Flickr - schmuela - IMG 6388.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.3858,
+    0.1313,
+    0.8833,
+    0.5038
+   ],
+   "chave": "harkhuf-relevo-cartao",
+   "visto": true
+  }
+ },
+ "ipiirvik": {
+  "main": {
+   "arquivo": "Ebierbing Smithsonian (uncropped).jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.226,
+    0.2269,
+    0.7618,
+    0.6452
+   ],
+   "chave": "ipiirvik-1873-busto",
+   "visto": false,
+   "nota": "plano americano, com o arpão",
+   "alta": "ipiirvik-retrato-alta",
+   "visto_alta": true
+  },
+  "sec": {
+   "arquivo": "SS Polaris crew.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.2294,
+    0.2423,
+    0.8019,
+    0.8573
+   ],
+   "chave": "polaris-grupo-1873-recorte",
+   "visto": true,
+   "nota": "da conferência: tira a moldura"
+  },
+  "card": {
+   "arquivo": "Ebierbing Smithsonian (uncropped).jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.226,
+    0.2269,
+    0.7618,
+    0.6452
+   ],
+   "chave": "ipiirvik-1873-cartao",
+   "visto": false,
+   "alta": "ipiirvik-retrato-alta",
+   "visto_alta": true
+  }
+ },
+ "jean-de-lery": {
+  "main": {
+   "arquivo": "Jean de Lery Histoire d'un voyage 1578 tp.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.0,
+    0.0,
+    1.0,
+    0.5169
+   ],
+   "chave": "jean-de-lery-1578-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Tearful salutations in Histoire d un voyage fait au Bresil 1580.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.0104,
+    0.008,
+    0.9961,
+    0.3426
+   ],
+   "chave": "jean-de-lery-saudacao-1580-recorte",
+   "visto": true,
+   "nota": "OBRIGATÓRIO: abaixo disto há nudez"
+  },
+  "card": {
+   "arquivo": "Jean de Lery Histoire d'un voyage 1578 tp.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.517
+   ],
+   "chave": "jean-de-lery-1578-cartao",
+   "visto": true,
+   "foco": 0.3
+  }
+ },
+ "johanna-dobereiner": {
+  "main": {
+   "arquivo": "Conjunto Arquitetônico e Paisagístico da UFRRJ 1.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Root-nodule01.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Conjunto Arquitetônico e Paisagístico da UFRRJ 1.jpg",
+   "tipo": "inteira",
+   "visto": true,
+   "nota": "a foto já é 3:2"
+  }
+ },
+ "john-ross": {
+  "main": {
+   "arquivo": "John Ross (1777-1856) with an order of chivalry. Photograph by Wellcome V0027579.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.1193,
+    0.1715,
+    0.6688,
+    0.5947
+   ],
+   "chave": "john-ross-retrato-busto",
+   "visto": false,
+   "nota": "busto da conferência",
+   "alta": "john-ross-busto-alta",
+   "visto_alta": true
+  },
+  "sec": {
+   "arquivo": "Discoveries in the Arctic Regions, Ross, 1834.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "John Ross (1777-1856) with an order of chivalry. Photograph by Wellcome V0027579.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.1193,
+    0.1715,
+    0.6688,
+    0.5947
+   ],
+   "chave": "john-ross-retrato-cartao",
+   "visto": false,
+   "alta": "john-ross-busto-alta",
+   "visto_alta": true
+  }
+ },
+ "matthew-flinders": {
+  "main": {
+   "arquivo": "Toussaint Antoine DE CHAZAL DE Chamerel - Portrait of Captain Matthew Flinders, RN, 1774-1814 - Google Art Project.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.0194,
+    0.0404,
+    0.9024,
+    0.7258
+   ],
+   "chave": "matthew-flinders-chazal-busto",
+   "visto": true,
+   "nota": "busto da conferência"
+  },
+  "sec": {
+   "arquivo": "Matthew Flinders - General chart of Terra Australis or Australia.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Toussaint Antoine DE CHAZAL DE Chamerel - Portrait of Captain Matthew Flinders, RN, 1774-1814 - Google Art Project.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.0194,
+    0.0404,
+    0.9024,
+    0.7258
+   ],
+   "chave": "matthew-flinders-chazal-cartao",
+   "visto": true
+  }
+ },
+ "nawang-gombu": {
+  "main": {
+   "arquivo": "Statue of Nawang Gombu Sherpa 02.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.3034,
+    0.0755,
+    0.7277,
+    0.3477
+   ],
+   "chave": "nawang-gombu-estatua-busto",
+   "visto": false,
+   "nota": "busto da conferência",
+   "alta": "nawang-gombu-busto-alta",
+   "visto_alta": true
+  },
+  "sec": {
+   "arquivo": "Hillary Step near Everest top (retouched).jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Statue of Nawang Gombu Sherpa 02.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.3034,
+    0.0755,
+    0.7277,
+    0.3477
+   ],
+   "chave": "nawang-gombu-estatua-cartao",
+   "visto": false,
+   "alta": "nawang-gombu-busto-alta",
+   "visto_alta": true
+  }
+ },
+ "alain-bombard": {
+  "main": {
+   "arquivo": "François Mitterrand & Alain Bombard - 1981.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.5223,
+    0.0633,
+    0.9338,
+    0.4748
+   ],
+   "chave": "alain-bombard-1981-busto",
+   "visto": false,
+   "nota": "busto da conferência",
+   "alta": "alain-bombard-busto-alta",
+   "visto_alta": true
+  },
+  "sec": {
+   "arquivo": "Wilde beach of Bathsheba, Barbados 2011-11-10 (flickr 6437949239).jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "François Mitterrand & Alain Bombard - 1981.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.5223,
+    0.0633,
+    0.9338,
+    0.4748
+   ],
+   "chave": "alain-bombard-1981-cartao",
+   "visto": false,
+   "alta": "alain-bombard-busto-alta",
+   "visto_alta": true
+  }
+ },
+ "amy-johnson": {
+  "main": {
+   "arquivo": "Amy Johnson (Our Generation, 1938).jpg",
+   "tipo": "ar",
+   "caixa": [
+    0.0,
+    0.0,
+    0.988,
+    0.7785
+   ],
+   "chave": "amy-johnson-1930-busto",
+   "visto": true,
+   "nota": "41 px acima da touca: faixa cinza",
+   "ar": 0.05
+  },
+  "sec": {
+   "arquivo": "De Havilland DH60G Gipsy Moth ‘G-AAAH’ ‘Jason’ (19097804206).jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Amy Johnson (Our Generation, 1938).jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.0,
+    0.0,
+    0.988,
+    0.7785
+   ],
+   "chave": "amy-johnson-1930-cartao",
+   "visto": true,
+   "ar": 0.05
+  }
+ },
+ "antonio-raposo-tavares": {
+  "main": {
+   "arquivo": "Raposo Tavares (Luigi Brizzolara).jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.2047,
+    0.0907,
+    0.658,
+    0.381
+   ],
+   "chave": "raposo-tavares-estatua-busto",
+   "visto": true,
+   "nota": "busto da conferência",
+   "alta": "raposo-tavares-busto-alta",
+   "visto_alta": true
+  },
+  "sec": {
+   "arquivo": "AMH-8648-NA Map of Paraguay.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Raposo Tavares (Luigi Brizzolara).jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.2047,
+    0.0907,
+    0.658,
+    0.381
+   ],
+   "chave": "raposo-tavares-estatua-cartao",
+   "visto": true,
+   "alta": "raposo-tavares-busto-alta",
+   "visto_alta": true
+  }
+ },
+ "edith-ronne": {
+  "main": {
+   "arquivo": "Jackie Ronne, Stonington Island, Antarctica (January 1 1947).jpg",
+   "tipo": "ar",
+   "caixa": [
+    0.0,
+    0.0,
+    1.0,
+    0.6815
+   ],
+   "chave": "edith-ronne-1947-busto",
+   "visto": true,
+   "nota": "só 47 px acima do cabelo: faixa da cor do fundo",
+   "ar": 0.07
+  },
+  "sec": {
+   "arquivo": "2026-01-24 Stonington Island 21.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Jackie Ronne, Stonington Island, Antarctica (January 1 1947).jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.0,
+    0.0,
+    1.0,
+    0.6815
+   ],
+   "chave": "edith-ronne-1947-cartao",
+   "visto": true,
+   "ar": 0.07
+  }
+ },
+ "francisco-jose-de-lacerda-e-almeida": {
+  "main": {
+   "arquivo": "Lake Mweru.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Travel Diary that Governor Francisco Joze de Lacerda e Almeida.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Lake Mweru.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "chave": "lago-mweru-cartao",
+   "visto": true,
+   "foco": 0.5
+  }
+ },
+ "ibn-al-haytham": {
+  "main": {
+   "arquivo": "Selenographia 1647 (122459248).jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.0916,
+    0.4082,
+    0.3348,
+    0.5595
+   ],
+   "chave": "ibn-al-haytham-1647-busto",
+   "visto": false,
+   "nota": "refeito do original: o arquivo Alhazen (122459248).jpg quase não tem respiro",
+   "alta": "ibn-al-haytham-busto-1647",
+   "visto_alta": true
+  },
+  "sec": {
+   "arquivo": "Thesaurus opticus Titelblatt.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.5
+   ],
+   "chave": "opticae-thesaurus-1572-recorte",
+   "visto": true,
+   "nota": "só a metade de cima; provisória"
+  },
+  "card": {
+   "arquivo": "Selenographia 1647 (122459248).jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.0916,
+    0.4082,
+    0.3348,
+    0.5595
+   ],
+   "chave": "ibn-al-haytham-1647-cartao",
+   "visto": false,
+   "alta": "ibn-al-haytham-busto-1647",
+   "visto_alta": true
+  }
+ },
+ "lois-jones": {
+  "main": {
+   "arquivo": "Labyrinth, Wright Valley, McMurdo Dry Valleys, Antarctica.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "First women at the South Pole Pam Young, Jean Pearson, Lois Jones, Eileen McSaveney, Kay Lindsay and Terry Tickhill.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Labyrinth, Wright Valley, McMurdo Dry Valleys, Antarctica.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "chave": "labirinto-vale-wright-cartao",
+   "visto": true,
+   "foco": 0.5
+  }
+ },
+ "luis-valcarcel": {
+  "main": {
+   "arquivo": "Luis E. Valcárcel.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.0,
+    0.0,
+    1.0,
+    0.6352
+   ],
+   "chave": "luis-valcarcel-1923-busto",
+   "visto": true,
+   "nota": "busto com a mão, da conferência"
+  },
+  "sec": {
+   "arquivo": "Sacsayhuamán, Cusco, Perú, 2015-07-31, DD 22.JPG",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Luis E. Valcárcel.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.0,
+    0.0,
+    1.0,
+    0.6352
+   ],
+   "chave": "luis-valcarcel-1923-cartao",
+   "visto": true
+  }
+ },
+ "rachel-carson": {
+  "main": {
+   "arquivo": "Rachel-Carson.jpg",
+   "tipo": "ar",
+   "caixa": [
+    0.0,
+    0.0,
+    1.0,
+    0.79
+   ],
+   "chave": "rachel-carson-1940-busto",
+   "visto": true,
+   "nota": "só 20 px acima do cabelo: faixa da cor do fundo",
+   "ar": 0.08
+  },
+  "sec": {
+   "arquivo": "Rachel Carson Conducts Marine Biology Research with Bob Hines.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Rachel-Carson.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.0,
+    0.0,
+    1.0,
+    0.79
+   ],
+   "chave": "rachel-carson-1940-cartao",
+   "visto": true,
+   "ar": 0.08
+  }
+ },
+ "wu-lien-teh": {
+  "main": {
+   "arquivo": "Wu Lien-teh - c. 1910–1915.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.0169,
+    0.0039,
+    0.9808,
+    0.666
+   ],
+   "chave": "wu-lien-teh-1910-busto",
+   "visto": true,
+   "nota": "busto da conferência"
+  },
+  "sec": {
+   "arquivo": "How the gauze-cotton mask should be worn.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.034,
+    0.036,
+    0.958,
+    0.898
+   ],
+   "chave": "mascara-de-gaze-recorte",
+   "visto": true,
+   "nota": "tira a moldura e a legenda impressa"
+  },
+  "card": {
+   "arquivo": "Wu Lien-teh - c. 1910–1915.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.0169,
+    0.0039,
+    0.9808,
+    0.666
+   ],
+   "chave": "wu-lien-teh-1910-cartao",
+   "visto": true
+  }
+ }
+}

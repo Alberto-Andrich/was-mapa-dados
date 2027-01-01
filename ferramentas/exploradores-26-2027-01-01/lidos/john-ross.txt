@@ -1,0 +1,86 @@
+Às quatro da manhã de 31 de agosto de 1818, John Ross olhou para o fundo do estreito de Lancaster, no Ártico, e viu uma cadeia de montanhas.
+Às três da tarde, viu de novo.
+Anotou, desenhou e batizou: Montanhas Croker, em honra do primeiro secretário do Almirantado.
+Depois mandou dar meia-volta, contra a vontade dos oficiais mais novos.
+Era uma miragem.
+Atrás dela ficava a entrada da Passagem do Noroeste.
+Uma miragem que não o largou mais
+Ross era filho de pastor e entrou na Marinha aos 9 anos.
+Foi ferido treze vezes, contam.
+Aos 40, construía uma casa na Escócia e pensava em parar, quando o Almirantado o mandou procurar a [[Passagem do Noroeste|/destinations/northwest-passage]].
+A viagem de 1818 confirmou muito do que William Baffin tinha visto dois séculos antes.
+Com a ajuda do intérprete inuíte [[John Sakeouse|/explorers/john-sakeouse]], os britânicos conversaram com os inughuit, do extremo norte da Groenlândia.
+Mas a discussão em Londres foi outra.
+Um ano depois, William Edward Parry, seu segundo, entrou no mesmo estreito e seguiu em frente.
+Não havia montanha nenhuma.
+John Barrow, homem forte do Almirantado, ridicularizou Ross por escrito e cuidou para que ele não recebesse outro navio.
+A perna de Tulluahiu
+Onze anos depois, aos 51, Ross achou outro jeito.
+Um amigo rico, Felix Booth, dono do gim Booth, pagou um pequeno barco a vapor, o Victory.
+A máquina quebrava sem parar.
+No primeiro inverno, a tripulação a desmontou e largou na praia.
+Em 9 de janeiro de 1830, apareceram homens no gelo.
+Eram netsilik, os inuítes daquela terra.
+Ross gritou uma saudação, e os dois lados jogaram as armas no chão.
+Por cautela, os visitantes guardaram facas debaixo da roupa.
+Os visitantes conheceram o navio, provaram a carne em conserva, não gostaram, e dançaram com os marinheiros ao som de um violino.
+Um deles, Tulluahiu, tinha perdido a perna para um urso e andava puxado num trenó.
+Ross chamou o médico e o carpinteiro, Chimham Thomas.
+Em poucos dias, Tulluahiu passeava pelo convés com uma perna de madeira, gravada com o nome Victory.
+Logo veio a pé do acampamento, três quilômetros.
+O carpinteiro fez um pé melhor, para neve, e deixou pernas de reserva.
+Os netsilik se instalaram perto do navio, desenharam mapas e ajudaram a explorar a região.
+Houve desavenças, mas a maioria dos encontros foi boa.
+Ross concluiu que não havia passagem por ali.
+Errou de novo: tinha navegado diante do estreito de Bellot sem perceber.
+Quatro invernos
+O gelo não soltou o Victory.
+Em 1º de junho de 1831, o sobrinho de Ross, [[James Clark Ross|/explorers/james-clark-ross]], chegou ao polo norte magnético.
+Em 1832, John mandou abandonar o navio, e todos foram a pé para Fury Beach, onde havia comida de um naufrágio antigo.
+Passaram ali o quarto inverno, numa cabana.
+Em agosto de 1833, remando em botes, avistaram um baleeiro.
+[[O resto da história parece piada|/mishaps/john-ross-not-dead]] e tem página própria na WAS.
+Três homens tinham morrido em mais de quatro anos.
+Entre eles estava o carpinteiro Thomas.
+Nasce perto de Stranraer, na Escócia.
+Entra na Marinha.
+Navega pela baía de Baffin e volta do estreito de Lancaster.
+Parte no Victory.
+É resgatado por um baleeiro.
+Recebe o título de Sir.
+Volta ao Ártico para procurar Franklin.
+Morre em Londres.
+Sir John Ross
+24 de junho de 1777, em Balsarroch, perto de Stranraer, na Escócia
+30 de agosto de 1856, em Londres
+Oficial da Marinha britânica, explorador e escritor
+Passou quatro invernos seguidos no Ártico, de 1829 a 1833
+Londres o recebeu como herói.
+Mas Ross brigou com quase todo mundo: com Barrow, com o fabricante da máquina, até com o sobrinho, pela glória do polo magnético.
+Em 1847 foi dos primeiros a dizer que [[a expedição de Franklin|/historic-expeditions/franklin-lost-expedition]] corria perigo.
+Acharam cedo demais.
+Três anos depois, aos 72, foi procurar, num barco pequeno, pago pela Companhia da Baía de Hudson e por particulares.
+Em 1950, um inuíte chamado Eequala achou a perna de madeira junto à cova de Tulluahiu.
+Ele trabalhava para Lorenzo Learmonth, comerciante e arqueólogo amador, que por muito tempo levou a fama.
+A perna foi parar numa exposição em Winnipeg.
+As montanhas Croker não existem.
+Ross acabou admitindo o erro.
+A expedição do Victory durou de maio de 1829 a outubro de 1833.
+Foi James Clark Ross, e não John, quem localizou o polo magnético.
+Se os oficiais o avisaram na hora, em 1818.
+Ross escreveu que não.
+Eles o criticaram abertamente na volta.
+O que os netsilik contavam daqueles hóspedes.
+Quase tudo o que se lê vem do lado de Ross.
+Que ele tenha inventado as montanhas para agradar ao chefe Croker.
+Miragens assim são comuns no ar frio do Ártico.
+No mapa: da Escócia ao golfo de Boothia
+A casa de Ross e os lugares das duas primeiras viagens.
+Posições aproximadas.
+Mapa do Atlântico Norte e do Ártico canadense com os lugares de John Ross
+Os lugares de John Ross, 1818–1833.
+[-5.03, 54.9, 'Stranraer, Escócia', 'r']
+[-83.0, 74.2, 'Estreito de Lancaster (1818)', 'r']
+[-91.85, 69.98, 'Felix Harbour (1829–1830)', 'r']
+[-91.9, 72.77, 'Fury Beach (1832–1833)', 'l']
+[-80.5, 73.7, 'Resgate (agosto de 1833)', 'r']

@@ -1,0 +1,85 @@
+Amy Johnson trabalhava num escritório de advocacia em Londres quando entrou num clube de aviação.
+Voar era passatempo.
+Em menos de dois anos, ela desmontava motores, tinha um avião de segunda mão e um plano que parecia absurdo: ir sozinha até a Austrália.
+Saiu de Croydon em 5 de maio de 1930.
+Chegou a Darwin em 24 de maio, e o mundo inteiro sabia o nome dela.
+Mãos sujas de óleo
+Amy nasceu em Hull, numa família de comerciantes de peixe.
+Estudou economia em Sheffield e foi ser secretária em Londres.
+Em julho de 1929, tirou a licença de piloto.
+Em dezembro, veio a de mecânica: foi a primeira britânica a conseguir essa.
+Com ajuda do pai e de Lord Wakefield, comprou um biplano Gipsy Moth usado.
+Chamou-o de Jason, a marca de peixe da família.
+Dezenove dias e meio
+O recorde era de Bert Hinkler: 15 dias.
+Até a Índia, ela esteve na frente.
+Passou por uma tempestade de areia, desceu no pátio de um quartel em Jhansi e, na atual Mianmar, quebrou o avião num campo de futebol.
+Os consertos comeram o tempo.
+Os tombos estão contados na nossa [[crônica do voo|/mishaps/amy-johnson-wrong-field]].
+Foram uns 18 mil quilômetros, com a cabeça ao vento.
+Ela não bateu Hinkler, e isso lhe doeu.
+Para o público, não importou.
+Ganhou prêmios, uma condecoração do rei e uma canção de sucesso.
+Mais longe, mais rápido
+Em 1931, com Jack Humphreys, foi de Londres a Moscou num dia só e seguiu até Tóquio, em tempo recorde.
+Em 1932, casou-se com o piloto Jim Mollison e logo bateu, sozinha, a marca dele até a Cidade do Cabo.
+Em 1933, os dois cruzaram o Atlântico e caíram numa vala, já no fim, em Connecticut.
+Ficaram feridos, e Nova York os recebeu com papel picado.
+O casamento acabou.
+Ela presidiu a sociedade britânica das mulheres engenheiras, escreveu para jornais e voou de planador.
+O último voo
+Na guerra, a força aérea não aceitava mulheres para combater.
+Amy entrou no serviço civil que levava aviões das fábricas às bases.
+Em 5 de janeiro de 1941, com neve e nuvem baixa, decolou de Blackpool para um voo curto até perto de Oxford.
+Tinham lhe dito para não ir.
+Umas cinco horas depois, marinheiros viram um paraquedas descer no estuário do Tâmisa, longe da rota.
+Ouviram uma voz de mulher.
+O navio Haslemere tentou chegar até ela e não conseguiu.
+O comandante, Walter Fletcher, pulou na água gelada e morreu por isso.
+O corpo de Amy nunca foi achado.
+O Museu da Força Aérea Real acha mais provável que ela tenha se perdido e ficado sem combustível.
+Há outras versões.
+Em 1999, um antigo artilheiro, Tom Mitchell, disse que a bateria dele a derrubou por engano.
+Em 2016, o historiador Alec Gill sustentou que ela foi provavelmente puxada pela hélice do navio.
+Nenhuma das duas tem documento que a confirme.
+Nasce em Hull, em 1º de julho.
+Tira as licenças de piloto e de mecânica.
+Voa de Croydon a Darwin, de 5 a 24 de maio.
+Vai a Tóquio, por Moscou, com Jack Humphreys.
+Casa-se com Jim Mollison e bate o recorde até a Cidade do Cabo.
+Cruza o Atlântico com o marido.
+Último recorde, de novo na rota da África do Sul.
+Entra no serviço de transporte de aviões.
+Desaparece no estuário do Tâmisa, em 5 de janeiro.
+Amy Johnson
+1º de julho de 1903, em Hull, Inglaterra
+Desapareceu em 5 de janeiro de 1941, no estuário do Tâmisa, aos 37 anos
+Aviadora e mecânica de aviões
+Primeira mulher a voar sozinha da Grã-Bretanha à Austrália
+Jason está pendurado no Museu da Ciência de Londres, verde e pequeno.
+Hull e Herne Bay, perto de onde ela foi vista pela última vez, têm estátuas dela.
+O nome de Amy está também no memorial de Runnymede, para os aviadores sem túmulo.
+Ela foi contemporânea de [[Amelia Earhart|/explorers/amelia-earhart]] e de [[Beryl Markham|/explorers/beryl-markham]], que cruzou o Atlântico em 1936.
+As três voaram quando um motor parado queria dizer deserto, mar ou mata.
+Amy sabia consertar o dela.
+Ela foi a primeira mulher a voar sozinha da Grã-Bretanha à Austrália, de 5 a 24 de maio de 1930.
+Foi a primeira britânica com aquela licença de mecânica de aviões.
+Desceu de paraquedas no estuário do Tâmisa em 5 de janeiro de 1941 e não foi achada.
+Por que ela estava tão longe da rota, e a causa exata da morte.
+Quantas horas de voo tinha em 1930.
+As fontes vão de 75 a 100.
+“Ela fazia um voo secreto”
+ou “fingiu a própria morte”.
+São boatos da época.
+O Museu da Força Aérea Real os lista como rumores, sem prova.
+No mapa: meio mundo num biplano
+Hull, onde nasceu; Londres, a partida; Jhansi e Insein, dois pousos difíceis; Darwin, a chegada; Tóquio e a Cidade do Cabo, os recordes seguintes.
+Mapa da Europa, África, Ásia e Austrália com os pontos dos voos de Amy Johnson
+Os lugares de Amy Johnson, 1903–1932.
+[-0.33, 53.74, 'Hull (1903)', 'l']
+[-0.12, 51.36, 'Londres', 'r']
+[78.57, 25.45, 'Jhansi', 'l']
+[96.08, 16.89, 'Insein', 'l']
+[130.84, -12.46, 'Darwin (24/5/1930)', 'l']
+[139.69, 35.68, 'Tóquio (1931)', 'l']
+[18.42, -33.92, 'Cidade do Cabo (1932)', 'r']

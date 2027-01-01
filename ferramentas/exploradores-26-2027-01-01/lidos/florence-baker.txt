@@ -1,0 +1,96 @@
+A caravana rival passou a poucos metros, com 140 homens armados, e ninguém cumprimentou.
+O último era o chefe, Ibrahim, montado num burro.
+Samuel Baker, furioso, não quis lhe dirigir a palavra.
+Florence pediu que ele o chamasse.
+Ele não chamou.
+Então ela chamou, e Samuel repetiu o chamado.
+Ibrahim parou, desmontou e sentou para conversar.
+Sem isso, escreveu Samuel, a viagem às nascentes do Nilo teria acabado ali, em Ellyria, em março de 1863.
+Vidin, uma cidade no Danúbio
+Ela perdeu a família na revolução húngara de 1848 e 1849 e foi parar num campo de refugiados em Vidin, então cidade otomana.
+Dali em diante, a história vem da família Baker e de biógrafos.
+Em 1859, ela estava à venda num leilão de escravos.
+Samuel Baker, inglês rico em viagem de caça, estava lá.
+Uns contam que ele perdeu o lance para o paxá e subornou os guardas.
+Outros, que simplesmente a comprou.
+Saíram juntos da cidade.
+O que Florence pensou daquilo, não achamos em palavras dela.
+A cova aberta cedo demais
+Em abril de 1861, subiram o Nilo a partir do Cairo.
+Ele pediu que ela ficasse.
+Ela foi.
+Aprenderam o caminho com Speke e Grant, [[encontrados em Gondokoro|/encounters/speke-baker-gondokoro]], e seguiram para o sul.
+Em Bunyoro, um homem que se dizia o rei Kamrasi prometeu levá-los ao lago.
+Em troca, queria ficar com Florence.
+Samuel apontou o revólver.
+Ela se levantou e lhe passou uma descompostura em árabe.
+Ele não entendeu nada, até que Bacheeta, a intérprete, traduziu com gosto.
+Era o irmão do rei, disfarçado.
+Dias depois, ao atravessar um rio coberto de plantas, Florence caiu como morta, de insolação.
+Levaram-na de maca por dias, sem sentidos.
+Os homens chegaram a pôr cabo novo na picareta e procurar terra seca para enterrá-la.
+Ela acordou.
+Em 14 de março de 1864, desceu a encosta do lago apoiada no ombro dele, parando a cada vinte passos.
+Os Banyoro o chamavam de Mwitanzige.
+Samuel o batizou de Albert.
+A volta foi pior que a ida.
+Seguiram de canoa até uma queda d’água enorme, que ele chamou de Murchison.
+Depois os carregadores sumiram, porque havia guerra na região.
+O casal passou dois meses numa aldeia queimada, deitado, comendo mingau de semente mofada que Bacheeta ajudou a achar debaixo da terra.
+Samuel deixou por escrito a quem entregar os mapas, se morressem.
+Quando enfim saíram dali, os homens de Ibrahim vieram beijar a mão dela.
+Nenhuma mulher do mundo, diziam, tinha coração tão duro na queda.
+A segunda viagem, com um exército
+Casaram-se em Londres em 1865.
+Ele virou Sir.
+A rainha Vitória soube da história e nunca a recebeu na corte.
+Em 1869, o governante do Egito contratou Samuel para combater o tráfico de escravos no alto Nilo e estender o domínio egípcio.
+Florence foi junto, cuidando dos feridos e escrevendo um diário.
+Em Masindi, em 1872, ele hasteou a bandeira do Egito e declarou Bunyoro anexado.
+O rei Kabalega não aceitou.
+Houve combate, a cidade pegou fogo, e a tropa recuou sob lanças pelo capim alto.
+Nessa retirada, Florence anotou o que levava: duas garrafas de conhaque, dois copos, dois guarda-chuvas e a pistola no cinto.
+O tráfico continuou.
+Kabalega resistiu aos invasores até ser preso pelos britânicos, em 1899.
+Nasce em Nagyenyed, na Transilvânia, segundo os livros.
+É posta à venda em Vidin e sai de lá com Samuel Baker.
+Encontra Speke e Grant em Gondokoro e negocia com Ibrahim.
+Chega ao lago Albert e às cataratas Murchison.
+Casa-se em Londres.
+Batalha e retirada de Masindi.
+Morre em Newton Abbot.
+Florence Baker.
+Em húngaro, Sass Flóra.
+Há outras formas
+6 de agosto de 1841, a data dos livros, em Nagyenyed (hoje Aiud, Romênia)
+11 de março de 1916, em Newton Abbot, na Inglaterra
+Viajante, negociadora e enfermeira de expedição
+Esteve no lago Albert e nas cataratas Murchison em 1864
+[[Speke|/explorers/john-hanning-speke]] e Grant passaram pelo casal e não a citaram nas páginas sobre Gondokoro.
+Samuel citou.
+Disse que devia a ela o sucesso e a vida.
+Ele também escreveu sobre os africanos com desprezo, e esses livros ajudaram a justificar o que veio depois: a guerra inglesa contra Bunyoro, nos anos 1890.
+Nos anos 1880, quando quiseram Samuel de volta ao Sudão, Florence disse não.
+Ele não foi sem ela.
+Em 2019, uma placa com o nome dela foi inaugurada à beira do Nilo, no parque das cataratas Murchison.
+Fez as duas viagens inteiras, a de 1861 a 1865 e a que terminou em 1873.
+Samuel escreveu que o acordo com Ibrahim foi mérito dela.
+Casou-se com ele em Londres, em 4 de novembro de 1865.
+O nome de nascimento e o ano.
+Os documentos não concordam.
+O que aconteceu em Vidin.
+Não achamos registro da época.
+O que ela própria contou da primeira viagem.
+Quem escreve é ele.
+Que o paxá de Vidin os tenha perseguido.
+A cena aparece em versões recentes, sem fonte da época.
+No mapa: do Danúbio ao Nilo
+Os lugares da vida de Florence.
+O caminho entre eles não está desenhado.
+Mapa com Aiud, Vidin, Gondokoro, o lago Albert e Masindi
+Os lugares de Florence Baker, 1841–1872.
+[23.72, 46.31, 'Aiud, Transilvânia', 'r']
+[22.88, 43.99, 'Vidin (1859)', 'l']
+[31.67, 4.9, 'Gondokoro (1863)', 'r']
+[30.9, 1.25, 'Lago Albert (1864)', 'l']
+[31.71, 1.68, 'Masindi (1872)', 'r']

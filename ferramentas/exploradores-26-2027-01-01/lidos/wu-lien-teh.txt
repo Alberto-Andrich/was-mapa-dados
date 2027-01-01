@@ -1,0 +1,88 @@
+Na véspera do Natal de 1910, muita gente queria sair de Harbin.
+Wu Lien-teh, 31 anos, estava chegando.
+Trazia um microscópio na bagagem e um assistente.
+No bairro chinês da cidade, uma doença matava em poucos dias quase todos que a pegavam.
+Os manuais diziam que peste vinha das pulgas dos ratos.
+Wu olhou os doentes, olhou os mortos e disse outra coisa: esta passa pela tosse.
+O filho do ourives
+Wu nasceu em Penang, colônia britânica, na atual [[Malásia|/paises/malasia]].
+O pai, ourives, tinha vindo da China.
+Aos 17 anos, o menino ganhou uma bolsa e foi para Cambridge, onde se tornou o primeiro estudante de origem chinesa a se formar em medicina.
+Depois estudou bactérias em Liverpool, na Alemanha e no Instituto Pasteur, em Paris.
+De volta, esbarrou numa barreira: nas colônias, os melhores cargos médicos eram só para britânicos.
+Abriu consultório e fez campanha contra o ópio, que dava lucro ao governo colonial.
+Um dia, acharam um pouco de tintura de ópio no armário da clínica, e ele foi multado.
+Sentiu-se humilhado.
+Em 1908, aceitou um convite para ensinar na escola médica do exército, em Tianjin, na China.
+Harbin, 24 de dezembro de 1910
+Três dias depois de chegar, ele examinou às escondidas o corpo de uma mulher japonesa que tinha morrido da doença.
+Abrir um morto era contra a lei.
+No microscópio estava o bacilo da peste.
+Já os ratos da cidade, examinados às centenas por japoneses, não tinham nada.
+Era uma peste do pulmão.
+Dois médicos já tinham dito isso antes dele.
+Wu levou a prova ao governo.
+O francês Gérald Mesny não acreditou, entrou no hospital sem máscara e morreu dias depois.
+O caso está no nosso [[duelo sobre a peste e as máscaras|/duel-of-ideas/wu-mesny-plague-masks]].
+Wu mandou isolar quarteirões, visitar casa por casa e pôr os suspeitos em 120 vagões de trem.
+Cerca de 1.200 soldados vigiavam as saídas.
+Os trens pararam.
+A decisão mais dura
+No fim de janeiro, Wu achou mais de 2 mil mortos sem enterro.
+O chão estava congelado, e ninguém conseguia cavar.
+Ele temia o que viria com o degelo.
+Queimar os corpos era, para as famílias, uma ofensa aos mortos.
+Ele levou as autoridades locais ao cemitério e escreveu ao imperador.
+A licença chegou em três dias.
+Houve protesto, e as fontes que lemos não trazem a voz dos moradores.
+Em 1º de março, veio o último caso.
+A epidemia tinha matado umas 60 mil pessoas.
+No bairro de Fujiadian, morreu entre um quarto e um terço dos habitantes.
+Depois de Harbin
+Em abril de 1911, cientistas de 11 países se reuniram em Shenyang, com Wu na presidência.
+Ele ficou quase trinta anos na China.
+Chefiou o serviço contra a peste no norte, enfrentou a cólera, ajudou a fundar a Associação Médica Chinesa e, em 1930, assumiu a quarentena dos portos, que antes estava em mãos estrangeiras.
+Em 1937, com a invasão japonesa, voltou para a Malásia.
+Em Ipoh, atendia de graça quem não podia pagar.
+Nasce em Penang, em 10 de março.
+Entra no Emmanuel College, em Cambridge.
+Muda-se para a China e ensina em Tianjin.
+Chega a Harbin em 24 de dezembro.
+Último caso em 1º de março.
+Em abril, preside a conferência de Shenyang.
+Assume o Serviço Nacional de Quarentena.
+Volta para a Malásia e clinica em Ipoh.
+Publica a autobiografia, Plague Fighter.
+Morre em Penang, em 21 de janeiro.
+Ngoh Lean Tuck, no dialeto da família.
+Adotou Wu Lien-teh ao ir para a China
+10 de março de 1879, em Penang, na atual Malásia
+21 de janeiro de 1960, em Penang, aos 80 anos
+Médico, pesquisador e organizador da saúde pública
+Comandou o combate à peste da Manchúria, em 1910–11
+Harbin tem estátuas dele na universidade de medicina e, desde 2015, um instituto com o seu nome.
+Ele deixou mais de 90 artigos científicos, doou livros a bibliotecas da China e da Malásia e deu a própria casa de Pequim à associação dos médicos.
+Na história da máscara, historiadores de hoje pedem que se lembre também das equipes de Harbin, que a costuraram antes de ela ganhar o nome de Wu.
+Isso não o diminui.
+Explorar uma doença, como fez [[Carlos Chagas|/explorers/carlos-chagas]] no Brasil, quase nunca é trabalho de um só.
+Wu achou o bacilo da peste em Harbin em dezembro de 1910 e comandou o combate à epidemia.
+Ele presidiu a conferência internacional de abril de 1911, em Shenyang.
+Foi indicado ao Nobel de Medicina em 1935.
+Não ganhou.
+Quanto cada medida ajudou: o isolamento, os trens parados, a máscara ou a queima dos corpos.
+Se a multa pelo ópio foi uma resposta à campanha contra o ópio.
+O Singapore Medical Journal diz que não está claro.
+“Wu inventou a máscara.”
+Não sozinho.
+As equipes chinesas de Harbin já costuravam máscaras de gaze e algodão quando ele chegou.
+Ele espalhou o uso e, nos anos 1920, melhorou o corte.
+No mapa: de Penang a Harbin
+Penang, onde nasceu e morreu; Tianjin, Harbin, Shenyang e Xangai, os anos da China; e Ipoh, o consultório da volta.
+Mapa do leste da Ásia com Penang, Ipoh, Xangai, Tianjin, Shenyang e Harbin
+Os lugares de Wu Lien-teh, 1879–1960.
+[100.33, 5.41, 'Penang (1879, 1960)', 'l']
+[117.2, 39.13, 'Tianjin (1908)', 'l']
+[126.63, 45.75, 'Harbin (1910–11)', 'l']
+[123.43, 41.8, 'Shenyang (1911)', 'r']
+[121.47, 31.23, 'Xangai (1930)', 'r']
+[101.08, 4.6, 'Ipoh (1937)', 'r']

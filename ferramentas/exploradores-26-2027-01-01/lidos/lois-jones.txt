@@ -1,0 +1,82 @@
+Lois Jones sabia tudo sobre uns lagos que nunca tinha visto.
+Eles ficam na [[Antártica|/world/antarctica]], são salgados e guardam água líquida sob o gelo.
+Ela fez o doutorado com amostras que colegas homens traziam de lá, porque a Marinha americana não levava mulheres.
+Em 1969, aos 35 anos, desceu do avião com uma equipe de quatro.
+Todas mulheres.
+Tinha uma pergunta de química e dez semanas de trabalho pela frente.
+As pedras dos outros
+Jones estudou química na Universidade Estadual de Ohio e voltou em 1966 para um doutorado em geologia.
+Escolheu um mistério.
+Nos Vales Secos da Antártica quase não há neve.
+No fundo deles existem lagos com sal.
+De onde veio esse sal: do mar, do vento ou das rochas em volta?
+Ela procurou a resposta no estrôncio, um elemento que guarda a marca da rocha de onde saiu.
+Mas dependia do que lhe traziam.
+Um colega foi ao gelo com uma lista dela e não conseguiu chegar a alguns pontos.
+Então ela decidiu que tinha de ir.
+Terminou a tese em 1969 e pediu verba para uma temporada de campo.
+Quatro mulheres ou nenhuma
+O chefe do instituto, Colin Bull, insistia com a Marinha havia anos.
+Jones teve uma ideia prática: se o problema era misturar homens e mulheres na barraca, a equipe seria só de mulheres.
+Em junho de 1969 veio o sim.
+Foram com ela a geóloga Eileen McSaveney, a entomóloga Kay Lindsay e Terry Tickhill, estudante de química de 19 anos, boa com motores.
+Os repórteres queriam saber se elas iam usar batom.
+Jones perguntou mais tarde se alguém faria a mesma pergunta a um cientista homem.
+A história dessa proibição está no nosso [[duelo sobre as mulheres na Antártica|/duel-of-ideas/dufek-jones-women-antarctica]].
+Um passeio ao polo
+Havia sete mulheres no gelo naquele novembro.
+A Marinha as convidou para ir ao Polo Sul.
+Christine Müller-Schwarze recusou: estava estudando pinguins e não quis parar.
+As outras seis foram em 12 de novembro de 1969.
+Desceram a rampa de braços dados, todas ao mesmo tempo, para que nenhuma fosse a primeira.
+Almoçaram, tiraram fotos e voltaram.
+Jones esperava uma saída discreta.
+Achou uma fila de fotógrafos.
+A barraca no lago Vanda
+Depois veio o que importava.
+Elas acamparam na beira do lago Vanda, no vale Wright.
+Andavam com mochilas cheias de rocha e recolhiam água do rio que alimenta o lago.
+Abriam buracos no gelo para tirar amostras e cozinhavam num fogareiro.
+Lindsay procurava ácaros e colêmbolos, bichinhos que vivem entre as pedras.
+Pediam ajuda o menos possível, para não dar razão a quem duvidava.
+As amostras deram anos de artigos.
+Desde 1967, com pedras trazidas por colegas, os números dela já apontavam para as rochas do vale: o estrôncio do lago Vanda, e talvez boa parte do sal, vem delas, gastas aos poucos pelo tempo.
+Agora ela tinha as próprias pedras para conferir.
+Nasce em Berea, Ohio, em 6 de setembro.
+Forma-se em química.
+Começa o doutorado em geologia.
+Termina a tese e vai à Antártica.
+Em 12 de novembro, chega ao Polo Sul.
+Publica com Gunter Faure o estudo sobre o sal dos vales.
+Morre em 13 de março.
+Lois Marilyn Jones
+6 de setembro de 1934, em Berea, Ohio, Estados Unidos
+13 de março de 2000, aos 65 anos
+Geoquímica e professora universitária
+Chefiou a equipe americana só de mulheres na Antártica, em 1969
+Jones foi professora na Geórgia e no Kansas e trabalhou dezesseis anos numa empresa de petróleo.
+Aposentada, ensinou inglês como voluntária.
+Deixou dinheiro para bolsas de geologia e de pesquisa do câncer.
+Um terraço de rocha nas montanhas acima do vale Wright se chama Jones Terrace.
+Cinco anos depois dela, duas mulheres passaram o inverno em McMurdo, uma delas na chefia da ciência.
+Em 2012, [[Felicity Aston|/explorers/felicity-aston]] atravessou o continente sozinha.
+Cada uma partiu de onde a anterior tinha chegado.
+Ela chefiou a equipe americana de quatro mulheres na temporada de 1969–70.
+Seis mulheres chegaram juntas ao Polo Sul em 12 de novembro de 1969.
+Foram as primeiras.
+Depois disso, a Marinha passou a aceitar mulheres em McMurdo.
+De quem foi a ideia da ida ao polo.
+Uma versão diz que Jones pediu carona num voo de carga para ver a região do alto.
+Outra, que a Marinha as pôs na lista.
+Quanto tempo elas ficaram na Antártica.
+As fontes falam em dez semanas de trabalho previstas e em quatro meses de estadia.
+“A primeira equipe de mulheres na Antártica.”
+Foi a primeira dos Estados Unidos.
+Um ano antes, quatro cientistas argentinas tinham trabalhado numa base do seu país.
+No mapa: o lago e o polo
+A base de McMurdo, a chegada; o lago Vanda, nos Vales Secos, o trabalho; e o Polo Sul, a visita de um dia.
+Mapa da Antártica com McMurdo, o lago Vanda e o Polo Sul
+Os lugares de Lois Jones na Antártica, 1969–1970.
+[166.67, -77.85, 'McMurdo', 'r']
+[161.6, -77.52, 'Lago Vanda (1969–70)', 'l']
+[0.0, -90.0, 'Polo Sul (12/11/1969)', 'r']

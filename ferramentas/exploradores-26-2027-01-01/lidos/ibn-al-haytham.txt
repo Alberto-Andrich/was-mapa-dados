@@ -1,0 +1,92 @@
+Durante séculos, gente muito séria ensinou que o olho lança raios sobre as coisas.
+Ibn al-Haytham, matemático de Basra, resolveu conferir.
+Abriu frestas em quartos escuros, esticou fios, olhou por tubos.
+Concluiu que o caminho é o contrário: a luz sai das coisas e entra no olho.
+Das viagens dele, sabe-se pouco.
+O território que explorou estava diante de todo mundo.
+Um rapaz que desconfiava
+Ibn al-Haytham nasceu por volta de 965 e cresceu em Basra, cidade cheia de grupos religiosos em disputa.
+Em 1027, ele escreveu um pequeno texto sobre a própria formação.
+Conta que, moço, examinou o que cada grupo dizia e duvidou de todos.
+Acabou encontrando firmeza na filosofia de Aristóteles e na matemática.
+Dizem que teve um alto cargo de governo na região e que o largou, porque o trabalho lhe roubava o tempo da ciência.
+O texto de 1027 não fala disso.
+Quase tudo o que se conta da vida dele foi escrito por outros, mais de cem anos depois.
+O Nilo, o califa e a loucura: três versões
+A história mais famosa vem de Ibn al-Qifti, que morreu em 1248.
+Ibn al-Haytham teria dito que sabia regular as águas do Nilo.
+O califa al-Hakim o chamou ao Egito.
+Subindo o rio, ele viu as construções dos antigos e pensou: se fosse possível, aquela gente já teria feito.
+Ao sul de Assuã, admitiu que o plano não servia.
+Com medo do califa, que mandava matar com facilidade, teria fingido loucura e ficado preso em casa até a morte de al-Hakim, em 1021.
+O historiador Abdelhamid Sabra, da Universidade Harvard, acha que a história pode bem ser verdadeira.
+Mas há outras.
+Um autor mais antigo, al-Bayhaqi, conta só um encontro na porta de uma hospedaria.
+O califa, montado num burro, recusou o projeto, e o sábio fugiu para a Síria.
+Sabra descarta essa versão.
+Uma terceira põe a loucura fingida ainda em Basra, antes do Egito.
+A luz posta à prova
+O Livro da Óptica tem sete partes.
+Nele, Ibn al-Haytham não cita autoridades: descreve experiências, com uma palavra própria para elas, i‘tibar.
+Usou tubos, fios esticados e quartos escuros para mostrar que a luz anda em linha reta, e que cada ponto de uma coisa iluminada a espalha para todos os lados.
+Uma parte dessa luz entra no olho, e por isso vemos.
+[[Ptolomeu|/explorers/ptolemy]] tinha ensinado o contrário, com contas muito boas.
+Já os seguidores de Aristóteles diziam que a luz vem de fora, mas sem geometria.
+Ibn al-Haytham juntou os dois lados: guardou as contas e virou a seta.
+A disputa está contada no [[duelo entre os dois|/duel-of-ideas/ptolemy-ibn-al-haytham-how-we-see]].
+Ele também errou.
+Achava que a parte do olho que sente a luz é a lente, e não o fundo, onde a imagem se forma.
+E estudou os espelhos curvos com tanto cuidado que um quebra-cabeça de geometria sobre eles leva até hoje o seu nome: o problema de Alhazen.
+O copista ao lado da mesquita
+No Cairo, viveu perto da mesquita de al-Azhar.
+Ganhava a vida dando aulas e copiando os clássicos gregos da matemática, traduzidos para o árabe.
+Um relato fala em 150 dinares por ano com as cópias de Euclides e do Almagesto de Ptolomeu.
+Uma lista antiga reúne 92 títulos dele, e mais de 50 chegaram até nós.
+Foi contemporâneo de [[al-Biruni|/explorers/al-biruni]], que media a Terra do outro lado do mundo islâmico.
+Já maduro, escreveu um livro inteiro de dúvidas sobre Ptolomeu, que admirava.
+Nele, dá um conselho a quem busca a verdade: desconfiar do que lê, atacar o texto por todos os lados e desconfiar também de si mesmo.
+c.
+965
+Nasce, provavelmente em Basra.
+Al-Hakim vira califa no Cairo, aos 11 anos.
+Morre al-Hakim.
+Segundo Ibn al-Qifti, o sábio volta então à vida normal.
+Escreve sobre a própria formação e faz a lista das suas obras.
+c.
+1040
+Morre no Cairo.
+Século 13
+A Óptica já circula em latim.
+Roger Bacon e Witelo a leem.
+Friedrich Risner publica o texto em Basileia.
+Kepler explica que a imagem se forma no fundo do olho.
+Abu Ali al-Hasan ibn al-Hasan ibn al-Haytham (ابن الهيثم).
+Na Europa, Alhazen
+Por volta de 965, provavelmente em Basra, no atual Iraque
+Por volta de 1040, no Cairo
+Matemático e astrônomo, estudioso da luz
+Escreveu o Livro da Óptica, em sete partes
+Os monges e professores da Europa medieval o chamaram de Alhazen e aprenderam óptica com ele.
+Kepler, Descartes e Huygens ainda o leram, seis séculos depois.
+Foi corrigindo Alhazen que Kepler entendeu a retina.
+Em 1647, o astrônomo Hevelius abriu o seu livro sobre a Lua com duas figuras: Galileu, com a luneta, e Ibn al-Haytham, com um desenho de geometria na mão.
+Uma representa a observação, a outra, a razão.
+Ele provavelmente diria que precisava das duas.
+Ele escreveu o Livro da Óptica, que existe em cópias árabes e em latim.
+Trabalhou no Egito.
+Um juiz da época contou que o encontrou lá, pouco antes da morte dele.
+Defendeu, com experiências, que vemos porque a luz entra no olho.
+As datas exatas de nascimento e morte, e o ano em que chegou ao Egito.
+Quando a Óptica foi escrita.
+Costuma-se dizer entre 1011 e 1021, os anos da suposta prisão em casa.
+Se ele foi mesmo ministro em Basra.
+A loucura fingida para escapar do califa.
+As versões se contradizem, e nenhuma foi escrita por ele.
+No mapa: de Basra ao Cairo
+Basra, onde ele cresceu; o Cairo, onde trabalhou; e Assuã, aonde teria ido estudar o Nilo, segundo Ibn al-Qifti.
+O caminho entre Basra e o Egito não é conhecido.
+Mapa do Egito e do Oriente Médio com Basra, Cairo e Assuã
+Os lugares de Ibn al-Haytham, séculos 10 e 11.
+[47.8, 30.5, 'Basra', 'r']
+[31.25, 30.05, 'Cairo', 'l']
+[32.9, 24.05, 'Assuã', 'r']
