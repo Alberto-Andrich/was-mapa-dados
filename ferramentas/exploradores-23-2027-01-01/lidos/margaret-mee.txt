@@ -1,0 +1,91 @@
+Aos 47 anos, numa folga da escola onde dava aula em São Paulo, Margaret Mee voou para Belém com uma amiga, tintas e papel.
+Era a primeira de quinze viagens à Amazônia.
+Ela subia os rios em canoa, com guias locais, e pintava as plantas ali mesmo, antes que murchassem.
+Na última, em maio de 1988, tinha 79 anos.
+Passou uma noite em cima de um barco, no rio Negro, para ver uma flor abrir.
+Antes da floresta
+Uma tia ilustradora a ensinou a desenhar.
+Jovem, foi ver com os próprios olhos o que acontecia na Alemanha: estava em Berlim em 1933, quando o Parlamento pegou fogo.
+Voltou militante.
+Em 1937, falou no congresso dos sindicatos britânicos para pedir mais anos de escola.
+Na guerra, desenhou numa fábrica de aviões.
+Só depois estudou arte a sério, em Londres, já perto dos 40.
+Em 1952, mudou-se para São Paulo, onde vivia a irmã, que estava doente.
+Foi com o companheiro, Greville Mee, também artista.
+Pensavam em ficar três ou quatro anos.
+Ela começou pelas plantas da Mata Atlântica, nos arredores da cidade, e não parou mais.
+Rio acima
+Em 1958, expôs no Instituto de Botânica de São Paulo e foi trabalhar lá.
+A partir de 1964, concentrou-se na Amazônia, quase sempre no rio Negro e nos afluentes.
+Ficava meses na mata.
+Comia sopa seca fervida na água do rio.
+Teve malária e hepatite graves.
+Em 1967, com apoio da National Geographic Society, tentou subir o [[Pico da Neblina|/destinations/pico-da-neblina-national-park]].
+Depois de uns mil metros, a trilha estava destruída pela erosão, e o grupo voltou.
+Noutra viagem, contou ela já idosa a uma TV americana, garimpeiros cercaram a cabana onde estava sozinha.
+Um entrou à força, e ela lhe encostou o revólver na barriga.
+Depois disso, disse, foi tratada como rainha.
+Uma noite em 1988
+A flor-da-lua é um cacto que vive colado ao tronco das árvores, na floresta que os rios alagam.
+As folhas são vermelhas.
+A flor, branca, abre ao anoitecer e murcha ao amanhecer.
+Margaret viu a planta pela primeira vez em meados dos anos 1960.
+Achou-a de novo em 1972, e nunca aberta.
+Em maio de 1988, perto de Manaus, encontrou uma com botões.
+Subiu no teto do barco, a menos de dois metros de largura, e esperou com papel e lanterna.
+O perfume veio primeiro.
+Em uma hora, a flor estava aberta.
+Ela desenhou a noite toda, na região do [[arquipélago de Anavilhanas|/destinations/anavilhanas]].
+No diário, lamentou que a luz e as pessoas talvez tivessem afastado o inseto que viria polinizá-la.
+A voz pela floresta
+De uma viagem a outra, ela via a mata encolher.
+Desenhou também a destruição e falou dela em público, no Brasil da ditadura e no exterior.
+Em novembro de 1988, foi à Inglaterra lançar os [[diários|/indicacoes-de-literatura/in-search-of-flowers-of-the-amazon-forests]] e abrir uma exposição em Kew, o jardim botânico real.
+Morreu no dia 30, num acidente de carro em Leicestershire.
+Pouco mais de seis meses tinham passado desde a noite da flor.
+A causa dela seguiu adiante: um fundo em Londres e uma fundação no Rio deram bolsas a ilustradores e botânicos brasileiros.
+Nasce em Chesham, na Inglaterra.
+Muda-se para São Paulo.
+Primeira viagem à Amazônia, a partir de Belém.
+Tenta subir o Pico da Neblina.
+Sai o livro Flowers of the Brazilian Forests.
+Muda-se para o Rio de Janeiro.
+Recebe do Brasil a Ordem do Cruzeiro do Sul.
+Em maio, pinta a flor-da-lua.
+Em novembro, saem os diários, e ela morre num acidente de carro.
+Nasce no Rio a Fundação Botânica Margaret Mee.
+Margaret Ursula Mee, nascida Brown
+22 de maio de 1909, em Chesham, Inglaterra
+30 de novembro de 1988, em Leicestershire, Inglaterra, aos 79 anos
+Artista botânica e defensora da floresta
+Quinze viagens para pintar a flora da Amazônia no lugar onde ela cresce
+Ela faz parte de uma linhagem de mulheres que foram pintar os trópicos no lugar.
+[[Maria Sibylla Merian|/explorers/maria-sibylla-merian]] desenhou insetos no Suriname em 1699.
+[[Marianne North|/explorers/marianne-north]] pintou a mata de Minas entre 1872 e 1873.
+Margaret acrescentou o barco, a canoa e a denúncia.
+Algumas plantas que pintou só são conhecidas pelas folhas dela.
+Outras perderam o lugar onde cresciam.
+As pinturas viraram também um registro do que existia.
+Plantas com o nome dela existem: a bromélia Neoregelia margaretae é uma.
+Ela viu e pintou a flor-da-lua aberta em maio de 1988.
+Há fotos da noite, de Tony Morrison.
+O Jardim Botânico de Kew guarda diários, cadernos e sessenta pinturas dela.
+O ano em que viu a planta pela primeira vez.
+Kew diz 1964; outras fontes, 1965.
+O ano da mudança para o Brasil.
+O Museu de História Natural de Londres dá 1952; outras fontes, 1951.
+“Foi a primeira pessoa a ver a flor aberta na natureza.”
+Repete-se muito, mas sem prova.
+O botânico Wilhelm Barthlott fotografou a espécie em flor já em 1983.
+Falta saber se foi na natureza ou em cultivo.
+No mapa: de São Paulo ao rio Negro
+As cidades onde morou e alguns dos lugares a que foi.
+As rotas não estão no mapa.
+Mapa do Brasil com Belém, Manaus, Anavilhanas, o Pico da Neblina, São Paulo e o Rio de Janeiro
+Lugares de Margaret Mee, 1952–1988.
+[-48.5, -1.46, 'Belém', 'r']
+[-60.02, -3.12, 'Manaus', 'r']
+[-60.8, -2.5, 'Anavilhanas', 'l']
+[-66.0, 0.8, 'Pico da Neblina', 'r']
+[-46.63, -23.55, 'São Paulo', 'l']
+[-43.2, -22.9, 'Rio', 'r']

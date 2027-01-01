@@ -1,0 +1,31 @@
+{
+ "data": "2027-01-01",
+ "hora": 13,
+ "lotes": {
+  "A": ["anesia-pinheiro-machado", "antonio-pigafetta", "apsley-cherry-garrard", "diogo-cao", "jacob-wainwright", "jean-francois-de-la-perouse", "ma-huan", "margaret-mee", "mary-anning", "mina-hubbard"],
+  "B": ["annie-londonderry", "barbara-hillary", "ekai-kawaguchi", "francisco-jose-de-caldas", "james-beckwourth", "louise-boyd", "luis-piedrabuena", "mamiya-rinzo", "nasir-khusraw", "pedro-vicente-maldonado", "selim-aga", "yijing", "zhou-daguan"]
+ },
+ "lugares": {
+  "diogo-cao": ["skeleton-coast"],
+  "jean-francois-de-la-perouse": ["rapa-nui-easter-island"],
+  "margaret-mee": ["anavilhanas", "pico-da-neblina-national-park"],
+  "barbara-hillary": ["churchill-manitoba", "svalbard"],
+  "ekai-kawaguchi": ["kathmandu-valley", "dhaulagiri", "lhasa-potala-palace"],
+  "louise-boyd": ["svalbard", "franz-josef-land", "northeast-greenland-national-park"],
+  "luis-piedrabuena": ["cape-horn"],
+  "selim-aga": ["sudan", "nigeria", "cameroon"],
+  "yijing": ["varanasi"],
+  "zhou-daguan": ["angkor"]
+ },
+ "duvida": {
+  "jean-francois-de-la-perouse": {"kamchatka-volcanoes": "ele esteve em Kamchatka, no porto, mas o texto não fala dos vulcões nem tem link para o guia"},
+  "ma-huan": {"sri-lanka": "o livro descreve o Ceilão, mas o perfil diz que não se sabe que lugares ele viu e quais conheceu de ouvir contar"},
+  "margaret-mee": {"manaus-meeting-of-waters": "a flor foi achada perto de Manaus; o texto não fala do encontro das águas"},
+  "francisco-jose-de-caldas": {"chimborazo": "só um botão leva ao guia; o texto não diz que ele esteve lá"},
+  "luis-piedrabuena": {"ushuaia": "só o museu é citado", "los-glaciares-national-park": "quem subiu até lá foi Francisco Moreno"},
+  "nasir-khusraw": {"karakul-lake-tajikistan": "só um botão leva ao guia; ele nasceu no outro lado do país"},
+  "pedro-vicente-maldonado": {"chimborazo": "Riobamba, onde nasceu, fica ao pé dele; o texto não diz que ele subiu", "manaus-meeting-of-waters": "passou pela foz do rio Negro em 1743; o texto não fala do encontro das águas"},
+  "yijing": {"borobudur-merapi": "o templo é de um século depois"},
+  "zhou-daguan": {"phnom-kulen": "só citada; não há notícia de que ele tenha ido"}
+ }
+}

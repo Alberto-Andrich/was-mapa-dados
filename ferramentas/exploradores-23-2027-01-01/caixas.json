@@ -1,0 +1,663 @@
+{
+ "_leia": "Caixa = frações da imagem (esquerda, topo, direita, base). tipo: inteira (sem arquivo novo); pronta (busto já cortado do original em alta, chave em origem); corte; tres2 (3:2 dentro da caixa; foco 0 = encosta em cima ou à esquerda, 1 = embaixo ou à direita); fundo (3:2 com as laterais desfocadas, ou da cor do papel se claro); ar (corte + faixa da cor do papel no alto). ar = quanto somar em cima, em fração da altura cortada. origem = a caixa é do busto em alta, não da foto inteira. visto = alguém olhou o resultado: só true libera a gravação.",
+ "anesia-pinheiro-machado": {
+  "main": {
+   "arquivo": "Caudron G3 musal.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Cabangu Casa de Santos Dumont.JPG",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Caudron G3 musal.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 0,
+   "nota": "asa inteira: cortar só embaixo",
+   "chave": "anesia-caudron-g3-musal-cartao",
+   "visto": true
+  }
+ },
+ "antonio-pigafetta": {
+  "main": {
+   "arquivo": "Casa Pigafetta.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Pigafetta's map of the island of Latrones.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.04,
+    0.03,
+    0.95,
+    0.92
+   ],
+   "nota": "da conferência: tira a margem e a dobra do livro",
+   "chave": "pigafetta-mapa-marianas-1520s-recorte",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Casa Pigafetta.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 0.2,
+   "nota": "faixa das janelas e das flores",
+   "chave": "pigafetta-casa-vicenza-cartao",
+   "visto": true
+  }
+ },
+ "apsley-cherry-garrard": {
+  "main": {
+   "arquivo": "Scott1.jpg",
+   "tipo": "pronta",
+   "origem": "cherry-garrard-busto-1911",
+   "nota": "busto já cortado do original em alta: usar como está",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Worst Journey in the World-1-395.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Scott1.jpg",
+   "tipo": "fundo",
+   "origem": "cherry-garrard-busto-1911",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "nota": "do busto em alta; fundo só nos lados",
+   "chave": "cherry-garrard-bowers-wilson-1911-cartao",
+   "visto": true
+  }
+ },
+ "diogo-cao": {
+  "main": {
+   "arquivo": "Padrão de Santo Agostinho MRAC HO.1932.752.1 n1.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.74
+   ],
+   "nota": "não cortar em cima: a cruz começa em 0,05",
+   "chave": "cao-padrao-santo-agostinho-copia-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Capecross padrao.JPG",
+   "tipo": "inteira",
+   "nota": "1280 px: não ampliar",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Padrão de Santo Agostinho MRAC HO.1932.752.1 n1.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0,
+    0.01,
+    1,
+    0.72
+   ],
+   "chave": "cao-padrao-santo-agostinho-copia-cartao",
+   "visto": true
+  }
+ },
+ "jacob-wainwright": {
+  "main": {
+   "arquivo": "India, genre portret van Jacob Wainwright, zwarte jongen in atelier, omzoomd door tekening palmen, RP-F-F01160-CE.jpg",
+   "tipo": "pronta",
+   "origem": "jacob-wainwright-retrato-rijksmuseum",
+   "nota": "busto já cortado do original em alta: usar como está",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Tree in central Africa where David Livingstone's heart is bu Wellcome V0018860.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.115,
+    0.07,
+    0.88,
+    0.875
+   ],
+   "nota": "tira a margem e a legenda impressa",
+   "chave": "arvore-de-chitambo-inscricao-wainwright-recorte",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "India, genre portret van Jacob Wainwright, zwarte jongen in atelier, omzoomd door tekening palmen, RP-F-F01160-CE.jpg",
+   "tipo": "fundo",
+   "origem": "jacob-wainwright-retrato-rijksmuseum",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "nota": "do busto em alta; fundo só nos lados",
+   "chave": "jacob-wainwright-retrato-rijksmuseum-cartao",
+   "visto": true
+  }
+ },
+ "jean-francois-de-la-perouse": {
+  "main": {
+   "arquivo": "Jean-François de La Pérouse.jpg",
+   "tipo": "ar",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.985
+   ],
+   "ar": 0.06,
+   "nota": "nunca cortar em cima: a peruca começa a 4%",
+   "chave": "la-perouse-branche-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Vue de l'Ile Ste. Catherine. Dessine par Duche de Vancy. Grave par Le Pagelet. Atlas du Voyage de la Perouse (IA dr vue-de-lile-ste-catherine-dessine-par-duche-de-vancy-grave-par-le-pagel-00554002).jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.075,
+    0.115,
+    0.905,
+    0.88
+   ],
+   "nota": "tira a margem do papel",
+   "chave": "la-perouse-santa-catarina-1797-recorte",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Jean-François de La Pérouse.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.8
+   ],
+   "ar": 0.05,
+   "claro": true,
+   "chave": "la-perouse-branche-cartao",
+   "visto": true
+  }
+ },
+ "ma-huan": {
+  "main": {
+   "arquivo": "Yingya Shenglan (Jilu Huiban), first page.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.012,
+    0.02,
+    0.503,
+    0.985
+   ],
+   "nota": "metade esquerda, onde está o texto",
+   "chave": "ma-huan-yingya-shenglan-1617-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Tribute Giraffe with Attendant cropped.jpg",
+   "tipo": "inteira",
+   "nota": "não cortar a cabeça da girafa",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Yingya Shenglan (Jilu Huiban), first page.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0.012,
+    0.08,
+    0.503,
+    0.95
+   ],
+   "foco": 0.05,
+   "nota": "cerca de 780 px de largura: não ampliar",
+   "chave": "ma-huan-yingya-shenglan-1617-cartao",
+   "visto": true
+  }
+ },
+ "margaret-mee": {
+  "main": {
+   "arquivo": "Strophocactus wittii 2 (Cactaceae) Foto © W. Barthlott.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Arquipélago de Anavilhanas 10.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Strophocactus wittii 2 (Cactaceae) Foto © W. Barthlott.jpg",
+   "tipo": "inteira",
+   "nota": "a foto já é 3:2",
+   "visto": true
+  }
+ },
+ "mary-anning": {
+  "main": {
+   "arquivo": "Mary Anning painting.jpg",
+   "tipo": "pronta",
+   "origem": "mary-anning-busto",
+   "nota": "busto já cortado do original em alta: usar como está",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Duria Antiquior.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Mary Anning painting.jpg",
+   "tipo": "fundo",
+   "origem": "mary-anning-busto",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "nota": "do busto em alta; fundo só nos lados",
+   "chave": "mary-anning-retrato-antes-1842-cartao",
+   "visto": true
+  }
+ },
+ "mina-hubbard": {
+  "main": {
+   "arquivo": "Mina Hubbard in northern Labrador, in 1905.jpg",
+   "tipo": "inteira",
+   "nota": "1000 px: não ampliar",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Map of Eastern Labrador created by Mina Benson Hubbard following her expedition to Labrador in 1905.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Mina Hubbard in northern Labrador, in 1905.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0.02,
+    1,
+    0.7
+   ],
+   "foco": 0,
+   "chave": "hubbard-labrador-1905-cartao",
+   "visto": true
+  }
+ },
+ "annie-londonderry": {
+  "main": {
+   "arquivo": "Annie Londonderry vers 1896.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Americana 1920 Massachusetts - State Capitol.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Annie Londonderry vers 1896.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0.04,
+    0.09,
+    0.97,
+    0.6
+   ],
+   "foco": 0,
+   "chave": "londonderry-bicicleta-cartao",
+   "visto": true
+  }
+ },
+ "barbara-hillary": {
+  "main": {
+   "arquivo": "Ice camp Barneo.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Union Glacier Camp In Antarctica (96754443).jpeg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Ice camp Barneo.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 0.9,
+   "chave": "hillary-barneo-cartao",
+   "visto": true
+  }
+ },
+ "ekai-kawaguchi": {
+  "main": {
+   "arquivo": "Rev. Ekai Kawaguchi, in Tibetan costume - from a photograph by Zaida Ben Yusuf. LCCN2006692511.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.16,
+    0.092,
+    0.886,
+    0.645
+   ],
+   "nota": "da conferência: só dentro da foto",
+   "chave": "kawaguchi-retrato-1904-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "From The Kawaguchi Ekai Memorial Museum, Marpha - panoramio.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Rev. Ekai Kawaguchi, in Tibetan costume - from a photograph by Zaida Ben Yusuf. LCCN2006692511.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.125,
+    0.11,
+    0.92,
+    0.56
+   ],
+   "chave": "kawaguchi-retrato-1904-cartao",
+   "visto": true
+  }
+ },
+ "francisco-jose-de-caldas": {
+  "main": {
+   "arquivo": "Caldas marcha al suplicio - Alberto Urdaneta Urdaneta.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Observatorio Astronómico Nacional - Bogota.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Caldas marcha al suplicio - Alberto Urdaneta Urdaneta.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0.12,
+    0.13,
+    0.88,
+    0.6
+   ],
+   "foco": 0,
+   "chave": "caldas-urdaneta-suplicio-cartao",
+   "visto": true
+  }
+ },
+ "james-beckwourth": {
+  "main": {
+   "arquivo": "James Beckwourth.jpg",
+   "tipo": "ar",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "ar": 0.04,
+   "nota": "o cabelo quase toca a borda de cima",
+   "chave": "beckwourth-retrato-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Beckwourth Pass viewed looking westward through pass.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "James Beckwourth.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.62
+   ],
+   "ar": 0.05,
+   "chave": "beckwourth-retrato-cartao",
+   "visto": true
+  }
+ },
+ "louise-boyd": {
+  "main": {
+   "arquivo": "Ds-hobby.png",
+   "tipo": "inteira",
+   "nota": "1120 px: não ampliar",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "\"Veslekari-ekspedisjonen\", 1928. \"Veslekari\" i isen - no-nb digifoto 20160121 00058 bldsa veslekari n13 a.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.06,
+    0.07,
+    0.96,
+    0.92
+   ],
+   "nota": "tira a moldura do papel",
+   "chave": "boyd-veslekari-gelo-recorte",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Ds-hobby.png",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 0.5,
+   "chave": "boyd-hobby-tromso-cartao",
+   "visto": true
+  }
+ },
+ "luis-piedrabuena": {
+  "main": {
+   "arquivo": "Luis Piedrabuena.jpg",
+   "tipo": "inteira",
+   "nota": "1033 px: não ampliar",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Baie Cook, Île des États.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Luis Piedrabuena.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0,
+    0.08,
+    1,
+    0.92
+   ],
+   "chave": "piedrabuena-retrato-cartao",
+   "visto": true
+  }
+ },
+ "mamiya-rinzo": {
+  "main": {
+   "arquivo": "北蝦夷地部10.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Map of Karafuto and the Amur estuary by Mamiya Rinzo (1810)／間宮林蔵『黒竜江中州并天度』（文化7年）.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "北蝦夷地部10.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0.02,
+    0.065,
+    0.468,
+    0.6
+   ],
+   "foco": 0,
+   "nota": "caçador aino, não é Mamiya; cerca de 715 px: não ampliar",
+   "chave": "mamiya-cacador-aino-1810-cartao",
+   "visto": true
+  }
+ },
+ "nasir-khusraw": {
+  "main": {
+   "arquivo": "Copy of the divan of Nasir Khusraw, created in 1621 at Hyderabad.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Ibn-Tulun-Moschee 2015-11-14n.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Copy of the divan of Nasir Khusraw, created in 1621 at Hyderabad.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0.006,
+    0.02,
+    0.97,
+    0.98
+   ],
+   "foco": 0.2,
+   "chave": "khusraw-divan-1621-cartao",
+   "visto": true
+  }
+ },
+ "pedro-vicente-maldonado": {
+  "main": {
+   "arquivo": "Busto de Pedro Vicente Maldonado (detalle), en el parque La Alameda.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0,
+    0.08,
+    1,
+    0.74
+   ],
+   "chave": "maldonado-busto-alameda-quito-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Carta de la provincia de Quito y de sus adjacentes, obra posthuma de don Pedro Maldonado... hecha... sobre las proprias demarcaciones - del difunto autor porel S. d'Anville - btv1b8469100v (03 of 20).jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Busto de Pedro Vicente Maldonado (detalle), en el parque La Alameda.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 0.34,
+   "chave": "maldonado-busto-alameda-quito-cartao",
+   "visto": true
+  }
+ },
+ "selim-aga": {
+  "main": {
+   "arquivo": "Taqali kingdom August Petermann.jpg",
+   "tipo": "inteira",
+   "nota": "1325 px: não ampliar",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Summit at mount Fako.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Taqali kingdom August Petermann.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 0.35,
+   "chave": "selim-aga-mapa-taqali-1863-cartao",
+   "visto": true
+  }
+ },
+ "yijing": {
+  "main": {
+   "arquivo": "Temple 3 - Sariputta Stupa - Nalanda Mahavihara (10).jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Talang Tuo Inscription.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Temple 3 - Sariputta Stupa - Nalanda Mahavihara (10).jpg",
+   "tipo": "inteira",
+   "nota": "a foto já é 3:2",
+   "visto": true
+  }
+ },
+ "zhou-daguan": {
+  "main": {
+   "arquivo": "South Causeway AngkorThom1041.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Bayon, Angkor Thom, Camboya, 2013-08-17, DD 37.JPG",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "South Causeway AngkorThom1041.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 0,
+   "nota": "cortar só embaixo",
+   "chave": "zhoudaguan-porta-sul-angkor-thom-cartao",
+   "visto": true
+  }
+ }
+}
