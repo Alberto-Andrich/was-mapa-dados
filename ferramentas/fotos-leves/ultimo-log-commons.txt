@@ -1,18 +1,13 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 3517 erros: 0
-lista: 1756; faltam: 12
-ok Apollo_12_Blitzeinschlag-aa8a81fd (1920, 1329)
-ok Bathysphere-b4f847a9 (1920, 2560)
+novas: 0 prontas: 3530 erros: 0
+lista: 1761; faltam: 7
+ok Cape_Horn__Chile__6315052275_-175c68e5 (1920, 1122)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok JBN001440_-_Recep__o_aos_aviadores_do_avi_o_P_tria__Brito_Pa-fb1a0340 (1920, 2697)
-ok Junko_Tabei__Jaapani_alpinist_85-e2ad7dd1 (1415, 1174)
+ok El_Chalt_n_and_Fitz_Roy-494c6264 (1920, 2597)
+ok Gabriel_Garcia_Marquez__2009-8ce7b8c2 (1820, 1658)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Port_de_Jbeil-9874db66 (1920, 1440)
-ok Portret_van_Edmond_Halley__RP-P-1910-528-835e68ac (1543, 2255)
-ok RIAN_archive_612179_The_USSR_pilot-cosmonaut_Valentina_Teres-58691be4 (1024, 722)
-ok Toshodaiji_Nara_Nara_pref37s3s4140-1146fbe (1920, 1280)
-ok Vue_de_Venise__d_tail___par_Erhard_Reuwich__1486-81466c07 (1214, 637)
-ok Western_Cwm_-_14th_May_2011-66d5fc9f (1920, 1440)
-novas: 10 prontas: 3527 erros: 2
+ok Mercury_Seven_astronauts_with_aircraft-f93eac6 (1920, 1535)
+ok Ulu_u__Ayers_Rock___Sunset-9db74f61 (1920, 1200)
+novas: 5 prontas: 3535 erros: 2
