@@ -6,6 +6,8 @@ const CORPOS = { '/world/where-is-the-end-of-the-world': ['was-fim-do-mundo', '/
 const SERIES = { encounters: ['was-encontros', '/v1/series/encontros/', '1.3.0'], 'duel-of-ideas': ['was-duelos', '/v1/series/duelos/', '1.2.0'], 'useful-links': ['was-links-uteis', '/v1/links-uteis/', '1.0.0'] };
 // Bloco "No Duelo de ideias" no fim das páginas do Tribunal: [id, começo do arquivo, versão, depois de quê na entrada, depois de quê no caso]. O texto do caso continua no CMS. Desfazer: tirar a linha. Guia: ferramentas/series/duelos/estrutura.
 const VOLTA = { 'court-of-history': ['was-duelos-volta', '/v1/series/duelos/volta-', '1.2.0', '#casos', '.w-richtext'] };
+// 1/1/2027: história corrigida sobe de versão sozinha, sem refazer a série. Desfazer: tirar a linha.
+const TROCA = { 'duel-of-ideas/bombard-lindemann-drinking-seawater': '1.2.1', 'duel-of-ideas/stefansson-amundsen-friendly-arctic': '1.2.1' };
 const CABECA = 'header.pg-avex-section';
 const tem = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
 function acha(p) {
@@ -14,7 +16,7 @@ function acha(p) {
   if (m) return tem(CORPOS, m[2]) ? [CORPOS[m[2]][0], CORPOS[m[2]][1] + (m[1] || 'pt') + '.html', CABECA] : null;
   m = p.match(/^(?:\/(en|es|fr))?\/([a-z-]+)(?:\/([a-z0-9-]+))?$/);
   const T = m && [SERIES, VOLTA].find(o => tem(o, m[2])); if (!T) return null;
-  const [id, pasta, v, naEntrada, noCaso] = T[m[2]]; return [id, pasta + (m[3] || 'entrada') + '-' + v + '-' + (m[1] || 'pt') + '.html', (m[3] ? noCaso : naEntrada) || CABECA];
+  const [id, pasta, v, naEntrada, noCaso] = T[m[2]]; return [id, pasta + (m[3] || 'entrada') + '-' + (tem(TROCA, m[2] + '/' + m[3]) ? TROCA[m[2] + '/' + m[3]] : v) + '-' + (m[1] || 'pt') + '.html', (m[3] ? noCaso : naEntrada) || CABECA];
 }
 export async function comCorpo(r, url, env) {
   const c = acha(url.pathname);
