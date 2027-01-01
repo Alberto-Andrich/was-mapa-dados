@@ -1,0 +1,43 @@
+GREAT TO HAVE YOU ON THIS ADVENTURE
+
+{{ saudacao }}
+
+Thank you for subscribing to the World Adventure Society newsletter. Your subscription is registered, and our messages will reach you in English.
+
+WHAT YOU WILL RECEIVE
+News from the website: adventure destinations, explorers and their stories, features, photos, books and films. And news from the WAS itself.
+
+Visit the website:
+https://www.worldadventuresociety.org/en
+
+THREE WAYS TO START
+
+The Adventure Map
+A living world map to spin, zoom and discover.
+https://www.worldadventuresociety.org/en/world/adventure-map
+
+Destination guides
+Parks, mountains, seas and trails around the world.
+https://www.worldadventuresociety.org/en/guias-de-destino
+
+One photo, one story
+Photos by adventurers and the story behind each one.
+https://www.worldadventuresociety.org/en/world/one-photo-one-story
+
+Happy adventures,
+World Adventure Society
+
+---
+You are receiving this email because this address was signed up for the newsletter at worldadventuresociety.org. Wasn’t it you? Unsubscribe below and we will not write again.
+
+Unsubscribe:
+{{ sair }}
+
+Privacy Policy:
+https://www.worldadventuresociety.org/en/about/privacy
+
+Prefer another language? Sign up again with this same email address and choose yours:
+https://www.worldadventuresociety.org/en/contact/mailing-list
+
+World Adventure Society
+Rua Professor Estevão Pinto, 680 / 201-C, Serra, Belo Horizonte, MG, 30220-060, Brazil

@@ -1,0 +1,43 @@
+QUE BOM TER VOCÊ NESTA AVENTURA
+
+{{ saudacao }}
+
+Obrigado por se inscrever na newsletter da World Adventure Society. A sua inscrição está registrada, e as nossas mensagens vão chegar em português.
+
+O QUE VOCÊ VAI RECEBER
+Novidades do portal: destinos de aventura, exploradores e as suas histórias, reportagens, fotos, livros e filmes. E as notícias da própria WAS.
+
+Entrar no portal:
+https://www.worldadventuresociety.org
+
+TRÊS CAMINHOS PARA COMEÇAR
+
+Mapa da aventura
+Um mapa-múndi vivo para girar, aproximar e descobrir.
+https://www.worldadventuresociety.org/world/adventure-map
+
+Guias de destino
+Parques, montanhas, mares e caminhos pelo mundo.
+https://www.worldadventuresociety.org/guias-de-destino
+
+Uma foto, uma história
+Fotos de aventureiros e a história por trás de cada uma.
+https://www.worldadventuresociety.org/world/one-photo-one-story
+
+Boas aventuras,
+World Adventure Society
+
+---
+Você recebe este e-mail porque este endereço foi inscrito na newsletter em worldadventuresociety.org. Não foi você? Cancele aqui embaixo e não escrevemos mais.
+
+Cancelar a inscrição:
+{{ sair }}
+
+Política de Privacidade:
+https://www.worldadventuresociety.org/about/privacy
+
+Prefere outra língua? Inscreva-se de novo com este mesmo e-mail e escolha a sua:
+https://www.worldadventuresociety.org/contact/mailing-list
+
+World Adventure Society
+Rua Professor Estevão Pinto, 680 / 201-C, Serra, Belo Horizonte, MG, 30220-060, Brasil
