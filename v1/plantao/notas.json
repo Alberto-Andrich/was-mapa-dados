@@ -1,6 +1,54 @@
 {
- "atualizado": "2026-12-31T22:30+00:00",
+ "atualizado": "2027-01-01T07:25+00:00",
  "notas": [
+  {
+   "id": "ha-2027-01-01-1502",
+   "cat": "historia",
+   "auto": 1,
+   "fonte": "WAS · Linha do tempo",
+   "link": "/#lt-n0",
+   "int": "lt",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2027-01-01T03:05:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Há 525 anos: Uma expedição portuguesa com o florentino Américo Vespúcio a bordo explora a baía onde hoje fica o Rio de Janeiro",
+     "resumo": [
+      "1 de janeiro de 1502. Uma expedição portuguesa com o florentino Américo Vespúcio a bordo explora a baía onde hoje fica o Rio de Janeiro.",
+      "Este fato está na Linha do tempo da aventura e das descobertas, da WAS."
+     ],
+     "alt": "Há 525 anos: Uma expedição portuguesa com o florentino Américo Vespúcio a bordo explora a baía onde hoje fica o Rio de Janeiro"
+    },
+    "en": {
+     "titulo": "525 years ago: A Portuguese expedition with the Florentine Amerigo Vespucci aboard explores the bay where Rio de Janeiro stands today",
+     "resumo": [
+      "1 January 1502. A Portuguese expedition with the Florentine Amerigo Vespucci aboard explores the bay where Rio de Janeiro stands today.",
+      "This event is on the Timeline of adventure and discovery, by WAS."
+     ],
+     "alt": "525 years ago: A Portuguese expedition with the Florentine Amerigo Vespucci aboard explores the bay where Rio de Janeiro stands today"
+    },
+    "es": {
+     "titulo": "Hace 525 años: Una expedición portuguesa con el florentino Américo Vespucio a bordo explora la bahía donde hoy está Río de Janeiro",
+     "resumo": [
+      "1 de enero de 1502. Una expedición portuguesa con el florentino Américo Vespucio a bordo explora la bahía donde hoy está Río de Janeiro.",
+      "Este hecho está en la Línea del tiempo de la aventura y los descubrimientos, de la WAS."
+     ],
+     "alt": "Hace 525 años: Una expedición portuguesa con el florentino Américo Vespucio a bordo explora la bahía donde hoy está Río de Janeiro"
+    },
+    "fr": {
+     "titulo": "Il y a 525 ans : Une expédition portugaise, avec le Florentin Amerigo Vespucci à bord, explore la baie où se trouve aujourd’hui Rio de Janeiro",
+     "resumo": [
+      "1er janvier 1502. Une expédition portugaise, avec le Florentin Amerigo Vespucci à bord, explore la baie où se trouve aujourd’hui Rio de Janeiro.",
+      "Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS."
+     ],
+     "alt": "Il y a 525 ans : Une expédition portugaise, avec le Florentin Amerigo Vespucci à bord, explore la baie où se trouve aujourd’hui Rio de Janeiro"
+    }
+   },
+   "img": "ha-2027-01-01-1502",
+   "img_credito": "Crispijn van de Passe the Elder · Public domain · Wikimedia Commons",
+   "foco": 28
+  },
   {
    "id": "a3c4d5794f",
    "cat": "espaco",
@@ -6659,54 +6707,6 @@
    "img_ilustr": true,
    "img_credito": "Inti Runa Viajero, Wikimedia Commons, CC BY 2.0",
    "foco": 50
-  },
-  {
-   "id": "ha-2026-12-21-1933",
-   "cat": "historia",
-   "auto": 1,
-   "fonte": "WAS · Linha do tempo",
-   "link": "/#lt-n715",
-   "int": "lt",
-   "lic": "com",
-   "lang_fonte": "pt",
-   "data": "2026-12-21T03:05:00+00:00",
-   "t": {
-    "pt": {
-     "titulo": "Há 93 anos: Morre Knud Rasmussen, explorador da Groenlândia e do Ártico",
-     "resumo": [
-      "21 de dezembro de 1933. Morre Knud Rasmussen, explorador da Groenlândia e do Ártico.",
-      "Este fato está na Linha do tempo da aventura e das descobertas, da WAS."
-     ],
-     "alt": "Há 93 anos: Morre Knud Rasmussen, explorador da Groenlândia e do Ártico"
-    },
-    "en": {
-     "titulo": "93 years ago: Knud Rasmussen, explorer of Greenland and the Arctic, dies",
-     "resumo": [
-      "21 December 1933. Knud Rasmussen, explorer of Greenland and the Arctic, dies.",
-      "This event is on the Timeline of adventure and discovery, by WAS."
-     ],
-     "alt": "93 years ago: Knud Rasmussen, explorer of Greenland and the Arctic, dies"
-    },
-    "es": {
-     "titulo": "Hace 93 años: Muere Knud Rasmussen, explorador de Groenlandia y del Ártico",
-     "resumo": [
-      "21 de diciembre de 1933. Muere Knud Rasmussen, explorador de Groenlandia y del Ártico.",
-      "Este hecho está en la Línea del tiempo de la aventura y los descubrimientos, de la WAS."
-     ],
-     "alt": "Hace 93 años: Muere Knud Rasmussen, explorador de Groenlandia y del Ártico"
-    },
-    "fr": {
-     "titulo": "Il y a 93 ans : Mort de Knud Rasmussen, explorateur du Groenland et de l’Arctique",
-     "resumo": [
-      "21 décembre 1933. Mort de Knud Rasmussen, explorateur du Groenland et de l’Arctique.",
-      "Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS."
-     ],
-     "alt": "Il y a 93 ans : Mort de Knud Rasmussen, explorateur du Groenland et de l’Arctique"
-    }
-   },
-   "img": "ha-2026-12-21-1933",
-   "img_credito": "Public domain · Wikimedia Commons",
-   "foco": 10
   },
   {
    "id": "h-apollo8-1968",
