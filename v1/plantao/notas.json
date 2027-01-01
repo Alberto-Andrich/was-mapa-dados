@@ -1,6 +1,94 @@
 {
- "atualizado": "2027-01-01T07:25+00:00",
+ "atualizado": "2027-01-01T12:50+00:00",
  "notas": [
+  {
+   "id": "h-ceres-1801",
+   "cat": "historia",
+   "fonte": "WAS · Neste dia",
+   "link": "/on-this-day#01-01-1801",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2027-01-01T11:50:00+00:00",
+   "int": "nd",
+   "t": {
+    "pt": {
+     "titulo": "Há 226 anos, Piazzi descobria Ceres, o maior corpo do cinturão de asteroides",
+     "resumo": [
+      "Na noite de 1º de janeiro de 1801, em Palermo, na Sicília, o astrônomo Giuseppe Piazzi descobriu Ceres, o maior objeto do cinturão de asteroides, entre Marte e Júpiter.",
+      "Hoje Ceres é classificado como planeta anão. Este fato está em Neste dia na aventura, da WAS."
+     ],
+     "alt": "Ceres, com a cratera Haulani, fotografado pela sonda Dawn"
+    },
+    "en": {
+     "titulo": "226 years ago, Piazzi discovered Ceres, the largest body in the asteroid belt",
+     "resumo": [
+      "On the night of 1 January 1801, in Palermo, Sicily, astronomer Giuseppe Piazzi discovered Ceres, the largest object in the asteroid belt between Mars and Jupiter.",
+      "Today Ceres is classed as a dwarf planet. This event is in On this day in adventure, by WAS."
+     ],
+     "alt": "Ceres, with Haulani crater, photographed by the Dawn spacecraft"
+    },
+    "es": {
+     "titulo": "Hace 226 años, Piazzi descubría Ceres, el mayor cuerpo del cinturón de asteroides",
+     "resumo": [
+      "La noche del 1 de enero de 1801, en Palermo, Sicilia, el astrónomo Giuseppe Piazzi descubrió Ceres, el mayor objeto del cinturón de asteroides, entre Marte y Júpiter.",
+      "Hoy Ceres se clasifica como planeta enano. Este hecho está en Este día en la aventura, de la WAS."
+     ],
+     "alt": "Ceres, con el cráter Haulani, fotografiado por la sonda Dawn"
+    },
+    "fr": {
+     "titulo": "Il y a 226 ans, Piazzi découvrait Cérès, le plus grand corps de la ceinture d’astéroïdes",
+     "resumo": [
+      "Dans la nuit du 1er janvier 1801, à Palerme, en Sicile, l’astronome Giuseppe Piazzi découvrait Cérès, le plus grand objet de la ceinture d’astéroïdes, entre Mars et Jupiter.",
+      "Cérès est aujourd’hui classée comme planète naine. Ce fait figure dans Ce jour-là dans l’aventure, de la WAS."
+     ],
+     "alt": "Cérès et le cratère Haulani, photographiés par la sonde Dawn"
+    }
+   }
+  },
+  {
+   "id": "h-bouvet-1739",
+   "cat": "historia",
+   "fonte": "WAS · Neste dia",
+   "link": "/on-this-day#01-01-1739",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2027-01-01T11:45:00+00:00",
+   "int": "nd",
+   "t": {
+    "pt": {
+     "titulo": "Há 288 anos, Bouvet avistava a ilha mais remota do mundo",
+     "resumo": [
+      "Em 1º de janeiro de 1739, o navegador francês Jean-Baptiste Bouvet de Lozier avistou no Atlântico Sul a ilha que hoje leva o seu nome.",
+      "A ilha Bouvet é considerada a ilha mais remota do mundo. Este fato está em Neste dia na aventura, da WAS."
+     ],
+     "alt": "Geleira na costa oeste da ilha Bouvet"
+    },
+    "en": {
+     "titulo": "288 years ago, Bouvet sighted the remotest island on Earth",
+     "resumo": [
+      "On 1 January 1739, French navigator Jean-Baptiste Bouvet de Lozier sighted the South Atlantic island that now bears his name.",
+      "Bouvet Island is considered the remotest island on Earth. This event is in On this day in adventure, by WAS."
+     ],
+     "alt": "Glacier on the west coast of Bouvet Island"
+    },
+    "es": {
+     "titulo": "Hace 288 años, Bouvet avistaba la isla más remota del mundo",
+     "resumo": [
+      "El 1 de enero de 1739, el navegante francés Jean-Baptiste Bouvet de Lozier avistó en el Atlántico Sur la isla que hoy lleva su nombre.",
+      "La isla Bouvet se considera la isla más remota del mundo. Este hecho está en Este día en la aventura, de la WAS."
+     ],
+     "alt": "Glaciar en la costa oeste de la isla Bouvet"
+    },
+    "fr": {
+     "titulo": "Il y a 288 ans, Bouvet apercevait l’île la plus isolée du monde",
+     "resumo": [
+      "Le 1er janvier 1739, le navigateur français Jean-Baptiste Bouvet de Lozier aperçut dans l’Atlantique Sud l’île qui porte aujourd’hui son nom.",
+      "L’île Bouvet est considérée comme l’île la plus isolée du monde. Ce fait figure dans Ce jour-là dans l’aventure, de la WAS."
+     ],
+     "alt": "Glacier sur la côte ouest de l’île Bouvet"
+    }
+   }
+  },
   {
    "id": "ha-2027-01-01-1502",
    "cat": "historia",
@@ -317,6 +405,49 @@
    ],
    "img": "5c270a80ec",
    "foco": 35
+  },
+  {
+   "id": "4811db8ae0",
+   "cat": "espaco",
+   "fonte": "NASA",
+   "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "lic": "pd",
+   "lang_fonte": "en",
+   "data": "2026-12-31T17:00:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "O céu de janeiro: Quadrântidas, a Lua cheia mais próxima do ano e o cometa Encke",
+     "resumo": [
+      "Na madrugada de 3 de janeiro, Vênus brilha perto da Lua crescente; a chuva de meteoros Quadrântidas tem o pico na noite de 3 para 4, melhor vista antes do amanhecer no Hemisfério Norte.",
+      "Em 22 de janeiro vem a Lua cheia mais próxima de 2027, uma superlua. De 23 a 25, o cometa Encke aparece baixo no oeste depois do pôr do sol, mas só com telescópio, como uma mancha fraca, segundo a NASA."
+     ],
+     "alt": "Lua crescente no céu do amanhecer"
+    },
+    "en": {
+     "titulo": "January skies: the Quadrantids, the year’s closest full Moon and comet Encke",
+     "resumo": [
+      "Before dawn on 3 January, Venus shines near the crescent Moon; the Quadrantid meteor shower peaks overnight from the 3rd to the 4th, best seen before dawn in the Northern Hemisphere.",
+      "On 22 January comes the closest full Moon of 2027, a supermoon. From the 23rd to the 25th, comet Encke sits low in the west after sunset, but only through a telescope, as a faint fuzzy patch, says NASA."
+     ],
+     "alt": "Crescent Moon in the dawn sky"
+    },
+    "es": {
+     "titulo": "El cielo de enero: Cuadrántidas, la luna llena más cercana del año y el cometa Encke",
+     "resumo": [
+      "En la madrugada del 3 de enero, Venus brilla cerca de la Luna creciente; la lluvia de meteoros Cuadrántidas tiene su pico la noche del 3 al 4, mejor vista antes del amanecer en el hemisferio norte.",
+      "El 22 de enero llega la luna llena más cercana de 2027, una superluna. Del 23 al 25, el cometa Encke aparece bajo en el oeste tras la puesta del sol, pero solo con telescopio, como una mancha tenue, según la NASA."
+     ],
+     "alt": "Luna creciente en el cielo del amanecer"
+    },
+    "fr": {
+     "titulo": "Le ciel de janvier : Quadrantides, la pleine Lune la plus proche de l’année et la comète Encke",
+     "resumo": [
+      "Avant l’aube du 3 janvier, Vénus brille près du croissant de Lune ; les Quadrantides culminent dans la nuit du 3 au 4, à observer avant l’aube dans l’hémisphère Nord.",
+      "Le 22 janvier arrive la pleine Lune la plus proche de 2027, une super Lune. Du 23 au 25, la comète Encke est basse à l’ouest après le coucher du soleil, mais seulement au télescope, comme une faible tache floue, selon la NASA."
+     ],
+     "alt": "Croissant de Lune dans le ciel de l’aube"
+    }
+   }
   },
   {
    "id": "h-breton-1849",
@@ -693,6 +824,49 @@
     }
    ],
    "foco": 50
+  },
+  {
+   "id": "k0bu5c4mp2",
+   "cat": "aventura",
+   "fonte": "Everest Chronicle",
+   "link": "https://everestchronicle.com/kobusch-reaches-camp-ii-on-everests-west-ridge-on-second-day-of-summit-push",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-30T18:00:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Atualização do Everest: Kobusch volta a subir e monta o Campo 2 acima do Lho La",
+     "resumo": [
+      "O alemão Jost Kobusch, que tenta o Everest sozinho no inverno pela aresta oeste, sem oxigênio, cordas fixas nem sherpas, partiu de novo em 29 de dezembro, depois de trocar o equipamento na base.",
+      "Em 30 de dezembro, montou o Campo 2 numa cova na neve logo acima do colo Lho La, a cerca de 5.956 metros. Ele quer passar dos 7.537 metros que atingiu em 2024, seu recorde na montanha."
+     ],
+     "alt": "Aresta oeste do Everest"
+    },
+    "en": {
+     "titulo": "Everest update: Kobusch heads up again and sets Camp 2 above the Lho La",
+     "resumo": [
+      "German climber Jost Kobusch, attempting Everest solo in winter via the West Ridge without oxygen, fixed ropes or Sherpas, set off again on 29 December after replacing gear at base camp.",
+      "On 30 December he set Camp 2 in a snow pit just above the Lho La pass, at about 5,956 metres. He aims to beat the 7,537 metres he reached in 2024, his record on the mountain."
+     ],
+     "alt": "Everest's West Ridge"
+    },
+    "es": {
+     "titulo": "Actualización del Everest: Kobusch vuelve a subir y monta el Campo 2 sobre el Lho La",
+     "resumo": [
+      "El alemán Jost Kobusch, que intenta el Everest en solitario en invierno por la arista oeste, sin oxígeno, cuerdas fijas ni sherpas, partió de nuevo el 29 de diciembre tras cambiar equipo en el campo base.",
+      "El 30 de diciembre montó el Campo 2 en un hoyo en la nieve justo encima del collado Lho La, a unos 5.956 metros. Quiere superar los 7.537 metros que alcanzó en 2024, su récord en la montaña."
+     ],
+     "alt": "Arista oeste del Everest"
+    },
+    "fr": {
+     "titulo": "Point Everest : Kobusch repart et installe le camp 2 au-dessus du Lho La",
+     "resumo": [
+      "L’Allemand Jost Kobusch, qui tente l’Everest en solitaire en hiver par l’arête ouest, sans oxygène, cordes fixes ni sherpas, est reparti le 29 décembre après avoir changé de matériel au camp de base.",
+      "Le 30 décembre, il a installé le camp 2 dans un trou creusé dans la neige juste au-dessus du col du Lho La, vers 5 956 mètres. Il veut dépasser les 7 537 mètres atteints en 2024, son record sur la montagne."
+     ],
+     "alt": "Arête ouest de l’Everest"
+    }
+   }
   },
   {
    "id": "0030d0c9cb",
