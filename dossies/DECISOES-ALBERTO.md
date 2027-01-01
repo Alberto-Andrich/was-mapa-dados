@@ -1154,3 +1154,5 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 1/1/2027, 0h38: REGRA: o selo "novo" do menu dura 7 dias depois da última novidade de cada seção e some sozinho (menu 3.93: marca n + data da última novidade).
 - 1/1/2027, 0h31: corrigidos os perfis de Kintup, Otto Nordenskjöld e Wallace.
 - 1/1/2027, 0h46: fazer os 26 mistérios (lista em ferramentas/series/misterios-26-ids.json), nessa ordem, sem parar; caso travado vai para o fim da fila; um assistente escreve e outro confere; autorizado abrir sites para isso.
+- 1/1/2027, 0h50 a 0h57: METAS, nesta ordem: mistérios 50; perrengues 100 (Claude escolhe); exploradores 500 (Claude escolhe; primeiro os 10 aprovados: Gil Eanes, René Caillié, Ludwig Leichhardt, Maria Graham, Spix, Saint-Hilaire, Burckhardt, Hester Stanhope, Alexine Tinne, Píteas); livros 520 (Claude escolhe). Regra: o que parar ou pedir autorização vai para o fim da fila e segue o próximo; ele autoriza quando aparecer.
+- 1/1/2027, 1h: PERGUNTA ABERTA: parques nacionais de Brasil (23 de 78 com guia) e EUA (23 de 63 ou 64) como quinta meta?
