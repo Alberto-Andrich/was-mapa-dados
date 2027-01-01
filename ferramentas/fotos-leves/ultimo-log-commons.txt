@@ -1,10 +1,8 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 4409 erros: 0
-lista: 2409; faltam: 4
-ok De_olho_na_biodiversidade_-9ba26cb4 (1920, 1276)
+novas: 0 prontas: 4411 erros: 0
+lista: 2409; faltam: 2
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Hypocnemis_rondoni_-_Manicore_warbling-antbird__cropped_-e1e36ae5 (1735, 1151)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-novas: 2 prontas: 4411 erros: 2
+novas: 0 prontas: 4411 erros: 2
