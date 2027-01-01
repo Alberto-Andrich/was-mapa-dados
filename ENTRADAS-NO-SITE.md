@@ -7,6 +7,16 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Widget de atualizações (19/12/2026):** cada linha daqui vira um item de `atualizacoes/atualizacoes.json`, lido pelo widget "Atualizações WAS" no iPhone do Alberto (workflow "Registro de atualizações", sozinho a cada push deste arquivo). Para sair bem no widget: comece a linha com `- DD/MM HHhMM · Seção · `, ponha logo depois uma frase curta e clara sobre o que mudou, diga "espelho publicado" quando publicar e inclua o endereço da página (/explorers/slug).
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 01/01 · Destinos · Serra do Divisor · /destinations/serra-do-divisor-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Grande Sertão Veredas · /destinations/grande-sertao-veredas-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Viruá · /destinations/virua-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Boa Nova · /destinations/boa-nova-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Descobrimento · /destinations/descobrimento-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Channel Islands · /destinations/channel-islands-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Dry Tortugas · /destinations/dry-tortugas-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Great Basin · /destinations/great-basin-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Black Canyon of the Gunnison · /destinations/black-canyon-of-the-gunnison-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Parque Nacional Theodore Roosevelt · /destinations/theodore-roosevelt-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
 - 01/01 · Destinos · Jaú · /destinations/jau-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
 - 01/01 · Destinos · Ilha Grande (PR/MS) · /destinations/ilha-grande-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
 - 01/01 · Destinos · Saint-Hilaire/Lange · /destinations/saint-hilaire-lange-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
