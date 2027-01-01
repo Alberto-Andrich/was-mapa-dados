@@ -1160,3 +1160,6 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 1/1, 1h24: pediu diagnóstico do painel de visitas. Feito: as 617 visitas de 0h a 1h25 são quase todas de robô disfarçado. 1h31: SIM ao ajuste do painel (visita confirmada, nome dos "Outros") e a PREPARAR o freio de rajadas; ligar o freio só com novo sim.
 - 1/1, 1h37: não poupar os tokens da semana; usar até o limite e recomeçar depois.
 - FEITO (1/1, 1h41): os 26 mistérios no ar, total de 50, espelho e oficial, 4 línguas.
+- 1/1, 1h46: painel de visitas: total no topo de cada barra.
+- 1/1, 1h50 (REGRA): dúvida que vem de fonte lida só em resumo ou trecho: voltar e fazer a leitura completa; só levar a ele a dúvida que continuar.
+- 1/1, 1h52: Slocum: a prisão de 1906 ENTRA, de forma suavizada. Flannan: procurar outra foto, com direitos claros.
