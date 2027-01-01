@@ -1,20 +1,10 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 4063 erros: 0
-lista: 2131; faltam: 14
-ok 2018_-_Pol_and_Rock_Festival_-_Andrzej_Bargiel_11-23fa5923 (1920, 2880)
-ok Carla_P_rez_en_2017-534086ef (1920, 1280)
-ok Chico_Mendes_at_rubber_tree-eaf5d58b (1800, 1209)
-ok Cloud_inversion_viewed_from_Everest_Camp_IV__South_Col___Mou-4f2abc75 (1920, 1280)
+novas: 0 prontas: 4075 erros: 0
+lista: 2133; faltam: 4
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok ESC_large_ISS022_ISS022-E-79937k-3fc4c57c (1632, 1169)
-ok European_members_of_the_1924_Everest_expedition-a4ec12c3 (1920, 1270)
-ok Lydia_Bradey_ONZM_investiture-547bc343 (1920, 1280)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Mount_Everest_from_Kala_Patthar-acda0d66 (1920, 1440)
-ok Mount_Everest_from_Rongbuk_may_2005-9b4cbb6e (1920, 1277)
-ok Naturalist_on_the_River_Amazons_figure_32-d7a14521 (1920, 3073)
-ok Reinhold_Messner_in_1985_in_Pamir_Mountains__07_-2f1c35fb (1500, 1193)
-ok Summit_camp_Everest-6525a614 (1920, 1440)
-novas: 12 prontas: 4075 erros: 2
+ok Mirador_Trincheras-7b237648 (1920, 1280)
+ok Puerto_Williams__Isla_Navarino__Canal_de_Beagle__Chile___-_p-ddd29146 (1920, 1440)
+novas: 2 prontas: 4077 erros: 2
