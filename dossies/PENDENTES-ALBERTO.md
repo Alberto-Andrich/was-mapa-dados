@@ -750,3 +750,5 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 | 177 | Média | 29/12 02h | Mestres: nome, ícone, vivos, grupo da WAS. Página no espelho: /world/masters | Olhar e responder |
 | 178 | Média | 29/12 02h | Relatos (Silvio, Uyuni, Aconcágua), leitores das reportagens, pedidos às emissoras, duelo dos Maasai, foto de Yeda Pessoa de Castro | Responder pela lista do chat 81 |
 | 172 | Média (até 30/12) | 28/12 18h45 | Links úteis: olhar a prévia, ícone (1, 2 ou 3) e o Portal Consular do Itamaraty | Olhar e responder no chat 81 |
+
+- 31/12, 23h49 (para o Claude, janeiro): páginas antigas a corrigir, achadas na conferência dos perrengues: /explorers/kintup (carta: Nem Singh segundo Bailey, ou Harman; 500 toras e lama chinês têm outras versões; "mostrou que são o mesmo rio" é forte), /explorers/otto-nordenskjold (Uruguay chegou a Snow Hill em 8/11/1903 e a Paulet em 11/11), /explorers/alfred-russel-wallace (parte da coleção já tinha ido para Londres). Falta também pôr os perrengues e mistérios novos no Neste dia.
