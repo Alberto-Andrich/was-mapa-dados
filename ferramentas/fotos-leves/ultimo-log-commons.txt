@@ -2,7 +2,26 @@ lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
 novas: 0 prontas: 4349 erros: 0
-lista: 2348; faltam: 2
+lista: 2367; faltam: 21
+ok Bol_via_Guapor__River_defined_border__at_southern_Rond_nia_S-95f937e3 (1920, 1081)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
+ok Eserva_Extrativista_Rio_Paca_s_Novos_de_n_vel_Estadual_Foto_-202c0376 (1920, 1440)
+ok Eserva_Extrativista_Rio_Paca_s_Novos_de_n_vel_Estadual_Foto_-1dd5b9d7 (1920, 1440)
+ok Eserva_Extrativista_Rio_Paca_s_Novos_de_n_vel_Estadual_Foto_-8a8b30fd (1920, 1440)
+ok Eserva_Extrativista_Rio_Paca_s_Novos_de_n_vel_Estadual_Foto_-813af179 (1920, 1440)
+ok Eserva_Extrativista_Rio_Paca_s_Novos_de_n_vel_Estadual_Foto_-7a809798 (1920, 1440)
+ok Floresta_e_nuvens-51ea6432 (1920, 1080)
+ok Forte_Pr_ncipe_da_Beira-bad60c5 (1920, 1439)
+ok Jaguar__Panthera_onca_palustris__female_Piquiri_River_4-b64428b4 (1920, 1424)
+ok Jaguar__Panthera_onca_palustris__male_Three_Brothers_River_2-97f73728 (1920, 1280)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-novas: 0 prontas: 4349 erros: 2
+ok Mico_munduruku_Munduruku_marmoset__Novo_Progresso__Par___Bra-8fc8f115 (1920, 1440)
+ok Novo_Progresso__Par___39849440924_-4da9929c (1920, 1280)
+ok Parque_Nacional_de_Paca_s_Novos_-_Ideval__01_-b67d7ad7 (1920, 1440)
+ok Parques_Nacionais_do_Jamanxim_e_do_Rio_Novo__Par___311816515-9181e029 (1920, 1338)
+ok Parques_Nacionais_do_Jamanxim_e_do_Rio_Novo__Par___311816531-38d15ea (1920, 1280)
+ok Parques_Nacionais_do_Jamanxim_e_do_Rio_Novo__Par___311816532-fb1f5003 (1920, 1243)
+ok Phaethornis_aethopygus_Tapajos_Hermit__Novo_Progresso__Par__-3091ae7f (1693, 1270)
+ok Spider_monkey_Peru-68b68ba6 (1920, 1553)
+ok White-whiskered_spider_monkey__Ateles_marginatus__male_Crist-159b0af3 (1920, 1280)
+novas: 19 prontas: 4368 erros: 2
