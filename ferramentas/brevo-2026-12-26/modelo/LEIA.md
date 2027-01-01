@@ -8,10 +8,10 @@ Escrito em 26/12/2026. Nada foi enviado. Os nomes dos botões estão em inglês,
 
 | Língua | Assunto (Subject line) | Prévia (Preview text) | Arquivos |
 |---|---|---|---|
-| PT | O novo portal da WAS está no ar | Mapa da aventura, 500+ destinos e 300+ grandes exploradores, em 4 idiomas. | `abertura-pt.html` e `.txt` |
-| EN | The new WAS website is live | The Adventure Map, 500+ destinations and 300+ great explorers, in 4 languages. | `abertura-en.html` e `.txt` |
-| ES | El nuevo portal de la WAS ya está en línea | Mapa de la aventura, 500+ destinos y 300+ grandes exploradores, en 4 idiomas. | `abertura-es.html` e `.txt` |
-| FR | Le nouveau portail de la WAS est en ligne | La carte de l’aventure, 500+ destinations et 300+ grands explorateurs, en 4 langues. | `abertura-fr.html` e `.txt` |
+| PT | O novo portal da WAS está no ar | Mapa da aventura, 500+ destinos e 500+ exploradores e aventureiros, em 4 idiomas. | `abertura-pt.html` e `.txt` |
+| EN | The new WAS website is live | The Adventure Map, 500+ destinations and 500+ explorers and adventurers, in 4 languages. | `abertura-en.html` e `.txt` |
+| ES | El nuevo portal de la WAS ya está en línea | Mapa de la aventura, 500+ destinos y 500+ exploradores y aventureros, en 4 idiomas. | `abertura-es.html` e `.txt` |
+| FR | Le nouveau portail de la WAS est en ligne | La carte de l’aventure, 500+ destinations, 500+ explorateurs et aventuriers, en 4 langues. | `abertura-fr.html` e `.txt` |
 
 ## Antes de tudo: o endereço da WAS
 No fim de cada e-mail está escrito **[ENDEREÇO DA WAS]**. Troque pelo endereço postal da WAS, nas 4 línguas, no HTML e no texto simples. **Não envie enquanto ele aparecer.**
