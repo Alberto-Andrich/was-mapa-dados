@@ -1,8 +1,8 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 3378 erros: 0
-lista: 1673; faltam: 53
+novas: 0 prontas: 3381 erros: 0
+lista: 1675; faltam: 52
 ok 1st_Kamchatka_Expedition_Bergh-1f2f936f (980, 592)
 ok Albert_Bierstadt_-_The_Blue_Grotto__Capri_-_Walters_371565-9380a7b1 (1800, 1436)
 ok Archipel_de_Abrolhos1-a9a05f28 (1280, 960)
@@ -19,11 +19,11 @@ ok Dominica_Boiling_Lake-41352237 (1920, 1440)
 ok ECDM_20210409_Soufriere_Volcano_1_-a721a6ca (1920, 1674)
 ok EastCapehouses1885ric00653-5ed17c59 (1920, 1156)
 ok Flickr_-_schmuela_-_IMG_6385-84489ed3 (1200, 1600)
+ok Flor_de_la_mar-b99cfec (1920, 1203)
 ok Floresta_da_Tijuca_60-5e491be (1920, 1280)
 ok Fortaleza_Ozama_CCSD_11_2017_7145-c0df0359 (1920, 1280)
 ok Glowworm_Grotto__Waitomo_Glowworm_Cave-ee77e698 (1920, 1935)
 ok Grensmonument_Jekaterinburg-581b618c (1920, 1440)
-ok Grumman_TBF-1_Avengers_of_VGS-29_in_flight_over_Norfolk__Vir-ac8100af (1920, 1543)
 ok Hvalsey_Church-e69e7b72 (1920, 1440)
 ok ISS-39_Galveston_Island-4072cfba (1920, 1278)
 ok Incense_trees_transport__Punt_relief__Mortuary_Temple_of_Hat-4295a802 (1100, 907)
@@ -31,9 +31,9 @@ ok Interior_de_las_Cuevas_del_Drach-85352440 (1920, 1280)
 ok James_Weddell_Expedition-36a98328 (1920, 1141)
 ok Jefferys_-_The_Russian_Discoveries-a519b81d (1920, 1426)
 ok Kunyu_Wanguo_Quantu_________-9c37c4b9 (1920, 862)
+ok Le__Baychimo___CNews__-_btv1b53253629g-298460be (1920, 1403)
 ok Map_of_Virginia__Theodorus_de_Bry__1591-75fb6c2b (1878, 1379)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Mary_Celeste_as_Amazon_in_1861-3055706e (1187, 900)
 ok Mercator_1538_world_map-357716c9 (1920, 1408)
 ok Mercator_1569-1de7e877 (1158, 737)
 ok Necho-KnellingStatue_BrooklynMuseum-a2533fbb (549, 1339)
@@ -53,7 +53,6 @@ ok Tortuguero_Nationalpark-cff67f3d (1920, 1440)
 ok Trinidad__Pitch_Lake-635b6176 (1777, 1251)
 ok Vespucci_finding_the_Southern_Cross-4aa5fe74 (1856, 1340)
 ok Worst_Journey_in_the_World-1-053-ced776f0 (1920, 1169)
-ok Wow_signal-8d8ac538 (1024, 578)
 ok Xuanzang_w-8c9fb0e (1701, 3806)
 ok Zealandia_topography-3fa3a229 (1391, 1617)
-novas: 51 prontas: 3424 erros: 2
+novas: 50 prontas: 3426 erros: 2
