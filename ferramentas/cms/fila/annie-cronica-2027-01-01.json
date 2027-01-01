@@ -1,0 +1,97 @@
+{
+ "colecao": "6b0a4414927d38441aee179b",
+ "itens": [
+  {
+   "id": "6b0ac6fdf564b5426f885e72",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "annie-londonderry-bicycle",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2027-01-01T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Annie Londonderry fotografada em Boston por volta de 1896, já famosa. A pose não deixa dúvida. Foto: Studio Tourne, Boston,",
+     "depois": "Annie Londonderry fotografada em Boston, provavelmente em 1894. A pose não deixa dúvida. Foto: estúdio Towne, Boston,"
+    },
+    {
+     "antes": "chegou a Chicago e recebeu o prêmio de 10 mil dólares. Ficou conhecida como a primeira mulher a dar a volta ao mundo de bicicleta. Pedalar,",
+     "depois": "chegou a Chicago e disse ter ganhado o prêmio de 10 mil dólares, mas não há prova de que ele tenha sido pago. Ficou conhecida como a primeira mulher a dar a volta ao mundo de bicicleta, embora boa parte do caminho tenha sido de navio e de trem. Pedalar,"
+    },
+    {
+     "antes": "Contar histórias, já sabia.</p>",
+     "depois": "Contar histórias, já sabia. <a href=\"/explorers/annie-londonderry\" class=\"dw-link\">A vida dela está em Grandes exploradores</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0ac6fdf564b5426f885e72",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "annie-londonderry-bicycle",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2027-01-01T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Annie Londonderry photographed in Boston around 1896, already famous. The pose says it all. Photo: Studio Tourne, Boston,",
+     "depois": "Annie Londonderry photographed in Boston, probably in 1894. The pose says it all. Photo: Towne studio, Boston,"
+    },
+    {
+     "antes": "she rode into Chicago and collected her 10,000-dollar prize. She became known as the first woman to cycle around the world. Riding",
+     "depois": "she reached Chicago and said she had won the 10,000-dollar prize, but there is no proof it was ever paid. She became known as the first woman to cycle around the world, though much of the way was by ship and train. Riding"
+    },
+    {
+     "antes": "Telling stories she already knew.</p>",
+     "depois": "Telling stories she already knew. <a href=\"/en/explorers/annie-londonderry\" class=\"dw-link\">Her life is in Great explorers</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0ac6fdf564b5426f885e72",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "annie-londonderry-bicycle",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2027-01-01T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Annie Londonderry fotografiada en Boston hacia 1896, ya famosa. La pose lo dice todo. Foto: Studio Tourne, Boston,",
+     "depois": "Annie Londonderry fotografiada en Boston, probablemente en 1894. La pose lo dice todo. Foto: estudio Towne, Boston,"
+    },
+    {
+     "antes": "llegó a Chicago y cobró el premio de 10.000 dólares. Quedó como la primera mujer en dar la vuelta al mundo en bicicleta. A pedalear",
+     "depois": "llegó a Chicago y dijo haber ganado el premio de 10.000 dólares, pero no hay prueba de que se pagara. Quedó como la primera mujer en dar la vuelta al mundo en bicicleta, aunque buena parte del camino fue en barco y en tren. A pedalear"
+    },
+    {
+     "antes": "A contar historias ya sabía.</p>",
+     "depois": "A contar historias ya sabía. <a href=\"/es/explorers/annie-londonderry\" class=\"dw-link\">Su vida está en Grandes exploradores</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0ac6fdf564b5426f885e72",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "annie-londonderry-bicycle",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2027-01-01T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Annie Londonderry photographiée à Boston vers 1896, déjà célèbre. La pose ne laisse aucun doute. Photo : Studio Tourne, Boston,",
+     "depois": "Annie Londonderry photographiée à Boston, probablement en 1894. La pose ne laisse aucun doute. Photo : studio Towne, Boston,"
+    },
+    {
+     "antes": "elle arriva à Chicago et reçut le prix de 10 000 USD. Elle est restée connue comme la première femme à avoir fait le tour du monde à bicyclette. Pédaler,",
+     "depois": "elle arriva à Chicago et dit avoir gagné le prix de 10 000 USD, mais rien ne prouve qu’il ait été versé. Elle est restée connue comme la première femme à avoir fait le tour du monde à bicyclette, même si une bonne partie du trajet se fit en bateau et en train. Pédaler,"
+    },
+    {
+     "antes": "Raconter des histoires, elle savait déjà.</p>",
+     "depois": "Raconter des histoires, elle savait déjà. <a href=\"/fr/explorers/annie-londonderry\" class=\"dw-link\">Sa vie est dans Grands explorateurs</a>.</p>"
+    }
+   ]
+  }
+ ]
+}
