@@ -1,9 +1,9 @@
-fotos por guia: {'3 ou mais': 343, '1 ou 2': 169}
-publicados 512 | no mapa 512 | fora do mapa 0
+fotos por guia: {'3 ou mais': 373, '1 ou 2': 169}
+publicados 542 | no mapa 542 | fora do mapa 0
 alerta 2 (não viaje): 53 | alerta 1 (cautela): 9
-{'sem foto com crédito': 0, 'no mar, perto da costa': 76, 'a menos de 25 km da fronteira': 12}
+{'sem foto com crédito': 0, 'no mar, perto da costa': 77, 'a menos de 25 km da fronteira': 12}
 sem categoria: burkina-faso, cameroon, central-african-republic, chad, ganvie, inle-lake, kola-superdeep-borehole, la-corbiere-jersey, lake-titicaca, libya, mali, niger, nigeria, rovaniemi-finnish-lapland, somalia, south-sudan, sudan, western-sahara
-fichas do mapa: 539 | com guia: 208 | áreas protegidas com guia: 139
+fichas do mapa: 539 | com guia: 211 | áreas protegidas com guia: 172
 fora do mapa:
 atenção:
   atenção cameroon: ponto do Google e centro do mini mapa a 526 km
@@ -65,6 +65,7 @@ ligações das fichas:
   C monte-everest -> mount-everest
   C monte-fuji -> mount-fuji
   C monte-kosciuszko -> mount-kosciuszko
+  C monte-rainier -> mount-rainier-national-park
   C monte-roraima -> mount-roraima
   C nanga-parbat -> nanga-parbat
   C ojos-del-salado -> ojos-del-salado
@@ -200,6 +201,7 @@ ligações das fichas:
   Y grotte-di-frasassi -> frasassi-caves
   Y gruta-azul-de-capri -> blue-grotto-capri
   Y gruta-de-postojna -> postojna-cave
+  Y gruta-de-ubajara -> ubajara-national-park
   Y gruta-do-lago-azul -> bonito
   Y grutas-de-skocjan -> skocjan-caves
   Y hang-son-doong -> hang-son-doong
@@ -213,6 +215,7 @@ ligações das fichas:
   Z erta-ale -> erta-ale
   Z etna -> mount-etna
   Z eyjafjallajokull-e-fimmvorduhals -> fimmvorduhals-eyjafjallajokull
+  Z haleakala -> haleakala-national-park
   Z halla-san -> jeju-hallasan
   Z hekla -> hekla
   Z ijen -> kawah-ijen
