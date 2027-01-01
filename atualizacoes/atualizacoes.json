@@ -1,10 +1,10 @@
 {
- "at": "2027-01-01T14:36:47Z",
+ "at": "2027-01-01T16:04:23Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2027-01-01": 241,
+  "2027-01-01": 251,
   "2026-12-31": 17,
   "2026-12-30": 0,
   "2026-12-29": 32,
@@ -20,6 +20,86 @@
   "2026-12-19": 86
  },
  "itens": [
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Serra do Divisor",
+   "link": "https://was-mirror.webflow.io/destinations/serra-do-divisor-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Grande Sertão Veredas",
+   "link": "https://was-mirror.webflow.io/destinations/grande-sertao-veredas-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Viruá",
+   "link": "https://was-mirror.webflow.io/destinations/virua-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Boa Nova",
+   "link": "https://was-mirror.webflow.io/destinations/boa-nova-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Descobrimento",
+   "link": "https://was-mirror.webflow.io/destinations/descobrimento-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Channel Islands",
+   "link": "https://was-mirror.webflow.io/destinations/channel-islands-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Dry Tortugas",
+   "link": "https://was-mirror.webflow.io/destinations/dry-tortugas-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Great Basin",
+   "link": "https://was-mirror.webflow.io/destinations/great-basin-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Black Canyon of the Gunnison",
+   "link": "https://was-mirror.webflow.io/destinations/black-canyon-of-the-gunnison-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Parque Nacional Theodore Roosevelt",
+   "link": "https://was-mirror.webflow.io/destinations/theodore-roosevelt-national-park",
+   "publicado": false
+  },
   {
    "t": "2027-01-01T12:00-03:00",
    "hora": false,
@@ -258,86 +338,6 @@
    "secao": "Grandes exploradores",
    "titulo": "Carlos Finlay",
    "link": "https://was-mirror.webflow.io/explorers/carlos-finlay",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Delia Akeley",
-   "link": "https://was-mirror.webflow.io/explorers/delia-akeley",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Georg Wilhelm Steller",
-   "link": "https://was-mirror.webflow.io/explorers/georg-wilhelm-steller",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Hans Staden",
-   "link": "https://was-mirror.webflow.io/explorers/hans-staden",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Maria Czaplicka",
-   "link": "https://was-mirror.webflow.io/explorers/maria-czaplicka",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Nicolas Baudin",
-   "link": "https://was-mirror.webflow.io/explorers/nicolas-baudin",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Paulo Vanzolini",
-   "link": "https://was-mirror.webflow.io/explorers/paulo-vanzolini",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Salim Ali",
-   "link": "https://was-mirror.webflow.io/explorers/salim-ali",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Shen Kuo",
-   "link": "https://was-mirror.webflow.io/explorers/shen-kuo",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Tevake",
-   "link": "https://was-mirror.webflow.io/explorers/tevake",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Victor Hess",
-   "link": "https://was-mirror.webflow.io/explorers/victor-hess",
    "publicado": false
   }
  ]
