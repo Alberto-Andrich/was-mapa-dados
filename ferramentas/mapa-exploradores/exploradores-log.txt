@@ -1,8 +1,8 @@
-publicados 435 | no mapa 409 | sem ponto 26 | SEM REGISTRO 0
-por precisão: {'cidade': 328, 'disputado': 41, 'regiao': 42, 'desconhecido': 7, 'pais': 17}
-por confirmação: {'forte': 198, 'segunda': 150, 'sem_confirmacao': 87}
-por categoria: Oceanos e navegação 71, Ciência 70, Polos 65, Desertos e grandes travessias 64, Montanhas 39, Heróis Invisíveis 35, Aviação 22, Rios e grandes descidas 20, Sertão e povos indígenas 19, Espaço e estratosfera 12, Selvas e florestas tropicais 9, Cavernas e mundo subterrâneo 9
-{'sem ponto': 26}
+publicados 463 | no mapa 436 | sem ponto 27 | SEM REGISTRO 0
+por precisão: {'cidade': 351, 'regiao': 43, 'disputado': 44, 'desconhecido': 8, 'pais': 17}
+por confirmação: {'forte': 223, 'segunda': 153, 'sem_confirmacao': 87}
+por categoria: Oceanos e navegação 75, Ciência 75, Desertos e grandes travessias 67, Polos 66, Montanhas 42, Heróis Invisíveis 35, Aviação 24, Rios e grandes descidas 22, Sertão e povos indígenas 21, Espaço e estratosfera 14, Selvas e florestas tropicais 11, Cavernas e mundo subterrâneo 11
+{'sem ponto': 27}
 SEM REGISTRO em nascimentos.json (incluir, ver LEIA.md):
 ERROS de conferência (fora do mapa):
 registro pronto, perfil ainda não publicado:
@@ -13,4 +13,4 @@ atenção:
   gil-eanes: sem anos no kicker nem nos dados para o Google
   kintup: sem anos no kicker nem nos dados para o Google
 fichas, lugares da vida e teses:
-  com ficha 437 | com lugares 432 | com teses 24
+  com ficha 465 | com lugares 460 | com teses 24
