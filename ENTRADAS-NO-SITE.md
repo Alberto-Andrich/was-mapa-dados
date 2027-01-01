@@ -7,6 +7,13 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Widget de atualizações (19/12/2026):** cada linha daqui vira um item de `atualizacoes/atualizacoes.json`, lido pelo widget "Atualizações WAS" no iPhone do Alberto (workflow "Registro de atualizações", sozinho a cada push deste arquivo). Para sair bem no widget: comece a linha com `- DD/MM HHhMM · Seção · `, ponha logo depois uma frase curta e clara sobre o que mudou, diga "espelho publicado" quando publicar e inclua o endereço da página (/explorers/slug).
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 01/01 · Destinos · Gates of the Arctic · /destinations/gates-of-the-arctic-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Lake Clark · /destinations/lake-clark-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Kobuk Valley · /destinations/kobuk-valley-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Cuyahoga Valley · /destinations/cuyahoga-valley-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Indiana Dunes · /destinations/indiana-dunes-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Hot Springs · /destinations/hot-springs-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Gateway Arch · /destinations/gateway-arch-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
 - 01/01 · Destinos · Serra do Gandarela · /destinations/serra-do-gandarela-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
 - 01/01 · Destinos · Albardão · /destinations/albardao-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
 - 01/01 · Destinos · Serra do Itajaí · /destinations/serra-do-itajai-national-park · alimenta: mapa, quando ir, busca, categorias, alerta

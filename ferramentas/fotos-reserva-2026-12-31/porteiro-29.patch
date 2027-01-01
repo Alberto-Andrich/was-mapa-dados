@@ -1,0 +1,31 @@
+diff --git a/worker/porteiro.js b/worker/porteiro.js
+index 9eb4b86b..77400a75 100644
+--- a/worker/porteiro.js
++++ b/worker/porteiro.js
+@@ -474,7 +474,7 @@ const SCRIPTS_NOVOS = [['mini-mapa-reportagens-v8.js', 'mini-mapa-reportagens-v9
+   ['menu-3.88.js', 'menu-3.96.js', ''],
+   ['menu-3.95.js', 'menu-3.96.js', ''],
+   ['home-registrados-1.0.2.js', 'home-registrados-1.0.3.js', 'sha384-JpqCUcjjnRgua7yiKSgJWr6Y95ufUnVF39ejgPpztUTAeXhy6ZEyBHyEh3+EKMUL'],
+-  ['destinos-atlas-1.0.44.js', 'destinos-atlas-1.0.51.js', ''],
++  ['destinos-atlas-1.0.44.js', 'destinos-atlas-1.0.52.js', ''],
+   ['recordes-1.0.3.js', 'recordes-1.0.5.js', 'sha384-slH+EvTENxCRjHb1SNogbpU2Rx1oVOeSV0hHCTZnUkEI9arYE9EsHdGutwbdF25s'],
+   ['gehomerodizio5-2.2.0.js', 'gehomerodizio5-2.3.1.js', 'sha384-kaB/s06KHhIUUEd2r+72EatmM9v7an8rjk3WhJImC/RmlNEh2hpxXadum4LiC0mp'],
+   ['rodizio-capas-2.6.0.js', 'rodizio-capas-2.8.0.js', ''],
+@@ -508,6 +508,8 @@ const VALE = 600, SOCORRO = 604800;
+ // Cópia vencida há menos de 1 hora: o visitante a recebe na hora e o Webflow é consultado por trás (x-was-copia: refazendo). Webflow sem resposta em 10 s conta como fora do ar.
+ const FOLGA = 3600, PRAZO = 10000, REFAZENDO = new Map();
+ const noPrazo = f => { let t; return Promise.race([f, new Promise((_, nao) => { t = setTimeout(() => nao(new Error('prazo')), PRAZO); })]).finally(() => clearTimeout(t)); };
++// 1/1/2027, 15h50: a mesma lista de robôs do painel de visitas (contagem.js), só para a cópia de até 24 horas. Antes ficavam de fora programas que se dizem navegador comum (2.207 páginas hoje).
++const PROGRAMA = /bot\b|bot\/|crawl|spider|slurp|facebookexternalhit|facebookcatalog|meta-external|whatsapp|telegram|preview|embedly|lighthouse|Google-InspectionTool|GoogleOther|Google-CloudVertexBot|(?:ChatGPT|Claude|Perplexity)-User|anthropic-ai|cohere-ai|Bytespider|Diffbot|Omgili|curl\/|wget|python|aiohttp|httpx|scrapy|go-http|java\/|okhttp|axios|node-fetch|undici|libwww|headless|phantom|puppeteer|playwright|selenium|postman|uptime|pingdom|statuscake|gtmetrix|pagespeed|scanner|monitor/i;
+ const RASTRO = /^(utm_\w+|fbclid|gclid|gbraid|wbraid|msclkid|igsh|igshid|mc_cid|mc_eid|_gl|ref_src|ensaio-cache)$/i; // marcas de campanha não criam cópia nova
+ const marca = (r, como) => { const s = new Response(r.body, r); s.headers.set('x-was-copia', como); s.headers.delete('x-was-hora'); if (como !== 'direto') s.headers.set('cache-control', 'public, max-age=60'); return s; };
+ export async function pagina(req, url, ctx, agora = Date.now(), cofre = globalThis.caches && caches.default) {
+@@ -519,7 +521,7 @@ export async function pagina(req, url, ctx, agora = Date.now(), cofre = globalTh
+   const idade = velha ? agora - Number(velha.headers.get('x-was-hora')) : Infinity;
+   // 1/1/2027 (missão tráfego, com o sim do Alberto às 11h40): robô aceita cópia mais velha. Google e Bing, até 6 horas; os outros, até 24. Gente continua com 10 minutos. Desfazer: tirar as duas linhas abaixo.
+   const quem = req.headers.get('user-agent') || '';
+-  if (ROBO.test(quem) && idade < (/googlebot|bingbot|google-inspection/i.test(quem) ? 21600 : 86400) * 1000) return marca(velha, 'guardada');
++  if ((ROBO.test(quem) || PROGRAMA.test(quem)) && idade < (/googlebot|bingbot|google-inspection/i.test(quem) ? 21600 : 86400) * 1000) return marca(velha, 'guardada');
+   if (idade < VALE * 1000) return marca(velha, 'guardada');
+   if (idade < FOLGA * 1000 && ctx && ctx.waitUntil) {
+     if (!(agora - REFAZENDO.get(limpa.href) < 30000)) { // um pedido por vez para cada página

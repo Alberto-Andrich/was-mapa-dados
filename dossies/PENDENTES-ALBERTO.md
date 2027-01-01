@@ -10,7 +10,7 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
-| 36 | Média | 22/12 05h24 | Print diário do uso de banda no painel do Webflow (só o painel mostra) | 1º print recebido 22/12 06h08. 2º 22/12 19h52. 3º 23/12 17h54. 4º 24/12 06h26. 5º 1/1 11h35: 1,26 GB em 1/1 até as 11h34; 268,36 GB no ciclo. Próximos: 4/1 e 7/1 (ciclo novo) |
+| 36 | Média | 22/12 05h24 | Print diário do uso de banda no painel do Webflow (só o painel mostra) | 1º print recebido 22/12 06h08. 2º 22/12 19h52. 3º 23/12 17h54. 4º 24/12 06h26. 5º 1/1 11h35: 1,26 GB em 1/1 até as 11h34; 268,36 GB no ciclo. 6º 1/1 15h31: 1,73 GB no dia, 268,83 GB no ciclo. Próximos: 4/1 e 7/1 (ciclo novo) |
 | 40 | Média | 22/12 07h08 | Canal do WhatsApp da WAS para avisar no lançamento (recomendado); envio automático (WhatsApp empresarial da Meta) fica para depois | Criar o canal e mandar o link, para o botão no teaser |
 | 46 | Média | 22/12 | Página nova do Facebook, do zero, com orientação | Quando ele quiser começar |
 | 49 | Média | 22/12 20h42 | Google Analytics: marcar `generate_lead` como evento principal e confirmar se (e-mail retirado) é Administrador | Administrador > Eventos, com passo a passo |
