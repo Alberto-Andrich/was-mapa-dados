@@ -1,26 +1,22 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 3535 erros: 0
-lista: 1779; faltam: 20
-ok Admiralty_Chart_No_1229_Sta__Cruz_to_Cape_Bojador__Published-c264018 (1920, 1444)
-ok Alexandrine_Tinne_gefotografeerd_door_Robert_Jefferson_Bingh-7752c5d7 (1920, 2603)
-ok Bildnis_Johann_Ludwig_Burckhardt_HMB_1947-221-f660fe60 (1920, 2274)
-ok Busto_de_Saint-Hilaire__Jardim_Bot_nico__cidade_do_Rio_de_Ja-41112fa2 (1920, 2516)
-ok Catalan_Atlas_BNF_Sheet_6_Western_Sahara-2702d43e (1920, 1433)
+novas: 0 prontas: 3569 erros: 0
+lista: 1793; faltam: 16
+ok 330-ps-9873--428-gx-usn-10446612_15357890721_o-3d47e259 (1920, 1537)
+ok ASTRONAUTS_Young_and_Grissom_-_TRAINING_-_SIMULATOR_-_CAPE-b43992ac (1920, 1540)
+ok Aviator_Amy_Johnson_after_her_arrival_in_Brisbane__Queenslan-57c4754b (1920, 3205)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Gomphrena_macrocephala-b80648cc (1920, 2685)
-ok Gondokoro2-c7d2e7b0 (1920, 1577)
-ok Haddsch-Urkunde_von_Scheich_Ibrahim-2634875f (1326, 1878)
-ok Illustrations_de_Voyage___Temboctou_et___Jenn___dans_l_Afriq-98f8595b (1235, 1024)
-ok Ludwig_Leichhardt_by_Isobel_Fox_1846_SL_DG_P1-4-c0652fc9 (1920, 2398)
-ok Ludwig_Leichhardt6-b72b8cfe (1920, 1572)
-ok MU_Wa_63_C_25_-_27_-_Memoirs_of_the_Lady_Hester_Stanhope_-_M-dcd28434 (1920, 1253)
+ok Drawing__album__BM_SL_5275_49_-e270dec9 (1856, 2500)
+ok Flassan_-_Mont_Ventoux_sommet-ec6e3b01 (1920, 1440)
+ok Henriette_d_Angeville_and_her_party_ascending_Mont_Blanc__18-39adebbf (1336, 2107)
+ok Henriette_d_Angeville__J__H_bert__1838-7879139c (1920, 3214)
+ok Ice_wall_Camp_Tuto_blowing_snow__13381359384_-b416a840 (1920, 1280)
+ok Jsc2008e035421-8f07c0a2 (1920, 2885)
+ok Jubilee_Dock__Sydney_Harbour__8137032114_-8534e2c5 (1920, 1496)
+ok Leaf-cutter_ant__Atta_cephalotes__Belize-e111b3ad (1920, 1280)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Mesoprion_Uninotatus_by_Johann_Baptist_Ritter_von_Spix-fde13f14 (1920, 1307)
-ok Pyth_as-8f0921b8 (1920, 3076)
-ok Ren__Cailli_-38cd9212 (1792, 2479)
-ok Rio_de_Janeiro_11_AN-170f35de (1920, 1446)
-ok Spix_Stich_HS_1400px-5a931c8 (1400, 1400)
-ok Thule___Orkney___Feroe_Carta_Marina_Olaus_Magnus-9fd9dc53 (1456, 900)
-novas: 18 prontas: 3553 erros: 2
+ok Playa_de_Conchillas-f4d0ba0 (1920, 1080)
+ok Soyuz_TMA-11_spacecraft__lower_right_corner__lands_next_to_a-d185295 (1920, 1134)
+ok StateLibQld_1_100800-f256cf87 (1920, 1392)
+novas: 14 prontas: 3583 erros: 2
