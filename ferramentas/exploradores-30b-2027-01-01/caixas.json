@@ -1,0 +1,967 @@
+{
+ "_leia": "Caixa = frações da imagem (esquerda, topo, direita, base). tipo: inteira (sem arquivo novo); corte; tres2 (3:2 dentro da caixa; foco 0 = encosta em cima ou à esquerda, 1 = embaixo ou à direita); fundo (3:2 com as laterais desfocadas, ou da cor do papel se claro). ar = faixa da cor do fundo a somar em cima, em fração da altura cortada. alta = mesma caixa, pedida do original (RECORTES-EM-ALTA.txt); quando <alta>-1600.webp chega, ela é usada sozinha e precisa ser olhada de novo (visto_alta). visto = alguém olhou o resultado: só true libera a gravação.",
+ "eugenie-clark": {
+  "main": {
+   "arquivo": "Otto H. Oren, Eugenie Clark, Adam Ben-Tuvia, 1962.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.5009,
+    0.0887,
+    0.7942,
+    0.5895
+   ],
+   "chave": "eugenie-clark-1962-recorte",
+   "alta": "eugenie-clark-busto-alta",
+   "visto": true,
+   "visto_alta": true
+  },
+  "sec": {
+   "arquivo": "A lemon shark rests on the bottom as a remora gives him a teeth cleaning.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Otto H. Oren, Eugenie Clark, Adam Ben-Tuvia, 1962.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.5009,
+    0.0887,
+    0.7942,
+    0.5895
+   ],
+   "chave": "eugenie-clark-1962-cartao",
+   "alta": "eugenie-clark-busto-alta",
+   "visto": true,
+   "visto_alta": true
+  }
+ },
+ "anna-mani": {
+  "main": {
+   "arquivo": "Simla Office in Pune.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0,
+    0.02,
+    1,
+    0.835
+   ],
+   "chave": "simla-office-pune-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Corp2767 - Flickr - NOAA Photo Library.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Simla Office in Pune.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0.035,
+    1,
+    0.7
+   ],
+   "foco": 0,
+   "chave": "simla-office-pune-cartao",
+   "visto": true
+  }
+ },
+ "wangari-maathai": {
+  "main": {
+   "arquivo": "Wangari Maathai no Brasil.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.0,
+    0.0,
+    1.0,
+    0.9434
+   ],
+   "chave": "wangari-maathai-2006-recorte",
+   "ar": 0.05,
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Karura Forest, Nairobi (53550853911).jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Wangari Maathai no Brasil.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.0,
+    0.0,
+    1.0,
+    0.9434
+   ],
+   "chave": "wangari-maathai-2006-cartao",
+   "ar": 0.05,
+   "visto": true
+  }
+ },
+ "sophia-hinerangi": {
+  "main": {
+   "arquivo": "Sophia Hinerangi.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.1061,
+    0.0576,
+    0.8921,
+    0.9302
+   ],
+   "chave": "sophia-hinerangi-iles-recorte",
+   "ar": 0.067,
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Sophie Hinerangi at Pink And White Terraces 1885.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Sophia Hinerangi.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.1061,
+    0.0576,
+    0.8921,
+    0.6729
+   ],
+   "chave": "sophia-hinerangi-iles-cartao",
+   "ar": 0.095,
+   "alta": "sophia-hinerangi-busto-alta",
+   "visto": true,
+   "visto_alta": true
+  }
+ },
+ "gan-ying": {
+  "main": {
+   "arquivo": "ISS059-E-113878 - View of Iran and Iraq, Shatt al-Arab, Basra, Abadan Island, Persian Gulf, Karun river, Ahwaz (cropped).jpg",
+   "tipo": "corte",
+   "caixa": [
+    0,
+    0.03,
+    1,
+    0.765
+   ],
+   "chave": "golfo-persico-iss059-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Basra,Shatt-Al-Arab.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "ISS059-E-113878 - View of Iran and Iraq, Shatt al-Arab, Basra, Abadan Island, Persian Gulf, Karun river, Ahwaz (cropped).jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0.03,
+    1,
+    0.765
+   ],
+   "foco": 0.3,
+   "chave": "golfo-persico-iss059-cartao",
+   "visto": true
+  }
+ },
+ "otto-lilienthal": {
+  "main": {
+   "arquivo": "Porträtfotografie Otto Lilienthal.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Otto Lilienthal gliding experiment ppmsca.02546.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Porträtfotografie Otto Lilienthal.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.0395,
+    0.0,
+    0.9605,
+    0.6993
+   ],
+   "chave": "otto-lilienthal-cartao",
+   "visto": true
+  }
+ },
+ "nuno-tristao": {
+  "main": {
+   "arquivo": "Baía e ilha de Arguim, Mauritânia, Leipzig, 1748, vol. II, n.º 16.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.065,
+    0.06,
+    0.93,
+    0.71
+   ],
+   "chave": "arguim-mapa-1748-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Pirogue au delta du Saloum 08.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Baía e ilha de Arguim, Mauritânia, Leipzig, 1748, vol. II, n.º 16.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0.065,
+    0.06,
+    0.93,
+    0.71
+   ],
+   "foco": 0.5,
+   "chave": "arguim-mapa-1748-cartao",
+   "visto": true
+  }
+ },
+ "aziz-ab-saber": {
+  "main": {
+   "arquivo": "Mar-morros.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "São Luiz do Paraitinga.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Mar-morros.jpg",
+   "tipo": "inteira",
+   "visto": true
+  }
+ },
+ "william-of-rubruck": {
+  "main": {
+   "arquivo": "William of Rubruck Corpus Christi MS 066A fol 67r detail.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Erdene Zuu Monastery 08.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "William of Rubruck Corpus Christi MS 066A fol 67r detail.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "chave": "rubruck-ms66a-cartao",
+   "nota": "a letra inicial inteira, como pede a conferência",
+   "visto": true
+  }
+ },
+ "adelmar-coimbra-filho": {
+  "main": {
+   "arquivo": "Mico-leão-dourado-REBIO de Poço das Antas-Julio Morais Fine Art(004).jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Morro do Diabo 3.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.8
+   ],
+   "chave": "morro-do-diabo-2015-recorte",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Mico-leão-dourado-REBIO de Poço das Antas-Julio Morais Fine Art(004).jpg",
+   "tipo": "inteira",
+   "visto": true
+  }
+ },
+ "antonio-raimondi": {
+  "main": {
+   "arquivo": "Introduzione Raimondi 2.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "PuyaRaimondi2.JPG",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Introduzione Raimondi 2.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.1,
+    0.03,
+    0.9,
+    0.75
+   ],
+   "chave": "antonio-raimondi-1860-cartao",
+   "claro": true,
+   "oval": [
+    0.502,
+    0.5,
+    0.468,
+    0.468
+   ],
+   "visto": true
+  }
+ },
+ "bernard-moitessier": {
+  "main": {
+   "arquivo": "Bernard Moitessier and William Rodarmor on Moitissier's boat Joshua in Tahiti in 1971.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Joshuamai2010a.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Bernard Moitessier and William Rodarmor on Moitissier's boat Joshua in Tahiti in 1971.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.14,
+    0.02,
+    0.455,
+    0.6
+   ],
+   "chave": "bernard-moitessier-1971-cartao",
+   "alta": "bernard-moitessier-busto-alta",
+   "visto": true,
+   "visto_alta": true
+  }
+ },
+ "ella-deloria": {
+  "main": {
+   "arquivo": "Lake, once a forest, near Mobridge, Mobridge, South Dakota LCCN2017708713.tif",
+   "tipo": "corte",
+   "caixa": [
+    0.05,
+    0.075,
+    0.953,
+    0.935
+   ],
+   "chave": "lago-mobridge-1987-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Macy Manual Arts Building, Teachers College, Columbia University.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Lake, once a forest, near Mobridge, Mobridge, South Dakota LCCN2017708713.tif",
+   "tipo": "tres2",
+   "caixa": [
+    0.05,
+    0.075,
+    0.953,
+    0.935
+   ],
+   "foco": 0.5,
+   "chave": "lago-mobridge-1987-cartao",
+   "visto": true
+  }
+ },
+ "herodotus": {
+  "main": {
+   "arquivo": "Marble bust of Herodotos MET DT11742 (cropped).jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "HERODOTUS(1897) p2.387 THE WORLD ACCORDING TO HERDOTUS.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Marble bust of Herodotos MET DT11742 (cropped).jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.75
+   ],
+   "chave": "herodoto-busto-met-cartao",
+   "ar": 0.05,
+   "visto": true
+  }
+ },
+ "joao-barbosa-rodrigues": {
+  "main": {
+   "arquivo": "Aleia Barbosa Rodrigues (002073LM004).jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.016,
+    0.014,
+    0.978,
+    0.95
+   ],
+   "chave": "aleia-barbosa-rodrigues-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Busto de Barbosa Rodrigues (Jardim Botânico, cidade do Rio de Janeiro, Brasil).jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Aleia Barbosa Rodrigues (002073LM004).jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0.016,
+    0.44,
+    0.978,
+    0.925
+   ],
+   "foco": 1,
+   "chave": "aleia-barbosa-rodrigues-cartao",
+   "visto": true
+  }
+ },
+ "katsuko-saruhashi": {
+  "main": {
+   "arquivo": "Daigo Fukuryū Maru 01.JPG",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Scripps Institution of Oceanography pier photo Don Ramey Logan.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Daigo Fukuryū Maru 01.JPG",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0.1,
+    1,
+    0.63
+   ],
+   "foco": 0.5,
+   "chave": "daigo-fukuryu-maru-cartao",
+   "visto": true
+  }
+ },
+ "marie-dorion": {
+  "main": {
+   "arquivo": "Marie dorion plaque photo by andrew olivo parodi lec.JPG",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Astoria, as it was in 1813, OR (22501910385).jpg",
+   "tipo": "corte",
+   "caixa": [
+    0,
+    0,
+    0.944,
+    0.913
+   ],
+   "chave": "astoria-1813-recorte",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Marie dorion plaque photo by andrew olivo parodi lec.JPG",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.92
+   ],
+   "foco": 0.5,
+   "chave": "marie-dorion-marco-cartao",
+   "visto": true
+  }
+ },
+ "tatiana-proskouriakoff": {
+  "main": {
+   "arquivo": "Estela 6 de Piedras Negras, Petén, Guatemala.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0,
+    0.05,
+    1,
+    0.6
+   ],
+   "chave": "estela-6-piedras-negras-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Yaxchilan, Structure 33 (14366382395).jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Estela 6 de Piedras Negras, Petén, Guatemala.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0,
+    0.05,
+    1,
+    0.55
+   ],
+   "chave": "estela-6-piedras-negras-cartao",
+   "visto": true
+  }
+ },
+ "afanasy-nikitin": {
+  "main": {
+   "arquivo": "Gumbaz Darwaza of the Bidar fort.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Вид на набережную Афанасия Никитина (Тверь).JPG",
+   "tipo": "corte",
+   "caixa": [
+    0.0356,
+    0.1206,
+    1.0,
+    0.8439
+   ],
+   "chave": "volga-em-tver-recorte",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Gumbaz Darwaza of the Bidar fort.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 0.5,
+   "chave": "forte-de-bidar-cartao",
+   "visto": true
+  }
+ },
+ "carlos-finlay": {
+  "main": {
+   "arquivo": "Portrait of Juan Carlos Finlay Wellcome M0012531.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Aedes aegypti CDC9256.tif",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Portrait of Juan Carlos Finlay Wellcome M0012531.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.08,
+    0.05,
+    0.92,
+    0.83
+   ],
+   "chave": "carlos-finlay-cartao",
+   "claro": true,
+   "visto": true
+  }
+ },
+ "delia-akeley": {
+  "main": {
+   "arquivo": "Delia Akeley, 1915.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.012,
+    0.014,
+    0.98,
+    0.985
+   ],
+   "chave": "delia-akeley-1915-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "The American Museum journal (c1900-(1918)) (18162391455).jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.01,
+    0.01,
+    0.985,
+    0.99
+   ],
+   "chave": "delia-akeley-binoculo-recorte",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Delia Akeley, 1915.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.02,
+    0.014,
+    0.98,
+    0.62
+   ],
+   "chave": "delia-akeley-1915-cartao",
+   "visto": true
+  }
+ },
+ "georg-wilhelm-steller": {
+  "main": {
+   "arquivo": "Hydrodamalis gigas skeleton - Finnish Museum of Natural History - DSC04529.JPG",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Steller's Jay on a poplar branch, Glacier Bay, Alaska (444c0248-1bda-41e2-b466-0c637d01a872).jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Hydrodamalis gigas skeleton - Finnish Museum of Natural History - DSC04529.JPG",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 1,
+   "chave": "vaca-marinha-steller-cartao",
+   "visto": true
+  }
+ },
+ "hans-staden": {
+  "main": {
+   "arquivo": "Hans Staden 1557 page084.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Forte de São João da Bertioga e arredores (Jan 2020) 12.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.0651,
+    0.3053,
+    0.5469,
+    0.6667
+   ],
+   "chave": "canal-de-bertioga-recorte",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Hans Staden 1557 page084.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.02,
+    0.025,
+    0.985,
+    0.985
+   ],
+   "chave": "hans-staden-1557-cartao",
+   "claro": true,
+   "visto": true
+  }
+ },
+ "maria-czaplicka": {
+  "main": {
+   "arquivo": "Maria Czaplicka (96425723) (cropped).jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "My Siberian year 1916 (96425878).jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.246,
+    0.268,
+    0.836,
+    0.868
+   ],
+   "chave": "treno-de-renas-1916-recorte",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Maria Czaplicka (96425723) (cropped).jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.06,
+    0,
+    0.92,
+    0.6
+   ],
+   "chave": "maria-czaplicka-1916-cartao",
+   "claro": true,
+   "ar": 0.08,
+   "oval": [
+    0.49,
+    0.5,
+    0.465,
+    0.485
+   ],
+   "visto": true
+  }
+ },
+ "nicolas-baudin": {
+  "main": {
+   "arquivo": "Portrait of Captain Nicolas Baudin (French Explorer) - from an engraving(GN03894).jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.1,
+    0.085,
+    0.875,
+    0.895
+   ],
+   "chave": "nicolas-baudin-gravura-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Nicolas-Martin Petit Banded Hare-Wallaby.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Portrait of Captain Nicolas Baudin (French Explorer) - from an engraving(GN03894).jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.12,
+    0.1,
+    0.82,
+    0.79
+   ],
+   "chave": "nicolas-baudin-gravura-cartao",
+   "claro": true,
+   "visto": true
+  }
+ },
+ "paulo-vanzolini": {
+  "main": {
+   "arquivo": "Paulo Vanzolini.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Museu de Zoologia da USP 02.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Paulo Vanzolini.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.031,
+    0,
+    0.7475,
+    0.956
+   ],
+   "chave": "paulo-vanzolini-2011-cartao",
+   "ar": 0.064,
+   "visto": true
+  }
+ },
+ "salim-ali": {
+  "main": {
+   "arquivo": "Mary Livingston Ripley (d. 1996), S. Dillon Ripley (1913-2001), Salim Ali.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.052,
+    0.045,
+    0.943,
+    0.95
+   ],
+   "chave": "salim-ali-1976-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Baya Weaver Ploceus philippinus male at nest by Raju Kasambe (1).JPG",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Mary Livingston Ripley (d. 1996), S. Dillon Ripley (1913-2001), Salim Ali.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0.07,
+    0.27,
+    0.73,
+    0.85
+   ],
+   "foco": 0.3,
+   "chave": "salim-ali-1976-cartao",
+   "visto": true
+  }
+ },
+ "shen-kuo": {
+  "main": {
+   "arquivo": "梦溪笔谈 20251031 101639.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Mengxi Garden 04 2013-04.JPG",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "梦溪笔谈 20251031 101639.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0.08,
+    1,
+    0.84
+   ],
+   "foco": 0.5,
+   "chave": "mengxi-bitan-cartao",
+   "visto": true
+  }
+ },
+ "tevake": {
+  "main": {
+   "arquivo": "Südseeabteilung in Ethnological Museum Berlin 11d.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Fenualoa lagoon 2.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Südseeabteilung in Ethnological Museum Berlin 11d.jpg",
+   "tipo": "iniciais",
+   "texto": "T",
+   "chave": "tevake-iniciais",
+   "visto": true
+  }
+ },
+ "victor-hess": {
+  "main": {
+   "arquivo": "Innsbruck hafelekar 3S5A6847-ok.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Innsbruck hafelekar 3S5A6847-ok.jpg",
+   "tipo": "iniciais",
+   "texto": "VH",
+   "chave": "victor-hess-iniciais",
+   "visto": true
+  }
+ },
+ "orundellico": {
+  "main": {
+   "arquivo": "HMS Beagle by Conrad Martens.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "HMS Beagle by Conrad Martens.jpg",
+   "tipo": "inteira",
+   "visto": true
+  }
+ },
+ "yuranigh": {
+  "main": {
+   "arquivo": "AU-Qld-Dirranbandi-Narran River Minnum Road-2021.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "AU-Qld-Dirranbandi-Narran River Minnum Road-2021.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 0.5,
+   "chave": "rio-narran-2021-cartao",
+   "visto": true
+  }
+ },
+ "patyegarang": {
+  "main": {
+   "arquivo": "Dawes Point, Sydney - 2025 3.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Dawes Point Sydney pre Sydney Harbour Bridge.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Dawes Point, Sydney - 2025 3.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0.03,
+    1,
+    0.7
+   ],
+   "foco": 0,
+   "chave": "dawes-point-2025-cartao",
+   "visto": true
+  }
+ },
+ "tommy-windich": {
+  "main": {
+   "arquivo": "Gibson Desert and moon from Alfred & Marie Range.jpg",
+   "tipo": "pronta",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "origem": "tommy-windich-gibson",
+   "chave": "tommy-windich-gibson",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Gibson Desert and moon from Alfred & Marie Range.jpg",
+   "tipo": "tres2",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": 0.5,
+   "chave": "tommy-windich-gibson-cartao",
+   "origem": "tommy-windich-gibson",
+   "visto": true
+  }
+ },
+ "cristina-calderon": {
+  "main": {
+   "arquivo": "Mirador Trincheras.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Puerto Williams, Isla Navarino, Canal de Beagle, Chile . - panoramio.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Mirador Trincheras.jpg",
+   "tipo": "inteira",
+   "visto": true
+  }
+ }
+}

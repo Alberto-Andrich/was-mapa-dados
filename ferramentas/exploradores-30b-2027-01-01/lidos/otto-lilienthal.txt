@@ -1,0 +1,78 @@
+Num domingo de agosto de 1896, um fabricante de caldeiras de Berlim pegou o trem com o filho de 14 anos, subiu uma colina com umas asas de salgueiro e musselina e correu contra o vento.
+Três passos, e estava no ar.
+Otto Lilienthal já tinha voado mais de duas mil vezes.
+Muita gente sonhava com voar.
+Ele treinava.
+As moedas do café da manhã
+Otto e o irmão Gustav cresceram em Anklam olhando os pássaros.
+Em 1867, já faziam experiências com asas.
+Eram jovens e sem dinheiro.
+Otto contou que tiravam as moedas do café da manhã para pagar as experiências, e que muitas vezes a luta pela vida os obrigou a parar.
+Ele se formou em engenharia em Berlim, lutou na guerra de 1870 e abriu uma fábrica de caldeiras e máquinas a vapor em 1883.
+Registrou 25 patentes, só quatro delas de aviação.
+Em 1890, passou a dividir 25% do lucro com os operários.
+O voo ficava para as horas livres.
+Primeiro a asa
+O século 19 estava apaixonado por balões, filhos tardios da ideia de [[Bartolomeu de Gusmão|/explorers/bartolomeu-de-gusmao]].
+Lilienthal achava que eles atrapalhavam.
+Se o balão nunca tivesse sido inventado, disse, talvez se buscassem outras soluções com mais seriedade.
+A dele era medir.
+Passou anos pesando a força do ar sobre superfícies curvas e, em 1889, publicou “O voo das aves como base da arte de voar”.
+Anos antes, um professor lhe dissera que a brincadeira não fazia mal, desde que ele não gastasse dinheiro com ela.
+Ele gastou.
+Uma colina para saltar
+Em 1891, perto da aldeia de Derwitz, planou uns 25 metros.
+Dois anos depois, já fazia 250 nas colinas de Rhinow.
+Como nem sempre dava para viajar, ergueu a sua própria colina em Lichterfelde, na beira de Berlim.
+Chamou-a de Fliegeberg, o morro de voar.
+Ela continua lá, no meio de um parque.
+Ele ia pendurado sob as asas e guiava jogando o corpo de um lado para o outro.
+Vendeu planadores e recebeu visitas de cientistas de vários países.
+O americano Robert Wood foi com ele a Rhinow.
+Cegonhas passavam no alto, e Lilienthal explicou que eram suas professoras.
+Wood viu a máquina virar de lado em pleno voo.
+Lilienthal chutou o ar, endireitou-a e pousou sem fôlego.
+“Você viu isso?”
+Depois subiu a colina de novo.
+9 de agosto de 1896
+Uma semana depois da visita de Wood, em Rhinow, uma corrente de ar quente parou o planador a uns 15 metros do chão.
+Lilienthal caiu e fraturou a coluna.
+Morreu no dia seguinte, em Berlim, aos 48 anos.
+Deixou a mulher, Agnes, e quatro filhos.
+Wood escreveu aos jornais que os resultados dele não se perderiam.
+Estava certo.
+Nasce em Anklam, em 23 de maio.
+Primeiras experiências com o irmão Gustav.
+Funda a fábrica de caldeiras em Berlim.
+Publica o livro sobre o voo das aves.
+Primeiros planeios, em Derwitz.
+Começa a voar em Rhinow e constrói o Fliegeberg.
+Cai em 9 de agosto e morre no dia 10.
+Otto Lilienthal
+23 de maio de 1848, em Anklam, na Prússia
+10 de agosto de 1896, em Berlim, aos 48 anos
+Engenheiro e industrial
+Fez mais de dois mil voos em planadores que construiu
+A notícia da queda chegou aos irmãos Wright, nos Estados Unidos.
+Wilbur Wright contou que seu interesse pela aviação vinha da morte de Lilienthal.
+Com o irmão, começou pelos cálculos do alemão.
+Num artigo que saiu em 1912, depois da sua própria morte e com [[os Wright|/explorers/wright-brothers]] já famosos, Wilbur o chamou de o mais importante entre todos os que tentaram voar no século 19.
+Quem voou primeiro com motor é [[outra discussão|/court-of-history/first-flight-santos-dumont-wright-brothers]].
+Que alguém já voava antes do motor, domingo após domingo, está nas fotografias.
+Voou em planadores a partir de 1891, e há muitas fotos disso.
+Publicou em 1889 o livro que os irmãos Wright depois usaram.
+Caiu em 9 de agosto de 1896 e morreu no dia seguinte.
+O número exato de voos.
+“Dois mil”
+é uma estimativa.
+As últimas palavras atribuídas a ele, sobre sacrifícios necessários.
+O jornalista Steve Wartenberg acha duvidoso que as tenha dito.
+No mapa: as colinas de Lilienthal
+De Anklam, perto do mar Báltico, às colinas em volta de Berlim onde ele aprendeu a voar.
+Mapa do nordeste da Alemanha com Anklam, Berlim, Lichterfelde, Derwitz e Stölln
+Lugares de Otto Lilienthal.
+[13.69, 53.86, 'Anklam', 'r']
+[13.4, 52.52, 'Berlim', 'r']
+[13.31, 52.43, 'Lichterfelde (Fliegeberg)', 'l']
+[12.82, 52.42, 'Derwitz', 'l']
+[12.38, 52.74, 'Stölln, Rhinow', 'l']

@@ -1,0 +1,86 @@
+Em 18 de março de 1969, perto da Cidade do Cabo, um homem num veleiro vermelho atirou uma lata no convés de um navio com um estilingue.
+Dentro ia um recado para um jornal de Londres.
+Bernard Moitessier estava havia quase sete meses sozinho no mar, numa regata ao redor do mundo.
+Avisava que não voltaria para a chegada.
+Ia continuar, sem parar, até as ilhas do Pacífico.
+O mar aprendido com pescadores
+Os pais eram franceses e tinham negócio em Saigon.
+Nas férias, a família ia para uma aldeia vietnamita no golfo de Sião.
+Lá, o menino ajudava a consertar os barcos e saía para pescar.
+Os pescadores lhe ensinaram a navegar sem instrumentos.
+Ele falava a língua deles.
+A guerra chegou à Indochina quando ele era jovem.
+Moitessier serviu num barco militar francês como intérprete e depois partiu.
+Em 1952 comprou uma velha embarcação, a Marie-Thérèse, e seguiu sozinho pelo Índico.
+Sabia calcular a latitude, mas não a longitude.
+Bateu de noite nos recifes de Diego Garcia.
+Ficou três anos na ilha Maurício, pescou, fez carvão e construiu outro barco.
+Perdeu esse também, no Caribe, em 1958, porque dormiu de cansaço.
+O Joshua
+De volta à França, sem dinheiro, escreveu um livro sobre os naufrágios.
+Vendeu bem e pagou um barco novo, de aço, com doze metros.
+Os mastros eram postes de telégrafo.
+Ele o chamou de Joshua, em honra de [[Joshua Slocum|/explorers/joshua-slocum]], o primeiro a [[dar a volta ao mundo sozinho|/indicacoes-de-literatura/sozinho-ao-redor-do-mundo]].
+Em 1963, ele e a mulher, Françoise, foram de Marselha ao Taiti.
+Na volta, com pressa de rever os três filhos dela, escolheram o caminho mais curto e mais temido, pelo [[cabo Horn|/destinations/cape-horn]].
+Pegaram seis dias de tempestade antes de passar por ele, numa noite de janeiro.
+Chegaram à Espanha em março de 1966, depois de 126 dias sem escala.
+Era o recorde de um iate.
+Moitessier correu para lançar um livro sobre a viagem e se arrependeu da pressa.
+Achou que devia outro, mais verdadeiro.
+Para escrevê-lo, precisava de outra travessia.
+A regata e a decisão
+Em 1968, o jornal Sunday Times criou a Golden Globe, primeira regata solitária e sem escalas ao redor do mundo.
+Moitessier já preparava a viagem por conta própria.
+A ideia de competir o incomodou, mas acabou aceitando.
+Recusou o rádio.
+Saiu de Plymouth em 22 de agosto, depois de barcos menores e mais lentos.
+No Índico, caiu em desânimo e encontrou alívio na ioga.
+Dava de comer às aves.
+No começo de fevereiro de 1969 passou o cabo Horn.
+Era hora de subir para a Inglaterra, onde o esperavam uma festa, navios de escolta e um prêmio.
+Ele hesitou muito.
+Depois virou a proa para leste, outra vez rumo à África.
+“Porque sou feliz no mar, e talvez também para salvar a minha alma”, escreveu.
+Cruzou o Índico de novo e chegou ao [[Taiti|/destinations/tahiti]] em 21 de junho.
+Tinha navegado 37.455 milhas sem tocar terra, uma volta ao mundo e meia.
+Nasce em Hanói, em 10 de abril.
+Parte sozinho na Marie-Thérèse e naufraga em Diego Garcia.
+Publica o primeiro livro.
+O Joshua fica pronto.
+Chega à Espanha com Françoise, pelo cabo Horn.
+Larga de Plymouth em 22 de agosto.
+Deixa a regata em março e chega ao Taiti em junho.
+Uma tempestade joga o Joshua na praia, no México.
+Morre em Vanves, em 16 de junho.
+Bernard Georges Moitessier
+10 de abril de 1925, em Hanói, então Indochina Francesa
+16 de junho de 1994, em Vanves, França
+Navegador e escritor
+Autor de La Longue Route (1971)
+Viveu anos na Polinésia.
+No atol de Ahe, quis provar que dava para plantar em terra de coral e colheu uma melancia de 18 quilos.
+Protestou contra os testes nucleares no Pacífico.
+Doou os direitos de La Longue Route ao papa, para “ajudar a reconstruir o mundo”.
+O Joshua foi resgatado, passou por outros donos e hoje está no Museu Marítimo de La Rochelle.
+É monumento histórico da França desde 1993 e ainda navega.
+E Moitessier está enterrado em Le Bono, na Bretanha, onde os visitantes deixam estilingues.
+Saiu de Plymouth em agosto de 1968 e chegou ao Taiti em 21 de junho de 1969, sem escalas.
+Desistiu da regata por vontade própria e avisou por um recado lançado a um navio, perto da Cidade do Cabo.
+Se teria ganhado o prêmio de mais rápido.
+Até o cabo Horn, seu tempo era melhor que o de Knox-Johnston, mas faltava o Atlântico inteiro.
+“Largou a vitória a poucos dias da chegada.”
+Não.
+Decidiu no Atlântico Sul, depois do cabo Horn, ainda longe da Inglaterra, e ele próprio dizia que não teria vencido.
+No mapa: a volta e meia do Joshua
+De Plymouth, para leste, pelos três cabos do sul.
+Depois do cabo Horn, Moitessier passou outra vez pela Boa Esperança e foi até o Taiti.
+A linha é esquemática e mostra só a primeira volta, até o cabo Horn.
+Mapa-múndi com Hanói, Plymouth, os cabos da Boa Esperança, Leeuwin e Horn, e o Taiti
+A viagem de Bernard Moitessier, 1968–1969.
+[105.8, 21.0, 'Hanói (1925)', 'r']
+[-4.1, 50.4, 'Plymouth (agosto de 1968)', 'r']
+[18.5, -34.4, 'Cabo da Boa Esperança', 'r']
+[115.1, -34.4, 'Cabo Leeuwin', 'l']
+[292.7, -56.0, 'Cabo Horn (fevereiro de 1969)', 'l']
+[210.4, -17.5, 'Taiti (junho de 1969)', 'r']

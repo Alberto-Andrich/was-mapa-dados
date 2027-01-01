@@ -1,0 +1,84 @@
+Em 1074, um inspetor do império chinês atravessava os montes Taihang e parou diante de um penhasco.
+Havia nele uma faixa de conchas e seixos, comprida como um cinto.
+O mar estava a centenas de quilômetros.
+Shen Kuo concluiu que aquilo tinha sido praia, e que a terra seca era lama trazida pelos rios.
+Ele explicava a paisagem pelo tempo.
+Um homem da água
+Os primeiros estudos vieram da mãe, de sobrenome Xu.
+O pai era funcionário de província, e o menino o seguiu de posto em posto.
+Com vinte e poucos anos, já drenava pântanos.
+Em 1061, pôs 14 mil pessoas a trabalhar num projeto de terras para lavoura.
+Quatro anos depois, vieram as enchentes, e só aquela obra aguentou, segundo ele mesmo.
+Na capital, Kaifeng, entrou no grupo do reformador Wang Anshi.
+Dirigiu o serviço de astronomia, onde demitiu seis homens que inventavam observações.
+Com Wei Pu, astrônomo de origem humilde, planejou medir a Lua e os planetas três vezes por noite, durante cinco anos.
+Os colegas sabotaram o plano.
+Bambu de pedra
+Viajando a serviço, Shen olhava.
+Nos montes Yandang, viu torres de rocha escondidas dentro dos vales.
+Deduziu que a água tinha levado a terra e deixado a pedra.
+Perto de Yan’an, no noroeste seco, soube de um bambuzal petrificado, achado muitos metros abaixo do chão.
+Ali não cresce bambu.
+Perguntou-se se, num tempo antiquíssimo, o clima não teria sido mais úmido.
+Foi na mesma região que reparou no óleo que brotava da rocha.
+Fez tinta com a fuligem e deu a ele o nome que os chineses usam até hoje para petróleo.
+Viu também que as florestas do norte estavam acabando.
+A agulha e os mapas
+Em cerca de cem caracteres, descreveu as agulhas esfregadas em pedra-ímã que os mágicos usavam.
+Recomendou pendurá-las num fio.
+E notou que elas não apontam exatamente para o sul: ficam sempre um pouco a leste.
+Era a declinação magnética.
+O uso da bússola no mar aparece nos textos logo depois da morte dele.
+Em 1075, negociou a fronteira com os Khitan, do norte.
+Sua equipe sabia de cor os velhos tratados, e ele ganhou a discussão documento por documento.
+Voltou com plantas, animais e mapas.
+Modelou a região em serragem e cera sobre tábuas, e a corte mandou copiar os relevos em madeira.
+Mais tarde fez um atlas da China em 23 folhas, hoje perdido.
+O Riacho dos Sonhos
+A queda veio de dentro do próprio grupo.
+Em 1077, um censor o acusou, e ele perdeu o cargo.
+Foi comandar tropas contra os Tangut, no oeste, e venceu.
+Depois outro oficial ignorou seu conselho, construiu um forte no lugar errado e perdeu muita gente.
+Culparam Shen.
+Aos 51 anos, a carreira acabou, com seis anos de residência vigiada.
+Tinha comprado, sem ver, um jardim em Zhenjiang.
+Quando o visitou, em 1086, reconheceu a paisagem de um sonho que se repetia.
+Mudou-se para lá e escreveu cerca de seiscentas notas.
+Só tinha o pincel e a pedra de tinta com quem conversar, explicou.
+Por isso chamou o livro de Conversas.
+Nasce, em família registrada em Hangzhou.
+Assume o serviço de astronomia.
+Negocia com os Khitan e faz mapas em relevo.
+Muda-se para o Riacho dos Sonhos.
+Morre ali, doente e isolado.
+Shen Kuo, também escrito Shen Gua ou Shen Kua
+1031, de família registrada em Hangzhou
+1095, em Zhenjiang, no jardim que chamou de Riacho dos Sonhos
+Funcionário do império, astrônomo e engenheiro de águas
+Escreveu as Conversas do Riacho dos Sonhos
+Numa carta, Shen perguntou como tudo aquilo poderia ter vindo só dos sábios.
+Artesãos, funcionários, gente da cidade e do campo, todos tinham participado.
+Por isso o nome de Bi Sheng está no livro dele.
+Propôs ainda um calendário só do Sol, com meses de 30 e 31 dias.
+Avisou que ririam dele, e que em outro tempo alguém usaria seus argumentos.
+A China adotou um calendário solar em 1912.
+Cinco séculos depois dele, [[Xu Xiake|/explorers/xu-xiake]] também sairia pelas montanhas para entender a pedra.
+O desvio da agulha para leste, as conchas de Taihang e o bambu de pedra estão no livro dele.
+Foi ele quem registrou o inventor dos tipos móveis, o artesão Bi Sheng.
+Se os mestres da terra e do vento já conheciam o desvio da agulha antes dele.
+As datas dos textos são duvidosas.
+Se usou bússola para fazer os mapas.
+Eles não sobreviveram.
+Que ele foi um cientista moderno perdido no século 11.
+O historiador Nathan Sivin lembra que boa parte do livro trata de destino, adivinhação e presságios, e que Shen levava isso a sério.
+No mapa: a China de Shen Kuo
+Os lugares da vida e das observações dele.
+Mapa do leste da China com Hangzhou, Kaifeng, montes Taihang, Yandang, Yan’an e Zhenjiang
+Shen Kuo, 1031–1095.
+Posição aproximada nos montes Taihang.
+[120.16, 30.25, 'Hangzhou', 'r']
+[114.35, 34.8, 'Kaifeng', 'l']
+[113.6, 37.0, 'Montes Taihang', 'l']
+[121.05, 28.38, 'Yandang', 'r']
+[109.49, 36.6, 'Yan’an', 'l']
+[119.45, 32.2, 'Zhenjiang', 'r']

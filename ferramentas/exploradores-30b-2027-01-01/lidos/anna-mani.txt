@@ -1,0 +1,91 @@
+Na família de Anna Mani, menina ganhava brincos de diamante aos oito anos.
+Ela pediu uma enciclopédia.
+Anos depois, passou noites inteiras estudando diamantes, mas num laboratório.
+A universidade lhe negou o título de doutora.
+Ela seguiu em frente e pôs a Índia recém-independente para construir os próprios instrumentos de medir chuva, vento, sol e ozônio.
+A enciclopédia no lugar dos brincos
+Ela era a sétima de oito filhos de um engenheiro que tinha plantações de cardamomo.
+Os meninos eram preparados para a carreira, e as meninas, para o casamento.
+Anna leu quase tudo o que havia na biblioteca da cidade.
+Inspirada por Gandhi, passou a vestir só khadi, o tecido feito à mão que era símbolo da luta pela independência, e fez isso a vida toda.
+As irmãs casaram cedo.
+Ela quis estudar.
+Pensou em medicina, não deu certo, e escolheu física porque ia bem na matéria.
+A família não proibiu nem animou.
+Trinta diamantes e um título negado
+Em 1940, entrou no laboratório de C.
+V.
+Raman, em Bengaluru, o físico que ganhara o Nobel por seus estudos da luz e que também explicou [[por que o mar é azul|/duel-of-ideas/rayleigh-raman-blue-sea]].
+Raman tinha 300 diamantes.
+Anna examinou mais de 30, um por um, para ver como brilhavam.
+Havia exposição de 15 a 20 horas, e ela virava a noite ali.
+Entre 1942 e 1945, publicou cinco artigos assinados só por ela.
+Em agosto de 1945, entregou a tese.
+A Universidade de Madras respondeu que, sem mestrado, ela não podia ser doutora.
+A tese ficou na biblioteca do instituto de Raman.
+Mais tarde, Anna lembrou como era ser mulher naquele meio: um erro pequeno de uma mulher virava, para alguns colegas, prova de incompetência feminina.
+Cem instrumentos feitos em casa
+Ganhou uma bolsa do governo e embarcou para Londres num navio de tropas.
+Queria seguir na física.
+A vaga que havia era em instrumentos de meteorologia, e ela ficou com essa.
+Em 1948, de volta à Índia agora independente, entrou no serviço de meteorologia, em Pune.
+O país queria deixar de depender de instrumentos de fora.
+Anna começou pelos que registram chuva, umidade, temperatura, pressão e vento.
+Padronizou os desenhos de quase cem aparelhos e pôs todos em produção.
+Em 1953, chefiava 121 homens.
+O lema era: “Ache um jeito melhor de fazer isso!”.
+Sol, vento e ozônio
+Em 1957 e 1958, no Ano Geofísico Internacional, montou uma rede de estações para medir a radiação solar na Índia.
+Também desenvolveu uma sonda de ozônio, aparelho que sobe de balão e mede esse gás pelo caminho.
+Poucos países tinham a sua.
+Anna entrou para a Comissão Internacional de Ozônio.
+Em 1963, a pedido de Vikram Sarabhai, montou a estação de meteorologia da base de foguetes de Thumba.
+Aposentou-se em 1976, como vice-diretora-geral do serviço, e não parou.
+Publicou dois livros sobre o sol da Índia, em 1980 e 1981, e um sobre o vento, em 1983.
+Fez medir o vento em mais de 700 lugares e abriu em Bengaluru uma oficina de instrumentos.
+Achava que o país ia precisar de outras fontes de energia, décadas antes de a [[conta do carbono|/duel-of-ideas/simpson-callendar-warming-air]] entrar na conversa de todo mundo.
+Nasce em Travancore, em 23 de agosto.
+Entra no laboratório de C.
+V.
+Raman.
+Entrega a tese, tem o título negado e viaja para Londres.
+Volta à Índia e entra no serviço de meteorologia, em Pune.
+Começa a rede de medição da radiação solar.
+Monta a estação da base de foguetes de Thumba.
+Aposenta-se como vice-diretora-geral do serviço.
+Recebe a medalha K.
+R.
+Ramanathan, pelos estudos do ozônio.
+Morre em Thiruvananthapuram, em 16 de agosto.
+Anna Modayil Mani
+23 de agosto de 1918, em Travancore, hoje no estado de Kerala, Índia
+16 de agosto de 2001, em Thiruvananthapuram, Kerala
+Física e meteorologista
+Chefiou a produção de instrumentos do tempo na Índia
+Anna nunca se casou.
+Gostava de caminhar, de ver o mar e de observar pássaros.
+Em 1994, um derrame tirou seus movimentos.
+Morreu um dia depois do aniversário da independência da Índia.
+Aos jovens que pensavam em trabalhar com o tempo, deixou um conselho: “Só temos uma vida”.
+Primeiro, preparar-se.
+Depois, usar todo o talento, amar o trabalho e aproveitar para estar ao ar livre.
+Trabalhou com Raman a partir de 1940 e publicou sozinha cinco artigos.
+A Universidade de Madras lhe negou o doutorado por falta de mestrado.
+Entrou no serviço de meteorologia em 1948 e se aposentou como vice-diretora-geral em 1976.
+O ano exato em que a sonda de ozônio ficou pronta.
+As fontes que lemos não dizem.
+A idade em que acabou com a biblioteca: oito anos numa fonte, doze em outra.
+Se sofreu por ser mulher na ciência.
+À Organização Meteorológica Mundial, disse que não se sentiu prejudicada nem favorecida.
+Em outras conversas, lembrou colegas que alardeavam os erros das mulheres.
+No mapa: da Índia à Europa e de volta
+Onde ela nasceu, estudou e trabalhou.
+Em Payerne, na Suíça, participou em 1956 de uma comparação internacional de instrumentos.
+Mapa da Europa e da Ásia do sul com Travancore, Chennai, Bengaluru, Londres, Pune e Payerne
+Lugares de Anna Mani, 1918–2001.
+[76.99, 9.57, 'Travancore (Kerala)', 'r']
+[80.27, 13.08, 'Chennai', 'r']
+[77.59, 12.97, 'Bengaluru', 'l']
+[-0.13, 51.51, 'Londres (1945)', 'r']
+[73.85, 18.52, 'Pune (1948)', 'l']
+[6.94, 46.82, 'Payerne (1956)', 'r']

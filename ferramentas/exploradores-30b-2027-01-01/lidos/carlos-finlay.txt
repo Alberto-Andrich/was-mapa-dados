@@ -1,0 +1,74 @@
+Em 14 de agosto de 1881, um médico de Havana leu um trabalho na Academia de Ciências.
+Dizia que a febre amarela, terror do Caribe, passava de uma pessoa a outra pela picada de um mosquito caseiro.
+Dizia até qual.
+A sala ficou em silêncio.
+Depois vieram as risadas.
+Carlos Finlay esperaria quase vinte anos.
+Um erro de treze anos
+Filho de pai escocês e mãe francesa, Finlay estudou na França e se formou em medicina na Filadélfia, em 1855.
+Podia ter ficado nos Estados Unidos.
+Preferiu Havana, onde tratava olhos e clínica geral.
+Falava quatro línguas e lia latim e grego.
+A febre amarela era moradora antiga da cidade.
+Como quase todos, Finlay procurou a causa no ar.
+Mediu a alcalinidade da atmosfera dia após dia, durante treze anos.
+Estava errado.
+Depois largou a ideia.
+O raciocínio
+Em 1879, uma comissão dos Estados Unidos foi a Havana estudar a doença, e Finlay trabalhou com ela.
+No microscópio, viu que o mal atacava os vasos sanguíneos.
+Pensou: se a doença está no sangue, quem a leva precisa chegar ao sangue.
+Um mosquito chega.
+Ele comparou as espécies da cidade, os lugares onde viviam e o modo como picavam.
+Sobrou uma, que hoje se chama Aedes aegypti.
+Em fevereiro de 1881, numa conferência em Washington, disse que havia um intermediário entre o doente e o são.
+Em agosto, em Havana, deu o nome dele.
+Cem picadas sem prova
+Com o médico espanhol Claudio Delgado, seu colega fiel, Finlay deixou que mosquitos picassem doentes e depois pessoas sadias.
+Foram mais de cem, até 1898.
+Muitos eram espanhóis recém-chegados, soldados entre eles.
+Aceitavam porque, em Havana, quase todo recém-chegado pegava a febre.
+Ele também se deixou picar.
+O teste tinha uma falha.
+Os voluntários circulavam pela cidade e podiam adoecer por outro caminho.
+E faltava uma peça que Finlay não conhecia: o mosquito só transmite cerca de duas semanas depois de picar o doente.
+Ele os usava cedo demais.
+Os colegas o chamavam de homem do mosquito, e não era elogio.
+Os ovos
+Em 1900, quatro médicos do exército americano, chefiados por Walter Reed, bateram à porta dele.
+Finlay lhes deu ovos do seu mosquito.
+Jesse Lazear, da equipe, criou os insetos e morreu de febre amarela naquele ano.
+Com voluntários isolados e com o tempo certo, [[a prova apareceu|/duel-of-ideas/sternberg-finlay-yellow-fever]].
+Reed escreveu que a teoria era de Finlay.
+William Gorgas, chefe da saúde na cidade, que não acreditava em mosquito, mudou de ideia e mandou combatê-lo.
+Havana ficou livre da doença pela primeira vez em 150 anos.
+Depois foi a vez do Panamá.
+Nasce em Puerto Príncipe, Cuba.
+Forma-se em medicina na Filadélfia.
+Apresenta a hipótese do mosquito.
+A equipe de Reed confirma a ideia com mosquitos dele.
+Morre em Havana, aos 81 anos.
+Carlos Juan Finlay y Barrés
+3 de dezembro de 1833, em Puerto Príncipe, hoje Camagüey
+20 de agosto de 1915, em Havana
+Médico e oftalmologista
+Apontou o mosquito transmissor da febre amarela
+Os médicos Alphonse Laveran e Ronald Ross, cada um por sua conta, indicaram Finlay ao Nobel.
+Ele não ganhou.
+Cuba fez dele um herói nacional e deu seu nome a um instituto.
+No Brasil, [[Carlos Chagas|/explorers/carlos-chagas]] seguiria em 1909 o mesmo caminho de raciocínio, do inseto da casa à doença.
+Finlay acertou o transmissor e a espécie, e publicou isso em 1881.
+Os mosquitos usados pela equipe de Reed vieram dos ovos dele.
+Se algum voluntário dele pegou febre amarela pela picada do teste.
+Uns estudiosos falam em casos leves, outros acham que provavelmente nenhum.
+Que ele provou a teoria sozinho, ou que Reed a descobriu sozinho.
+As duas versões circulam.
+Um teve a ideia e o mosquito, o outro fez o teste que convenceu.
+No mapa: entre Cuba e os Estados Unidos
+Onde Finlay nasceu, estudou, falou do intermediário e trabalhou.
+Mapa com Camagüey, Havana, Washington e Filadélfia
+Os lugares de Carlos Finlay.
+[-82.38, 23.13, 'Havana', 'l']
+[-77.92, 21.38, 'Camagüey', 'r']
+[-75.16, 39.95, 'Filadélfia', 'r']
+[-77.04, 38.9, 'Washington', 'l']

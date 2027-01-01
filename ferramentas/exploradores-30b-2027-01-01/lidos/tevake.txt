@@ -1,0 +1,74 @@
+A tempestade apagou o céu.
+O vento girou três vezes, e David Lewis, que já tinha dado a volta ao mundo à vela, perdeu o rumo.
+Na proa do barco dele, Tevake não.
+O velho navegador das ilhas Reef ficou oito horas de pé, com uma folha de palmeira como guarda-chuva, dando o rumo com a mão.
+À tarde, duas ilhas saíram da bruma, uma de cada lado.
+Era exatamente onde ele queria chegar.
+O homem que não parava em terra
+Nifiloli é uma tira de areia com palmeiras.
+Dali, Tevake ia longe: percorria o arquipélago e chegava até Tikopia, um ponto sozinho no oceano.
+A grande canoa de carga e viagem da região se chama te puke.
+Nos anos 1920, dizem os registros, havia umas 200 canoas de viagem na região.
+No começo dos anos 1960, a última velha te puke se desfez no mar.
+Tevake ficou só com uma canoa simples, escavada num tronco.
+Mesmo assim, um funcionário colonial avisou a Lewis que achá-lo dependia de sorte: o velho nunca parava.
+O que ele lia na água
+Lewis, médico e velejador da Nova Zelândia, tinha uma bolsa da Universidade Nacional da Austrália para navegar com os últimos mestres do Pacífico.
+Tevake aceitou levar o barco, o Isbjorn, primeiro a Taumako, para buscar a noiva de um filho, e depois a [[Vanikoro|/unsolved-mysteries/la-perouse-vanikoro-survivors]].
+Na volta de Taumako, sob a chuva, ele seguiu uma ondulação vinda de lés-nordeste.
+Explicou que ela erguia a popa sem balançar o barco, e que às vezes era preciso esperar dez minutos por ela.
+Lewis não sentia nada.
+Foram umas 50 milhas sem ver o céu.
+Na ida a Vanikoro, pela forma das ondas, percebeu uma corrente que empurrava o barco para o lado.
+Corrigiu o rumo por uma estrela, Canopus.
+Sem isso, calculou Lewis, teriam errado por dez milhas.
+Uma noite, Tevake perguntou, meio sem jeito, se ele conhecia te lapa: riscos de luz no fundo da água, que saem da direção das ilhas.
+Lewis nunca tinha ouvido falar.
+Viu os clarões.
+Há quem fale em luz de seres vivos, mas Lewis não deu a questão por resolvida.
+O nome da ave
+Ao se despedirem, Tevake apontou para uma ave que girava no céu.
+Disse que tinha o mesmo nome dela e que, quando jovem, também ia longe e livre.
+Em 1970, saiu para o mar e não voltou.
+Lewis lhe dedicou o livro que escreveu, [[We, the Navigators|/indicacoes-de-literatura/we-the-navigators]].
+Sobre aquela viagem, não cabe a nós supor nada.
+Anos 1950
+É fotografado numa canoa a vela pelo administrador das ilhas.
+Por volta deste ano, Lewis, com uma bolsa da universidade australiana, encontra Tevake.
+Sai para o mar e não volta.
+Sai We, the Navigators, dedicado a ele.
+Taumako lança ao mar uma te puke nova, a Vaka Taumako.
+Tevake.
+Basil Tevake, para o Projeto Vaka Taumako
+Não achamos a data.
+Morava em Nifiloli, nas ilhas Reef
+Perdido no mar perto das ilhas Santa Cruz, em 1970
+Navegador
+Guiou David Lewis entre as ilhas sem bússola nem mapa
+Muitos estudiosos diziam que o Pacífico tinha sido povoado por acaso, por gente à deriva.
+As viagens com Tevake e com o micronésio Hipour deram a Lewis a prova contrária.
+O [[duelo de ideias|/duel-of-ideas/sharp-finney-piailug-hokulea]] virou de lado.
+E a história não acabou nele.
+Em 1996, em Taumako, o chefe Kaveia reuniu velhos e crianças para construir uma te puke do jeito antigo.
+Ela foi ao mar em 12 de setembro de 1997.
+Para aquela gente, a arte vem de Lata, o ancestral que fez a primeira canoa.
+Tevake guiou o barco de Lewis entre Nifiloli, Taumako e Vanikoro, sem bússola nem mapa.
+Outros navegadores, de Kiribati e de Tonga, descreveram a Lewis a mesma luz no mar.
+Quando nasceu e o ano exato da última viagem.
+O livro de Lewis diz 1970; o Projeto Vaka Taumako escreveu 1971.
+O que é te lapa.
+Lewis cita a hipótese de uma luz feita por seres vivos.
+Que a arte morreu com ele.
+Foi o que Lewis pensou.
+Em Taumako, o chefe Kaveia e outros velhos ainda a conheciam.
+No mapa: o mar de Tevake
+Ilhas da província de Temotu, no leste das Ilhas Salomão, a região em que ele navegava.
+As rotas não estão traçadas.
+Mapa do leste das Ilhas Salomão com Nifiloli, Taumako, Vanikoro, Utupua, Tinakula e Tikopia
+As ilhas de Tevake.
+[166.3, -10.18, 'Nifiloli', 'l']
+[167.15, -9.89, 'Taumako', 'r']
+[166.87, -11.65, 'Vanikoro', 'r']
+[166.52, -11.27, 'Utupua', 'l']
+[165.8, -10.39, 'Vulcão Tinakula', 'l']
+[168.83, -12.3, 'Tikopia', 'l']

@@ -1,0 +1,85 @@
+Em 1870, os cientistas do Rio de Janeiro levaram um susto.
+Um funcionário de colégio, de 28 anos, conhecido por seus contos e poemas, pediu dinheiro ao governo para publicar um livro sobre orquídeas.
+Trazia o trabalho pronto, com desenhos e descrições em latim.
+Duvidaram dele nos jornais.
+João Barbosa Rodrigues passou o resto da vida respondendo com plantas.
+Do conto à orquídea
+Nasceu no Rio e cresceu no sul de Minas.
+Aos 16 anos já publicava versos.
+Trabalhou no Colégio Pedro II.
+Foi lá, na roda de professores e escritores, que conheceu o barão de Capanema, engenheiro com bom trânsito na corte.
+O barão virou seu protetor.
+Em 1868, sumiu por seis meses.
+Foi a Caldas, em Minas, colher plantas com o médico sueco Anders Regnell.
+Voltou com as orquídeas.
+Regnell, no começo, achou que ele dava um bom pintor e nunca um grande botânico.
+Anos depois, subiu a serra a seu lado, aos 70 anos, e mudou de ideia.
+Três anos e meio na Amazônia
+Em 1872, o governo o mandou à Amazônia estudar palmeiras e corrigir trabalhos de [[Martius|/explorers/carl-von-martius]].
+Segundo a historiadora Magali Romero Sá, foi a primeira vez que o Brasil pagou a viagem de um naturalista brasileiro só para isso.
+Ele desenhou palmeiras e orquídeas, anotou como as plantas serviam de remédio, comida e casa, e estudou o preparo do curare, o veneno que os indígenas faziam.
+Na volta, ficou sem emprego e foi administrar a fábrica de formicida do barão.
+Continuou herborizando em volta de casa.
+E denunciou, por escrito, que os carvoeiros estavam acabando com aquelas matas.
+Nem todos os nomes que ele deu sobreviveram.
+Faltavam no Brasil coleções para comparar, e muitas das espécies que anunciou já tinham sido descritas antes, lembra a mesma historiadora.
+Ele brigou pelas suas.
+Discutiu anos com o inglês James Trail sobre quem tinha descrito primeiro certas palmeiras.
+Quanto às orquídeas, sem dinheiro para imprimir os desenhos, publicou só os textos em 1877.
+Mais tarde, deixou que um botânico belga, Alfred Cogniaux, usasse parte das figuras na grande Flora brasiliensis.
+Manaus e o rio Jauaperi
+Em 18 de junho de 1883, abriu em [[Manaus|/destinations/manaus-meeting-of-waters]] o Museu Botânico do Amazonas, com ele na direção.
+Faltava dinheiro e gente.
+A mulher, Constança, os filhos e os enteados ajudavam a tocar a casa.
+O museu mudou de endereço três vezes.
+Mesmo assim, ganhou um jardim em 1884 e um laboratório de química, com aparelhos de Paris, em 1886.
+Só entre 1886 e 1887, ele desenhou pelo menos 394 plantas e 94 objetos.
+No rio Jauaperi vivia um povo que ele chamou de Crichaná.
+São os Waimiri Atroari, que se chamam Kinja.
+Havia décadas sofriam ataques.
+Expedições punitivas do governo da província tinham matado centenas.
+Em 1884, Barbosa Rodrigues foi até eles sem guerra e escreveu um livro sobre o encontro.
+Chamou aquilo de pacificação, palavra da época.
+Mas quem atacava eram os de fora, escreve o antropólogo Stephen Baines.
+A paz durou pouco, e os massacres voltaram.
+Os Kinja resistiram.
+Eram 2.394 em 2022.
+Nasce no Rio de Janeiro, em 22 de junho.
+Colhe orquídeas em Caldas, com Regnell.
+Parte para a Amazônia a serviço do governo.
+Publica o livro das orquídeas, sem os desenhos.
+Abre o Museu Botânico do Amazonas, em Manaus.
+Encontro pacífico com o povo do rio Jauaperi.
+Fecha o museu.
+Assume o Jardim Botânico do Rio.
+Publica a obra das palmeiras, em Bruxelas.
+Morre no Rio, em 6 de março.
+João Barbosa Rodrigues
+22 de junho de 1842, no Rio de Janeiro
+6 de março de 1909, no Rio de Janeiro
+Botânico, desenhista e diretor de museu e jardim
+Autor de Sertum palmarum brasiliensium (1903)
+O Jardim Botânico que o visitante vê hoje, ao pé da [[floresta da Tijuca|/destinations/tijuca-national-park]], tem muito dele: o arboreto, as alamedas com nome, o chafariz entre as palmeiras.
+Em quatro anos, quase 150 mil pessoas passaram pelos portões.
+O livro das orquídeas com os desenhos só saiu em 1996, na Suíça, mais de um século depois de ele mostrar o trabalho.
+A revista científica do Jardim se chama Rodriguésia.
+Dirigiu o Museu Botânico do Amazonas, aberto em 1883, e depois o Jardim Botânico do Rio até morrer.
+Publicou em 1903, em Bruxelas, a grande obra sobre as palmeiras do Brasil.
+Onde estão os desenhos originais das orquídeas.
+Sumiram depois da morte dele; restam cópias feitas na Inglaterra.
+O que os Kinja daquele tempo pensaram do encontro.
+O relato que temos é o dele.
+Quando foi ao Jauaperi pela primeira vez.
+A revista Pesquisa FAPESP fala de uma expedição já em 1883; Stephen Baines põe o encontro pacífico em 1884.
+“Nasceu em Minas e se formou em engenharia.”
+Muitos textos dizem isso.
+Segundo Magali Romero Sá, ele nasceu no Rio, e parte da biografia do filho, de mesmo nome, foi parar na do pai.
+No mapa: do Rio ao Jauaperi
+Os lugares principais da vida de Barbosa Rodrigues.
+As posições são aproximadas.
+Mapa do Brasil com Rio de Janeiro, Caldas, Manaus e o rio Jauaperi
+Os lugares de João Barbosa Rodrigues, 1842–1909.
+[-43.2, -22.9, 'Rio de Janeiro', 'r']
+[-46.4, -21.9, 'Caldas, Minas Gerais', 'l']
+[-60.0, -3.1, 'Manaus (1883–1890)', 'l']
+[-61.5, -1.4, 'Rio Jauaperi (1884)', 'l']

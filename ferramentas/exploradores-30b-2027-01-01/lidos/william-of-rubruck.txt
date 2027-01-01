@@ -1,0 +1,81 @@
+No fim de dezembro de 1253, um frade grandalhão atravessou descalço o acampamento do homem mais poderoso da Terra.
+O frio era terrível.
+Os mongóis fizeram roda em volta dele e perguntaram se não precisava dos pés.
+Na manhã seguinte, as pontas dos dedos estavam congeladas.
+Guilherme de Rubruck parou de andar descalço.
+Ele mesmo contou a história, numa carta ao rei da França.
+Outro mundo, em carro de boi
+Rubruck ouvira dizer que um príncipe mongol, Sartaq, era cristão.
+Com uma carta do rei Luís IX na bagagem, saiu de Constantinopla e, em junho de 1253, deixou a Crimeia com seis carroças, outro frade, um clérigo, um menino e um intérprete ruim.
+Repetia que não era embaixador.
+Quase ninguém acreditou.
+Ao encontrar os mongóis, sentiu que entrava em outro mundo.
+Então fez o que sabia: observou.
+Mediu a distância entre as rodas de um carro que levava uma casa inteira.
+Contou 22 bois puxando uma delas.
+Anotou como se erguia a tenda, sempre com a porta para o sul, e quem ordenhava o quê.
+Suou de susto com o primeiro gole de leite de égua fermentado.
+Dali em diante, gostou.
+Também se queixou muito, de fome, de gente que pedia presentes, e chamou de demônios os primeiros que conheceu.
+A cidade da árvore de prata
+Sartaq mandou-o ao pai, Batu, no Volga.
+Batu mandou-o ao grande cã, a meses de cavalgada.
+Em 1254, Rubruck entrou em Karakorum.
+Achou que a cidade, fora o palácio, valia menos que a aldeia de Saint-Denis, perto de Paris.
+Mas era muito variada: um bairro de muçulmanos, outro de artesãos chineses, doze templos de vários povos, duas mesquitas e uma igreja.
+No palácio, uma árvore de prata servia vinho, leite de égua, hidromel e bebida de arroz por quatro serpentes douradas.
+Quem a fez foi Guillaume Boucher, ourives de Paris, capturado na Hungria.
+Rubruck encontrou também Pâquette, uma mulher de Metz, e cristãos de muitas terras levados como cativos.
+A cidade admirável era feita, em parte, por gente que não escolheu estar lá.
+Os dedos da mão
+Möngke quis ouvir as religiões discutirem.
+Em 30 de maio de 1254, diante de três juízes, um cristão, um muçulmano e um budista, Rubruck debateu com um mestre budista.
+A regra do cã era dura: quem ofendesse o outro pagaria com a cabeça.
+Pelo relato do próprio frade, ele venceu o argumento e não convenceu ninguém.
+No fim, cristãos e muçulmanos cantaram alto, os budistas ficaram calados, e todos beberam.
+No dia seguinte, o cã lhe disse o que pensava.
+Os mongóis acreditavam num só Deus.
+Mas, assim como deu à mão vários dedos, Deus deu aos homens vários caminhos.
+“A vocês, Deus deu as Escrituras, e vocês não as seguem.”
+Rubruck pediu para voltar um dia.
+O cã ficou um tempo calado e disse que ele comesse bem, para a viagem.
+Acompanha Luís IX na cruzada.
+Parte de Constantinopla em maio.
+Chega à corte de Möngke em 27 de dezembro.
+Visita Karakorum em abril, debate em maio e começa a volta em julho.
+Chega a Chipre em junho e a Trípoli em agosto.
+Escreve ao rei.
+Depois de 1255
+Volta à França, em data incerta, e ali encontra Roger Bacon, que usa o relato no Opus Majus.
+Richard Hakluyt publica parte do texto.
+Guilherme de Rubruck, também escrito Rubrouck
+Entre 1210 e 1230, provavelmente em Rubrouck, Flandres
+Data e lugar desconhecidos
+Frade franciscano e missionário
+Descreveu Karakorum, a capital mongol, em 1254
+Ele foi uma geração antes de [[Marco Polo|/explorers/marco-polo]] e bem antes de [[Odorico de Pordenone|/explorers/odoric-of-pordenone]].
+Não fez a mesma fama.
+Poucos copiaram a carta, e ela ficou quase esquecida até o fim do século 16.
+Lê-la hoje é bom e, às vezes, incômodo.
+Rubruck desprezava as religiões dos outros e gostaria de pregar a guerra contra os mongóis.
+Mas contava o que via, mesmo quando saía mal na história.
+Na carta dele, é o cã quem tem a última palavra.
+Esteve na corte de Möngke e em Karakorum em 1254.
+A carta ao rei chegou até nós em manuscritos dos séculos 13 a 15.
+Quando nasceu e quando morreu.
+O que os mongóis e o mestre budista contariam do debate.
+Só temos a versão dele.
+O que o rei queria de fato.
+Rubruck negava ser embaixador, mas levava uma carta real, e os mongóis desconfiaram disso.
+No mapa: de Constantinopla a Karakorum
+O acampamento de Batu mudava de lugar ao longo do Volga, por isso o ponto é aproximado.
+A viagem terminou com a ordem de ficar em Acre, no atual Israel.
+Só mais tarde ele voltou à França.
+Mapa da Europa e da Ásia com Rubrouck, Constantinopla, Sudak, o Volga, Karakorum e Acre
+Lugares da viagem de Guilherme de Rubruck, de 1253 a 1255.
+[2.36, 50.84, 'Rubrouck', 'r']
+[28.98, 41.01, 'Constantinopla', 'l']
+[34.97, 44.85, 'Soldaia (Sudak)', 'l']
+[47.0, 48.0, 'Batu, no Volga', 'r']
+[102.84, 47.2, 'Karakorum', 'l']
+[35.07, 32.93, 'Acre', 'r']

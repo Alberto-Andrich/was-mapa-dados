@@ -1,0 +1,90 @@
+No ano 97, um oficial chinês parou diante do mar, no extremo oeste da Pérsia.
+Vinha de milhares de quilômetros atrás.
+Do outro lado ficava Da Qin, o nome que os chineses davam a Roma.
+Ele queria embarcar.
+Os marinheiros avisaram: com vento bom, três meses de ida e volta; com vento ruim, dois anos.
+Gan Ying ouviu, pensou e deu meia-volta.
+Nenhum chinês de que se tenha notícia tinha ido tão longe.
+A ordem de Ban Chao
+Dois séculos depois de [[Zhang Qian|/explorers/zhang-qian]] abrir o caminho do oeste, o general Ban Chao comandava as terras de oásis do deserto do Taklamakan para a dinastia Han.
+Sabia que, para além da Pártia, existia outro grande império, comprador de seda.
+Em 97, mandou um subordinado descobrir o que havia lá.
+De Gan Ying não se sabe a idade, a família nem o destino.
+Tudo cabe em poucas linhas do Hou Hanshu, a história oficial da dinastia, organizada no século 5 por Fan Ye.
+A fonte dele era boa: um relatório que Ban Yong, filho do general, entregou ao imperador por volta de 125.
+O conselho dos marinheiros
+Ele cruzou a Pártia, que os chineses chamavam de Anxi, e chegou a Tiaozhi, uma terra quente e úmida à beira do “mar do Oeste”.
+Ali, os marinheiros contaram que quem embarcava levava comida para três anos.
+“O vasto oceano faz os homens pensarem em sua terra”, disseram.
+Ficavam com saudade, e alguns morriam.
+Gan Ying desistiu.
+Terá sido enganado?
+O historiador Vedran Bileta lembra que os partas ganhavam como intermediários da seda e temiam que Roma e China se falassem.
+O próprio Hou Hanshu diz que Anxi bloqueava o caminho dos romanos para controlar o comércio.
+Mas não diz que os marinheiros mentiram.
+O próprio Bileta fala em três meses de mar até o Egito romano.
+Havia outra saída, por terra: seguir o Eufrates rio acima até a Síria romana, a poucas semanas dali, calcula Bileta.
+O Hou Hanshu também fala de um caminho por terra até Da Qin.
+Não sabemos se Gan Ying soube dele.
+Roma, de ouvir dizer
+Ele voltou com a cabeça cheia.
+É provável que boa parte da descrição de Roma no Hou Hanshu venha do que ouviu de marujos e viajantes, acha John Hill, o tradutor do texto.
+Da Qin tem mais de 400 cidades muradas de pedra, estações de correio caiadas, ouro, coral, âmbar e vidro.
+O povo é alto, honesto, e não cobra dois preços pela mesma coisa.
+E há uma parte que parece sonho: os reis não são permanentes.
+O povo escolhe o mais digno.
+Se vem uma calamidade, troca-se o rei, e ele aceita sem raiva.
+Não era assim que Roma funcionava.
+Era, talvez, a Roma que um funcionário chinês gostaria de encontrar.
+Que mar era aquele?
+O texto não dá o nome que usamos hoje.
+Já se falou no Mediterrâneo e no mar Negro.
+Hoje, segundo John Hill, quase todos os estudiosos concordam com o fundo do golfo Pérsico, perto dos atuais [[pântanos da Mesopotâmia|/destinations/mesopotamian-marshes]].
+O que se discute é o caminho.
+Hill comparou as distâncias do relato com mapas modernos e acha que Gan Ying desceu pelas montanhas de Hunza, passou por Kandahar e Herat e chegou a Susa.
+É a proposta mais detalhada que lemos, e continua sendo proposta.
+Em 116, o imperador Trajano chegou com suas legiões à beira do mesmo golfo.
+Os chineses já tinham recuado.
+Por menos de vinte anos, Roma e China deixaram de se encontrar na praia.
+Ban Chao manda Gan Ying a Da Qin.
+Ele chega ao mar do Oeste e volta.
+Trajano chega ao golfo Pérsico com o exército romano.
+c.
+125
+Ban Yong entrega ao imperador o relatório sobre o oeste.
+Viajantes que se dizem enviados de Roma chegam à China por mar.
+Século 5
+Fan Ye organiza o Hou Hanshu, que guarda a história.
+Gan Ying, 甘英
+Data e lugar desconhecidos
+Data e lugar desconhecidos
+Oficial e enviado do general Ban Chao
+Foi mais a oeste que os enviados chineses anteriores, diz o Hou Hanshu
+O Hou Hanshu resume a façanha com uma imagem: Gan Ying viu Da Qin “de longe”.
+Em 166, viajantes que diziam vir da parte do imperador romano chegaram à China pelo sul, por mar.
+Os chineses acharam os presentes fracos e desconfiaram.
+Seda e vidro cruzavam a Ásia, de mão em mão, por cidades de intermediários como [[Petra|/destinations/petra]] e Palmira.
+Pessoas que fizessem o caminho inteiro eram raras.
+Gan Ying ficou a um mar de distância.
+O Hou Hanshu registra a missão do ano 97, o mar, a conversa com os marinheiros e a volta.
+Ele atravessou a Pártia e não chegou a Roma.
+Quem foi Gan Ying antes e depois da viagem.
+O nome do mar.
+O texto não diz.
+Quase todos os estudiosos de hoje pensam no golfo Pérsico.
+Que caminho fez na ida e na volta.
+A trama dos partas para assustá-lo.
+Faz sentido pelo interesse que tinham na seda, mas o texto chinês não a afirma.
+No mapa: a proposta de John Hill
+Os lugares por onde Gan Ying teria passado, segundo o tradutor John Hill.
+Merv seria a volta.
+Não traçamos a rota, porque ela não é certa.
+Mapa da Ásia com a bacia do Tarim, Hunza, Kandahar, Herat, Merv, Susa e o golfo Pérsico
+Lugares prováveis da viagem de Gan Ying, no ano 97.
+[80.0, 41.0, 'Bacia do Tarim (partida?)', 'r']
+[74.66, 36.32, 'Hunza (?)', 'r']
+[65.71, 31.61, 'Kandahar (?)', 'r']
+[62.2, 34.35, 'Herat', 'l']
+[62.19, 37.66, 'Merv', 'l']
+[48.25, 32.19, 'Susa', 'r']
+[47.6, 30.6, 'Golfo Pérsico', 'l']

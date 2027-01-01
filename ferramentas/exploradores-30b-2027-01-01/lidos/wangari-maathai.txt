@@ -1,0 +1,88 @@
+Em 8 de janeiro de 1999, Wangari Maathai ergueu a enxada para abrir uma cova na floresta de Karura, em Nairóbi.
+Ia plantar uma árvore.
+Cerca de 200 guardas armados atacaram o grupo.
+Ferida na cabeça, ela foi à polícia dar queixa.
+Pediram que assinasse um papel.
+Wangari molhou o dedo no próprio sangue e assinou com um X.
+A menina de Ihithe
+Ela nasceu numa aldeia das terras altas, com o Quênia ainda sob domínio britânico.
+Lembrava-se de chuva certa, água limpa e fartura: quase ninguém conhecia a fome.
+Mas os britânicos já tinham começado a trocar as matas nativas por pinheiros e eucaliptos, para fazer postes e casas.
+O solo foi embora com a chuva.
+Estudou com freiras e, em 1960, entrou no grupo de centenas de quenianos levados a faculdades dos Estados Unidos.
+Formou-se em biologia no Kansas e fez mestrado em Pittsburgh.
+De volta a Nairóbi, terminou o doutorado em 1971.
+Foi a primeira mulher da África oriental a ter esse título e, em 1976, a primeira a chefiar um departamento na universidade.
+Ganhava menos que os homens e brigou por isso.
+As mulheres e as mudas
+No Conselho Nacional de Mulheres, Wangari ouviu as camponesas.
+Faltavam lenha, água limpa e comida.
+Faltava também dinheiro.
+“Decidimos resolver os dois problemas juntos”, contou.
+A ideia era simples: pagar às mulheres para criar mudas e plantar árvores na própria terra.
+O Movimento Cinturão Verde começou em 1977.
+Trinta anos depois, falava-se em 30 milhões de árvores e cem mil mulheres.
+O movimento também dava aulas sobre direitos.
+Foi aí que a coisa esquentou.
+“Ninguém teria me incomodado se eu só incentivasse mulheres a plantar árvores”, disse ela.
+Um parque e uma torre
+Daniel arap Moi governou o Quênia de 1978 a 2002, por muito tempo com um partido só.
+Em 1989, veio o plano de erguer um prédio de 60 andares no parque Uhuru, no centro de Nairóbi.
+Wangari escreveu ao governo, ao representante britânico e à imprensa de fora.
+O presidente a chamou de louca e disse que uma divorciada não tinha moral para opinar.
+Os investidores desistiram, e o parque ficou.
+O divórcio, aliás, tinha virado caso de polícia: ela chamou o juiz de incompetente e corrupto e foi para a cadeia.
+Em 1992, no mesmo parque, entrou em greve de fome pela libertação de presos políticos.
+A polícia bateu nela até que desmaiasse.
+Karura e Oslo
+A briga seguinte foi por Karura, mata pública ao lado da capital.
+O governo queria dá-la a aliados para casas de luxo e campos de golfe, contou Wangari.
+Depois do ataque de 1999, ninguém foi preso.
+Mas a repercussão pesou, e Moi cancelou o plano.
+A floresta está de pé.
+A pergunta que ela enfrentou, a quem serve uma mata, é parente da que dividiu os americanos em [[Hetch Hetchy|/duel-of-ideas/muir-pinchot-hetch-hetchy]].
+Em 2002, Moi saiu, e ela foi eleita deputada com 98% dos votos.
+Foi vice-ministra do Meio Ambiente de 2003 a 2005.
+Em 2004, recebeu em Oslo o Nobel da Paz, o primeiro dado a uma africana.
+Nasce em Ihithe, nas terras altas do Quênia.
+Vai estudar nos Estados Unidos.
+Termina o doutorado na Universidade de Nairóbi.
+Cria o Movimento Cinturão Verde.
+Faz campanha contra a torre do parque Uhuru.
+Entra na greve de fome pelos presos políticos.
+É ferida ao plantar em Karura, em 8 de janeiro.
+É eleita deputada, em dezembro.
+Recebe o Nobel da Paz, em 10 de dezembro.
+Morre em Nairóbi, em 25 de setembro.
+Wangari Muta Maathai
+1940, em Ihithe, na região de Nyeri, Quênia
+25 de setembro de 2011, em Nairóbi
+Bióloga, professora universitária e deputada
+Criou o Movimento Cinturão Verde, em 1977
+Perto do fim, com câncer, pediu para não ser enterrada em caixão de madeira.
+Defendeu as árvores até ali.
+O movimento continua, e a filha, Wanjira Mathai, trabalha pela mesma causa.
+A ideia correu o mundo.
+Inspirada nela, a ONU lançou uma campanha que, meses depois da morte de Wangari, já contava 11 bilhões de árvores.
+Criou o Movimento Cinturão Verde em 1977.
+A torre do parque Uhuru e as casas de Karura não saíram do papel.
+Foi agredida em 1992 e em 1999 e ganhou o Nobel da Paz de 2004.
+O total de árvores.
+Os números vão de 20 milhões, em 2004, a mais de 50 milhões nos anos recentes, e vêm quase sempre do próprio movimento.
+O que ela disse sobre a aids em 2004.
+Um jornal queniano publicou que ela via o vírus como arma criada em laboratório.
+Ela negou e chamou a ideia de “perversa e destrutiva”.
+O jornal manteve o relato.
+A ciência não sustenta essa tese.
+A frase do ex-marido, de que ela era “instruída demais, forte demais”.
+É repetida por jornais como dita no tribunal, mas não lemos o processo.
+No mapa: da aldeia a Oslo
+Lugares da vida de Wangari Maathai.
+O parque Uhuru e a floresta de Karura ficam em Nairóbi.
+Mapa com Nyeri e Nairóbi, no Quênia, Atchison e Pittsburgh, nos Estados Unidos, e Oslo, na Noruega
+Lugares de Wangari Maathai, 1940–2011.
+[36.95, -0.42, 'Nyeri', 'r']
+[36.82, -1.29, 'Nairóbi', 'l']
+[-95.12, 39.56, 'Atchison (Kansas)', 'l']
+[-80.0, 40.44, 'Pittsburgh', 'r']
+[10.75, 59.91, 'Oslo (2004)', 'r']

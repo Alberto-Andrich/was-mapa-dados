@@ -1,0 +1,79 @@
+Aos 10 anos, Paulo Vanzolini foi de bicicleta ver as cobras do Instituto Butantan, a casa do soro de [[Vital Brazil|/explorers/vital-brazil]], e decidiu a vida.
+Virou um grande nome brasileiro no estudo dos répteis.
+Mandou construir barcos para percorrer a Amazônia.
+E escreveu sambas que o país inteiro conhece, embora dissesse que não sabia o que era uma nota musical.
+Bicho, e não gente
+Filho de um engenheiro professor da USP, Vanzolini já era estagiário no Instituto Biológico aos 14 anos.
+Estudou medicina por conselho de um amigo do pai: o curso de anatomia era bom.
+Nunca quis tratar de gente.
+Na Segunda Guerra, alistou-se para lutar na Itália, mas a guerra acabou antes do embarque.
+Formado em 1947, foi fazer doutorado em Harvard, nos Estados Unidos.
+Ali estudou com Ernst Mayr e George Simpson, que ligavam os animais à evolução.
+Voltou em 1951 com uma ideia nova para o Brasil: não bastava descrever um bicho guardado num vidro.
+Era preciso ver onde vivia cada população, e como ela mudava no espaço e no tempo.
+Dois barcos na Amazônia
+Um século depois dos onze anos de [[Henry Walter Bates|/explorers/henry-walter-bates]] no grande rio, Vanzolini resolveu levar o laboratório até a floresta.
+Mandou fazer dois barcos em Oriximiná, no Pará, projetados por Paraguassú Éleres.
+O maior, o Garbe, tinha 18 metros.
+De 1967 até os anos 1980, a Expedição Permanente à Amazônia percorreu os rios principais com pesquisadores do Brasil e de outros países.
+Foi também um pintor pernambucano, José Cláudio da Silva, que fez mais de cem telas a bordo.
+Vanzolini dizia que não era bom coletor.
+Tinha outro método: chegava a um povoado com um saco de moedas e avisava que comprava bichos.
+Num desses lotes, trazido pela criançada de Cocorobó, na Bahia, seu aluno Miguel Trefaut Rodrigues achou uma espécie nova de lagarto.
+Quem conhecia o mato eram os moradores.
+Os nomes deles quase nunca aparecem nos relatos.
+Ilhas de floresta
+Por que a Amazônia tem tantas espécies?
+Com o geógrafo Aziz Ab’Sáber e o americano Ernest Williams, Vanzolini estudou um lagarto do gênero Anolis e chegou a uma resposta.
+Em épocas frias e secas, a mata teria encolhido e virado ilhas.
+Nelas, os animais isolados formavam espécies novas.
+Em 1969, a revista Science lhe mandou um artigo para avaliar.
+Era do alemão Jürgen Haffer, com a mesma ideia, tirada das aves.
+“Nos passaram a perna”, disse a Williams.
+Publicou o estudo do lagarto em 1970, deu o crédito a Haffer e ficou amigo dele.
+Hoje a explicação parece incompleta.
+Estudos genéticos indicam que muitas espécies são bem mais antigas do que aquelas épocas frias.
+Ronda, de um zoólogo
+À noite, Vanzolini frequentava as rodas de samba do centro de São Paulo.
+Fazia as letras, e amigos o ajudavam com a melodia.
+Compôs Ronda nos tempos de quartel, nos anos 1940.
+Inezita Barroso gravou a canção em 1953.
+Volta por Cima, de 1962, virou expressão popular.
+Ele punha as coisas em ordem: zoologia primeiro, samba depois.
+Nasce em São Paulo, em 25 de abril.
+Forma-se em medicina.
+Volta de Harvard, doutor em zoologia.
+Redige a lei de criação da Fapesp.
+Assume a direção do Museu de Zoologia.
+Começa a Expedição Permanente à Amazônia.
+Publica com Ernest Williams o estudo sobre o lagarto Anolis.
+Deixa a direção do museu.
+Morre em São Paulo, em 28 de abril.
+Paulo Emílio Vanzolini, o Vanzo
+25 de abril de 1924, em São Paulo
+28 de abril de 2013, em São Paulo
+Zoólogo e compositor
+Coordenou a Expedição Permanente à Amazônia, a partir de 1967
+Mais de dez espécies levam o nome de Vanzolini, entre elas um macaco.
+Seus alunos seguiram no museu e na universidade.
+No fim da vida, criticava com dureza a destruição da Amazônia.
+Da carreira, dizia estar completamente realizado.
+Dirigiu o Museu de Zoologia da USP de 1962 a 1993.
+A Expedição Permanente à Amazônia começou em 1967, com dois barcos.
+Redigiu em 1960 a lei que criou a Fapesp, a fundação de pesquisa de São Paulo.
+O ano em que compôs Ronda.
+As fontes dão 1945, a década de 1940 ou 1951.
+Quanto os refúgios de floresta pesaram na formação das espécies.
+A discussão continua.
+Que ele criou a teoria dos refúgios sozinho.
+Ele mesmo negava: dizia ter dado um exemplo prático do que Haffer propôs.
+No mapa: de São Paulo à Amazônia
+O museu, o lugar onde os barcos foram feitos e alguns pontos do trabalho de campo.
+As rotas dos barcos não estão traçadas.
+Mapa do Brasil com São Paulo, Oriximiná, Manaus, Belém e o norte da Bahia
+Os lugares de Paulo Vanzolini, 1965–1980.
+[-46.63, -23.55, 'São Paulo', 'r']
+[-55.87, -1.77, 'Oriximiná (1965)', 'r']
+[-60.02, -3.12, 'Manaus', 'l']
+[-48.5, -1.46, 'Belém', 'r']
+[-40.75, -10.99, 'Norte da Bahia (1980)', 'r']

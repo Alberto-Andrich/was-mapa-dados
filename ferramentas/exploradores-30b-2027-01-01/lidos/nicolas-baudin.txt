@@ -1,0 +1,82 @@
+Em 1804, um navio francês chegou a Lorient carregado de plantas, animais e mapas da Austrália.
+Faltava o comandante.
+Nicolas Baudin tinha morrido seis meses antes, na atual ilha Maurício.
+Quem escreveu a história da viagem foi um cientista que o detestava.
+O nome de Baudin quase sumiu dela.
+O marinheiro das plantas
+Baudin não era nobre, e isso contava.
+Aos 26 anos perdeu o comando de um navio para um oficial de família melhor.
+Largou a marinha do rei e foi para os navios mercantes.
+Num deles deu carona a Franz Boos, jardineiro do imperador da Áustria.
+Na travessia, Boos lhe ensinou a transportar plantas e animais vivos.
+Virou a sua especialidade.
+Em 1798, voltou do Caribe com uma carga tão rica que ela desfilou pelas ruas de Paris.
+Uma semana depois, a marinha o aceitou de volta, como capitão.
+Dois navios e 22 sábios
+Ele queria dar a volta ao mundo.
+Napoleão cortou o plano e deixou a Austrália, a Tasmânia e a Nova Guiné.
+Em 19 de outubro de 1800, o Géographe e o Naturaliste saíram do Havre.
+Na ilha de França, depois de brigas e doença, 46 marinheiros e dez especialistas abandonaram a viagem.
+Os que ficaram mapearam trechos da costa oeste e da Tasmânia.
+Em abril de 1802, no sul, Baudin [[cruzou com o inglês Matthew Flinders|/encounters/flinders-baudin-encounter-bay]], que fazia o mesmo trabalho vindo do outro lado.
+Em junho, o Géographe entrou em Sydney com só quatro homens em boas condições.
+O governador King os recebeu bem.
+Ficaram cinco meses.
+A terra dos outros
+Na Tasmânia, os franceses passaram seis semanas no sudeste da ilha, terra de vários povos, entre eles os Nuenonne, da ilha Bruny.
+As visitas eram quase sempre amigáveis.
+Duas vezes houve ataque: uma lança feriu um aspirante, e pedras feriram Baudin.
+O diário dele conta isso sem ódio.
+O relatório que escreveu meses depois já é mais duro.
+Mais tarde, mandou uma carta a King, seu amigo.
+Escreveu que nunca entendera que justiça havia em europeus tomarem, em nome de um governo, uma terra já habitada.
+Era uma crítica aos ingleses e também à França.
+Segundo a historiadora Nicole Starbuck, ele partia da ideia de uma só humanidade.
+Mas a mesma carta fala em educar aqueles povos, um preconceito da época.
+O silêncio
+De Sydney, o Naturaliste voltou à França com as coleções.
+Baudin comprou uma escuna, a Casuarina, e seguiu.
+Em janeiro de 1803, foi o primeiro a contornar a ilha Kangaroo.
+Mas estava doente dos pulmões.
+Em julho, com vento contra, desistiu da costa norte.
+Morreu na casa de uma amiga, Alexandrine Kérivel.
+O zoólogo François Péron publicou o relato oficial em 1807.
+O cartógrafo Louis Freycinet terminou a obra.
+Os dois brigavam com Baudin desde a viagem, e quase não o mencionaram.
+O Dicionário Australiano de Biografia reparte a culpa: Baudin decidia depressa e não sabia animar os jovens, e a equipe de sábios era ingovernável.
+Nasce na ilha de Ré.
+Volta do Caribe com plantas e animais.
+É readmitido na marinha.
+Parte do Havre com dois navios.
+Tasmânia, encontro com Flinders e cinco meses em Sydney.
+Morre na ilha de França, em 16 de setembro.
+Nicolas Thomas Baudin
+17 de fevereiro de 1754, na ilha de Ré, França.
+Outra fonte dá o dia 19
+16 de setembro de 1803, na ilha de França, hoje Maurício
+Oficial de marinha
+Comandou a expedição francesa às terras austrais
+O diário de Baudin só saiu inteiro em livro no século 20, em inglês, e em 2000 em francês.
+Com ele, os pesquisadores puderam comparar as versões.
+A reputação do capitão melhorou, e a Austrália ergueu monumentos a ele.
+O rival [[Matthew Flinders|/explorers/matthew-flinders]] também parou na ilha de França e ficou detido ali.
+Por isso os franceses publicaram primeiro.
+Batizaram o sul da Austrália de Terra Napoleão, nome que caiu em 1824.
+Alguns nomes franceses ficaram, como o da baía Geographe.
+A expedição reuniu uma coleção enorme de história natural.
+O relato oficial de Péron e Freycinet quase ignora o comandante.
+Por que homens da ilha Bruny atacaram depois de dias de visitas.
+O diário não explica, e não temos a versão deles.
+Que a viagem escondia um plano de conquista.
+O governador King desconfiou e mandou hastear a bandeira inglesa na ilha King, diante dos franceses.
+O Dicionário Australiano de Biografia diz que o objetivo era científico.
+No mapa: a viagem às terras austrais
+Algumas paradas, de 1801 a 1803.
+A rota entre elas não está traçada.
+Mapa do oceano Índico e da Austrália com Maurício, baía Geographe, Kupang, ilha Bruny e Sydney
+Lugares da expedição Baudin, 1801–1803.
+[57.5, -20.16, 'Ilha de França (Maurício)', 'r']
+[115.2, -33.55, 'Baía Geographe', 'l']
+[123.6, -10.17, 'Kupang (Timor)', 'l']
+[147.3, -43.3, 'Ilha Bruny', 'l']
+[151.2, -33.87, 'Sydney', 'r']

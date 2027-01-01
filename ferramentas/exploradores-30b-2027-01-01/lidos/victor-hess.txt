@@ -1,0 +1,76 @@
+Em 7 de agosto de 1912, um balão passou dos 5 mil metros com um físico e três instrumentos na cesta.
+Victor Hess queria resolver um mistério pequeno: por que o ar sempre tinha um pouco de radiação?
+Se ela vinha do chão, devia sumir com a altura.
+Lá em cima, estava duas vezes mais forte.
+A torre e o chão
+Hess era filho de um guarda-florestal.
+Estudou física em Graz e foi trabalhar com radioatividade em Viena, no instituto do rádio.
+Ali se sabia que os aparelhos elétricos perdiam carga mesmo bem isolados.
+Alguma coisa atravessava tudo.
+A explicação comum eram os minerais do solo.
+Havia sinais estranhos.
+Em 1910, o físico Theodor Wulf mediu no alto da Torre Eiffel e achou radiação demais.
+Alfred Gockel, professor na Suíça, subiu de balão e ela não diminuiu.
+O italiano Domenico Pacini mediu debaixo da água e concluiu que uma parte não vinha da terra.
+Os físicos relutavam em largar a velha ideia.
+Dez subidas
+Hess fez as contas antes de voar.
+Calculou que a radiação do chão devia acabar a uns 500 metros.
+Depois desenhou aparelhos que aguentassem frio e pouca pressão.
+Entre 1911 e 1913, fez dez subidas, cinco delas à noite.
+Num voo de 17 de abril de 1912, a Lua encobriu parte do Sol.
+A radiação não caiu.
+Logo, o Sol não parecia ser a fonte principal.
+Em 7 de agosto veio o voo mais alto.
+Perto do chão, ela diminuía um pouco.
+Depois crescia sem parar.
+Hess concluiu que uma radiação muito penetrante entrava na atmosfera por cima.
+Vinte e quatro anos
+Nem todos acreditaram.
+O alemão Werner Kolhörster subiu a mais de 9 mil metros e confirmou.
+Veio a guerra.
+Em 1925, o americano Robert Millikan ainda dizia que tudo era local.
+No ano seguinte mudou de ideia e batizou o fenômeno de raios cósmicos.
+Nos Estados Unidos, muita gente achou que a descoberta era dele.
+A [[briga sobre o que eram|/duel-of-ideas/millikan-compton-cosmic-rays]] durou mais alguns anos.
+Em 1931, Hess abriu uma estação de medida no monte Hafelekar, a 2.300 metros, perto de Innsbruck.
+Em 1936, dividiu o Nobel com Carl Anderson, que descobrira o pósitron.
+Uma cirurgia na garganta já o fazia falar num sussurro.
+Adeus, por quanto tempo?
+Em março de 1938, a Alemanha nazista anexou a Áustria.
+Dois meses depois, Hess foi demitido.
+Sua mulher, Bertha, era judia, e ele tinha servido num conselho do governo derrubado.
+Em agosto, subiu ao Hafelekar e escreveu no livro de visitas um adeus com uma pergunta: por quanto tempo?
+Avisados de que seriam presos, os dois passaram para a Suíça e seguiram para Nova York, onde a Universidade Fordham lhe deu um posto.
+Em 1946, Hess procurou poeira radioativa das bombas no alto do Empire State.
+Passou o resto da vida estudando o efeito da radiação no corpo humano, e era contra os testes nucleares.
+Nasce na Estíria, na Áustria.
+Faz a primeira subida, no balão Radetzky.
+Em 7 de agosto, mede a radiação acima de 5 mil metros.
+Recebe o Nobel de Física.
+Foge da Áustria com a mulher.
+Victor Franz Hess
+24 de junho de 1883, no castelo de Waldstein, na Estíria, Áustria
+17 de dezembro de 1964, em Mount Vernon, Nova York
+Físico
+Descobriu os raios cósmicos.
+Nobel de Física de 1936
+Os raios de Hess abriram a física das partículas.
+Por muito tempo, eles foram a fonte de projéteis de altíssima energia para estudar a matéria.
+Levaram também outros balões para o alto.
+Em 1931, [[Auguste Piccard|/explorers/auguste-piccard]] subiu à estratosfera para estudar os mesmos raios.
+Um conjunto de telescópios leva hoje o nome H.E.S.S., em homenagem a ele.
+A radiação cresce com a altura, e Hess foi quem mostrou isso com clareza, em 1912.
+Gockel e Pacini tinham chegado perto antes dele.
+O dia da morte.
+A Fundação Nobel diz 17 de dezembro, a Universidade de Innsbruck diz 19.
+Que Pacini merecia dividir o prêmio.
+O físico Alessandro De Angelis defende que se dê mais crédito a ele.
+Pacini morreu em 1934, dois anos antes do Nobel.
+No mapa: da Áustria a Nova York
+Viena, a estação do Hafelekar e o exílio.
+Mapa do Atlântico Norte com Nova York, Hafelekar e Viena
+Os lugares de Victor Hess.
+[16.37, 48.21, 'Viena', 'r']
+[11.39, 47.31, 'Hafelekar', 'l']
+[-74.0, 40.71, 'Nova York', 'r']

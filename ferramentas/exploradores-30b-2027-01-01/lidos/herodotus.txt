@@ -1,0 +1,93 @@
+Diante de uma das [[pirâmides de Gizé|/destinations/pyramids-of-giza]], uns 2.450 anos atrás, um viajante grego ouvia um intérprete.
+O homem apontava sinais na pedra e dizia que eram a conta dos purgantes, das cebolas e do alho dos operários.
+O grego anotou.
+Na pirâmide ao lado, ele mesmo tirou as medidas.
+Heródoto de Halicarnasso juntava o que via, o que ouvia e o que achava, e costumava avisar qual era qual.
+Uma vida quase sem rastro
+Do homem sabemos pouco.
+Ele se apresenta na primeira linha do livro: é de Halicarnasso.
+A cidade era grega, mas ali viviam também muitos cários, povo da região, e pertencia ao Império Persa.
+Tudo indica família de posses, porque sabia escrever, conhecia os poetas e podia viajar.
+O resto vem de autores muito posteriores.
+Um dicionário bizantino, feito mais de mil anos depois, diz que ele se exilou em Samos e voltou para derrubar um tirano.
+Pode ser lenda.
+É provável que tenha vivido em Atenas e em Túrio, colônia grega no sul da Itália.
+Naquele tempo, um autor lia a obra em voz alta para o público.
+Os antigos contavam que Heródoto leu a dele em Olímpia, e que foi muito aplaudido.
+Até onde ele foi
+O Egito é a viagem mais bem contada.
+Ele diz que subiu o Nilo até Elefantina, perto da atual Assuã, para ver com os próprios olhos, e que dali para cima só sabe de ouvir dizer.
+Queria saber de onde vinha o rio.
+Não achou resposta segura, e [[a nascente do Nilo|/court-of-history/who-found-the-source-of-the-nile]] ficou como pergunta para outros viajantes.
+Também é provável que tenha ido ao norte do mar Negro, terra dos citas.
+Ele cita um rei de lá que viveu por volta de 460 a.C.
+Conheceu ainda a costa da Síria e da Palestina e o sul da Itália.
+Babilônia é outra história.
+Ele fala dela como quem viu.
+Mas dá à cidade muralhas de cem metros de altura e cem portas de bronze, e a arqueologia mostra que eram só oito.
+Muitos estudiosos concluem que ele nunca esteve lá.
+Outros ainda discutem.
+Contar sem acreditar em tudo
+Seu assunto era a guerra entre gregos e persas.
+Para explicá-la, descreveu os povos do império, seus bichos, rios, comidas e enterros.
+Elogiou feitos de gregos e de não gregos.
+Por isso, mais tarde, houve quem o acusasse de gostar demais de estrangeiros.
+Em muita coisa ele acertou.
+Os nomes persas que dá, de Ciro a Xerxes, correspondem aos dos textos cuneiformes.
+A história de como Dario tomou o poder é quase a mesma que o rei mandou gravar na rocha de Behistun, no atual Irã.
+Ele estava bem informado sobre a corte persa.
+Seu método era simples: contar o que lhe diziam, mesmo duvidando.
+Às vezes a dúvida é que estava errada.
+Ele narra que marinheiros fenícios, a mando do faraó Neco, [[deram a volta na África|/historic-expeditions/necho-africa-circumnavigation]] em três anos.
+E avisa que não acredita numa parte: navegando para oeste, na ponta sul, eles teriam visto o sol à direita, ao norte.
+É o que se vê no hemisfério sul.
+O detalhe que ele rejeitou é hoje um bom argumento a favor da viagem.
+c.
+484 a.C.
+Nasce em Halicarnasso.
+480–479 a.C.
+A invasão persa da Grécia, tema do livro dele.
+Depois de 454 a.C.?
+Viaja pelo Egito.
+c.
+447 a.C.?
+Vive em Atenas.
+c.
+443 a.C.?
+Junta-se à colônia de Túrio, na Itália.
+429–413 a.C.
+Morre, em data e lugar incertos.
+Heródoto de Halicarnasso
+Por volta de 484 a.C., em Halicarnasso, hoje Bodrum, na Turquia
+Entre 429 e 413 a.C., em lugar desconhecido
+Viajante, historiador e geógrafo
+Autor das Histórias, em grego
+O orador romano Cícero o chamou de pai da História.
+Outros, desde a Antiguidade, preferiram pai das mentiras.
+Já no século 16, quando europeus conheceram costumes de povos distantes, muita coisa do livro deixou de parecer invenção.
+A palavra que ele usou para o próprio trabalho, historie, queria dizer pesquisa, pergunta.
+Com o tempo, virou história.
+Viajantes como [[Hanão|/explorers/hanno-the-navigator]] deixaram o relato de uma navegação.
+Heródoto deixou perguntas, e disse quem tinha respondido.
+Nasceu em Halicarnasso e escreveu as Histórias, a mais antiga obra grega em prosa que chegou inteira até nós.
+Ainda escrevia em 430 a.C.
+ou pouco depois, porque cita fatos daquele tempo.
+Quando fez cada viagem, e em que ordem.
+Onde morreu.
+Atenas, Túrio e Pela diziam ter o túmulo dele.
+As formigas maiores que raposas, que cavavam ouro.
+Ele as conta como verdade.
+Em 1984, o explorador Michel Peissel propôs que fossem marmotas do Himalaia, e a história, um engano de tradução.
+No mapa: o mundo de Heródoto
+Lugares onde ele viveu ou que diz ter visto.
+Babilônia aparece com ressalva.
+Não traçamos rota, porque a ordem das viagens é desconhecida.
+Mapa do Mediterrâneo oriental com Halicarnasso, Atenas, Gizé, Elefantina, o norte do mar Negro, Túrio e Babilônia
+Os lugares de Heródoto, século 5 a.C.
+[27.4, 37.0, 'Halicarnasso (Bodrum)', 'r']
+[23.7, 38.0, 'Atenas', 'l']
+[31.1, 30.0, 'Pirâmides de Gizé', 'r']
+[32.9, 24.1, 'Elefantina', 'r']
+[31.9, 46.7, 'Norte do mar Negro', 'r']
+[16.5, 39.7, 'Túrio', 'l']
+[44.4, 32.5, 'Babilônia (visita duvidosa)', 'r']

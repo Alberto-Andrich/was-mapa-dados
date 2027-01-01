@@ -1,0 +1,80 @@
+Em 1924, um jornal do Brooklyn achou que Delia Akeley parecia uma amável diretora de escola.
+Ela tinha por volta de 50 anos, cabelo grisalho e óculos, e ia chefiar uma expedição à África.
+Não era a primeira vez que via o continente.
+Era a primeira vez que ia sem o marido famoso.
+Da fazenda ao museu
+Delia era a caçula de nove filhos de imigrantes irlandeses pobres.
+Aos 13 anos, segundo a biografia mais repetida, fugiu de casa.
+Casou cedo com um barbeiro de Milwaukee e se divorciou.
+Em 1902, casou com Carl Akeley, que montava animais para museus e tinha escapado, anos antes, da [[luta com um leopardo|/mishaps/akeley-leopard]].
+Ela foi mais do que esposa.
+Ajudou Carl a criar cenários em que os bichos pareciam vivos e fez moldes de cera de folhas e flores.
+O nome que ficou na fama foi o dele.
+O peso da caça
+Em 1905, os dois foram à África Oriental a serviço do Museu Field, de Chicago.
+Museus queriam animais raros, e isso queria dizer matá-los.
+Delia nunca tinha atirado.
+Perto do monte Quênia, matou um elefante que está até hoje no salão do museu.
+Nas costas dele havia uma ferida antiga, feita por uma lança envenenada.
+Ela escreveu que o bicho devia ter sofrido muito.
+Em 1909 voltaram, agora pelo museu de Nova York.
+Os elefantes já tinham rareado.
+Na busca, um deles feriu Carl gravemente.
+Os carregadores o deram por morto.
+Delia foi até ele e mandou chamar um médico, que chegou no dia seguinte.
+Durante três meses, chefiou a expedição.
+Foi nessa viagem que passou a observar macacos.
+Adotou uma fêmea, J.T.
+Jr., e escreveu sobre ela um livro inteiro.
+Uma enciclopédia de mulheres na história vê ali um anúncio do trabalho de [[Jane Goodall|/explorers/jane-goodall]].
+1924: a vez dela
+O casamento acabou em 1923.
+No ano seguinte, o Museu do Brooklyn entregou a Delia uma expedição.
+Ela partiu com poucos carregadores africanos, cujos nomes não aparecem nas biografias que lemos.
+Subiu o rio Tana numa canoa de tronco, a partir do Índico, e cruzou com camelos a terra seca entre o Tana e a Etiópia.
+Passou dois meses sem dar notícia, e um jornal a deu por perdida.
+No Congo Belga, viu gente forçada a abrir estradas e construir pontes.
+Perguntou por escrito se aquele jeito barato de desenvolver um país não sairia caro.
+Procurava os bambuti, que os europeus chamavam de pigmeus.
+Foi recebida com indiferença.
+Ficou alguns meses.
+Esperava encontrar gente mal nutrida, como se dizia.
+Encontrou uma sociedade saudável, que tirava tudo da floresta.
+Com febre, desistiu de ir ao lago Chade e desceu o rio Congo.
+Chegou ao Atlântico em 3 de setembro de 1925.
+Voltou à floresta em 1929, mas cinco meses de chuva a fizeram parar.
+Casa com Carl Akeley, em 2 de dezembro.
+Primeira viagem à África Oriental, pelo Museu Field.
+Segunda viagem, pelo museu de Nova York.
+Volta em 1911.
+Divorcia-se, em 23 de março.
+Chega à África em outubro, à frente da própria expedição.
+Chega à costa atlântica em 3 de setembro.
+Volta ao Congo pelo Museu do Brooklyn.
+Morre na Flórida, em 22 de maio.
+Delia Julia Denning, a “Mickie”
+5 de dezembro de 1869 ou de 1875, perto de Beaver Dam, Wisconsin
+22 de maio de 1970, em Daytona Beach, Flórida
+Exploradora, caçadora para museus e escritora
+Atravessou a África equatorial em 1924 e 1925
+As fotos e os textos dela mostraram aos leitores americanos que os bambuti não eram o povo atrasado das lendas.
+Mas o mesmo tipo de expedição também levou pressão para dentro da floresta, e as palavras dela seguiam o tom da época: chamava os homens que a acompanhavam de rapazes.
+Os museus mudaram.
+Delia viveu entre dois tempos, o de matar para mostrar e o de ficar quieta, de binóculo, para entender.
+Ela chefiou a expedição do Museu do Brooklyn em 1924 e 1925.
+O elefante que matou em 1906 está no salão do Museu Field, em Chicago.
+O ano em que nasceu.
+O Museu Field diz 1875.
+Quem consultou o censo de 1880 diz 1869.
+Os nomes e as histórias dos africanos que a guiaram e carregaram a bagagem.
+Que ela foi a primeira mulher do Ocidente a cruzar a África equatorial.
+Uma enciclopédia afirma isso; não achamos uma prova independente.
+No mapa: do Índico ao Atlântico
+Lugares das viagens de Delia Akeley.
+A rota exata de 1924 e 1925 não está traçada.
+Mapa da África equatorial com o monte Quênia, a foz do Tana, a floresta de Ituri e a costa atlântica
+Os lugares de Delia Akeley, 1906–1925.
+[37.31, -0.15, 'Monte Quênia (1906)', 'l']
+[40.5, -2.5, 'Foz do Tana (1924)', 'r']
+[28.6, 1.4, 'Floresta de Ituri (1925)', 'l']
+[12.4, -6.0, 'Costa atlântica (1925)', 'r']

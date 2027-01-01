@@ -1,0 +1,80 @@
+Em 1957, dois geógrafos pararam diante de um barranco no interior de São Paulo.
+No meio da terra corria uma linha de pedras, a mais ou menos um metro da superfície.
+O francês Jean Tricart disse a Aziz Ab’Sáber o que via: aquilo tinha sido chão.
+Um chão pedregoso, de clima seco, como o do sertão do Nordeste.
+Naquela terra agora úmida, um dia houve caatinga e cerrado.
+Ab’Sáber passou a procurar aquelas pedras pelo Brasil inteiro.
+Sem dinheiro para livros
+O pai era um imigrante libanês que não sabia ler.
+Levou a família para Caçapava pensando na escola dos filhos.
+Livro era caro.
+Aziz dizia que compensava “lendo a paisagem”.
+Aos 15 anos chegou a São Paulo, e aos 17 entrou no curso de história e geografia da USP.
+O professor que o marcou foi o francês Pierre Monbeig, que subia e descia morro com os alunos e se irritava com quem não lia jornal.
+Quando o rapaz arriscou uma teoria num trabalho, Monbeig gostou, mas avisou: primeiro as análises, depois a teoria.
+Ab’Sáber levou o conselho para a estrada.
+Estudou morros, cerrados e chapadas, e chegou à Amazônia e ao Rio Grande do Sul.
+Um país em seis paisagens
+Dessas viagens saiu um mapa.
+Em vez de estados, o Brasil de Ab’Sáber tem domínios, grandes regiões onde relevo, clima, solo e vegetação combinam entre si.
+São seis os principais: a Amazônia, os morros da mata atlântica, as [[caatingas|/destinations/serra-da-capivara-national-park]], os [[cerrados|/destinations/chapada-dos-veadeiros-national-park]], os planaltos de araucária e as pradarias do sul.
+Entre um e outro, há faixas de transição, e há cantos que não cabem em nenhum, como o [[Pantanal|/destinations/pantanal-matogrossense-national-park]] e trechos da costa.
+Ele insistia nesses cantos.
+Dizia que uma lei de florestas precisava olhar o mosaico inteiro.
+Para onde foram as florestas
+As pedras do barranco levaram a uma pergunta.
+Se o clima já tinha sido seco, onde a floresta se escondeu?
+Ab’Sáber respondeu com a teoria dos redutos: a mata recuou para os pontos mais úmidos e, quando a chuva voltou, se espalhou de novo.
+Na versão dele, foi daí que o zoólogo Paulo Vanzolini, seu amigo, partiu para falar em refúgios de animais.
+O alemão Jürgen Haffer formulou a teoria dos refúgios em 1969.
+Por trinta anos foi a explicação mais aceita para a riqueza de espécies da Amazônia.
+Depois, o pólen guardado no fundo de lagos contou outra história: em boa parte da região, a floresta nunca teria ido embora.
+Ab’Sáber respondeu aos críticos que os fundamentos da teoria estavam intocados.
+O debate continuou.
+Até a véspera
+No conselho do patrimônio de São Paulo, começou o processo que protegeu a serra do Mar.
+Presidiu a SBPC, a sociedade dos cientistas brasileiros, de 1993 a 1995.
+Brigou contra a reforma do Código Florestal.
+Sobre o clima, discordou de muitos colegas.
+Dizia que o aquecimento era real e temia o mar subindo nas cidades baixas, mas achava que o calor traria mais umidade e faria bem à floresta.
+A revista Pesquisa FAPESP o pôs entre os poucos acadêmicos que contestavam em público o consenso sobre a origem da mudança.
+Em 2023, o IPCC, painel científico da ONU, afirmou que a atividade humana causou o aquecimento, sem margem para dúvida, e que os danos à natureza já são amplos.
+Em 15 de março de 2012, passou na SBPC e deixou um DVD com seus trabalhos, de 1946 a 2010.
+Pediu que chegasse aos colegas.
+Morreu no dia seguinte.
+Nasce em São Luiz do Paraitinga, em 24 de outubro.
+Chega a São Paulo, em dezembro, com 15 anos.
+Forma-se em geografia e história na USP.
+Vê com Jean Tricart as linhas de pedra.
+Assume o Instituto de Geografia da USP, que dirige até 1982.
+Torna-se presidente da SBPC.
+Recebe o Prêmio Unesco para Ciência e Meio Ambiente.
+Morre em casa, em 16 de março.
+Aziz Nacib Ab’Sáber
+24 de outubro de 1924, em São Luiz do Paraitinga, São Paulo
+16 de março de 2012, em casa, aos 87 anos
+Geógrafo e professor da USP
+Descreveu os grandes domínios de paisagem do Brasil
+O coordenador do programa Biota, Carlos Joly, disse que Ab’Sáber influenciou duas gerações de geógrafos, botânicos, zoólogos e ecólogos.
+Na reunião da SBPC de 2011, aos 86 anos, teve plateia recorde, na maioria estudantes.
+Deu autógrafos.
+O jeito de olhar dele serve a qualquer um que viaje pelo Brasil.
+A faixa em que a mata vira cerrado, o morro redondo ao lado de outro, a mancha de caatinga onde não se esperava: cada uma é pista do que aquela terra já foi.
+Os domínios de paisagem do Brasil foram descritos na obra dele.
+Foi professor emérito da USP e presidente de honra da SBPC.
+Morreu em 16 de março de 2012, de infarto.
+Quanto a floresta amazônica recuou nas épocas frias.
+Os estudos de pólen e a teoria dos redutos não concordam.
+Quem teve primeiro a ideia dos refúgios.
+Ab’Sáber dizia que Vanzolini partiu dos redutos dele.
+Uma reportagem da Pesquisa FAPESP dá a primazia a Vanzolini.
+No mapa: de Paraitinga aos domínios
+A cidade natal, São Paulo, a região das linhas de pedra, entre Salto e Jundiaí, e dois dos seis domínios.
+Os pontos da Amazônia e das caatingas só indicam a região.
+Mapa do Brasil com São Luiz do Paraitinga, São Paulo, a área das linhas de pedra, a Amazônia e as caatingas
+Lugares de Aziz Ab’Sáber.
+[-46.63, -23.55, 'São Paulo', 'l']
+[-45.31, -23.22, 'São Luiz do Paraitinga', 'r']
+[-47.1, -22.9, 'Linhas de pedra (1957)', 'l']
+[-62.0, -4.5, 'Florestas da Amazônia', 'r']
+[-40.5, -8.8, 'Caatingas', 'r']

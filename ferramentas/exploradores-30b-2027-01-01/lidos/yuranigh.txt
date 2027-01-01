@@ -1,0 +1,84 @@
+Leitores aborígines e das ilhas do Estreito de Torres: este texto traz o nome de um homem falecido e a imagem do lugar onde está enterrado.
+Yuranigh foi um homem wiradjuri.
+Em 1845, juntou-se à expedição de Thomas Mitchell, que queria abrir um caminho de Sydney ao golfo de Carpentária.
+Ao fim de um ano de viagem, o agrimensor escreveu que o tinha sempre ao lado, a pé ou a cavalo.
+Quase tudo o que sabemos dele vem desse diário.
+Trinta homens e oitenta bois
+Em 15 de dezembro de 1845, a expedição saiu de Boree com oito carros de boi, dois barcos de ferro e comida para um ano.
+Quase todos eram presos que esperavam ganhar a liberdade.
+Com eles iam três guias aborígines: Piper, que [[já tinha viajado com Mitchell|/duel-of-ideas/mitchell-sturt-darling-murray]], o jovem Dicky e Yuranigh.
+Três semanas depois, três bois fugiram de noite.
+Yuranigh seguiu o rastro e os trouxe de volta.
+No diário, Mitchell o chamou de “muito útil”.
+Em fevereiro, Piper quis deixar a expedição e foi mandado embora.
+Yuranigh ficou.
+“A cabeceira de um rio que nunca seca”
+Ele subia em árvores altas para ver o terreno.
+Saía na frente, a cavalo, com Mitchell e mais dois homens.
+Perto do rio Culgoa, foi falar com um casal que pescava com redes.
+Os dois homens mal entendiam a língua um do outro.
+Mesmo assim, Yuranigh voltou com um guia, que levou a expedição até o rio.
+Em 2 de julho de 1846, desciam um vale de poços secos.
+Yuranigh viu juncos e disse que ali tinha de haver uma nascente.
+Entrou no meio deles e achou a terra seca.
+Mais abaixo, o cabo William Graham ouviu água correndo.
+Yuranigh explicou o que era: a cabeceira de um rio que nunca secava.
+Foi a primeira água corrente da viagem.
+Mitchell chamou o rio de Salvator.
+Seguiram para o norte até passar o trópico, pelo rio Belyando, e voltaram sem achar o caminho para o golfo.
+Mitchell descreveu um homem pequeno e magro, de muita coragem.
+Falava pouco, e o que dizia era sábio.
+Conhecia o caráter de cada branco do grupo, e nada escapava ao seu olho e ao seu ouvido.
+No diário, o agrimensor lhe deu quatro nomes: guia, companheiro, conselheiro e amigo.
+Sydney, o gado e a volta para casa
+Mitchell o levou a Sydney.
+Yuranigh, que cuidava de Dicky como um pai, mostrou ao rapaz as casas e o teatro.
+O governador deu a ele uma pequena gratificação.
+O próprio Mitchell desconfiou que ele esperava mais.
+Pouco depois, empregou-se como vaqueiro no norte, com salário e contrato.
+Mais tarde voltou para o seu povo e a sua terra, onde morreu aos 30 anos, mais ou menos.
+Os Wiradjuri o enterraram como homem de respeito.
+Talharam desenhos nas árvores em volta, de frente para ele.
+Mitchell, ao saber da morte, conseguiu que o governo cercasse o lugar e pagou do próprio bolso uma lápide, que fala de coragem, honestidade e fidelidade.
+Nasce, provavelmente na região de Molong.
+Junta-se à expedição de Mitchell, em dezembro.
+Chega ao rio Salvator em julho e passa o trópico.
+Por volta deste ano, trabalha como vaqueiro no norte.
+Morre perto de Molong, provavelmente em abril.
+O túmulo é cercado e recebe a lápide.
+O lugar entra no registro de patrimônio do estado.
+Estudo guiado pelos Wiradjuri descreve as árvores do túmulo.
+Yuranigh.
+É o único nome que os registros guardam
+Por volta de 1820, provavelmente na região de Molong, em Nova Gales do Sul
+Provavelmente em abril de 1850, perto de Molong
+Guia, rastreador e vaqueiro
+Seu túmulo é patrimônio de Nova Gales do Sul desde 2006
+Os Wiradjuri chamam essas árvores de marara, e os túmulos, de dhabuganha.
+Em 2023, anciãos e guardiões do saber wiradjuri contaram, com arqueólogos, o que eles significam.
+James Williams disse que as árvores mostram um caminho desta vida para a seguinte.
+A anciã Alice Williams pediu que se olhasse em volta, para a terra inteira, e não só para o tronco.
+O caminho aberto pela expedição trouxe colonos e gado às terras de muitos povos.
+O próprio Mitchell escreveu que vidas aborígines eram tiradas por causa de ovelhas e bois.
+Na mesma viagem estava Edmund Kennedy, que morreria em 1848 ao lado de outro guia, [[Galmahra|/explorers/jackey-jackey]].
+Yuranigh viajou com Mitchell em 1845 e 1846.
+O diário publicado em 1848 o cita dezenas de vezes.
+O túmulo, as árvores talhadas e a lápide de 1852 ainda existem perto de Molong.
+O que ele pensava da viagem.
+Só temos as palavras de Mitchell, que o admirava, mas escrevia como homem do império.
+O dia em que morreu, e quantas árvores foram talhadas.
+Hoje são quatro.
+Um registro fala em cinco em 1854.
+O sentido exato dos desenhos das árvores.
+Quem pode falar deles são os anciãos wiradjuri, e cada lugar tem a sua história.
+No mapa: de Boree ao trópico
+Lugares da viagem de 1845 e 1846, com nomes de hoje.
+As posições são aproximadas.
+Mapa do leste da Austrália com Molong, o rio Narran, St George, os rios Salvator e Belyando e Sydney
+A viagem de Yuranigh com Thomas Mitchell, 1845–1846.
+[148.95, -33.11, 'Boree e Molong', 'l']
+[147.9, -29.3, 'Rio Narran', 'l']
+[148.58, -28.04, 'St George, rio Balonne', 'r']
+[147.2, -24.8, 'Rio Salvator (julho)', 'r']
+[146.8, -22.3, 'Rio Belyando (agosto)', 'r']
+[151.2, -33.87, 'Sydney', 'r']

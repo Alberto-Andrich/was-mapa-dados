@@ -1,0 +1,80 @@
+Em 1557, saiu em Marburg, na Alemanha, o primeiro livro impresso na Europa sobre o Brasil.
+O autor não era padre nem sábio.
+Hans Staden era artilheiro.
+Tinha passado nove meses preso numa aldeia tupinambá, sem saber se sairia vivo, e guardou na memória nomes, falas e costumes.
+Um emprego de canhão
+Staden era um soldado em busca de serviço.
+Em Lisboa, embarcou como artilheiro num navio de comércio e de corso e conheceu Pernambuco.
+Voltou, e logo partiu de novo, com uma frota espanhola rumo ao rio da Prata.
+O navio se perdeu no sul do Brasil.
+Ele passou dois anos à espera, até chegar a São Vicente.
+Os portugueses precisavam de alguém que cuidasse de canhão.
+Deram a ele um pequeno forte na ilha de Santo Amaro, em frente a Bertioga.
+Os Tupiniquim eram aliados dos portugueses.
+Os Tupinambá, mais ao norte, eram aliados dos franceses e inimigos dos dois.
+Staden estava na fronteira de uma guerra.
+Falar para viver
+No começo de 1554, caçava perto do forte quando guerreiros tupinambás o cercaram.
+Foi levado de canoa para Ubatuba, a aldeia deles.
+Inimigo capturado era morto e comido em ritual de vingança, e todos o tomavam por português.
+O dia a dia do cativeiro está em [[outra página|/mishaps/hans-staden-lunch]].
+Aqui importa como ele escapou.
+Staden já falava tupi.
+Ouviu, entendeu e respondeu.
+Insistiu que era alemão.
+Disse que os Tupiniquim atacariam a aldeia, e eles atacaram.
+Disse que a lua estava zangada, e depois muita gente adoeceu.
+Pediram que ele rezasse pelos doentes.
+Vários morreram, mas alguns chefes sararam.
+A partir daí, conta ele, não se falou mais em comê-lo.
+Há uma tragédia por trás da cena.
+Segundo o antropólogo Neil Whitehead, epidemias devastavam os povos tupis naqueles anos.
+Foi no meio dessa mortandade que um prisioneiro virou curandeiro.
+O livro
+Um navio francês o levou embora, por volta de outubro de 1554.
+Em fevereiro de 1555 ele chegou à França e, no verão, ao Hesse.
+O príncipe Filipe o ouviu em pessoa.
+Johannes Dryander, professor de medicina em Marburg e velho conhecido do pai de Staden, reviu o texto e assinou o prefácio.
+O livro tem duas partes.
+A primeira conta as viagens.
+A segunda descreve a terra, os bichos e a vida dos Tupinambá.
+São mais de cinquenta xilogravuras, e o próprio Staden aparece em muitas delas.
+O gravador Theodor de Bry as refez décadas depois, e aquelas imagens moldaram por séculos a ideia que a Europa fazia dos povos da América do Sul.
+Nasce por volta deste ano, em Homberg.
+Chega a Pernambuco, na primeira viagem.
+É levado para Ubatuba.
+Parte meses depois num navio francês.
+Publica o livro em Marburg.
+Sai a primeira [[edição|/indicacoes-de-literatura/duas-viagens-ao-brasil]] completa em português.
+Hans Staden
+Por volta de 1525, em Homberg, no Hesse
+Talvez em 30 de julho de 1576, em Wolfhagen, de peste
+Artilheiro e, depois, fabricante de pólvora e sabão
+Escreveu o primeiro livro impresso na Europa sobre o Brasil
+No Brasil, Staden chegou tarde e ficou.
+Monteiro Lobato o recontou para crianças em 1927.
+Candido Portinari se inspirou nas gravuras.
+Um instituto de São Paulo leva o nome dele.
+O livro continua sendo lido de dois jeitos.
+É o testemunho de um homem que viveu entre os Tupinambá por mais tempo do que Thevet.
+E é um relato de medo e fé, escrito por um inimigo, com um título que chama aquela gente de selvagem.
+Vale ler ao lado de [[Jean de Léry|/explorers/jean-de-lery]], que esteve no Rio como hóspede, e não como preso.
+Staden serviu aos portugueses no litoral paulista, foi capturado e voltou num navio francês.
+O que ele diz dos Tupinambá concorda com outras fontes da época, segundo Whitehead.
+Quanto do texto é de Staden e quanto é de Dryander.
+As datas exatas das viagens.
+Os estudos variam em um ano.
+O que ele fez depois de 1558.
+A morte em 1576 é provável, não certa.
+Que ele inventou o canibalismo para vender livro.
+O antropólogo William Arens levantou a dúvida em 1979.
+Donald Forsyth respondeu em 1985.
+Para Franz Obermeier, editor da obra, a suspeita não se sustenta, porque há muitas outras fontes.
+No mapa: o litoral de Staden
+O trecho entre São Vicente e a baía do Rio de Janeiro, onde ele serviu e foi preso.
+Mapa do litoral do Brasil com São Vicente, Bertioga, Ubatuba e Rio de Janeiro
+Os lugares de Staden no Brasil, 1552–1554.
+[-46.39, -23.97, 'São Vicente', 'l']
+[-46.14, -23.85, 'Bertioga', 'r']
+[-45.07, -23.43, 'Ubatuba', 'r']
+[-43.2, -22.9, 'Rio de Janeiro', 'r']

@@ -1,0 +1,92 @@
+Leitores aborígenes e das ilhas do Estreito de Torres: este texto traz nomes e palavras de pessoas falecidas.
+Um oficial inglês perguntou a uma moça aborígene por que homens aborígenes tinham ferido um branco.
+Ela respondeu com uma palavra: “gulara”, estão com raiva.
+Por quê?
+“Porque os homens brancos se instalaram aqui.”
+Ele escreveu a frase nas duas línguas.
+Mais de dois séculos depois, é pela caneta dele que ouvimos a voz dela.
+Tarra
+Em janeiro de 1788, onze navios ingleses trouxeram presos e soldados para a [[Austrália|/paises/australia]], e a baía onde viviam os gadigal e outros clãs virou [[colônia|/encounters/la-perouse-first-fleet-kamay]].
+O governador mandou capturar homens à força para aprender a língua deles.
+Quase não funcionou.
+No ano seguinte veio uma epidemia, provavelmente de varíola.
+O governador calculou que metade das pessoas em volta da baía tinha morrido.
+O tenente William Dawes, astrônomo, morava afastado do acampamento, numa cabana na ponta de Tarra.
+Muita gente aborígene tinha medo de entrar na colônia, mas passou a visitar aquele lugar.
+Uma das visitas mais frequentes era Patyegarang.
+Calcula-se que tivesse uns quinze anos.
+As lições
+Os outros oficiais faziam listas: lança, peixe, canguru.
+Com Patyegarang, Dawes anotou conversas.
+Ela pedia pão, perguntava onde ele comia de manhã, combinava colher frutos na volta.
+Ele errava, ela explicava.
+Até um engano dela virou aula: disse “cobertor”
+quando queria dizer “vela”
+e ensinou como se fala “eu me enganei ao falar”.
+Um dia ele quis saber por que ela não aprendia a falar como os brancos.
+Dawes não entendeu a resposta e pediu que a explicasse.
+Ela mostrou que não precisava: ele já lhe dava comida e o que quisesse sem que ela tivesse o trabalho de pedir.
+A aula era na língua dela.
+A cabana não era um lugar de iguais.
+Ele tinha a comida, os soldados e a pena.
+Um dia ela reclamou que ele lhe negara pão.
+Ao lado da frase, ele anotou que lhe tinha dado uma pancada na cabeça, pela janela.
+Não explicou por quê.
+O recado
+Na mesma página está a conversa sobre o homem ferido.
+Depois de dizer que seu povo tinha raiva porque os brancos haviam ficado, Patyegarang acrescentou que os gamaragal, um clã vizinho, estavam com medo.
+De quê?
+“Por causa das armas.”
+Em poucas palavras, ela explicou a colônia a um oficial da colônia.
+Dawes ouviu.
+Em dezembro de 1790, recusou uma ordem do governador para caçar homens aborígenes em represália por uma morte.
+Preso, acabou indo.
+Depois declarou que se arrependia e não quis pedir desculpas.
+Alguns autores veem ali a influência dela.
+Não há prova.
+A língua que volta
+Dawes foi mandado embora em dezembro de 1791 e levou os cadernos.
+Eles passaram às mãos de um linguista e depois a bibliotecas de Londres, até que, em 1972, a bibliotecária australiana Phyllis Mander-Jones os incluiu num catálogo.
+O nome de Patyegarang não aparece em nenhum outro relato da época.
+O povo dela continua em Sydney.
+Richard Green ensinou a língua dharug em escolas.
+Jasmine Seymour e Corina Norman dão oficinas, e há um aplicativo para ouvi-la.
+Num texto em dharug, Green conta a chegada dos navios: “Demos a eles nossas canções”, diz.
+“Eles levaram toda a terra.”
+Nasce por volta deste ano.
+A Primeira Frota inglesa chega à baía.
+Uma epidemia, provavelmente de varíola, mata muita gente em volta da baía.
+Dawes escreve os cadernos, neste ano e no seguinte.
+Dawes parte, em dezembro, com os cadernos.
+Os cadernos são reconhecidos em Londres.
+O Bangarra Dance Theatre estreia a obra “Patyegarang”.
+Patyegarang.
+Nos cadernos, às vezes “Patye”
+Por volta de 1775, na região da baía de Sydney
+Não se sabe.
+Depois de 1791, não achamos mais notícia dela
+Professora de língua
+Ensinou a língua de Sydney a William Dawes, que a registrou em cadernos
+O coreógrafo Stephen Page, que dirigiu a companhia indígena Bangarra, disse que a confiança dela acabou sendo um presente de saber ao próprio povo, quase duzentos anos depois.
+Um prêmio australiano para professores de línguas leva o nome dela ao lado do de Dawes.
+Pouco mais de dez anos depois das lições, outro homem da região, [[Bungaree|/explorers/bungaree]], daria a volta à Austrália como intérprete.
+Ele ficou famoso.
+Ela ficou nos cadernos.
+Patyegarang ensinou a língua a William Dawes na cabana dele, em Tarra.
+As palavras dela estão nos cadernos, guardados na universidade SOAS, em Londres.
+Ela disse que seu povo tinha raiva porque os brancos haviam se instalado ali.
+O clã dela.
+Uns dizem gadigal, outros cammeraygal (gamaragal).
+O que aconteceu com ela depois de 1791.
+O nome que os falantes davam à língua.
+Hoje se usa dharug, língua de Sydney ou gadigal.
+O rosto dela.
+Um desenho de jovem aborígene é às vezes mostrado como “possivelmente Patyegarang”.
+Nada o confirma, e por isso não o usamos.
+No mapa: a baía das lições
+Tarra e Warrang, com os nomes que os ingleses lhes deram entre parênteses.
+Mapa da baía de Sydney com Tarra, Warrang e Parramatta
+Terras dos gadigal e de outros clãs, na atual Sydney.
+[151.2085, -33.8555, 'Tarra (Dawes Point), a cabana', 'l']
+[151.211, -33.86, 'Warrang (Sydney Cove)', 'r']
+[151.003, -33.815, 'Parramatta', 'r']

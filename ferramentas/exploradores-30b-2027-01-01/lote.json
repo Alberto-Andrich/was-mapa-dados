@@ -1,0 +1,188 @@
+{
+ "data": "2027-01-01",
+ "hora": 16,
+ "lotes": {
+  "A": [
+   "eugenie-clark",
+   "anna-mani",
+   "wangari-maathai",
+   "sophia-hinerangi",
+   "gan-ying",
+   "otto-lilienthal",
+   "nuno-tristao",
+   "aziz-ab-saber",
+   "william-of-rubruck"
+  ],
+  "B": [
+   "adelmar-coimbra-filho",
+   "antonio-raimondi",
+   "bernard-moitessier",
+   "ella-deloria",
+   "herodotus",
+   "joao-barbosa-rodrigues",
+   "katsuko-saruhashi",
+   "marie-dorion",
+   "tatiana-proskouriakoff"
+  ],
+  "C": [
+   "afanasy-nikitin",
+   "carlos-finlay",
+   "delia-akeley",
+   "georg-wilhelm-steller",
+   "hans-staden",
+   "maria-czaplicka",
+   "nicolas-baudin",
+   "paulo-vanzolini",
+   "salim-ali",
+   "shen-kuo",
+   "tevake",
+   "victor-hess"
+  ],
+  "D": [
+   "orundellico",
+   "yuranigh",
+   "patyegarang",
+   "tommy-windich"
+  ],
+  "E": [
+   "cristina-calderon"
+  ]
+ },
+ "pastas": {
+  "lote4": [
+   "orundellico"
+  ],
+  "lote8": [
+   "yuranigh"
+  ],
+  "lote9": [
+   "patyegarang"
+  ],
+  "lote10": [
+   "eugenie-clark",
+   "anna-mani",
+   "wangari-maathai",
+   "sophia-hinerangi",
+   "gan-ying",
+   "otto-lilienthal",
+   "nuno-tristao",
+   "aziz-ab-saber",
+   "william-of-rubruck",
+   "cristina-calderon"
+  ],
+  "lote11": [
+   "adelmar-coimbra-filho",
+   "antonio-raimondi",
+   "bernard-moitessier",
+   "ella-deloria",
+   "herodotus",
+   "joao-barbosa-rodrigues",
+   "katsuko-saruhashi",
+   "marie-dorion",
+   "tatiana-proskouriakoff",
+   "tommy-windich"
+  ],
+  "lote12": [
+   "afanasy-nikitin",
+   "carlos-finlay",
+   "delia-akeley",
+   "georg-wilhelm-steller",
+   "hans-staden",
+   "maria-czaplicka",
+   "nicolas-baudin",
+   "paulo-vanzolini",
+   "salim-ali",
+   "shen-kuo",
+   "tevake",
+   "victor-hess"
+  ]
+ },
+ "lugares": {
+  "nuno-tristao": [
+   "banc-d-arguin-national-park"
+  ],
+  "william-of-rubruck": [
+   "istanbul"
+  ],
+  "adelmar-coimbra-filho": [
+   "tijuca-national-park"
+  ],
+  "antonio-raimondi": [
+   "huascaran-cordillera-blanca",
+   "cusco-sacred-valley",
+   "lake-titicaca",
+   "tiwanaku"
+  ],
+  "bernard-moitessier": [
+   "cape-horn",
+   "tahiti"
+  ],
+  "herodotus": [
+   "pyramids-of-giza"
+  ],
+  "joao-barbosa-rodrigues": [
+   "manaus-meeting-of-waters"
+  ],
+  "tatiana-proskouriakoff": [
+   "palenque",
+   "copan",
+   "chichen-itza-and-yucatan-cenotes"
+  ],
+  "afanasy-nikitin": [
+   "gobustan-mud-volcanoes"
+  ],
+  "carlos-finlay": [
+   "old-havana"
+  ],
+  "georg-wilhelm-steller": [
+   "kamchatka-volcanoes"
+  ],
+  "orundellico": [
+   "cape-horn"
+  ]
+ },
+ "duvida": {
+  "eugenie-clark": {
+   "chichen-itza-and-yucatan-cenotes": "mergulhou em cavernas do mar do Yucatán, e não nos cenotes",
+   "rock-islands-palau": "esteve em Palau em 1949; o texto não diz em que ilhas"
+  },
+  "gan-ying": {
+   "mesopotamian-marshes": "é onde quase todos os estudiosos põem o fim da viagem, mas o texto chinês não dá o nome; o link de ida está no texto",
+   "hunza-valley": "só a proposta de John Hill",
+   "petra": "só citada"
+  },
+  "aziz-ab-saber": {
+   "serra-da-capivara-national-park": "o texto fala das caatingas, não do parque",
+   "chapada-dos-veadeiros-national-park": "o texto fala dos cerrados, não do parque",
+   "pantanal-matogrossense-national-park": "citado como paisagem; o texto não conta uma ida"
+  },
+  "herodotus": {
+   "acropolis-of-athens": "é provável que tenha vivido em Atenas; o texto não fala da Acrópole"
+  },
+  "joao-barbosa-rodrigues": {
+   "tijuca-national-park": "dirigiu o Jardim Botânico, ao pé da floresta, e não dentro dela"
+  },
+  "katsuko-saruhashi": {
+   "bikini-atoll": "analisou a cinza, mas não esteve no atol; o link de ida está no texto"
+  },
+  "maria-czaplicka": {
+   "yamal-peninsula": "o texto só diz que fica a oeste dali",
+   "putorana-plateau": "esteve ao sul do planalto"
+  },
+  "paulo-vanzolini": {
+   "manaus-meeting-of-waters": "é um ponto do mapa, mas o texto não fala da cidade"
+  },
+  "cristina-calderon": {
+   "cape-horn": "o texto só compara a distância",
+   "ushuaia": "só um ponto do mapa"
+  }
+ },
+ "padrao": "ABCDE",
+ "aprovados_pelo_dono": {
+  "orundellico": "aprovado pelo dono em 1/1/2027, com aviso no começo e sem retrato, túmulo ou fala (recado da conversa principal)",
+  "yuranigh": "aprovado pelo dono em 1/1/2027, com aviso no começo e sem retrato, túmulo ou fala (recado da conversa principal)",
+  "patyegarang": "aprovado pelo dono em 1/1/2027, com aviso no começo e sem retrato, túmulo ou fala (recado da conversa principal)",
+  "tommy-windich": "aprovado pelo dono em 1/1/2027, com aviso no começo e sem retrato, túmulo ou fala (recado da conversa principal)",
+  "cristina-calderon": "aprovado pelo dono em 1/1/2027, com aviso no começo e sem retrato, túmulo ou fala (recado da conversa principal)"
+ }
+}

@@ -1,0 +1,91 @@
+Em julho de 1850, um jovem milanês desembarcou no porto de Callao depois de uma tempestade feia no cabo Horn.
+Tinha lutado e perdido nas guerras da Itália.
+Escolheu o [[Peru|/paises/peru]] porque queria conhecer os trópicos.
+Antonio Raimondi ficou quarenta anos.
+Passou dezenove deles na estrada, no lombo de mula e em canoa, anotando montanhas, minas, águas, plantas e ruínas.
+Queria pôr um país inteiro num livro.
+De soldado a professor
+Quando menino, Raimondi andava pelas colinas da Lombardia atrás de fósseis e minerais.
+Em 1848, entrou como voluntário na luta de Milão contra os austríacos e depois na defesa da República de Roma.
+A república caiu.
+Ele viveu escondido na cidade até o fim de 1849 e embarcou em Nice com três amigos.
+Em Lima, o médico Cayetano Heredia lhe entregou as coleções de bichos e pedras do colégio para organizar.
+Logo lhe deu também uma cadeira de história natural.
+Raimondi foi dos primeiros professores da Faculdade de Medicina de San Marcos e ensinou química.
+Não era médico.
+Ensinava os futuros médicos a reconhecer as plantas do próprio país.
+Dezenove anos de caderno na mão
+As viagens começaram em 1851, perto de Lima, e as primeiras ele pagou do próprio bolso.
+Em 1853, o governo o mandou medir o guano das ilhas Chincha, adubo que sustentava o país, e depois ver o salitre de Tarapacá.
+Ali descreveu um mineral novo, a huantajayita.
+Em 1858, o Parlamento passou a lhe dar 2 mil pesos por ano.
+A partir de 1859, as jornadas ficaram longas.
+A primeira durou dois anos e meio.
+Para que ele pudesse viajar, um colega, Miguel Colunga, dava as aulas de botânica no lugar dele.
+Cruzou a cordilheira para a Amazônia, visitou Cusco, Sacsayhuamán, o lago Titicaca e as ruínas de Tiahuanaco.
+Anotou palavras da língua dos Asháninka, que então chamavam de Campa.
+Na última grande viagem, entre 1867 e 1869, atravessou o vale ao pé da [[Cordilheira Branca|/destinations/huascaran-cordillera-blanca]], desceu rios em canoa até Iquitos e entrou no Brasil, em Tabatinga.
+Voltou e casou em Huaraz com Adela Loli, mulher da cidade.
+No começo, media distâncias pelo tempo que levava para andar.
+Depois comprou instrumentos.
+Com esses dados saiu um mapa do Peru em 34 folhas.
+No prefácio de El Perú, pediu aos peruanos que estudassem a natureza do próprio país.
+A planta gigante e a pedra de Chavín
+Na região de Chavín de Huántar, Raimondi encontrou a maior bromélia do mundo, com mais de 8 mil flores numa só haste, pela conta dele.
+Os povos dos Andes a conheciam havia muito, com nomes como titanka e cunco.
+O francês Alcide d’Orbigny a tinha visto sem flor na Bolívia, em 1830.
+Raimondi publicou a descrição em 1874, com o nome de Pourretia gigantea.
+Em 1928, um botânico alemão a rebatizou de Puya raimondii.
+Em Chavín também andou pelos corredores do templo e registrou uma pedra gravada com um deus de dois bastões.
+Ela estava na casa de um lavrador, Timoteo Espinoza, que a tinha achado num campo por volta de 1840 e a usava como mesa.
+Hoje se chama Estela de Raimondi.
+Meio século depois, [[Julio C.
+Tello|/explorers/julio-c-tello]] escavaria o lugar.
+Nasce em Milão, em 19 de setembro.
+Chega ao Callao em 28 de julho.
+Começa a ensinar e a viajar.
+Inicia as viagens longas, pelo norte e pela Amazônia.
+Termina a última grande viagem.
+Casa com Adela Loli em 2 de setembro.
+Sai o primeiro volume de El Perú.
+A guerra com o Chile interrompe a obra.
+Morre em San Pedro de Lloc, em 26 de outubro.
+Giovanni Antonio Raimondi
+19 de setembro de 1824, em Milão
+26 de outubro de 1890, em San Pedro de Lloc, Peru
+Naturalista, geógrafo e professor
+Autor de El Perú, publicado a partir de 1874
+A guerra o deixou quase sem salário.
+Ele seguiu arrumando coleções até adoecer.
+Em Lima, uma multidão acompanhou o caixão, coberto com as bandeiras da Itália e do Peru.
+Hoje há escolas, uma província e um museu com o nome dele.
+A puya está ameaçada, entre outras causas, pelo fogo.
+E o que ele viu ajuda a pensar uma pergunta que ainda se discute: [[quem “descobre”
+um lugar|/court-of-history/who-discovered-machu-picchu]] onde já mora gente?
+A planta tinha nome em quéchua.
+A pedra estava na casa de um lavrador.
+Raimondi foi quem levou as duas para os livros.
+Nasceu em 1824.
+O registro de batismo foi achado na catedral de Milão e corrigiu a data antiga, 1826.
+Viajou por quase todo o Peru entre 1851 e 1869.
+Publicou três volumes de El Perú entre 1874 e 1880.
+A guerra com o Chile parou a obra.
+Em que ano registrou a estela de Chavín.
+O mais provável é 1860, data dada pela agência Andina e de acordo com a viagem começada em 1859.
+Outras fontes dizem 1873, ano em que ele publicou o livro sobre Áncash.
+Parte dos cadernos de viagem se perdeu.
+“O Peru é um mendigo sentado num banco de ouro.”
+A frase é repetida como se fosse dele.
+Não aparece em nenhum texto seu.
+No mapa: o Peru de Raimondi
+Alguns dos lugares por onde Raimondi passou.
+Tarapacá era do Peru e hoje é do Chile.
+Os caminhos não estão no mapa.
+Mapa do Peru com Lima, Chavín de Huántar, Tarapacá, Cusco, Iquitos e San Pedro de Lloc
+Os lugares de Antonio Raimondi, 1850–1890.
+[-77.03, -12.05, 'Lima (1850)', 'l']
+[-77.18, -9.59, 'Chavín de Huántar', 'r']
+[-69.93, -20.2, 'Tarapacá (1853)', 'l']
+[-71.97, -13.52, 'Cusco (1858)', 'r']
+[-73.25, -3.75, 'Iquitos (1868–1869)', 'r']
+[-79.5, -7.43, 'San Pedro de Lloc (1890)', 'l']

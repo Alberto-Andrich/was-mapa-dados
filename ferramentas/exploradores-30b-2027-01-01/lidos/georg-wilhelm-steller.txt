@@ -1,0 +1,85 @@
+Georg Steller levou três anos para cruzar a Sibéria e seis semanas no mar para ver a América.
+Quando o navio parou, em julho de 1741, o comandante [[Vitus Bering|/explorers/vitus-bering]] só queria água.
+Steller discutiu, insistiu e ganhou dez horas em terra.
+Foi o primeiro naturalista a pisar na costa do Alasca.
+Uma panela só
+Filho de um músico de igreja, estudou teologia e medicina e não achou vaga de professor na Alemanha.
+Foi para São Petersburgo e, em 1737, entrou na [[Grande Expedição do Norte|/historic-expeditions/great-northern-expedition]].
+O botânico Gmelin anotou, admirado, que ele cozinhava tudo numa panela só e que, quanto mais desordem, mais alegre ficava.
+Em Kamchatka, viajou em trenós de cães e em barcos dos itelmenos, o povo da península.
+Anotou a língua, as canções e a comida deles.
+Quis saber por que os povos da Sibéria não adoeciam de escorbuto como os russos.
+A resposta estava na comida, com plantas até no inverno.
+Um pássaro azul
+Na ilha Kayak, com o caçador Lepekhin, Steller descreveu 144 plantas.
+Viu uma ave azul de crista e lembrou de uma gravura da biblioteca de São Petersburgo, num livro sobre a Carolina.
+Concluiu que aquilo era a América.
+Achou também uma despensa com comida e ferramentas.
+Os donos tinham fugido.
+Os russos levaram coisas e deixaram em troca uma chaleira, tabaco e seda.
+Cerca de cinquenta anos depois, um velho chugach contou a outros navegantes russos que se lembrava daquele navio e dos presentes.
+O animal que durou 27 anos
+Na volta, o escorbuto tomou o navio.
+Os oficiais não ouviam os conselhos de Steller.
+Em novembro, encalharam numa ilha deserta, a atual ilha de Bering.
+O comandante morreu ali.
+Steller tratou os doentes com plantas da ilha.
+Dos 78 homens, 32 morreram na viagem.
+Os outros fizeram um barco com os restos do navio e voltaram em agosto de 1742.
+Naquelas águas pastava um mamífero manso de mais de sete metros, comedor de algas.
+Steller observou o bando, dissecou um animal e escreveu a descrição.
+Nenhum outro cientista o viu vivo.
+A notícia das peles de lontra atraiu caçadores russos.
+Eles passavam o inverno na ilha e comiam vaca-marinha.
+Matavam cinco animais para aproveitar um.
+Por volta de 1768, a espécie tinha acabado.
+Em 2005, os pesquisadores Turvey e Risley calcularam que a caça passou de sete vezes o que o bando aguentaria.
+A queixa e a prisão
+Itelmenos e coriacos eram levados à força, com seus trenós de cães, para transportar a carga da expedição.
+Alguns coriacos resistiram e mataram sete russos.
+Bering mandou uma expedição punitiva, que matou ou feriu quase toda a aldeia, também mulheres e crianças.
+Steller queixou-se a Bering com cautela, para não perder a viagem à América.
+Mais tarde, denunciou a São Petersburgo os abusos do comandante de Kamchatka, Khmetevski.
+Foi acusado de incitar o povo à revolta.
+Inocentado, foi preso de novo no caminho de volta, porque a ordem não chegara a tempo.
+Solto, seguiu viagem doente.
+Morreu em Tiumen, com febre, aos 37 anos.
+Não viu publicado nenhum dos seus livros.
+Nasce em Windsheim, na Francônia.
+Chega a Kamchatka, em setembro.
+Desembarca na ilha Kayak.
+Naufraga na ilha de Bering.
+Volta a Kamchatka com os sobreviventes.
+Morre em Tiumen, na Sibéria.
+Sai o livro sobre [[Kamchatka|/destinations/kamchatka-volcanoes]].
+Georg Wilhelm Stöller.
+Trocou uma letra para facilitar a vida dos russos
+10 de março de 1709, Windsheim, na Francônia
+12 de novembro de 1746, em Tiumen, na Sibéria.
+Há fontes que dão o dia 14
+Naturalista e médico
+Descreveu a vaca-marinha do Pacífico Norte
+O gaio, a águia e o leão-marinho de Steller levam o nome dele.
+A vaca-marinha só existe em ossos.
+O livro sobre Kamchatka teve outro destino.
+Nas edições russas da época soviética, os trechos sobre a violência contra os itelmenos foram cortados, segundo o etnólogo Erich Kasten.
+Hoje alguns itelmenos, às vezes, tratam Steller quase como historiador deles.
+O grupo de dança Elvel, da aldeia de Kovran, usou suas anotações para recriar festas esquecidas, e a língua ganhou livro escolar em 1997.
+Foi o único cientista a estudar viva a vaca-marinha do Pacífico Norte.
+O relato dele sobre a ilha Kayak foi confirmado por um chugach que se lembrava do navio.
+Como ele era.
+Não há retrato nem descrição do rosto.
+Quanto do livro sobre Kamchatka de Stepan Krasheninnikov, seu colega russo, e do dele veio de um ou do outro.
+Há trechos muito parecidos.
+Que a vaca-marinha sumiu por falta de algas, depois da matança das lontras.
+Um estudo de 2015 acha provável.
+O de 2005 responde que só a caça já bastava.
+No mapa: de Kamchatka ao Alasca
+Os lugares da viagem de 1741 e 1742.
+O rumo do navio não está traçado.
+Mapa do Pacífico Norte com Bolcheretsk, Petropavlovsk, a ilha de Bering e a ilha Kayak
+Steller no Pacífico Norte, 1740–1744.
+[156.25, 52.82, 'Bolcheretsk', 'l']
+[158.65, 53.02, 'Petropavlovsk', 'r']
+[166.2, 55.0, 'Ilha de Bering', 'r']
+[215.6, 59.93, 'Ilha Kayak (1741)', 'l']

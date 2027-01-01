@@ -1,0 +1,90 @@
+Em 1443, da caravela de Nuno Tristão, os marinheiros viram o que parecia um bando de aves grandes sobre a água.
+Eram pessoas.
+Vinham em 25 jangadas, sentadas sobre a madeira, remando com as pernas.
+Quando os portugueses entenderam, ficaram contentes.
+Zurara, o cronista, explica por quê: seria fácil capturá-las.
+Só não levaram mais gente porque o barco era pequeno.
+1441: o ataque na noite
+Nuno Tristão foi criado desde menino na casa do [[infante D.
+Henrique|/explorers/prince-henry-the-navigator]].
+Em 1441, recebeu uma caravela armada e duas ordens: ir o mais longe que pudesse pela costa do Saara e capturar gente.
+No caminho, encontrou Antão Gonçalves, que já tinha feito os primeiros cativos.
+Achou pouco.
+À noite, os dois grupos caíram sobre dois acampamentos de azenegues, um povo berbere do deserto.
+Um homem lutou corpo a corpo com Nuno Tristão, que o matou.
+Outros três morreram.
+Dez foram presos, entre homens, mulheres e meninos.
+Um deles tem nome na [[crônica de Zurara|/indicacoes-de-literatura/cronica-da-guine]]: Adahu, um nobre que conhecia outras terras e falava árabe.
+Depois, Nuno Tristão seguiu para o sul até o cabo Branco.
+Arguim, e o que veio depois
+As jangadas de 1443 vinham de uma ilha que Zurara chama de Gete, na [[baía de Arguim|/destinations/banc-d-arguin-national-park]].
+Os portugueses arrastaram 14 pessoas para dentro do barco.
+Das que fugiram, algumas morreram na água.
+Depois capturaram mais 15 em terra.
+O cronista registra dois sentimentos na tripulação: prazer pelo lucro e pena de não caber mais gente.
+Essas pessoas foram levadas a Portugal e escravizadas.
+Zurara escreve que as casas de alguns ficaram cheias de escravos e escravas, e que isso despertou a cobiça dos outros.
+Quem falava mal das viagens começou a pedir licença para ir também.
+No ano seguinte, seis navios saíram de Lagos, com [[Gil Eanes|/explorers/gil-eanes]] entre os capitães, e voltaram com 235 cativos.
+Quando Nuno Tristão tornou às ilhas, estavam vazias.
+Os moradores tinham fugido.
+Seguiu então para o sul e viu acabar o deserto e começarem as palmeiras, perto do rio Senegal.
+O mar não o deixou desembarcar.
+Na volta, atacou uma aldeia e levou 21 pessoas.
+O rio
+Por volta de 1446, passou o cabo Verde, entrou com 22 homens num rio, em dois botes, e remou para umas casas.
+Da outra margem vieram doze barcos, com 70 ou 80 homens armados de arcos.
+Dessa vez, a gente da costa estava pronta.
+As flechas tinham veneno.
+Uma ferida pequena bastava.
+Nuno Tristão morreu, e com ele quase todos os que foram ao rio.
+Zurara diz que 21 perderam a vida.
+Sobraram na caravela dois feridos e cinco rapazes.
+Um deles, Aires Tinoco, mandou apontar para o norte.
+Outro era um menino africano, capturado numa viagem anterior, e a crônica não diz o nome dele.
+Navegaram dois meses sem ver terra, até a costa de Sines, em Portugal.
+Ataca dois acampamentos no Saara e chega ao cabo Branco.
+Chega à baía de Arguim e captura 29 pessoas.
+1444 ou 1445
+Vê a costa verde perto do rio Senegal.
+Captura 21 pessoas na volta.
+c.
+1446
+Morre de flechas envenenadas, ao sul do cabo Verde.
+Zurara termina a crônica que conta as viagens.
+Nuno Tristão
+Data e lugar desconhecidos
+Por volta de 1446, na costa do atual Senegal ou da Gâmbia
+Cavaleiro da casa do infante D.
+Henrique e capitão
+Chegou ao cabo Branco e a Arguim e levou africanos cativos para Portugal
+No século 20, Nuno Tristão teve monumento, moeda e fama de descobridor.
+Zurara o chama de nobre e valente, e diz que só conta a morte dele sem lágrimas porque crê que está no céu.
+Pelos quatro homens mortos no Saara, pelos afogados de Arguim, pelas famílias levadas, não há choro nesses capítulos.
+Só mais adiante, na partilha dos cativos em Lagos, o cronista se comove.
+Mas há os números, e foi Zurara quem os deixou.
+Lida do outro lado, a história dele é a de uma costa que aprendeu a se defender.
+Fez quatro viagens à costa africana e capturou gente em três delas, segundo Zurara.
+Morreu num rio ao sul do cabo Verde, quando ia para umas casas que tinha avistado.
+O ano da morte.
+As fontes dão 1445, 1446 ou 1447.
+Que rio era aquele.
+Já se disse o Geba, na Guiné-Bissau.
+Estudos dos anos 1940 apontam o delta do Saloum ou, no máximo, a Gâmbia.
+Que povo o enfrentou.
+Há quem diga mandingas e quem diga sereres.
+Os nomes de quase todas as pessoas que ele capturou.
+A ideia de que ele “descobriu”
+a Guiné-Bissau.
+Foi tradição portuguesa até os anos 1940.
+No mapa: de Lagos ao Saloum
+Os pontos onde a crônica e os historiadores situam as viagens.
+O último é uma proposta.
+Não traçamos rotas.
+Mapa da costa atlântica de Portugal ao Senegal com Lagos, cabo Branco, baía de Arguim e delta do Saloum
+Viagens de Nuno Tristão, de 1441 a cerca de 1446.
+[-8.67, 37.1, 'Lagos', 'r']
+[-17.05, 20.77, 'Cabo Branco (1441)', 'l']
+[-16.45, 20.6, 'Baía de Arguim (1443)', 'r']
+[-16.6, 13.8, 'Delta do Saloum (c.
+1446, provável)', 'r']
