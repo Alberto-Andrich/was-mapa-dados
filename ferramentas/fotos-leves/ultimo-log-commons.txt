@@ -2,12 +2,14 @@ lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
 novas: 0 prontas: 3730 erros: 0
-lista: 1964; faltam: 78
+lista: 1960; faltam: 74
+ok 2026-01-24_Stonington_Island_21-8d392245 (1920, 1081)
 ok A_Harbor_Seal_nursery_on_ice_in_front_of_The_Grand_Pacific_G-67a94bf (1920, 1280)
 ok A_canoa_de-bordadura_tipica_de_Superagui-2767c1e2 (1920, 1409)
 ok A_view_of_the_Earth_Lodge_on_a_foggy_morning___a5f2a667-1dd8-d0b0a28f (1920, 1237)
 ok AMH-8648-NA_Map_of_Paraguay-5f8a293d (1920, 1639)
 ok Alhazen__122459248_-2863282a (1079, 1259)
+ok Amy_Johnson__Our_Generation__1938_-33a25772 (1245, 1580)
 ok Baker__Lady_Florence__Maull___Co___BNF_Gallica-4d0651ca (1668, 2340)
 ok Balancing_Rock__Chiricahua_National_Monument-2730f7de (1920, 1440)
 ok Campos_de_Santa_B_rbara_as_margens_do_rio_Pelotas_no_Parque_-f94355fe (1920, 681)
@@ -15,6 +17,7 @@ ok Canion_Fortaleza__Rio_Grande_do_Sul-1c613af3 (1920, 1280)
 ok Chiricahua_National_Monument__Arizona_-_Mexican_Jay__Apheloc-188feca6 (1920, 1280)
 ok Chiricahua_National_Park_kz01-c267ff48 (1920, 1277)
 ok Conjunto_Arquitet_nico_e_Paisag_stico_da_UFRRJ_1-1af31070 (1920, 1280)
+ok De_Havilland_DH60G_Gipsy_Moth__G-AAAH___Jason___19097804206_-db397617 (1920, 1280)
 ok Dedo_de_Deus_no_C_nion_Fortaleza-15eb95df (1920, 1440)
 ok Dendropsophus_berthalutzae_-_Henrique_Nogueira_-_601511693-b6e10fe7 (1920, 1280)
 ok Discoveries_in_the_Arctic_Regions__Ross__1834-ae83f352 (1920, 1451)
@@ -31,9 +34,11 @@ ok Head_of_Chief_Cochise__Chiricahua_National_Monument-f4b1ee70 (1920, 1440)
 ok Hickman_Bridge_Capitol_Reef_National_Park_USA-44d0fa6b (1920, 1278)
 ok Hillary_Step_near_Everest_top__retouched_-4bb49e77 (1920, 1440)
 ok Inside_Earth_Lodge_at_Ocmulgee_Mounds_National_Historical_Pa-38e79cab (1920, 1440)
+ok Jackie_Ronne__Stonington_Island__Antarctica__January_1_1947_-47266a85 (1329, 1950)
 ok Jean_de_Lery_Histoire_d_un_voyage_1578_tp-c01c6c9 (1851, 3581)
 ok John_Ross__1777-1856__with_an_order_of_chivalry__Photograph_-a73671e4 (1920, 2493)
 ok Johns_Hopkins_Glacier_Bay_Mount_Orville_Mount_Wilbur_Alaska_-60d9e33e (1920, 1280)
+ok Lake_Mweru-34c87652 (1920, 993)
 ok Luis_E__Valc_rcel-31b1b11f (1024, 1612)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
 ok Mico-le_o-de-cara-preta-PARNA_do_Superagui-Gabriel-Eloi-Marc-c41e3ff0 (1920, 1280)
@@ -55,6 +60,8 @@ ok Parque_Nacional_e_Hist_rico_do_Monte_Pascoal_-_Aldeia_Patax_-8cb11cc6 (1920, 
 ok Petroglyphs__Capital_Reef_National_Park-d6ab57bf (1920, 1280)
 ok Pools_of__Ohe_o_at_Haleakal__National_Park__Maui__Hawaii-b7be7ab7 (1920, 1080)
 ok Por_do_sol_no_rio_Cara_va-82793d01 (1920, 1440)
+ok Rachel_Carson_Conducts_Marine_Biology_Research_with_Bob_Hine-6e806f5a (1920, 1529)
+ok Rachel-Carson-b1ac5fe8 (1117, 1414)
 ok Red_sand_hill_and_small_crater_inside_Haleakala_National_Par-1d0c21e2 (1920, 1280)
 ok Root-nodule01-9b5cc745 (1920, 1418)
 ok Sacsayhuam_n__Cusco__Per___2015-07-31__DD_22-2120b49a (1920, 1280)
@@ -64,21 +71,10 @@ ok Statue_of_Nawang_Gombu_Sherpa_02-7fa018df (1836, 2862)
 ok Tearful_salutations_in_Histoire_d_un_voyage_fait_au_Bresil_1-53d09f37 (1545, 2627)
 ok Thesaurus_opticus_Titelblatt-5f572b94 (1920, 2112)
 ok Toussaint_Antoine_DE_CHAZAL_DE_Chamerel_-_Portrait_of_Captai-e086e121 (1920, 2473)
+ok Travel_Diary_that_Governor_Francisco_Joze_de_Lacerda_e_Almei-de3d7f20 (913, 1329)
 ok Turf_houses_in_Glaumb_r_open-air_museum__Iceland__20240715_1-f05041dc (1920, 1273)
 ok Turtle_Stone_-_Seven_Cities_National_Park_Pedra_da_Tartaruga-ac92b8f (1920, 1280)
 ok Vista_das_cidades_do_parque-d2f285ed (1920, 1356)
 ok Waterpocket_Fold_in_Fruita-85caee61 (1920, 1188)
 ok Wilde_beach_of_Bathsheba__Barbados_2011-11-10__flickr_643794-bc51792b (1920, 1285)
-ERRO https://commons.wikimedia.org/wiki/File:2026-01-24_Stonington_Island_21.jpg 'imageinfo'
-ERRO https://commons.wikimedia.org/wiki/File:Amy_Johnson_(Our_Generation,_1938).jpg 'imageinfo'
-ERRO https://commons.wikimedia.org/wiki/File:De_Havilland_DH60G_Gipsy_Moth_‘G-AAAH’_‘Jason’_(19097804206).jpg 'imageinfo'
-ERRO https://commons.wikimedia.org/wiki/File:First_women_at_the_South_Pole_Pam_Young,_Jean_Pearson,_Lois_Jones,_Eileen_McSaveney,_Kay_Lindsay_and_Terry_Tickhill.jpg 'imageinfo'
-ERRO https://commons.wikimedia.org/wiki/File:How_the_gauze-cotton_mask_should_be_worn.jpg 'imageinfo'
-ERRO https://commons.wikimedia.org/wiki/File:Jackie_Ronne,_Stonington_Island,_Antarctica_(January_1_1947).jpg 'imageinfo'
-ERRO https://commons.wikimedia.org/wiki/File:Labyrinth,_Wright_Valley,_McMurdo_Dry_Valleys,_Antarctica.jpg 'imageinfo'
-ERRO https://commons.wikimedia.org/wiki/File:Lake_Mweru.jpg 'imageinfo'
-ERRO https://commons.wikimedia.org/wiki/File:Rachel-Carson.jpg 'imageinfo'
-ERRO https://commons.wikimedia.org/wiki/File:Rachel_Carson_Conducts_Marine_Biology_Research_with_Bob_Hines.jpg 'imageinfo'
-ERRO https://commons.wikimedia.org/wiki/File:Travel_Diary_that_Governor_Francisco_Joze_de_Lacerda_e_Almeida.jpg 'imageinfo'
-ERRO https://commons.wikimedia.org/wiki/File:Wu_Lien-teh_-_c._1910–1915.jpg 'imageinfo'
-novas: 64 prontas: 3794 erros: 14
+novas: 72 prontas: 3802 erros: 2
