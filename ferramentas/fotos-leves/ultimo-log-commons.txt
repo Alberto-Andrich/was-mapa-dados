@@ -1,12 +1,28 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 4319 erros: 0
-lista: 2324; faltam: 6
-ok Brandywine_Falls_at_Cuyahoga_Valley_National_Park2-46e627c0 (1920, 1280)
-ok Cuyahoga_Valley_National_Park__97bc0872-16a6-4c82-8a30-77c28-526b95b0 (1920, 945)
-ok Cuyahoga_Valley_National_Park_14-f0e020c1 (1920, 1280)
+novas: 0 prontas: 4323 erros: 0
+lista: 2344; faltam: 22
+ok 017_Hyacinth_macaw_flying_in_Encontro_das__guas_State_Park_P-ea3f8484 (1920, 1407)
+ok Arara-azul-de-lear_no_Raso_da_Catarina-7c58b02b (1920, 812)
+ok Atob___Sula_leucogaster__nas_ilhas_Moleques_do_Sul__sul_do_B-15287272 (1920, 1280)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Ledges_at_Cuyahoga_Valley_National_Park__10544153704_-92e1523c (1920, 1039)
+ok Fragata__Fregata_magnificens__nas_ilhas_Moleques_do_Sul__sul-efa72b17 (1920, 1280)
+ok Gar_a_no_Rio_Araguaia-de1b4fa3 (1920, 1280)
+ok Ilha_dos_Currais-9e46af6f (1920, 1058)
+ok Leontopithecus_chrysomelas_329325273-276ff8f0 (1920, 1282)
+ok MARCIOFILHO_FAZENDASDECACAU_ILHEUS_BAHIA__26204566707_-5ddaf806 (1920, 1280)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-novas: 4 prontas: 4323 erros: 2
+ok Marsh_Deer__Esteros_Del_Ibera__Corrientes__Argentina__3rd__J-254eea92 (1920, 1275)
+ok PARQUE_ESTADUAL_DO_JALAP_O-_COR_LIA_ELIAS-__10_-c248c753 (1920, 1282)
+ok Parque_Estadual_do_Jalap_o_Rafael_Cristo_Watanabe_02-cac35041 (1920, 1216)
+ok Parque_Nacional_Marinho_das_Ilhas_dos_Currais-19300cff (1600, 1200)
+ok Rio_Araguaia__Aruan___fronteira_entre_Goi_s_e_Mato_Grosso__a-9fbfa66a (1920, 1440)
+ok Rio_Java_s-b82b44bb (1920, 1440)
+ok Savana_Baiana-e3e5e347 (1920, 1280)
+ok Sobradinho_-_State_of_Bahia__Brazil_-_panoramio__5_-a905ff9c (1920, 1440)
+ok Tolypeutes_tricinctus_466118804-142b45b0 (1920, 1440)
+ok Veredas_at_Jalapao-5845c9 (1920, 1440)
+ok _rea_de_Prote__o_Ambiental_Lagoa_Encantada_-_Paulo_Paiva__02-2255a7e8 (1920, 1280)
+ok _rea_de_Prote__o_Ambiental_Lagoa_Encantada_-_Paulo_Paiva__03-1fff7f49 (1920, 1280)
+novas: 20 prontas: 4343 erros: 2
