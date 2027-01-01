@@ -1,10 +1,10 @@
 {
- "at": "2027-01-01T12:51:20Z",
+ "at": "2027-01-01T13:23:17Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2027-01-01": 196,
+  "2027-01-01": 231,
   "2026-12-31": 17,
   "2026-12-30": 0,
   "2026-12-29": 32,
@@ -20,6 +20,294 @@
   "2026-12-19": 86
  },
  "itens": [
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Eugenie Clark",
+   "link": "https://was-mirror.webflow.io/explorers/eugenie-clark",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Anna Mani",
+   "link": "https://was-mirror.webflow.io/explorers/anna-mani",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Wangari Maathai",
+   "link": "https://was-mirror.webflow.io/explorers/wangari-maathai",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Sophia Hinerangi",
+   "link": "https://was-mirror.webflow.io/explorers/sophia-hinerangi",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Gan Ying",
+   "link": "https://was-mirror.webflow.io/explorers/gan-ying",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Otto Lilienthal",
+   "link": "https://was-mirror.webflow.io/explorers/otto-lilienthal",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Nuno Tristão",
+   "link": "https://was-mirror.webflow.io/explorers/nuno-tristao",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Aziz Ab’Sáber",
+   "link": "https://was-mirror.webflow.io/explorers/aziz-ab-saber",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Guilherme de Rubruck",
+   "link": "https://was-mirror.webflow.io/explorers/william-of-rubruck",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Adelmar Coimbra-Filho",
+   "link": "https://was-mirror.webflow.io/explorers/adelmar-coimbra-filho",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Antonio Raimondi",
+   "link": "https://was-mirror.webflow.io/explorers/antonio-raimondi",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Bernard Moitessier",
+   "link": "https://was-mirror.webflow.io/explorers/bernard-moitessier",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Ella Cara Deloria",
+   "link": "https://was-mirror.webflow.io/explorers/ella-deloria",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Heródoto",
+   "link": "https://was-mirror.webflow.io/explorers/herodotus",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "João Barbosa Rodrigues",
+   "link": "https://was-mirror.webflow.io/explorers/joao-barbosa-rodrigues",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Katsuko Saruhashi",
+   "link": "https://was-mirror.webflow.io/explorers/katsuko-saruhashi",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Marie Dorion",
+   "link": "https://was-mirror.webflow.io/explorers/marie-dorion",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Tatiana Proskouriakoff",
+   "link": "https://was-mirror.webflow.io/explorers/tatiana-proskouriakoff",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Afanasy Nikitin",
+   "link": "https://was-mirror.webflow.io/explorers/afanasy-nikitin",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Carlos Finlay",
+   "link": "https://was-mirror.webflow.io/explorers/carlos-finlay",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Delia Akeley",
+   "link": "https://was-mirror.webflow.io/explorers/delia-akeley",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Georg Wilhelm Steller",
+   "link": "https://was-mirror.webflow.io/explorers/georg-wilhelm-steller",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Hans Staden",
+   "link": "https://was-mirror.webflow.io/explorers/hans-staden",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Maria Czaplicka",
+   "link": "https://was-mirror.webflow.io/explorers/maria-czaplicka",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Nicolas Baudin",
+   "link": "https://was-mirror.webflow.io/explorers/nicolas-baudin",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Paulo Vanzolini",
+   "link": "https://was-mirror.webflow.io/explorers/paulo-vanzolini",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Salim Ali",
+   "link": "https://was-mirror.webflow.io/explorers/salim-ali",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Shen Kuo",
+   "link": "https://was-mirror.webflow.io/explorers/shen-kuo",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Tevake",
+   "link": "https://was-mirror.webflow.io/explorers/tevake",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Victor Hess",
+   "link": "https://was-mirror.webflow.io/explorers/victor-hess",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Orundellico",
+   "link": "https://was-mirror.webflow.io/explorers/orundellico",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Yuranigh",
+   "link": "https://was-mirror.webflow.io/explorers/yuranigh",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Patyegarang",
+   "link": "https://was-mirror.webflow.io/explorers/patyegarang",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Tommy Windich",
+   "link": "https://was-mirror.webflow.io/explorers/tommy-windich",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Cristina Calderón",
+   "link": "https://was-mirror.webflow.io/explorers/cristina-calderon",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Anésia Pinheiro Machado",
+   "link": "https://was-mirror.webflow.io/explorers/anesia-pinheiro-machado",
+   "publicado": false
+  },
   {
    "t": "2027-01-01T12:00-03:00",
    "hora": false,
@@ -50,294 +338,6 @@
    "secao": "Destinos",
    "titulo": "Parque Nacional de Brasília",
    "link": "https://was-mirror.webflow.io/destinations/brasilia-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Campos Gerais",
-   "link": "https://was-mirror.webflow.io/destinations/campos-gerais-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Acadia",
-   "link": "https://was-mirror.webflow.io/destinations/acadia-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Joshua Tree",
-   "link": "https://was-mirror.webflow.io/destinations/joshua-tree-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Monte Rainier",
-   "link": "https://was-mirror.webflow.io/destinations/mount-rainier-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Redwood",
-   "link": "https://was-mirror.webflow.io/destinations/redwood-national-and-state-parks",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Crater Lake",
-   "link": "https://was-mirror.webflow.io/destinations/crater-lake-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "São Joaquim",
-   "link": "https://was-mirror.webflow.io/destinations/sao-joaquim-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Monte Pascoal",
-   "link": "https://was-mirror.webflow.io/destinations/monte-pascoal-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Serra Geral",
-   "link": "https://was-mirror.webflow.io/destinations/serra-geral-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Sete Cidades",
-   "link": "https://was-mirror.webflow.io/destinations/sete-cidades-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Superagui",
-   "link": "https://was-mirror.webflow.io/destinations/superagui-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Ocmulgee Mounds",
-   "link": "https://was-mirror.webflow.io/destinations/ocmulgee-mounds-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Chiricahua",
-   "link": "https://was-mirror.webflow.io/destinations/chiricahua-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Glacier Bay",
-   "link": "https://was-mirror.webflow.io/destinations/glacier-bay-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Haleakalā",
-   "link": "https://was-mirror.webflow.io/destinations/haleakala-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Capitol Reef",
-   "link": "https://was-mirror.webflow.io/destinations/capitol-reef-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Shenandoah",
-   "link": "https://was-mirror.webflow.io/destinations/shenandoah-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Badlands",
-   "link": "https://was-mirror.webflow.io/destinations/badlands-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Saguaro",
-   "link": "https://was-mirror.webflow.io/destinations/saguaro-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Katmai",
-   "link": "https://was-mirror.webflow.io/destinations/katmai-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Fiordes de Kenai",
-   "link": "https://was-mirror.webflow.io/destinations/kenai-fjords-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Serra da Bodoquena",
-   "link": "https://was-mirror.webflow.io/destinations/serra-da-bodoquena-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Catimbau",
-   "link": "https://was-mirror.webflow.io/destinations/catimbau-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Chapada das Mesas",
-   "link": "https://was-mirror.webflow.io/destinations/chapada-das-mesas-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Lagoa do Peixe",
-   "link": "https://was-mirror.webflow.io/destinations/lagoa-do-peixe-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Serra de Itabaiana",
-   "link": "https://was-mirror.webflow.io/destinations/serra-de-itabaiana-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Babu Chiri Sherpa",
-   "link": "https://was-mirror.webflow.io/explorers/babu-chiri-sherpa",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Darcy Ribeiro",
-   "link": "https://was-mirror.webflow.io/explorers/darcy-ribeiro",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Egéria",
-   "link": "https://was-mirror.webflow.io/explorers/egeria",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Hanão, o Navegador",
-   "link": "https://was-mirror.webflow.io/explorers/hanno-the-navigator",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Inge Lehmann",
-   "link": "https://was-mirror.webflow.io/explorers/inge-lehmann",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Jean Batten",
-   "link": "https://was-mirror.webflow.io/explorers/jean-batten",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "John Wesley Powell",
-   "link": "https://was-mirror.webflow.io/explorers/john-wesley-powell",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Maria Klenova",
-   "link": "https://was-mirror.webflow.io/explorers/maria-klenova",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Poon Lim",
-   "link": "https://was-mirror.webflow.io/explorers/poon-lim",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Vital Brazil",
-   "link": "https://was-mirror.webflow.io/explorers/vital-brazil",
    "publicado": false
   }
  ]
