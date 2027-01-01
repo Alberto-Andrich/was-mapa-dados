@@ -1,13 +1,26 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 3530 erros: 0
-lista: 1761; faltam: 7
-ok Cape_Horn__Chile__6315052275_-175c68e5 (1920, 1122)
+novas: 0 prontas: 3535 erros: 0
+lista: 1779; faltam: 20
+ok Admiralty_Chart_No_1229_Sta__Cruz_to_Cape_Bojador__Published-c264018 (1920, 1444)
+ok Alexandrine_Tinne_gefotografeerd_door_Robert_Jefferson_Bingh-7752c5d7 (1920, 2603)
+ok Bildnis_Johann_Ludwig_Burckhardt_HMB_1947-221-f660fe60 (1920, 2274)
+ok Busto_de_Saint-Hilaire__Jardim_Bot_nico__cidade_do_Rio_de_Ja-41112fa2 (1920, 2516)
+ok Catalan_Atlas_BNF_Sheet_6_Western_Sahara-2702d43e (1920, 1433)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok El_Chalt_n_and_Fitz_Roy-494c6264 (1920, 2597)
-ok Gabriel_Garcia_Marquez__2009-8ce7b8c2 (1820, 1658)
+ok Gomphrena_macrocephala-b80648cc (1920, 2685)
+ok Gondokoro2-c7d2e7b0 (1920, 1577)
+ok Haddsch-Urkunde_von_Scheich_Ibrahim-2634875f (1326, 1878)
+ok Illustrations_de_Voyage___Temboctou_et___Jenn___dans_l_Afriq-98f8595b (1235, 1024)
+ok Ludwig_Leichhardt_by_Isobel_Fox_1846_SL_DG_P1-4-c0652fc9 (1920, 2398)
+ok Ludwig_Leichhardt6-b72b8cfe (1920, 1572)
+ok MU_Wa_63_C_25_-_27_-_Memoirs_of_the_Lady_Hester_Stanhope_-_M-dcd28434 (1920, 1253)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Mercury_Seven_astronauts_with_aircraft-f93eac6 (1920, 1535)
-ok Ulu_u__Ayers_Rock___Sunset-9db74f61 (1920, 1200)
-novas: 5 prontas: 3535 erros: 2
+ok Mesoprion_Uninotatus_by_Johann_Baptist_Ritter_von_Spix-fde13f14 (1920, 1307)
+ok Pyth_as-8f0921b8 (1920, 3076)
+ok Ren__Cailli_-38cd9212 (1792, 2479)
+ok Rio_de_Janeiro_11_AN-170f35de (1920, 1446)
+ok Spix_Stich_HS_1400px-5a931c8 (1400, 1400)
+ok Thule___Orkney___Feroe_Carta_Marina_Olaus_Magnus-9fd9dc53 (1456, 900)
+novas: 18 prontas: 3553 erros: 2
