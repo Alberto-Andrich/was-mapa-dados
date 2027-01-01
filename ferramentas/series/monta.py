@@ -28,6 +28,8 @@ def assina(d,l):
     a,m,dia=d.get('publicado','2026-12-24').split('-'); return AS[l].replace(FIM[l],f'{int(dia)} {MES[l].split()[int(m)-1]} {a}')
 W='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/'
 esc=lambda s:s.replace('&','&amp;').replace('"','&quot;')
+# 31/12/2026: o prefixo da lingua entra tambem nos links do lead, das notas e das listas
+pre=lambda t,l:t.replace('href="/','href="'+PRE[l]+'/')
 def corpo(d,l,s):
     f=d['foto']; u=W+f['chave']
     pag='https://commons.wikimedia.org/wiki/File:'+urllib.parse.quote(f['arquivo'].replace(' ','_'))
@@ -35,11 +37,11 @@ def corpo(d,l,s):
     h+=f'<figure class="dw-fig rd-abertura"><img src="{u}-1600.webp" srcset="{u}-800.webp 800w, {u}-1600.webp {f.get("w",1600)}w" sizes="(max-width:820px) 100vw, 820px" alt="{esc(f["alt"][l])}" class="dw-img" fetchpriority="high"><figcaption class="dw-cap">{f["leg"][l]} <a href="{pag}" class="dw-link" target="_blank" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>'
     h+=f'<div class="dw-kicker">{s["nome"][l]} · {d["onde"][l]} · {d["quando"][l]}</div>'
     if S=='misterios': h+=f'<p class="dw-small" data-selo="1"><strong>{SIT[l]}</strong> {selo(d,l)}</p>'
-    h+=f'<p class="dw-lead">{d["lead"][l]}</p>'
+    h+=f'<p class="dw-lead">{pre(d["lead"][l],l)}</p>'
     for t,x in d['corpo'][l]:
         if t=='h': h+=f'<h2 class="dw-h2">{x}</h2>'
-        elif t=='n': h+=f'<div class="ds-note">{x}</div>'
-        elif t=='l': h+='<ul class="ds-list">'+''.join(f'<li>{i}</li>' for i in x)+'</ul>'
+        elif t=='n': h+=f'<div class="ds-note">{pre(x,l)}</div>'
+        elif t=='l': h+='<ul class="ds-list">'+''.join(f'<li>{pre(i,l)}</li>' for i in x)+'</ul>'
         else: h+=f'<p class="dw-p">{x.replace("href=\"/","href=\""+PRE[l]+"/")}</p>'
     h+=f'<p class="dw-small"><strong>{FON[l]}:</strong> '+' · '.join(f'<a href="{b}" class="dw-link" target="_blank" rel="noopener">{a}</a>' for a,b in d['fontes'])+'</p>'
     h+=f'<p class="dw-small">World Adventure Society · {assina(d,l)}</p></div></section>'
