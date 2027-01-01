@@ -13,7 +13,7 @@ const LIXO = /^\/(wp-|wordpress|xmlrpc|cgi-bin|phpmyadmin|vendor\/|\.env|\.git|\
 const COPIA = /GPTBot|ClaudeBot|anthropic-ai|CCBot|Bytespider|meta-externalagent|FacebookBot|Amazonbot|cohere-ai|Diffbot|ImagesiftBot|Omgili|Timpibot|PetalBot|AhrefsBot|SemrushBot|MJ12bot|DotBot|DataForSeoBot|BLEXBot|ExaSearchBot|LinkupBot|ShapBot/i; // os três últimos: 1/1/2027, 15h54, com o sim do Alberto
 // endereços do tradutor antigo (Weglot): vão para a mesma página no site novo
 const ANTIGOS = { 'en.worldadventuresociety.org': '/en', 'pt.worldadventuresociety.org': '' };
-const MEDICAO = '/v1/site/medicao-1.0.3.js';
+const MEDICAO = '/v1/site/medicao-1.0.4.js';
 const LINGUAS = ['en', 'es', 'fr'];
 // Idioma pelo país do visitante (Alberto, 22/12/2026 19h49): fora destas listas, inglês
 const PAIS = {};
@@ -304,7 +304,7 @@ const RETRATO_FUNDO = { element(e) { poeRetrato(e, 'style', '-960.webp'); } }, R
 
 // 31/12/2026, pedido do jurídico: formulários do Webflow desligados na abertura. O formulário continua no código, escondido (os scripts da página o procuram), e no lugar aparece o e-mail da WAS. Religar: SEM_FORM = false.
 const SEM_FORM = true, FORM_EMAIL = 'contact@worldadventuresociety.org';
-const NEWSLETTER = /^(?:\/(?:en|es|fr))?\/contact\/mailing-list\/?$/, INSCRICAO = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/newsletter/inscricao-1.0.2.js';
+const NEWSLETTER = /^(?:\/(?:en|es|fr))?\/contact\/mailing-list\/?$/, INSCRICAO = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/newsletter/inscricao-1.0.3.js';
 const FORM_TXT = {
   pt: ['Este formulário ainda não está aberto', 'Enquanto isso, escreva para a WAS:'],
   en: ['This form is not open yet', 'In the meantime, write to WAS:'],

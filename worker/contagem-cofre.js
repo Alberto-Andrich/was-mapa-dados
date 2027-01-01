@@ -1,9 +1,11 @@
 /* WAS · Cofre da contagem: um Durable Object com SQLite, dentro do próprio Worker. Guarda só somas por hora e a senha do painel embaralhada (PBKDF2).
    Não tem endereço na internet: só o Worker fala com ele. Guia: ferramentas/painel-visitas-2026-12-26/LEIA.md */
+import { FAIXAS } from './contagem.js';
 const GERACAO = 1; // esqueceu a senha? Somar 1 e subir: o painel volta a pedir para criar uma, só a quem tem o link secreto. Os números ficam.
-const BRT = 3, SESSAO = 30 * 86400000, JANELA = 900000, MAX_TENTA = 20, MAX_INSCRITO_MIN = 60, MAX_VISTO_MIN = 600;
-const LIMITE = { pagina: 3000, origem: 300, robo: 60, pais: 260, cidade: 400, aparelho: 5, lingua: 5, total: 20, outro: 40, 'c-pagina': 3000, 'c-origem': 300, 'c-pais': 260, 'c-cidade': 400, 'c-aparelho': 5, 'c-lingua': 5 }; // nomes diferentes por hora; o resto vira "outras"
+const BRT = 3, SESSAO = 30 * 86400000, JANELA = 900000, MAX_TENTA = 20, MAX_INSCRITO_MIN = 60, MAX_VISTO_MIN = 600, MAX_TEMPO_MIN = 600;
+const LIMITE = { pagina: 3000, origem: 300, robo: 60, pais: 260, cidade: 400, aparelho: 5, lingua: 5, total: 20, outro: 40, 'c-pagina': 3000, 'c-origem': 300, 'c-pais': 260, 'c-cidade': 400, 'c-aparelho': 5, 'c-lingua': 5, 't-pagina': 3000, 't-soma': 3000, 't-faixa': 40, 't-total': 5 }; // nomes diferentes por hora; o resto vira "outras"
 const RANKING = 50, GUARDA_RANKING = 60000; // 28/12/2026: ranking de páginas. 7 dias, 30 dias e desde o início são refeitos no máximo uma vez por minuto
+const MEDIDAS_MIN = 5, TOPO_TEMPO = 10; // 1/1/2027: página com menos de 5 medidas não entra na lista das que prendem mais: a média de 1 ou 2 pessoas engana
 const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
 const sha = async t => hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)));
 const aleatorio = n => btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(n)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=/g, '');
@@ -23,9 +25,19 @@ function ranking(pares) {
   return { itens: l.slice(0, RANKING), quantos: l.length, total, espera, fora }; // total: sem a página de espera
 }
 
+// 1/1/2027: tempo de permanência de um período. Recebe "divisão<tab>chave" -> soma (as 4 divisões de tempo lidas de uma vez só)
+const TEMPOS = "dim IN ('t-pagina','t-soma','t-faixa','t-total')", JUNTO = "dim || char(9) || chave";
+function permanencia(todas) {
+  const le = d => new Map([...todas].filter(([k]) => k.startsWith(d + '\t')).map(([k, n]) => [k.slice(d.length + 1), n])), pag = le('t-pagina'), som = le('t-soma'), fx = le('t-faixa'), tot = m => [...m.values()].reduce((s, n) => s + n, 0), paginas = tot(pag), seg = tot(som), visitas = le('t-total').get('visitas') || 0;
+  const q = [...FAIXAS, 1800].map((_, i) => Math.max(0, (fx.get('e' + i) || 0) - (fx.get('s' + i) || 0))), meio = q.reduce((s, n) => s + n, 0) / 2; let mediana = null;
+  for (let i = 0, ate = 0; meio && i < q.length; ate += q[i++]) if (ate + q[i] >= meio) { const de = i ? FAIXAS[i - 1] : 2, fim = FAIXAS[i] || 1800; mediana = Math.round(de + (fim - de) * (meio - ate) / q[i]); break; } // aproximada: dentro da faixa, em linha reta
+  const itens = [...pag].filter(([k, n]) => k !== 'outras' && n >= MEDIDAS_MIN).map(([k, n]) => ({ k, n, m: Math.round((som.get(k) || 0) / n) })).sort((a, b) => b.m - a.m || b.n - a.n || (a.k < b.k ? -1 : 1)).slice(0, TOPO_TEMPO);
+  return { visitas, paginas, porVisita: visitas ? Math.round(seg / visitas) : null, porPagina: paginas ? Math.round(seg / paginas) : null, mediana, itens };
+}
+
 export class ContagemWAS {
   constructor(state) {
-    this.sql = state.storage.sql; this.guardado = null; this.inscritos = [0, 0]; this.vistos = [0, 0]; this.podou = 0; this.bases = {}; this.longos = null;
+    this.sql = state.storage.sql; this.guardado = null; this.inscritos = [0, 0]; this.vistos = [0, 0]; this.tempos = [0, 0]; this.podou = 0; this.bases = {}; this.longos = null;
     this.sql.exec('CREATE TABLE IF NOT EXISTS horas(hora INTEGER, dim TEXT, chave TEXT, n INTEGER NOT NULL, PRIMARY KEY(hora, dim, chave)) WITHOUT ROWID');
     this.sql.exec('CREATE TABLE IF NOT EXISTS minutos(t INTEGER PRIMARY KEY, paginas INTEGER NOT NULL, visitas INTEGER NOT NULL)');
     this.sql.exec('CREATE TABLE IF NOT EXISTS vistos(t INTEGER PRIMARY KEY, paginas INTEGER NOT NULL, visitas INTEGER NOT NULL)'); // 1/1/2027: minuto a minuto das confirmadas
@@ -84,7 +96,9 @@ export class ContagemWAS {
     const h0 = Math.floor(agora / 3600000), min = Math.floor(agora / 60000), q = Math.max(0, Math.floor(+c.c || 0)); this.desde(agora); if (+c.v >= 2) this.comeca(agora);
     if (this.vistos[0] !== min) this.vistos = [min, 0];
     const cabe = this.vistos[1] < MAX_VISTO_MIN; this.vistos[1] += q; if (q && !cabe) this.mais(h0, 'total', 'c-teto', q); // avisos demais num minuto: não entram na conta, mas ficam anotados
-    for (const [hora, dim, chave, n] of (c.h || []).slice(0, 500)) { const t = +hora, q = +n; if (Math.abs(t - h0) > 1 || !Object.hasOwn(LIMITE, dim) || !(q > 0) || (!cabe && /^c-/.test(dim === 'total' ? chave : dim))) continue; this.mais(t, dim, String(chave).slice(0, 120), Math.floor(q)); }
+    const qt = Math.max(0, Math.floor(+c.t || 0)); if (this.tempos[0] !== min) this.tempos = [min, 0]; // avisos de tempo: teto próprio, igual ao das confirmadas
+    const cabeT = this.tempos[1] < MAX_TEMPO_MIN; this.tempos[1] += qt; if (qt && !cabeT) this.mais(h0, 't-total', 'teto', qt); if (qt && !this.cfg('tempo')) { this.grava('tempo', agora); this.guardado = this.longos = null; }
+    for (const [hora, dim, chave, n] of (c.h || []).slice(0, 500)) { const t = +hora, q = +n; if ((!cabeT && /^t-/.test(dim)) || Math.abs(t - h0) > 1 || !Object.hasOwn(LIMITE, dim) || !(q > 0) || (!cabe && /^c-/.test(dim === 'total' ? chave : dim))) continue; this.mais(t, dim, String(chave).slice(0, 120), Math.floor(q)); }
     for (const [t, p, v] of (c.m || []).slice(0, 10)) this.sql.exec('INSERT INTO minutos(t,paginas,visitas) VALUES(?,?,?) ON CONFLICT(t) DO UPDATE SET paginas=paginas+excluded.paginas, visitas=visitas+excluded.visitas', +t, +p, +v);
     if (cabe) for (const [t, p, v] of (c.mc || []).slice(0, 10)) this.sql.exec('INSERT INTO vistos(t,paginas,visitas) VALUES(?,?,?) ON CONFLICT(t) DO UPDATE SET paginas=paginas+excluded.paginas, visitas=visitas+excluded.visitas', +t, +p, +v);
     if (+c.perdidas > 0) this.mais(h0, 'total', 'perdida', Math.floor(+c.perdidas));
@@ -93,7 +107,7 @@ export class ContagemWAS {
   }
   // soma por página da hora `ini` até agora. soma() só aceita a hora atual e as vizinhas: as mais antigas não mudam mais, então ficam somadas na memória e só as últimas são lidas de novo
   paginas(nome, ini, agora, dim = 'pagina') {
-    const corte = Math.floor(agora / 3600000) - 1, junta = (m, a, z) => { for (const r of this.sql.exec(`SELECT chave, SUM(n) AS n FROM horas WHERE dim='${dim}' AND hora>=? AND hora<? GROUP BY chave`, a, z)) m.set(r.chave, (m.get(r.chave) || 0) + r.n); return m; };
+    const corte = Math.floor(agora / 3600000) - 1, junta = (m, a, z) => { for (const r of this.sql.exec(`SELECT ${dim === 't-' ? JUNTO : 'chave'} AS c, SUM(n) AS n FROM horas WHERE ${dim === 't-' ? TEMPOS : `dim='${dim}'`} AND hora>=? AND hora<? GROUP BY 1`, a, z)) m.set(r.c, (m.get(r.c) || 0) + r.n); return m; };
     let b = this.bases[nome]; if (!b || b.ini !== ini || b.ate > corte) b = this.bases[nome] = { ini, ate: ini, m: new Map() };
     if (corte > b.ate) { junta(b.m, b.ate, corte); b.ate = corte; }
     return junta(new Map(b.m), b.ate, 9e9);
@@ -101,7 +115,8 @@ export class ContagemWAS {
   rankings(hoje, h1, agora) { // h1: a meia-noite de hoje em Brasília
     const g = this.longos; if (g && g.hoje === hoje && agora - g.agora >= 0 && agora - g.agora < GUARDA_RANKING) return g;
     const r = (nome, ini, dim) => ranking(this.paginas(nome, ini, agora, dim)), tres = (x, dim) => ({ d7: r(x + 'd7', h1 - 24 * 6, dim), d30: r(x + 'd30', h1 - 24 * 29, dim), tudo: r(x + 'tudo', 0, dim) });
-    return this.longos = { agora, hoje, ...tres('', 'pagina'), c: this.confirma() ? tres('c-', 'c-pagina') : null };
+    return this.longos = { agora, hoje, ...tres('', 'pagina'), c: this.confirma() ? tres('c-', 'c-pagina') : null,
+      t: this.cfg('tempo') ? Object.fromEntries([['d7', h1 - 24 * 6], ['d30', h1 - 24 * 29], ['tudo', 0]].map(([x, ini]) => [x, permanencia(this.paginas('t-' + x, ini, agora, 't-'))])) : null };
   }
   dados(dia, agora) {
     const hoje = diaDe(Math.floor(agora / 3600000)); if (!/^\d{4}-\d\d-\d\d$/.test(dia || '') || isNaN(Date.parse(dia))) dia = hoje;
@@ -120,7 +135,8 @@ export class ContagemWAS {
     const c = this.confirma(), vesp = { visitas: 0, paginas: 0, cv: 0, cp: 0, ev: 0, ep: 0 }; for (const r of this.sql.exec("SELECT hora, chave, n FROM horas WHERE dim='total' AND hora>=? AND hora<?", ini - 24, ini)) junta(vesp, r);
     const seis = pre => ({ pagina: topo(pre + 'pagina', 12), pais: topo(pre + 'pais', 10), cidade: topo(pre + 'cidade', 12), lingua: topo(pre + 'lingua', 4), origem: topo(pre + 'origem', 10), aparelho: topo(pre + 'aparelho', 3) });
     const doDia = dim => ranking([...this.sql.exec(`SELECT chave, SUM(n) AS n FROM horas WHERE dim='${dim}' AND hora>=? AND hora<? GROUP BY chave`, ini, fim)].map(r => [r.chave, r.n])), longos = this.rankings(hoje, h1, agora);
-    return this.guardado = { v: 1, agora, dia, hoje, desde: +this.cfg('desde') || null, total: totais(ini, fim), vespera: totais(ini - 24, ini), tudo: totais(0, 9e9), horas, minutos,
+    const tempo = this.cfg('tempo') && longos.t ? { desde: +this.cfg('tempo'), dia: permanencia([...this.sql.exec(`SELECT ${JUNTO} AS c, SUM(n) AS n FROM horas WHERE ${TEMPOS} AND hora>=? AND hora<? GROUP BY 1`, ini, fim)].map(r => [r.c, r.n])), ...longos.t } : null;
+    return this.guardado = { v: 1, tempo, agora, dia, hoje, desde: +this.cfg('desde') || null, total: totais(ini, fim), vespera: totais(ini - 24, ini), tudo: totais(0, 9e9), horas, minutos,
       dias: [...dias].map(([d, o]) => ({ dia: d, ...o })), topos: { ...seis(''), robo: topo('robo', 8), outro: topo('outro', 15), c: c ? seis('c-') : null }, confirma: c ? { desde: c.t, vespera: vesp } : null,
       ranking: { dia: doDia('pagina'), d7: longos.d7, d30: longos.d30, tudo: longos.tudo, c: c && longos.c ? { dia: doDia('c-pagina'), ...longos.c } : null } };
   }

@@ -2,8 +2,8 @@
    Regras: (1) a página sai primeiro; a conta é feita depois, por trás, e qualquer falha aqui é engolida; (2) nada de IP, cookie, identificador ou
    endereço completo: só somas por hora; (3) robôs, equipe e gente em contas separadas. Desligar: LIGADA = false. */
 export const LIGADA = true;
-export const PAINEL = '/porta/painel', INSCRITO = '/porta/inscrito', VISTO = '/porta/visto';
-const LOTE_MS = 1000, MAX_CHAVES = 400, PRAZO_MS = 5000, DESCANSO_MS = 60000, MAX_VISTO_MIN = 600;
+export const PAINEL = '/porta/painel', INSCRITO = '/porta/inscrito', VISTO = '/porta/visto', TEMPO = '/porta/tempo';
+const LOTE_MS = 1000, MAX_CHAVES = 400, PRAZO_MS = 5000, DESCANSO_MS = 60000, MAX_VISTO_MIN = 600, MAX_TEMPO_MIN = 600;
 
 const FALSO_ROBO = /Telegram-Android|\bCUBOT/gi; // navegador de dentro do Telegram e celulares Cubot são gente
 const ROBO = /bot\b|bot\/|crawl|spider|slurp|facebookexternalhit|facebookcatalog|meta-external|whatsapp|telegram|preview|embedly|lighthouse|Google-InspectionTool|GoogleOther|Google-CloudVertexBot|(?:ChatGPT|Claude|Perplexity)-User|anthropic-ai|cohere-ai|Bytespider|Diffbot|Omgili|curl\/|wget|python|aiohttp|httpx|scrapy|go-http|java\/|okhttp|axios|node-fetch|undici|libwww|headless|phantom|puppeteer|playwright|selenium|postman|uptime|pingdom|statuscake|gtmetrix|pagespeed|scanner|monitor/i;
@@ -72,7 +72,7 @@ export function cidadeDe(cf) {
 
 /* ---- fila na memória: os pedidos de cada segundo viram um envio só ---- */
 let fila = null, falhas = 0, parada = 0, perdidas = 0;
-const nova = () => ({ desde: 0, h: new Map(), m: new Map(), mc: new Map(), c: 0, n: 0 }); // mc e c: só as páginas confirmadas
+const nova = () => ({ desde: 0, h: new Map(), m: new Map(), mc: new Map(), c: 0, t: 0, n: 0 }); // mc e c: só as páginas confirmadas. t: avisos de tempo
 const espera = ms => new Promise(r => setTimeout(r, ms));
 function poe(agora, dims, minuto, confirmada) {
   if (!fila) fila = nova();
@@ -82,11 +82,18 @@ function poe(agora, dims, minuto, confirmada) {
   if (confirmada) fila.c++;
   fila.n++;
 }
+// avisos de tempo: [divisão, chave, quanto]. Entram inteiros ou não entram, para o tempo nunca ficar sem a página dele
+function poeTempo(agora, dims) {
+  if (!fila) fila = nova();
+  if (fila.h.size + dims.length > MAX_CHAVES) return;
+  const hora = Math.floor(agora / 3600000); for (const [d, k, q] of dims) { const c = hora + '\t' + d + '\t' + k; fila.h.set(c, (fila.h.get(c) || 0) + q); }
+  fila.t++; fila.n++;
+}
 const cofre = env => env.CONTAS.get(env.CONTAS.idFromName('site'), { locationHint: 'enam' });
 async function descarrega(env) {
   await espera(LOTE_MS);
   const f = fila; fila = null; if (!f || !f.n) return;
-  const corpo = JSON.stringify({ v: 2, c: f.c, mc: [...f.mc].map(([t, v]) => [t, ...v]), h: [...f.h].map(([c, n]) => [...c.split('\t'), n]), m: [...f.m].map(([t, v]) => [t, ...v]), perdidas });
+  const corpo = JSON.stringify({ v: 2, c: f.c, t: f.t, mc: [...f.mc].map(([t, v]) => [t, ...v]), h: [...f.h].map(([c, n]) => [...c.split('\t'), n]), m: [...f.m].map(([t, v]) => [t, ...v]), perdidas });
   const levadas = perdidas;
   try {
     const r = await Promise.race([cofre(env).fetch('https://cofre/soma', { method: 'POST', body: corpo }), espera(PRAZO_MS).then(() => { throw new Error('prazo'); })]);
@@ -127,6 +134,11 @@ export function contaVisita(req, url, resp, env, ctx, abertura, agora = Date.now
 /* ---- 1/1/2027: visita confirmada. O navegador avisa depois de 2 segundos com a página à vista (v1/site/medicao-1.0.3.js). Robô que só baixa a página não avisa ----
    Chega: o caminho, o nome do site de origem e a marca da campanha. Fica: só a soma por hora, nas mesmas divisões da contagem de sempre, com "c-" na frente. */
 let vistos = [0, 0];
+function chegada(req, url, f, p, r) { // o aviso traz o caminho, o site de origem e a marca da campanha: mesma regra de origem da contagem de sempre
+  const u = new URL(url.origin); u.pathname = p; f.delete('p'); f.delete('r'); u.search = f.toString();
+  const veio = { headers: { get: n => n === 'referer' ? (/^[a-z0-9.-]{1,100}$/i.test(r) ? 'https://' + r + '/' : '') : n === 'sec-fetch-site' ? '' : req.headers.get(n) } };
+  const [lingua, pagina] = lugar(u, false); return { lingua, pagina, de: deOnde(veio, u) };
+}
 export async function contaVisto(req, url, env, ctx, agora = Date.now()) {
   try {
     if (!LIGADA || !env || !env.CONTAS || !ctx || agora < parada || quem(req)[0] !== 'gente' || /(?:^|;\s*)was_porta=[^;]/.test(req.headers.get('cookie') || '')) return;
@@ -134,16 +146,41 @@ export async function contaVisto(req, url, env, ctx, agora = Date.now()) {
     const min = Math.floor(agora / 60000); if (vistos[0] !== min) vistos = [min, 0]; if (++vistos[1] > MAX_VISTO_MIN) return; // o cofre tem o mesmo teto, somando o mundo todo
     const corpo = await req.text(); if (corpo.length > 1500) return;
     const f = new URLSearchParams(corpo), p = f.get('p') || '', r = f.get('r') || ''; if (p[0] !== '/') return;
-    const u = new URL(url.origin); u.pathname = p; f.delete('p'); f.delete('r'); u.search = f.toString();
-    const veio = { headers: { get: n => n === 'referer' ? (/^[a-z0-9.-]{1,100}$/i.test(r) ? 'https://' + r + '/' : '') : n === 'sec-fetch-site' ? '' : req.headers.get(n) } }; // mesma regra de origem da contagem de sempre
-    const [lingua, pagina] = lugar(u, false), de = deOnde(veio, u), dims = [['total', 'c-paginas'], ['c-pagina', pagina], ['c-lingua', lingua]];
+    const { lingua, pagina, de } = chegada(req, url, f, p, r), dims = [['total', 'c-paginas'], ['c-pagina', pagina], ['c-lingua', lingua]];
     if (de) { dims.push(['total', 'c-visitas'], ['c-origem', de], ['c-pais', paisDe(req.cf)], ['c-aparelho', aparelho(req.headers.get('user-agent') || '')]); const cidade = cidadeDe(req.cf); if (cidade) dims.push(['c-cidade', cidade]); }
     poe(agora, dims, de ? 2 : 1, true); agenda(env, ctx, agora);
   } catch (e) { /* idem */ }
 }
 
+/* ---- 1/1/2027: tempo de permanência. Ao esconder ou fechar a página, o navegador diz por quanto tempo ela ficou à vista e em uso (v1/site/medicao-1.0.4.js, bloco TEMPO) ----
+   Chega: o mesmo do aviso de cima, mais "a" (milésimos já contados) e "t" (milésimos agora). Fica só a soma por hora, em divisões próprias, com "t-" na frente:
+   t-pagina = páginas medidas; t-soma = segundos por página; t-total/visitas = chegadas de fora medidas; t-faixa = quantas páginas em cada faixa de tempo (e = entrou, s = saiu dela porque a pessoa voltou).
+   Nenhum número liga uma página à outra: o tempo médio por visita é o tempo somado dividido pelas chegadas de fora. */
+export const FAIXAS = [5, 10, 15, 20, 30, 45, 60, 90, 120, 180, 240, 300, 420, 600, 900, 1200]; // segundos; a última faixa vai até 30 minutos
+const TEMPO_MIN = 1000, TEMPO_MAX = 1800000, faixa = s => { const i = FAIXAS.findIndex(x => s < x); return i < 0 ? FAIXAS.length : i; };
+let tempos = [0, 0], repetidos = [0, new Set(), new Set()];
+// o mesmo aviso duas vezes (a rede repetiu o envio): o texto é igual até no milésimo. Guarda os textos de 1 a 2 minutos, só na memória, sem dizer de quem são
+function repetido(corpo, min) {
+  if (repetidos[0] !== min) repetidos = [min, new Set(), repetidos[0] === min - 1 ? repetidos[1] : new Set()];
+  if (repetidos[1].has(corpo) || repetidos[2].has(corpo)) return true; repetidos[1].add(corpo); return false;
+}
+export async function contaTempo(req, url, env, ctx, agora = Date.now()) {
+  try {
+    if (!LIGADA || !env || !env.CONTAS || !ctx || agora < parada || quem(req)[0] !== 'gente' || /(?:^|;\s*)was_porta=[^;]/.test(req.headers.get('cookie') || '')) return;
+    if (+(req.headers.get('content-length') || 0) > 2000) return;
+    const min = Math.floor(agora / 60000); if (tempos[0] !== min) tempos = [min, 0]; if (++tempos[1] > MAX_TEMPO_MIN) return; // o cofre tem o mesmo teto, somando o mundo todo
+    const corpo = await req.text(); if (corpo.length > 1500) return;
+    const f = new URLSearchParams(corpo), p = f.get('p') || '', r = f.get('r') || '', num = k => /^\d{1,7}$/.test(f.get(k) || '') ? +f.get(k) : NaN, a = num('a'), t = num('t');
+    if (p[0] !== '/' || !(t <= TEMPO_MAX && a >= 0 && t - a >= TEMPO_MIN) || repetido(corpo, min)) return;
+    f.delete('a'); f.delete('t'); const { pagina, de } = chegada(req, url, f, p, r), antes = Math.round(a / 1000), seg = Math.round(t / 1000), dims = [['t-soma', pagina, seg - antes]];
+    if (!a) { dims.push(['t-pagina', pagina, 1], ['t-faixa', 'e' + faixa(seg), 1]); if (de) dims.push(['t-total', 'visitas', 1]); }
+    else if (faixa(antes) !== faixa(seg)) dims.push(['t-faixa', 's' + faixa(antes), 1], ['t-faixa', 'e' + faixa(seg), 1]); // a pessoa voltou à página: muda de faixa, sem contar de novo
+    poeTempo(agora, dims); agenda(env, ctx, agora);
+  } catch (e) { /* idem */ }
+}
+
 /* ---- rotas do painel e dos avisos ---- */
-const ROTAS = new Set([PAINEL, PAINEL + '/', PAINEL + '/dados.json', PAINEL + '/sair', INSCRITO, VISTO]);
+const ROTAS = new Set([PAINEL, PAINEL + '/', PAINEL + '/dados.json', PAINEL + '/sair', INSCRITO, VISTO, TEMPO]);
 const ATALHO = PAINEL + '/entrar/'; // 27/12/2026: um toque só. Abre o painel já reconhecendo o link secreto, no navegador em que a pessoa está
 export const ehDoPainel = url => (ROTAS.has(url.pathname) || url.pathname.startsWith(ATALHO)) && url.hostname === 'www.worldadventuresociety.org' && url.protocol === 'https:'; // sem www ou http: o porteiro leva ao endereço certo
 const SEGURO = { 'cache-control': 'private, no-store', 'x-robots-tag': 'noindex, nofollow', 'x-content-type-options': 'nosniff', 'x-frame-options': 'DENY', 'referrer-policy': 'same-origin' };
@@ -163,10 +200,10 @@ export async function painel(req, url, env, { confere, html, entrada, ctx }) {
       const k = p.slice(ATALHO.length), ok = req.method === 'GET' && await confere(k);
       return new Response(null, { status: 303, headers: { ...SEGURO, 'referrer-policy': 'no-referrer', location: PAINEL, ...(ok ? { 'set-cookie': `was_porta=${k}; Path=/; Max-Age=1209600; HttpOnly; Secure; SameSite=Lax` } : {}) } });
     }
-    if (p === VISTO) {
+    if (p === VISTO || p === TEMPO) {
       if (req.method !== 'POST') return new Response(null, { status: 405, headers: { ...SEGURO, allow: 'POST' } });
       if (!daqui(req, url)) return new Response(null, { status: 403, headers: SEGURO });
-      await contaVisto(req, url, env, ctx); return new Response(null, { status: 204, headers: SEGURO }); // só lê o aviso; não espera o cofre
+      await (p === VISTO ? contaVisto : contaTempo)(req, url, env, ctx); return new Response(null, { status: 204, headers: SEGURO }); // só lê o aviso; não espera o cofre
     }
     if (!env.CONTAS) return p === INSCRITO ? new Response(null, { status: 204 }) : js({ erro: 'contagem desligada' }, 503);
     const pede = (rota, corpo) => cofre(env).fetch('https://cofre/' + rota, { method: 'POST', body: JSON.stringify(corpo || {}) });
