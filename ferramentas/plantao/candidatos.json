@@ -1,7 +1,7 @@
 {
- "gerado": "2027-01-01T12:51+00:00",
+ "gerado": "2027-01-01T16:51+00:00",
  "status": {
-  "sd-sci": "ok 29 de 60",
+  "sd-sci": "ok 28 de 60",
   "sd-env": "ok 22 de 60",
   "conv": "ok 2 de 25",
   "mongabay": "ok 22 de 32",
@@ -10,16 +10,40 @@
   "deeperblue": "ok 13 de 30",
   "divemag": "ok 10 de 10",
   "scubadiving": "ok 0 de 10",
-  "nasa-news": "ok 9 de 10",
+  "nasa-news": "falhou: RuntimeError('sem resposta: https://www.nasa.gov/news-release/feed/')",
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
-  "nasa-iotd": "ok 7 de 60",
+  "nasa-iotd": "falhou: RuntimeError('sem resposta: https://www.nasa.gov/feeds/iotd-feed/')",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 2 de 15",
-  "explorersweb": "ok 21 de 63",
-  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
+  "explorersweb": "ok 20 de 63",
+  "gripped": "ok 10 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "4f8a60e641",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Why the world’s best coffee could taste worse in the future",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm",
+   "data": "2027-01-01T14:09:49+00:00",
+   "desc": "Climate change could make coffee less flavorful, with rising nighttime temperatures and drought stress threatening the quality and market value of specialty beans. However, certain Ethiopian coffee varieties appear surprisingly resilient, offering hope for growers and coffee lovers alike.",
+   "img": ""
+  },
+  {
+   "id": "67a1fd49f8",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "CERN may have just uncovered the hidden structure of empty space",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+   "data": "2027-01-01T13:46:05+00:00",
+   "desc": "Scientists at CERN’s Large Hadron Collider may have uncovered the first evidence of a mysterious phenomenon predicted by physicists nearly 50 years ago. Researchers analyzing proton collisions discovered an unexpected surplus of events in which particles scattered remarkably evenly in all directions, a potential signature of elusive processes known as QCD instantons. If confirmed, the discovery would demonstrate that",
+   "img": ""
+  },
   {
    "id": "319b595261",
    "feed": "explorersweb",
@@ -342,18 +366,6 @@
    "link": "https://news.mongabay.com/short-article/2026/12/officially-declared-extinct-in-2026-a-look-back-at-some-of-the-species-we-lost/",
    "data": "2026-12-31T07:46:24+00:00",
    "desc": "Across the world, species are disappearing. Some may have been long gone. However, it takes decades of surveys and detailed assessments before researchers can officially label a species “extinct” on the IUCN Red List, considered the global authority on species’ conservation status. Below are some species formally categorized as extinct following assessments in 2026. Javan […]",
-   "img": ""
-  },
-  {
-   "id": "5560c6d9f9",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Explosive cosmic winds could solve one of James Webb’s biggest mysteries",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261214215238.htm",
-   "data": "2026-12-31T07:19:32+00:00",
-   "desc": "Powerful ultraviolet radiation from young stars may explain why the James Webb Space Telescope has discovered so many unexpectedly bright galaxies in the early universe. The radiation generates explosive winds that sweep away obscuring gas and dust, revealing stars that would otherwise be hidden from view.",
    "img": ""
   },
   {
@@ -1053,18 +1065,6 @@
    "img": ""
   },
   {
-   "id": "023c9c00d3",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "James Webb spots a monster black hole from the dawn of time",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
-   "data": "2026-12-26T10:08:27+00:00",
-   "desc": "Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hundreds of millions of times heavier than the Sun. Its enormous size suggests that early black holes may have grown at astonishing speeds or started life much larger than expected.",
-   "img": ""
-  },
-  {
    "id": "861bf1f32e",
    "feed": "explorersweb",
    "fonte": "ExplorersWeb",
@@ -1626,30 +1626,6 @@
    "link": "https://www.deeperblue.com/documentary-reveals-waste-in-utilas-mangroves/",
    "data": "2026-12-21T18:00:00+00:00",
    "desc": "\"A Dot in the Ocean,\" a new documentary filmed on Utila, Honduras, reveals the waste hidden in the island's mangroves, a side of Utila few divers ever see.",
-   "img": ""
-  },
-  {
-   "id": "98fc9243c5",
-   "feed": "explorersweb",
-   "fonte": "ExplorersWeb",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Kobusch Starts Everest Solo Climb, But the Odds Are Against Him",
-   "link": "https://explorersweb.com/kobusch-starts-everest-solo-climb-but-the-odds-are-against-him/",
-   "data": "2026-12-21T16:39:52+00:00",
-   "desc": "The German climber is on his fourth attempt to climb Everest solo in winter via the difficult West Ridge, but his acclimatization has not gone well.",
-   "img": ""
-  },
-  {
-   "id": "53219799b9",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
-   "data": "2026-12-21T13:00:53+00:00",
-   "desc": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technologies.",
    "img": ""
   },
   {
