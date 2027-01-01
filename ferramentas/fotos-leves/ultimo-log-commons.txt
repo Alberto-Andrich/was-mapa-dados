@@ -1,28 +1,10 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 4389 erros: 0
-lista: 2407; faltam: 22
-ok 037_Giant_anteater_in_Encontro_das__guas_State_Park_Photo_by-cea0cd72 (1920, 1280)
-ok Amazonas_BR-319b-97a59829 (1920, 1440)
-ok Amaz_nia_e_o_Rio_Madeira-95f6efda (1920, 1275)
-ok Araras_na_margem_do_rio_Madeira-4d8d36ad (1920, 1280)
-ok BR-319_The_road_ahead-5f3bea87 (1920, 1440)
-ok Cercomacra_carbonaria_Rio_Branco_Antbird__male___Caracara___-e8f80c0c (1920, 1469)
-ok Cigarra_do_campo_-_Neothraupis_fasciata__43772588294_-46c23bad (1920, 1214)
+novas: 0 prontas: 4409 erros: 0
+lista: 2409; faltam: 4
+ok De_olho_na_biodiversidade_-9ba26cb4 (1920, 1276)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Guianian_Cock-of-the-rock__Rupicola_rupicola___39597040121_-8793201f (1920, 1222)
-ok Leptophis_ahaetulla__2_-edae56a8 (1920, 1275)
-ok Madeira_Rainforest_river_-_panoramio-fd96d453 (1920, 1081)
+ok Hypocnemis_rondoni_-_Manicore_warbling-antbird__cropped_-e1e36ae5 (1735, 1151)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Parque_Nacional_do_Viru__por_Rodrigo_Tetsuo_Argenton__047_-9fe2487c (1920, 1280)
-ok Parque_Nacional_dos_Campos_Amaz_nicos_-_Mariane_B_S_Novelli_-77cac657 (1920, 1280)
-ok Pauxi_tuberosa-c1ab2e75 (1920, 1080)
-ok Perfil_da_Harpia-11866114 (1920, 1187)
-ok Plica_plica_heads-810cf30d (1920, 1276)
-ok Rio_Branco_Caracarai-a502b8 (1920, 1080)
-ok Rio_madeira_emtre_humaita_e_borba_-_panoramio__1_-bf76287f (1920, 1081)
-ok Rio_madeira_emtre_humaita_e_borba_-_panoramio-9f287010 (1920, 1081)
-ok Rio_purus_-_panoramio-415af509 (1920, 1440)
-ok White-eared_Puffbird_-_Flickr_-_GregTheBusker-71ec8a23 (1920, 1280)
-novas: 20 prontas: 4409 erros: 2
+novas: 2 prontas: 4411 erros: 2
