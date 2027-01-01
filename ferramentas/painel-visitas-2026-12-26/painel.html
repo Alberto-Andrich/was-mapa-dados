@@ -130,7 +130,7 @@ var ABRE=Date.UTC(2026,11,31,23,59),DIA_ABRE='2026-12-31',DIA_CIDADE='2026-12-27
 function f(n){return nf.format(n||0)}
 function fala(n,um,varios){return f(n)+' '+(n===1?um:varios)}
 function el(t,c,x){var e=D.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
-function sv(t,a){var e=D.createElementNS('http://www.w3.org/2000/svg',t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function sv(t,a){var e=D.createElementNS('http://www.w3.org/2000/svg',t);for(var k in a)if(k==='style')e.style.cssText=a[k];else e.setAttribute(k,a[k]);return e} // style escrito como atributo é barrado pela política de segurança do painel
 function hora(t){return new Date(t).toLocaleTimeString('pt-BR',{timeZone:BR,hour:'2-digit',minute:'2-digit'}).replace(':','h')}
 function dm(d){return d.slice(8)+'/'+d.slice(5,7)}
 function soma(d,n){return new Date(Date.parse(d+'T12:00:00Z')+n*864e5).toISOString().slice(0,10)}
