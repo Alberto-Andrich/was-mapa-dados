@@ -1,0 +1,34 @@
+{
+ "anesia-pinheiro-machado": {
+  "categoria aviacao (cat-N nova)": {
+   "f": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/anesia-pinheiro-machado-cartao-800.webp",
+   "L": {
+    "pt": {
+     "a": "Fotografia antiga em preto e branco de uma mulher de suéter claro ao lado de um simulador de voo, olhando para um piloto de fones de ouvido, visto de costas",
+     "cr": "Anésia Pinheiro Machado junto a um simulador de voo, nos Estados Unidos. O arquivo data a foto de cerca de 1948; ela estudou na escola da Pan American em 1943. Smithsonian Institution Archives, sem restrições de direitos autorais conhecidas, via Wikimedia Commons. Recorte da WAS."
+    },
+    "en": {
+     "a": "Old black-and-white photograph of a woman in a light sweater beside a flight simulator, looking at a pilot in headphones, seen from behind",
+     "cr": "Anésia Pinheiro Machado beside a flight simulator, in the United States. The archive dates the photo to around 1948; she studied at Pan American’s school in 1943. Smithsonian Institution Archives, no known copyright restrictions, via Wikimedia Commons. Cropped by WAS."
+    },
+    "es": {
+     "a": "Fotografía antigua en blanco y negro de una mujer de suéter claro junto a un simulador de vuelo, mirando a un piloto con auriculares, visto de espaldas",
+     "cr": "Anésia Pinheiro Machado junto a un simulador de vuelo, en Estados Unidos. El archivo fecha la foto hacia 1948; ella estudió en la escuela de Pan American en 1943. Smithsonian Institution Archives, sin restricciones de derechos de autor conocidas, vía Wikimedia Commons. Recorte de la WAS."
+    },
+    "fr": {
+     "a": "Photographie ancienne en noir et blanc d’une femme en pull clair près d’un simulateur de vol, regardant un pilote à écouteurs, vu de dos",
+     "cr": "Anésia Pinheiro Machado près d’un simulateur de vol, aux États-Unis. Les archives datent la photo d’environ 1948 ; elle étudia à l’école de la Pan American en 1943. Smithsonian Institution Archives, sans restriction de droits d’auteur connue, via Wikimedia Commons. Recadrage de la WAS."
+    }
+   }
+  },
+  "mapa-aventura exploradores-N": {
+   "f": "leves-h/anesia-pinheiro-machado-cartao-800.webp",
+   "fc": {
+    "pt": "Smithsonian Institution Archives, sem restrições de direitos autorais conhecidas, via Wikimedia Commons. Recorte da WAS.",
+    "en": "Smithsonian Institution Archives, no known copyright restrictions, via Wikimedia Commons. Cropped by WAS.",
+    "es": "Smithsonian Institution Archives, sin restricciones de derechos de autor conocidas, vía Wikimedia Commons. Recorte de la WAS.",
+    "fr": "Smithsonian Institution Archives, sans restriction de droits d’auteur connue, via Wikimedia Commons. Recadrage de la WAS."
+   }
+  }
+ }
+}
