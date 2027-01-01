@@ -1,8 +1,25 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 3947 erros: 0
-lista: 2057; faltam: 2
+novas: 0 prontas: 3997 erros: 0
+lista: 2074; faltam: 19
+ok A_lemon_shark_rests_on_the_bottom_as_a_remora_gives_him_a_te-31ed941e (1920, 1275)
+ok Basra_Shatt-Al-Arab-ef21185e (1920, 1440)
+ok Ba_a_e_ilha_de_Arguim__Maurit_nia__Leipzig__1748__vol__II__n-3b9c525d (1920, 1783)
+ok Corp2767_-_Flickr_-_NOAA_Photo_Library-17b25e37 (1768, 1192)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
+ok Erdene_Zuu_Monastery_08-59a77922 (1920, 1280)
+ok ISS059-E-113878_-_View_of_Iran_and_Iraq__Shatt_al-Arab__Basr-e1eb99b5 (1920, 1810)
+ok Karura_Forest__Nairobi__53550853911_-b5ad8d42 (1920, 1280)
+ok Mar-morros-e34c515b (1920, 1280)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-novas: 0 prontas: 3947 erros: 2
+ok Otto_H__Oren__Eugenie_Clark__Adam_Ben-Tuvia__1962-3c47344c (1920, 1124)
+ok Pirogue_au_delta_du_Saloum_08-53c65de6 (1920, 1440)
+ok Portr_tfotografie_Otto_Lilienthal-67db893b (1920, 2529)
+ok Simla_Office_in_Pune-a128a2da (1895, 1935)
+ok Sophia_Hinerangi-5579f99c (1603, 2048)
+ok Sophie_Hinerangi_at_Pink_And_White_Terraces_1885-f1b7245c (1920, 1247)
+ok S_o_Luiz_do_Paraitinga-3d73ec09 (1920, 1280)
+ok Wangari_Maathai_no_Brasil-38e88073 (1772, 2544)
+ok William_of_Rubruck_Corpus_Christi_MS_066A_fol_67r_detail-6981a56f (1920, 1355)
+novas: 17 prontas: 4014 erros: 2
