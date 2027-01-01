@@ -304,7 +304,7 @@ const RETRATO_FUNDO = { element(e) { poeRetrato(e, 'style', '-960.webp'); } }, R
 
 // 31/12/2026, pedido do jurídico: formulários do Webflow desligados na abertura. O formulário continua no código, escondido (os scripts da página o procuram), e no lugar aparece o e-mail da WAS. Religar: SEM_FORM = false.
 const SEM_FORM = true, FORM_EMAIL = 'contact@worldadventuresociety.org';
-const NEWSLETTER = /^(?:\/(?:en|es|fr))?\/contact\/mailing-list\/?$/, INSCRICAO = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/newsletter/inscricao-1.0.0.js';
+const NEWSLETTER = /^(?:\/(?:en|es|fr))?\/contact\/mailing-list\/?$/, INSCRICAO = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/newsletter/inscricao-1.0.1.js';
 const FORM_TXT = {
   pt: ['Este formulário ainda não está aberto', 'Enquanto isso, escreva para a WAS:'],
   en: ['This form is not open yet', 'In the meantime, write to WAS:'],
