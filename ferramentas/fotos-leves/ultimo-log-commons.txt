@@ -1,28 +1,28 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 4129 erros: 0
-lista: 2153; faltam: 22
-ok 2025-05-01_Great_Sand_Dunes_National_Park_Rain_-_114-b6513dd8 (1920, 1280)
-ok 2026_White_Sands_National_Park_Dunes_Clouds_and_Sun-e8bedfa2 (1920, 1440)
-ok Big_Bend_Chihuahuan_Desert-ea46eb95 (1920, 1280)
-ok Big_Bend_South_Rim-116e5c4b (1920, 1440)
-ok Blue_Mesa_Painted_Desert-de4132bf (1920, 1280)
-ok Burned_trees_under_the_snow_in_Lassen_Volcanic_National_Park-11677d66 (1920, 1248)
+novas: 0 prontas: 4149 erros: 0
+lista: 2173; faltam: 22
+ok Conhecendo_a_Serra-_Andorinha_1__8073696101_-87f25113 (1920, 1272)
+ok Corredeiras_no_Parque_Nacional_do_Ja__-_Amaz_nia_-_Brasil-e42450fa (1920, 1280)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Dunes_-_Great_Sand_Dunes_National_Park-e4639870 (1920, 1280)
-ok Lassen_Volcanic_National_Park_-_HCP_-_October_10__2022_-_01_-83f9d04a (1920, 1242)
-ok Lassen_Volcanic_National_Park__Bumpass_Hell__CA_9-2006__7027-a2cf2bcf (1920, 1440)
+ok Floresta_Alagada_II-3c65f76d (1920, 1280)
+ok Fresta_de_luz_em_caverna-a6b66a87 (1920, 1280)
+ok Imensid_o_-_Rio_Paran__-_Porto_Camargo_-_Paran_-3f5778d0 (1920, 1276)
+ok Lagoa_Saraiva_localizada_no_Parque_Nacional_de_Ilha_Grande-98669a8b (1920, 1440)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Milky_Way_over_dunes_in_Great_Sand_Dunes_National_Park__Colo-dc320415 (1920, 1440)
-ok Night_Sky_Over_Chisos_Mountains__de3b5b2d-7015-4ca5-871b-4da-40469bff (1920, 1280)
-ok Painted_Desert_Inn_2024-5475fd96 (1920, 1113)
-ok Painted_Desert_badlands_Tawa_Point-41267898 (1920, 1275)
-ok Sand_dune_at_Great_Sand_Dunes_National_Park__Colorado__US-2da247ed (1920, 1280)
-ok Santa_Elena_-_05-3bce7fab (1920, 1081)
-ok Three_Petrified_Logs_in_a_Field-91a01580 (1920, 1280)
-ok USA_-_New_Mexico_-_White_Sands_National_Park_-_Playa-def9188a (1920, 960)
-ok View_of_Lassen_Peak_from_the_crater_of_Cinder_Cone__Lassen_V-e505f32f (1920, 1277)
-ok White_Sands_National_Park__New_Mexico__USA_5-2024_36-c5e9b95b (1920, 1280)
-ok White_Sands_National_Park__New_Mexico__USA8-c33b377a (1920, 1280)
-novas: 20 prontas: 4149 erros: 2
+ok Pared_o_das_Araras_1_-_Rio_Paran__-_Porto_Camargo_-_Paran_-991dd469 (1920, 1276)
+ok Parque_Nacional_Saint-Hilaire_Mario_das_Chagas_Lima_03-1fb98aa7 (1920, 1080)
+ok Parque_Nacional_Saint-Hilaire_Mario_das_Chagas_Lima_06-1faab422 (1920, 1280)
+ok Parque_Nacional_da_Serra_das_Confus_es_Jos__Garcia_J_nior__0-cc9c094d (1920, 1280)
+ok Parque_Nacional_de_Ilha_Grande_Erick_Caldas_Xavier__04_-c30de851 (1920, 1080)
+ok Pau_Brasil_flor_com_abelha-8f395a40 (1920, 1280)
+ok Paubrasilia_echinata_-_Jardim_Bot_nico_de_S_o_Paulo_-_DSC_02-25521ae7 (1920, 1277)
+ok Praia_Parna_Ja_-911c3a80 (1920, 1440)
+ok Procnias_nudicollis___araponga___floresta-b64c4a43 (1920, 1079)
+ok Rio_Espelho-5ce23bb5 (1920, 1280)
+ok Sapo_de_folhi_o_-_Pristimantis_vinhai-5dc20a7c (1920, 1275)
+ok Serra_das_Confus_es-_Mirante_Janela_do_Sert_o__8089854597_-cf9f6efc (1920, 1272)
+ok Torre_da_Prata-f137d8db (1920, 823)
+ok Tririba-grande-b8c18497 (1920, 1280)
+novas: 20 prontas: 4169 erros: 2
