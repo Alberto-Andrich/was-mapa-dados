@@ -1,9 +1,9 @@
-fotos por guia: {'3 ou mais': 383, '1 ou 2': 169}
-publicados 552 | no mapa 552 | fora do mapa 0
+fotos por guia: {'3 ou mais': 393, '1 ou 2': 169}
+publicados 562 | no mapa 562 | fora do mapa 0
 alerta 2 (não viaje): 53 | alerta 1 (cautela): 9
-{'sem foto com crédito': 0, 'no mar, perto da costa': 77, 'a menos de 25 km da fronteira': 12}
+{'sem foto com crédito': 0, 'no mar, perto da costa': 78, 'a menos de 25 km da fronteira': 12}
 sem categoria: burkina-faso, cameroon, central-african-republic, chad, ganvie, inle-lake, kola-superdeep-borehole, la-corbiere-jersey, lake-titicaca, libya, mali, niger, nigeria, rovaniemi-finnish-lapland, somalia, south-sudan, sudan, western-sahara
-fichas do mapa: 539 | com guia: 211 | áreas protegidas com guia: 185
+fichas do mapa: 539 | com guia: 211 | áreas protegidas com guia: 195
 fora do mapa:
 atenção:
   atenção cameroon: ponto do Google e centro do mini mapa a 526 km
