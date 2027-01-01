@@ -1,27 +1,32 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 4274 erros: 0
-lista: 2296; faltam: 21
-ok 01-Parque_Nacional_das_Sempre_Vivas-MG-_Foto_de_Carolina_de_-a250ed51 (1920, 1280)
-ok Cachoeira_de_Santo_Ant_nio_-_Raposos-b8ff8dbf (1920, 1280)
-ok Cachoeira_do_Capivari_-_Parque_Nacional_da_Serra_do_Gandarel-89d78e04 (1920, 1280)
-ok Campo_de_chuveirinho__Actinocephalus_bongardii__A_St_-Hil___-b58452a8 (1920, 1280)
+novas: 0 prontas: 4295 erros: 0
+lista: 2320; faltam: 26
+ok 2012_07_22_Great_Kobuk_Sand_Dunes-31935bc (1920, 1278)
+ok A_Perfect_Fall_Day_in_the_Wild__8517269996_-e2c27ee9 (1920, 1440)
+ok A_distant_view_of_the_Arrigetch_Peaks__50324991481_-271edf20 (1920, 1282)
+ok Brown_bear__Crescent_lake__55658351114_-12e62669 (1920, 1280)
+ok Courthouse_Dome__St__Louis-d432a758 (1920, 1277)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Entre_serras_e_flores-99052001 (1920, 868)
-ok Esta__o_Ecol_gica_do_Jari_Bruno_Martins_01-f305a424 (1920, 1082)
-ok GAIVOTAS-d446f6e6 (1920, 1440)
+ok Dune_Succession_Trail_at_West_Beach__Indiana_Dunes_National_-f3584fc0 (1920, 1280)
+ok Gates_of_the_Arctic_National_Park___Preserve__29398124834_-96f05edc (1920, 1281)
+ok Gates_of_the_Arctic-Taken_by_NPS-Nina_Chambers__27562565200_-a6877e48 (1920, 1440)
+ok Gateway_Arch__St__Louis__Missouri-fae7e096 (1920, 1440)
+ok Great_Marsh_near_Beverly_Shores_Indiana_Dunes_Natl_Park-b866907f (1920, 1440)
+ok Gulpha_Gorge_Trail_Hot_Springs_NP_2023-2924e527 (1920, 1280)
+ok Hot_Springs_NP_Hot_Spring-8b9c7f7b (1920, 1440)
+ok Kobuk_River__8029774281_-83b9f379 (1920, 1278)
+ok Lake_Clark_National_Park_and_Preserve_-_32852214567-13c89680 (1920, 1280)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Nascente-3ea41193 (1920, 1440)
-ok Navio_Altair_-_Praia_do_Casino-60c3b221 (1920, 1277)
-ok Oyapock_maripa_falls_tree-5b0475d (1920, 1440)
-ok PARNA_Montanhas_do_Tumucumaque-Rodrigo_Argenton_001_-128924f2 (1920, 960)
-ok Parque_Nacional_da_Serra_do_Gandarela_-_Robson_de_Oliveira_--337f9581 (1920, 1280)
-ok Parque_Nacional_da_Serra_do_Itaja__-_Willian_Klaumann__01_-1daa858b (1920, 1440)
-ok Praia_do_Hermenegildo-96b06803 (1920, 1440)
-ok Rio_Jari-c625436d (1624, 1218)
-ok Serra_do_Gandarela-c1d9f79d (1920, 932)
-ok Thalassarche_chlororhynchos_-_Yellow-nosed_albatross-8eee4684 (1920, 1484)
-ok Topo_do_Spitzkopf-41b3ad6f (1920, 1440)
-ok Vista_dos_Campos_Rupestres_no_Parque_Nacional_das_Sempre-Viv-130f6e34 (1920, 1280)
-novas: 19 prontas: 4293 erros: 2
+ok Maurice_Bathhouse_Hot_Springs_NP_2023-3a8dc6ba (1920, 1280)
+ok Mount_Baldy_Moving_Inland-65d86b62 (1920, 1280)
+ok Mount_Baldy_at_Indiana_Dunes_National_Park-ea279047 (1920, 1280)
+ok Old_Saint_Louis_Courthouse_-_Saint_Louis__Missouri_-_March_3-cdb23840 (1920, 1440)
+ok On_the_shoreline_of_Upper_Tazimina__107fdb62-d8cc-4b7f-911e--550796df (1920, 1281)
+ok Peaks_in_the_Arrigetch_Valley__50324418453_-a01a9e5b (1920, 1282)
+ok Redoubt_pre-eruption_2009-8e9b8506 (1920, 1272)
+ok St_Louis_night_expblend-1ec652f2 (1920, 1235)
+ok Swimming_the_Kobuk__8510280141_-a17d38e6 (1920, 1296)
+ok View3_Hot_Springs_NP_Mountain_Tower_2023-a2378874 (1920, 1080)
+novas: 24 prontas: 4319 erros: 2
