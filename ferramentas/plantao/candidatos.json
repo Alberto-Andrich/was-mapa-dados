@@ -1,16 +1,16 @@
 {
- "gerado": "2026-12-31T23:48+00:00",
+ "gerado": "2027-01-01T07:24+00:00",
  "status": {
-  "sd-sci": "ok 33 de 60",
+  "sd-sci": "ok 32 de 60",
   "sd-env": "ok 24 de 60",
   "conv": "ok 2 de 25",
-  "mongabay": "ok 23 de 32",
+  "mongabay": "ok 22 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 14 de 30",
+  "deeperblue": "ok 13 de 30",
   "divemag": "ok 10 de 10",
   "scubadiving": "ok 0 de 10",
-  "nasa-news": "ok 10 de 10",
+  "nasa-news": "ok 9 de 10",
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
   "nasa-iotd": "ok 7 de 60",
   "nasa-apod": "ok 11 de 30",
@@ -20,6 +20,90 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "d1ccc45120",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "From tulips to giant water lilies: four stories of threatened plants from 2026",
+   "link": "https://news.mongabay.com/short-article/2027/01/from-tulips-to-giant-water-lilies-four-stories-of-threatened-plants-from-2026/",
+   "data": "2027-01-01T06:41:31+00:00",
+   "desc": "Plants produce the oxygen we breathe. They are the base of our food chains. Many of them are also threatened and disappearing rapidly. In 2026, Mongabay reported on several such imperiled plants globally, and what people are doing to help them. Tracing the origins of tulips All tulips growing in gardens and local parks today […]",
+   "img": ""
+  },
+  {
+   "id": "4f8b5d6adb",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "‘What are we supposed to live on?’ Residents of Chilean town react to rare-earth mining plans",
+   "link": "https://news.mongabay.com/short-article/2027/01/what-are-we-supposed-to-live-on-residents-of-chilean-town-react-to-rare-earth-mining-plans/",
+   "data": "2027-01-01T05:28:17+00:00",
+   "desc": "A growing rush to mine rare earths in southern Chile gained renewed momentum after a March 2026 deal between the United States and right-wing Chilean President José Antonio Kast. The joint declaration aims to identify “actions that promote the resilience and security of critical mineral supply chains.” But the mining push has put locals from […]",
+   "img": ""
+  },
+  {
+   "id": "7571a7caf4",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+   "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+   "data": "2027-01-01T05:05:00+00:00",
+   "desc": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated An […]",
+   "img": ""
+  },
+  {
+   "id": "2400d4d93c",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "2027 and Still Counting",
+   "link": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+   "data": "2027-01-01T05:00:00+00:00",
+   "desc": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+   "img": ""
+  },
+  {
+   "id": "f5b28c9c02",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Study cites ‘deeply concerning’ shift from subsistence to commercial wildlife hunting in Laos",
+   "link": "https://news.mongabay.com/2027/01/study-cites-deeply-concerning-shift-from-subsistence-to-commercial-wildlife-hunting-in-laos/",
+   "data": "2027-01-01T03:03:51+00:00",
+   "desc": "Little is known about hunting in Laos, even as data suggest many species are in decline across the country. In an effort to fill this gap, a recent survey of wildlife hunting in three rural provinces has shed light on levels of poaching — and drawn concern from experts. In addition to finding that more […]",
+   "img": ""
+  },
+  {
+   "id": "ecfaca5d3e",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "In the Comoros, reforestation takes root when farmers pick the trees",
+   "link": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
+   "data": "2027-01-01T01:56:32+00:00",
+   "desc": "On the steep slopes above Ngandzale, a village on the island of Anjouan in the Comoros, heavy rains used to carry away Ahmed Attoumane’s soil. Now tree roots hold it in place. “I gained more land because erosion had been carrying the soil away,” Attoumane told Mongabay in a voice message. “Now I have an […]",
+   "img": ""
+  },
+  {
+   "id": "93e41e2df0",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Mongabay’s most-read Australia stories of 2026",
+   "link": "https://news.mongabay.com/2027/01/mongabays-most-read-australia-stories-of-2026/",
+   "data": "2027-01-01T00:30:06+00:00",
+   "desc": "Australia has long been on Mongabay’s radar. In early 2026, we expanded our coverage of the country, focusing on Australia’s unique wildlife, ecosystems and the threats they face, as well as highlighting conservation efforts led by First Nations peoples, scientists, civil society, and government. With more than 80 stories over the past year, we explored […]",
+   "img": ""
+  },
   {
    "id": "57d5a13fe8",
    "feed": "gripped",
@@ -441,18 +525,6 @@
    "img": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg"
   },
   {
-   "id": "a1e43c3423",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Snowy Chicago",
-   "link": "https://www.nasa.gov/image-article/snowy-chicago/",
-   "data": "2026-12-30T16:33:12+00:00",
-   "desc": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. […]",
-   "img": ""
-  },
-  {
    "id": "ca3ad27f19",
    "feed": "sd-sci",
    "fonte": "ScienceDaily",
@@ -598,38 +670,14 @@
   },
   {
    "id": "434efb255f",
-   "feed": "nasa-news",
-   "fonte": "NASA",
+   "feed": "nasa-apod",
+   "fonte": "NASA APOD",
    "cat": "espaco",
    "lic": "pd",
-   "titulo": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+   "titulo": "Geminids Above the Road to a New Year",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
    "data": "2026-12-30T05:05:00+00:00",
-   "desc": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the […]",
-   "img": ""
-  },
-  {
-   "id": "f50d4f962d",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Counting Down to 2027: Two",
-   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
-   "data": "2026-12-30T05:00:00+00:00",
-   "desc": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
-   "img": ""
-  },
-  {
-   "id": "bdb4015a0b",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "EU antideforestation law goes into effect — finally",
-   "link": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally/",
-   "data": "2026-12-30T04:12:21+00:00",
-   "desc": "The European Union’s antideforestation law went into effect for large and medium-sized companies on Dec. 30. The law was delayed for two consecutive years and has been watered down from its original version, including a delay for small companies until June 2027. However, experts say the law’s positive effects can already be seen. The European […]",
+   "desc": "Explanation: How does the Earth shower? Today's composite picture captures the Geminids Meteor Shower streaking across the southern China sky over 40 minutes on December 15th, 2026. As Earth orbits the Sun, it passes through the dust and rock left behind by comets and asteroids . For the Geminids, the parent body is asteroid 3200 Phaethon . Each grain slams into Earth’s atmosphere at tens of kilometers per second, or",
    "img": ""
   },
   {
@@ -645,18 +693,6 @@
    "img": ""
   },
   {
-   "id": "46b3f6ab00",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Mine expansion threatens to drown out marine soundscape for whales in Canadian Arctic, WWF warns",
-   "link": "https://news.mongabay.com/2026/12/mine-expansion-threatens-to-drown-out-marine-soundscape-for-whales-in-canadian-arctic-wwf-warns/",
-   "data": "2026-12-30T01:01:23+00:00",
-   "desc": "For now, ice, whale song, and the curious clicks and buzzes of narwhals dominate the underwater soundscape of Foxe Basin and Hudson Strait, south of Baffin Island in the Canadian territory of Nunavut. But that could change if a mine expansion goes ahead, said Sam Davin, senior specialist in marine conservation and shipping at WWF-Canada, […]",
-   "img": ""
-  },
-  {
    "id": "31d1028681",
    "feed": "sd-sci",
    "fonte": "ScienceDaily",
@@ -666,54 +702,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
    "data": "2026-12-29T23:18:10+00:00",
    "desc": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
-   "img": ""
-  },
-  {
-   "id": "fd3ef88de4",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Mongabay’s most-read Southeast Asia stories of 2026",
-   "link": "https://news.mongabay.com/2026/12/mongabays-most-read-southeast-asia-stories-of-2026/",
-   "data": "2026-12-29T21:00:42+00:00",
-   "desc": "Community-led conservation dominated in Mongabay’s most-read stories from Southeast Asia in 2026, including Thai villagers turning a recovering herd of banteng, a rare wild cattle species, into an ecotourism livelihood; and volunteers in Singapore and Malaysia’s Penang state helping endangered langurs cross roads on rope and canopy bridges that reconnect fragmented forest patches. In Indonesia, […]",
-   "img": ""
-  },
-  {
-   "id": "6d406494d1",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "The EUDR is set to commence. Here’s what it will do.",
-   "link": "https://news.mongabay.com/podcast/2026/12/the-eudr-is-set-to-commence-heres-what-it-will-do/",
-   "data": "2026-12-29T17:55:17+00:00",
-   "desc": "After two years of delays, the highly anticipated European Union Deforestation Regulation will take effect on Dec. 30, 2026. The legislation is a “game changer” for forest protection, according to Fyfe Strachan, policy lead at the investigative nonprofit Earthsight. She joins the Mongabay Newscast this week to explain the positives of the new law and […]",
-   "img": ""
-  },
-  {
-   "id": "a86f393329",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "The Amazon in 2027: Rainforest dodges right-wing sweep, but El Niño and mining loom",
-   "link": "https://news.mongabay.com/2026/12/the-amazon-in-2027-rainforest-dodges-right-wing-sweep-but-el-nino-and-mining-loom/",
-   "data": "2026-12-29T17:25:59+00:00",
-   "desc": "Record deforestation drops collide with a rightward regional shift, toxic rivers and a brewing super El Niño.",
-   "img": ""
-  },
-  {
-   "id": "61a932a5bb",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "As Argentina deepens Paraná waterway, fishers fear losing their livelihoods",
-   "link": "https://news.mongabay.com/2026/12/as-argentina-deepens-parana-waterway-fishers-fear-losing-their-livelihoods/",
-   "data": "2026-12-29T16:44:17+00:00",
-   "desc": "ROSARIO, Argentina — Estela Córdoba is 56 years old and the matriarch of a family that has made its living from artisanal fishing for generations, catching local freshwater species like sábalo, dorado, and boga. Her family is one of 105 that have lived for decades in La Florida, also known as the Fishermen’s Neighborhood, along […]",
    "img": ""
   },
   {
@@ -1698,42 +1686,6 @@
    "link": "https://explorersweb.com/top-10-expeditions-of-2026-10-new-route-on-perus-hardest-peak/",
    "data": "2026-12-21T08:00:57+00:00",
    "desc": "A small team set a new route on Chacraraju West, a peak so notorious that one climber said it would take \"siege or suicide, or perhaps both,\" to summit it.",
-   "img": ""
-  },
-  {
-   "id": "42e4a60c42",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "PSS Launches Updated MyPSS App",
-   "link": "https://www.deeperblue.com/pss-launches-updated-mypss-app/",
-   "data": "2026-12-21T06:00:00+00:00",
-   "desc": "Professional Scuba Schools Worldwide (PSS) has announced the launch of the latest version of its MyPSS App for instructors, dive centers and recreational divers.",
-   "img": ""
-  },
-  {
-   "id": "ac9e7a3356",
-   "feed": "nasa-apod",
-   "fonte": "NASA APOD",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "NGC 1365: The Great Barred Spiral Galaxy",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
-   "data": "2026-12-21T05:05:00+00:00",
-   "desc": "Explanation: Have you heard of island universes ? They are called galaxies now. The featured image shows foreground stars in the Milky Way, and galaxy NGC 1365 , called the Great Barred Spiral Galaxy, like an island surrounded by emptier space where the stars are scattered thinly . However, it is not completely isolated, as it is part of the Fornax Cluster of Galaxies . The central bar is easily visible (compare it w",
-   "img": ""
-  },
-  {
-   "id": "77f6f16cf7",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Scientists discover a better way to make materials glow in the dark",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
-   "data": "2026-12-21T04:01:18+00:00",
-   "desc": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.",
    "img": ""
   },
   {
