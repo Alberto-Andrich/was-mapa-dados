@@ -1,28 +1,27 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 4254 erros: 0
-lista: 2277; faltam: 22
-ok Biscayne_National_Park_H-alicia_wreck-1d2eb4a (1720, 1167)
-ok Biscayne_National_Park_H-mangrove_shoreline-53e83ab (1720, 1174)
-ok Biscayne_underwater_NPS1-162123df (1920, 1285)
-ok Boca_Chita_Miami_skyline_NPS1-6ebece7c (1920, 1280)
-ok Diablo_Lake_from_Overlook_02-cef461a5 (1920, 1280)
+novas: 0 prontas: 4274 erros: 0
+lista: 2296; faltam: 21
+ok 01-Parque_Nacional_das_Sempre_Vivas-MG-_Foto_de_Carolina_de_-a250ed51 (1920, 1280)
+ok Cachoeira_de_Santo_Ant_nio_-_Raposos-b8ff8dbf (1920, 1280)
+ok Cachoeira_do_Capivari_-_Parque_Nacional_da_Serra_do_Gandarel-89d78e04 (1920, 1280)
+ok Campo_de_chuveirinho__Actinocephalus_bongardii__A_St_-Hil___-b58452a8 (1920, 1280)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Gfp-minnesota-voyaguers-national-park-beaver-pond-overlook-e076018 (1920, 1280)
-ok Gfp-minnesota-voyaguers-national-park-sunset-on-kabetogama-bce6cb4 (1920, 1280)
-ok Hubbard_Glacier__Alaska___27397276643_-cd06405a (1920, 1276)
-ok Isle_Royale_-_View_from_the_top_of_Mount_Franklin-99f69ecd (1920, 1425)
-ok Isle_Royale_National_Park_hiking_trail_-_Winding_through_the-d2c5c6ea (1920, 1280)
-ok Kabetogama_Lake__54789364174_-209f26bc (1920, 1280)
-ok Kabetogama_Lake__54789498670_-df91e5fb (1920, 1280)
-ok Kennecott_Mill_Town___Bonanza_Ridge-7e6431c4 (1920, 1280)
-ok Kennicott_and_Root_Glacier__Wrangell-St_Elias_National_Park_-f50acfa7 (1920, 1080)
-ok Lake_Superior_Shore_at_Isle_Royale_National_Park__4905165310-7fe0fa87 (1920, 1280)
+ok Entre_serras_e_flores-99052001 (1920, 868)
+ok Esta__o_Ecol_gica_do_Jari_Bruno_Martins_01-f305a424 (1920, 1082)
+ok GAIVOTAS-d446f6e6 (1920, 1440)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Marmot_Chilling-cdd8b1e3 (1920, 1280)
-ok Moose_swimming_in_the_Rock_Harbor_channel-7d0e9bcc (1920, 1275)
-ok Sahale_Arm_and_Cascade_Pass_at_North_Cascades_in_Washington_-d84e7ed0 (1920, 1080)
-ok Southern_Pickets_from_Trappers_Peak-4cf590c3 (1920, 1153)
-ok Stairway_Icefall__21622674061_-f4612c1a (1920, 1280)
-novas: 20 prontas: 4274 erros: 2
+ok Nascente-3ea41193 (1920, 1440)
+ok Navio_Altair_-_Praia_do_Casino-60c3b221 (1920, 1277)
+ok Oyapock_maripa_falls_tree-5b0475d (1920, 1440)
+ok PARNA_Montanhas_do_Tumucumaque-Rodrigo_Argenton_001_-128924f2 (1920, 960)
+ok Parque_Nacional_da_Serra_do_Gandarela_-_Robson_de_Oliveira_--337f9581 (1920, 1280)
+ok Parque_Nacional_da_Serra_do_Itaja__-_Willian_Klaumann__01_-1daa858b (1920, 1440)
+ok Praia_do_Hermenegildo-96b06803 (1920, 1440)
+ok Rio_Jari-c625436d (1624, 1218)
+ok Serra_do_Gandarela-c1d9f79d (1920, 932)
+ok Thalassarche_chlororhynchos_-_Yellow-nosed_albatross-8eee4684 (1920, 1484)
+ok Topo_do_Spitzkopf-41b3ad6f (1920, 1440)
+ok Vista_dos_Campos_Rupestres_no_Parque_Nacional_das_Sempre-Viv-130f6e34 (1920, 1280)
+novas: 19 prontas: 4293 erros: 2
