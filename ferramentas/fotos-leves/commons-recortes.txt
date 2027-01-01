@@ -190,3 +190,6 @@ Praia do Meio em Trindade vista de trilha de acesso.jpg | 0.345,0.08,0.99,0.56 |
 Left to right- Anesia Pinheiro Machado (1902-1999) and Pilot Dean E. Robinson (8492315930).jpg | 0.0536,0.3024,0.3060,0.6946 | anesia-pinheiro-machado-busto
 Left to right- Anesia Pinheiro Machado (1902-1999) and Pilot Dean E. Robinson (8492315930).jpg | 0.0155,0.2802,0.5576,0.7288 | anesia-pinheiro-machado-cartao
 Left to right- Anesia Pinheiro Machado (1904-1999) and Donald Dionne (8492316156).jpg | 0.0160,0.0250,0.9850,0.9750 | anesia-donald-dionne-pan-american
+Otto H. Oren, Eugenie Clark, Adam Ben-Tuvia, 1962.jpg | 0.5009,0.0887,0.7942,0.5895 | eugenie-clark-busto-alta
+Sophia Hinerangi.jpg | 0.1061,0.0576,0.8921,0.6729 | sophia-hinerangi-busto-alta
+Bernard Moitessier and William Rodarmor on Moitissier's boat Joshua in Tahiti in 1971.jpg | 0.14,0.02,0.455,0.6 | bernard-moitessier-busto-alta
