@@ -1,10 +1,10 @@
 {
- "at": "2027-01-01T09:57:17Z",
+ "at": "2027-01-01T11:14:19Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2027-01-01": 135,
+  "2027-01-01": 164,
   "2026-12-31": 17,
   "2026-12-30": 0,
   "2026-12-29": 32,
@@ -20,6 +20,238 @@
   "2026-12-19": 86
  },
  "itens": [
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Babu Chiri Sherpa",
+   "link": "https://was-mirror.webflow.io/explorers/babu-chiri-sherpa",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Darcy Ribeiro",
+   "link": "https://was-mirror.webflow.io/explorers/darcy-ribeiro",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Egéria",
+   "link": "https://was-mirror.webflow.io/explorers/egeria",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Hanão, o Navegador",
+   "link": "https://was-mirror.webflow.io/explorers/hanno-the-navigator",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Inge Lehmann",
+   "link": "https://was-mirror.webflow.io/explorers/inge-lehmann",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Jean Batten",
+   "link": "https://was-mirror.webflow.io/explorers/jean-batten",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "John Wesley Powell",
+   "link": "https://was-mirror.webflow.io/explorers/john-wesley-powell",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Maria Klenova",
+   "link": "https://was-mirror.webflow.io/explorers/maria-klenova",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Poon Lim",
+   "link": "https://was-mirror.webflow.io/explorers/poon-lim",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Vital Brazil",
+   "link": "https://was-mirror.webflow.io/explorers/vital-brazil",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Berta Ribeiro",
+   "link": "https://was-mirror.webflow.io/explorers/berta-ribeiro",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Cecilia Payne-Gaposchkin",
+   "link": "https://was-mirror.webflow.io/explorers/cecilia-payne",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Erik, o Vermelho",
+   "link": "https://was-mirror.webflow.io/explorers/erik-the-red",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Ermanno Stradelli",
+   "link": "https://was-mirror.webflow.io/explorers/ermanno-stradelli",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Graziela Maciel Barroso",
+   "link": "https://was-mirror.webflow.io/explorers/graziela-maciel-barroso",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Jean-François Champollion",
+   "link": "https://was-mirror.webflow.io/explorers/jean-francois-champollion",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Jeannette Piccard",
+   "link": "https://was-mirror.webflow.io/explorers/jeannette-piccard",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Kishen Singh",
+   "link": "https://was-mirror.webflow.io/explorers/kishen-singh",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Saman Kunan",
+   "link": "https://was-mirror.webflow.io/explorers/saman-kunan",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Al-Masudi",
+   "link": "https://was-mirror.webflow.io/explorers/al-masudi",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Ann Davison",
+   "link": "https://was-mirror.webflow.io/explorers/ann-davison",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "António de Andrade",
+   "link": "https://was-mirror.webflow.io/explorers/antonio-de-andrade",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Bento de Góis",
+   "link": "https://was-mirror.webflow.io/explorers/bento-de-gois",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Janaki Ammal",
+   "link": "https://was-mirror.webflow.io/explorers/janaki-ammal",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Katherine Johnson",
+   "link": "https://was-mirror.webflow.io/explorers/katherine-johnson",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Lotfia El Nadi",
+   "link": "https://was-mirror.webflow.io/explorers/lotfia-el-nadi",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Mabel Purefoy FitzGerald",
+   "link": "https://was-mirror.webflow.io/explorers/mabel-purefoy-fitzgerald",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Sheck Exley",
+   "link": "https://was-mirror.webflow.io/explorers/sheck-exley",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Edith Ronne e Lois Jones",
+   "link": "https://was-mirror.webflow.io/explorers/edith-ronne",
+   "publicado": false
+  },
   {
    "t": "2027-01-01T12:00-03:00",
    "hora": false,
@@ -106,238 +338,6 @@
    "secao": "Grandes exploradores",
    "titulo": "Ipiirvik",
    "link": "https://was-mirror.webflow.io/explorers/ipiirvik",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Jean de Léry",
-   "link": "https://was-mirror.webflow.io/explorers/jean-de-lery",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Johanna Döbereiner",
-   "link": "https://was-mirror.webflow.io/explorers/johanna-dobereiner",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "John Ross",
-   "link": "https://was-mirror.webflow.io/explorers/john-ross",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Matthew Flinders",
-   "link": "https://was-mirror.webflow.io/explorers/matthew-flinders",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Nawang Gombu",
-   "link": "https://was-mirror.webflow.io/explorers/nawang-gombu",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Alain Bombard",
-   "link": "https://was-mirror.webflow.io/explorers/alain-bombard",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Amy Johnson",
-   "link": "https://was-mirror.webflow.io/explorers/amy-johnson",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Antônio Raposo Tavares",
-   "link": "https://was-mirror.webflow.io/explorers/antonio-raposo-tavares",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Edith Ronne",
-   "link": "https://was-mirror.webflow.io/explorers/edith-ronne",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Francisco José de Lacerda e Almeida",
-   "link": "https://was-mirror.webflow.io/explorers/francisco-jose-de-lacerda-e-almeida",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Ibn al-Haytham",
-   "link": "https://was-mirror.webflow.io/explorers/ibn-al-haytham",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Lois Jones",
-   "link": "https://was-mirror.webflow.io/explorers/lois-jones",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Luis E",
-   "link": "https://was-mirror.webflow.io/explorers/luis-valcarcel",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Rachel Carson",
-   "link": "https://was-mirror.webflow.io/explorers/rachel-carson",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Wu Lien-teh",
-   "link": "https://was-mirror.webflow.io/explorers/wu-lien-teh",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Anésia Pinheiro Machado",
-   "link": "https://was-mirror.webflow.io/explorers/anesia-pinheiro-machado",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Antonio Pigafetta",
-   "link": "https://was-mirror.webflow.io/explorers/antonio-pigafetta",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Apsley Cherry-Garrard",
-   "link": "https://was-mirror.webflow.io/explorers/apsley-cherry-garrard",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Diogo Cão",
-   "link": "https://was-mirror.webflow.io/explorers/diogo-cao",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Jacob Wainwright",
-   "link": "https://was-mirror.webflow.io/explorers/jacob-wainwright",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Jean-François de La Pérouse",
-   "link": "https://was-mirror.webflow.io/explorers/jean-francois-de-la-perouse",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Ma Huan",
-   "link": "https://was-mirror.webflow.io/explorers/ma-huan",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Margaret Mee",
-   "link": "https://was-mirror.webflow.io/explorers/margaret-mee",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Mary Anning",
-   "link": "https://was-mirror.webflow.io/explorers/mary-anning",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Mina Hubbard",
-   "link": "https://was-mirror.webflow.io/explorers/mina-hubbard",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Annie Londonderry",
-   "link": "https://was-mirror.webflow.io/explorers/annie-londonderry",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Barbara Hillary",
-   "link": "https://was-mirror.webflow.io/explorers/barbara-hillary",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Kawaguchi Ekai",
-   "link": "https://was-mirror.webflow.io/explorers/ekai-kawaguchi",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Francisco José de Caldas",
-   "link": "https://was-mirror.webflow.io/explorers/francisco-jose-de-caldas",
    "publicado": false
   }
  ]
