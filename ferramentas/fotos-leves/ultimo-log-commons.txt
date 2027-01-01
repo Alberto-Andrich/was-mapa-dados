@@ -1,52 +1,9 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 4014 erros: 0
-lista: 2118; faltam: 46
-ok Aedes_aegypti_CDC9256-2c30f9bd (1920, 1291)
-ok Aleia_Barbosa_Rodrigues__002073LM004_-d974ffd3 (1920, 2634)
-ok Astoria__as_it_was_in_1813__OR__22501910385_-98cf46b2 (1920, 1117)
-ok Baya_Weaver_Ploceus_philippinus_male_at_nest_by_Raju_Kasambe-33a09ff0 (1920, 1266)
-ok Bernard_Moitessier_and_William_Rodarmor_on_Moitissier_s_boat-5f78a69c (1800, 1182)
-ok Busto_de_Barbosa_Rodrigues__Jardim_Bot_nico__cidade_do_Rio_d-cae17d14 (1920, 2477)
-ok Daigo_Fukury__Maru_01-6dfc90ca (1920, 2560)
-ok Delia_Akeley__1915-2643fbcc (1898, 2566)
+novas: 0 prontas: 4059 erros: 0
+lista: 2119; faltam: 3
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Estela_6_de_Piedras_Negras__Pet_n__Guatemala-75bf2eda (1920, 4286)
-ok Fenualoa_lagoon_2-9eb063b (1581, 1170)
-ok Forte_de_S_o_Jo_o_da_Bertioga_e_arredores__Jan_2020__12-2b10f8e6 (1920, 1440)
-ok Gumbaz_Darwaza_of_the_Bidar_fort-2bca3116 (1920, 1280)
-ok HERODOTUS_1897__p2_387_THE_WORLD_ACCORDING_TO_HERDOTUS-12f4a17 (1920, 1768)
-ok Hans_Staden_1557_page084-130b00bd (1341, 1251)
-ok Hydrodamalis_gigas_skeleton_-_Finnish_Museum_of_Natural_Hist-c52a5764 (1920, 836)
-ok Innsbruck_hafelekar_3S5A6847-ok-16fc692a (1920, 1280)
-ok Introduzione_Raimondi_2-41fb0af7 (956, 1236)
-ok John_and_Alexander_Forrest__Members_of_Exploring_Expedition_-959b7198 (1909, 1470)
-ok Joshuamai2010a-a68c7dbb (1920, 1864)
-ok Lake__once_a_forest__near_Mobridge__Mobridge__South_Dakota_L-9496f146 (1920, 1336)
-ok Macy_Manual_Arts_Building__Teachers_College__Columbia_Univer-698974a5 (1920, 1440)
-ok Marble_bust_of_Herodotos_MET_DT11742__cropped_-dde810ea (1920, 2562)
-ok Maria_Czaplicka__96425723___cropped_-459340e (1479, 2242)
+ok Margaret_Mee_MBE-17df76aa (375, 509)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Marie_dorion_plaque_photo_by_andrew_olivo_parodi_lec-131ea2ed (1920, 1440)
-ok Mary_Livingston_Ripley__d__1996___S__Dillon_Ripley__1913-200-7aef85c2 (1920, 1486)
-ok Mengxi_Garden_04_2013-04-dbe086af (1920, 1440)
-ok Mico-le_o-dourado-REBIO_de_Po_o_das_Antas-Julio_Morais_Fine_-104635b0 (1920, 1280)
-ok Morro_do_Diabo_3-482248dd (1920, 1304)
-ok Museu_de_Zoologia_da_USP_02-b525e494 (1920, 1212)
-ok My_Siberian_year_1916__96425878_-b1045721 (1920, 1195)
-ok Nicolas-Martin_Petit_Banded_Hare-Wallaby-28f5c097 (1920, 1256)
-ok Paulo_Vanzolini-a8171280 (1920, 1440)
-ok Portrait_of_Captain_Nicolas_Baudin__French_Explorer__-_from_-50e81bb5 (1920, 2560)
-ok Portrait_of_Juan_Carlos_Finlay_Wellcome_M0012531-1e42da62 (1920, 2683)
-ok PuyaRaimondi2-750d9442 (1920, 2560)
-ok Scripps_Institution_of_Oceanography_pier_photo_Don_Ramey_Log-fced9c61 (1920, 1280)
-ok Steller_s_Jay_on_a_poplar_branch__Glacier_Bay__Alaska__444c0-35f83c34 (1920, 1280)
-ok S_dseeabteilung_in_Ethnological_Museum_Berlin_11d-20466d2a (1920, 2615)
-ok The_American_Museum_journal__c1900-_1918____18162391455_-9eeab00c (1806, 2276)
-ok Tommy_Windich-9c979599 (1920, 2827)
-ok X-HESS-2140-74bca944 (1920, 1240)
-ok Yaxchilan__Structure_33__14366382395_-5994b520 (1920, 1280)
-ok ___________________________________________-e2ffb1c7 (1920, 1440)
-ok _____20251031_101639-6de2dbcc (1920, 1763)
-novas: 44 prontas: 4058 erros: 2
+novas: 1 prontas: 4060 erros: 2
