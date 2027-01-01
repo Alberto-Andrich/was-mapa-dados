@@ -1,0 +1,18 @@
+diff --git a/worker/porteiro.js b/worker/porteiro.js
+index 4a99ec70..e0fb799f 100644
+--- a/worker/porteiro.js
++++ b/worker/porteiro.js
+@@ -357,10 +357,12 @@ export const tiraFotos = (t, lingua) => {
+   if (t.includes('mc-abertura-cap') && t.includes(FOTOS_TROCA['6b148e085aeb351dd3821dc5'])) { const x = TREK[lingua] || TREK.pt; t = t.replace(/(<p\b[^>]*mc-abertura-cap[^>]*>)[\s\S]*?<\/p>/, (m, a) => a + x[0] + 'Adrian Trendall, CC BY-SA 3.0, ' + x[1] + ' <a href="https://commons.wikimedia.org/wiki/File:Ogwen_Cottage_Mountain_Leader.jpg" rel="noopener" class="dw-link" target="_blank">Wikimedia Commons</a>.</p>').replace(/\*-0\.1674\)/g, '*-0.09)'); }
+   return t.replace('</head>', '<style>.dw-grid2>:only-child,.dw-grid2r>:only-child{grid-column:1/-1;max-width:760px}</style></head>');
+ };
++// 31/12/2026, 23h: nomes de script que o embed da home carrega de dentro do texto (o TROCA_SCRIPT só vê src=). Linha do tempo com foto em todos os marcos.
++const EMBUTIDOS = [["F='linha-do-tempo-1.10.4.js'", "F='linha-do-tempo-1.10.6.js'"]];
+ export async function semFotos(r, url) {
+   if (r.status !== 200 || !/^text\/html/i.test(r.headers.get('content-type') || '')) return r;
+   const copia = r.clone();
+-  try { const t = await r.text(); if (!TEM_FOTO.test(t)) return copia; const h = new Headers(r.headers); h.delete('content-length'); h.delete('content-encoding'); return new Response(tiraFotos(t, (url.pathname.match(/^\/(en|es|fr)(?:\/|$)/) || [])[1] || 'pt'), { status: 200, headers: h }); } catch (e) { return copia; }
++  try { let t = await r.text(); const semLt = t; for (const [de, para] of EMBUTIDOS) t = t.split(de).join(para); if (t === semLt && !TEM_FOTO.test(t)) return copia; const h = new Headers(r.headers); h.delete('content-length'); h.delete('content-encoding'); return new Response(tiraFotos(t, (url.pathname.match(/^\/(en|es|fr)(?:\/|$)/) || [])[1] || 'pt'), { status: 200, headers: h }); } catch (e) { return copia; }
+ }
+ 
+ // 25/12/2026: páginas cujo título na tela não era H1. O próprio título visível vira H1 (mesmo texto, mesma língua, mesmas classes). Se a página já tiver um H1, nada muda. Guia: ferramentas/robos/H1-4-PAGINAS.md
