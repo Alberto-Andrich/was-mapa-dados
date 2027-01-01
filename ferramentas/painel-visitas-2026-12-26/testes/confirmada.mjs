@@ -36,7 +36,7 @@ ok(db.prepare("SELECT COUNT(*) c FROM horas WHERE dim='outro'").get().c === 41 &
 o = novo(); ok(o.dados('', B + 99000).confirma.desde === A, 'o começo da confirmação fica gravado');
 
 /* 3. Worker inteiro: quem confirma e quem não */
-let m = sobe(), c = await cria(m), r = await vai(m, '/destinations/petra?utm_source=whatsapp'), t = await r.text(); ok(r.status === 200 && t.includes('/v1/site/medicao-1.0.3.js'), 'a página leva a medição nova');
+let m = sobe(), c = await cria(m), r = await vai(m, '/destinations/petra?utm_source=whatsapp'), t = await r.text(); ok(r.status === 200 && t.includes('/v1/site/medicao-1.0.4.js'), 'a página leva a medição nova');
 for (let i = 0; i < 5; i++) await vai(m, '/world/pagina-' + i); // robô que finge ser navegador: baixa a página e não roda nada
 await dorme(1500); d = await le(m, c); ok(d.total.visitas === 6 && !d.total['c-visitas'] && d.horas.reduce((s, x) => s + x.ev, 0) === 6, 'robô sem JavaScript: 5 páginas pedidas, nenhuma confirmada');
 r = await visto(m, 'p=%2Fen%2Fdestinations%2Fpetra&utm_source=whatsapp'); ok(r.status === 204 && !r.headers.get('set-cookie') && /no-store/.test(r.headers.get('cache-control')), 'aviso aceito, sem cookie e sem cópia');

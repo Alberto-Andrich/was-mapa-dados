@@ -93,3 +93,6 @@ Telas em `telas/`: exemplo (computador, tablet, celular; claro e escuro), entrad
 - **Limites:** quem sai em menos de 2 segundos ou não usa JavaScript fica sem confirmação. Robô com navegador de verdade confirma.
 - **"Outros":** guarda o nome curto do robô declarado (até 30 caracteres, 40 nomes por hora, dim `outro`).
 - **Testes:** `sh testes/monta.sh`; depois `confirmada.mjs` (42), `teste.mjs` (28), `atalho.mjs` (7), `cidades.mjs` (19), `ranking.mjs` (23) e `barras.mjs` (40 telas). Em 1/1, `teste`, `ranking` e `atalho` deixaram de depender da data: o portal já abriu, e os dois primeiros falhavam só por isso.
+
+## 1/1/2027: tempo de permanência
+Bloco novo no painel. Guia, limites, como desfazer e teste: `ferramentas/permanencia-2027-01-01/LEIA.md`.

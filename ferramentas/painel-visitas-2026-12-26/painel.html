@@ -85,6 +85,7 @@ svg .topo-b{fill:var(--tinta);stroke:var(--cartao);stroke-width:3px;paint-order:
 .rank .v{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
 .rank .v small{display:block;font-weight:400;color:var(--suave);font-size:14px}
 .rank .t{grid-column:2/4;margin-top:5px}
+.tempos{display:grid;grid-template-columns:1fr 1fr;gap:16px}.tempos .num{background:var(--fundo)}.tempos:empty{display:none}
 .discreta{color:var(--suave);font-size:15px;margin:12px 0 0}
 .pilha{display:grid;gap:16px;align-content:start;min-width:0}
 .pilha .c{grid-column:auto}
@@ -105,7 +106,7 @@ table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font
 th,td{text-align:right;padding:5px 8px;border-bottom:1px solid var(--grade)}th:first-child,td:first-child{text-align:left}
 .ler p{margin:0 0 8px;max-width:75ch}.ler p:last-child{margin:0}
 @media(max-width:1000px){.agora,.nums{grid-column:span 12}.rank{columns:1}}
-@media(max-width:640px){.topo>div,main{padding-left:14px;padding-right:14px}.dupla{grid-column:span 12}.grade,.nums,.pilha{gap:12px}.periodo{display:grid;grid-template-columns:1fr 1fr}.periodo button{padding:0 10px}.mais{width:100%}.rank li{grid-template-columns:24px minmax(0,1fr) auto}.rank .pos{font-size:18px}.c,.num{padding:14px}.num b{font-size:28px}.robos{grid-template-columns:minmax(0,1fr)}.estado{margin-left:0;width:100%}.filtros button{padding:0 13px}.topo h1{width:100%}}
+@media(max-width:640px){.tempos{grid-template-columns:minmax(0,1fr);gap:12px}.topo>div,main{padding-left:14px;padding-right:14px}.dupla{grid-column:span 12}.grade,.nums,.pilha{gap:12px}.periodo{display:grid;grid-template-columns:1fr 1fr}.periodo button{padding:0 10px}.mais{width:100%}.rank li{grid-template-columns:24px minmax(0,1fr) auto}.rank .pos{font-size:18px}.c,.num{padding:14px}.num b{font-size:28px}.robos{grid-template-columns:minmax(0,1fr)}.estado{margin-left:0;width:100%}.filtros button{padding:0 13px}.topo h1{width:100%}}
 </style>
 </head>
 <body>
@@ -117,6 +118,7 @@ th,td{text-align:right;padding:5px 8px;border-bottom:1px solid var(--grade)}th:f
 <div class="grade">
 <section class="c agora"><h2>Agora<span class="selo">EXEMPLO</span></h2><p class="heroi" id="cinco">0</p><p class="leg" id="cincoleg">visitas nos últimos 5 minutos</p><div class="svg" id="g-min"></div></section>
 <div class="nums" id="nums"></div>
+<section class="c" id="tempo"><h2>Tempo de permanência<span class="selo">EXEMPLO</span></h2><p class="leg">Quanto tempo as pessoas ficam com o site à vista. Só visitas confirmadas, sem robôs e sem a equipe.</p><div class="periodo" role="group" aria-label="Período do tempo de permanência"><button type="button" data-tper="dia" aria-pressed="true">Hoje</button><button type="button" data-tper="d7" aria-pressed="false">7 dias</button><button type="button" data-tper="d30" aria-pressed="false">30 dias</button><button type="button" data-tper="tudo" aria-pressed="false">Desde o início</button></div><p class="leg" id="tp-leg"></p><div class="tempos" id="tp-nums"></div><div id="tp-lista"></div></section>
 <section class="c"><h2><span id="t-hora">Visitas por hora</span><span class="selo">EXEMPLO</span></h2><p class="leg">Hora de Brasília. Sem os robôs que se identificam e sem a equipe.</p><div class="svg" id="g-hora"></div><div class="chaves" id="k-hora"></div><details><summary>Ver em tabela</summary><div class="rola" id="tab-hora"></div></details></section>
 <section class="c" id="ranking"><h2>Ranking de páginas<span class="selo">EXEMPLO</span></h2><p class="leg">As páginas mais abertas do site, nas 4 línguas juntas. Sem robôs e sem a equipe (link secreto).</p><div class="periodo" role="group" aria-label="Período do ranking"><button type="button" data-per="dia" aria-pressed="true">Hoje</button><button type="button" data-per="d7" aria-pressed="false">7 dias</button><button type="button" data-per="d30" aria-pressed="false">30 dias</button><button type="button" data-per="tudo" aria-pressed="false">Desde o início</button></div><p class="leg" id="r-leg"></p><div id="l-pagina"></div><button type="button" class="mais" id="r-mais" hidden></button><p class="discreta" id="r-fora"></p></section>
 <section class="c dupla"><h2>De onde vieram<span class="selo">EXEMPLO</span></h2><p class="leg">Visitas. O WhatsApp quase nunca se identifica e entra em “Direto”.</p><div id="l-origem"></div></section>
@@ -128,7 +130,7 @@ th,td{text-align:right;padding:5px 8px;border-bottom:1px solid var(--grade)}th:f
 <section class="c dupla"><h2>Cidades<span class="selo">EXEMPLO</span></h2><p class="leg">Lugar aproximado, pela rede de internet. VPN e internet do celular podem mostrar outra cidade.</p><div id="l-cidade"></div></section>
 <section class="c"><h2>Gente e robôs<span class="selo">EXEMPLO</span></h2><p class="leg">Páginas pedidas no dia. Os robôs que se identificam ficam fora de todos os outros números.</p><div id="g-robo"></div></section>
 <section class="c"><h2>Últimos 14 dias<span class="selo">EXEMPLO</span></h2><p class="leg">Visitas por dia.</p><div class="svg" id="g-dias"></div><div class="chaves" id="k-dias"></div><details><summary>Ver em tabela</summary><div class="rola" id="tab-dias"></div></details></section>
-<section class="c ler"><h2>Como ler</h2><p><b>Visita</b> é cada chegada de fora: alguém que digitou o endereço, tocou num link ou veio de uma busca. Quem volta mais tarde conta de novo. O painel não reconhece pessoas, por isso não diz quantas pessoas diferentes vieram.</p><p><b>Inscrições</b> são os formulários enviados com sucesso, contados na hora. A lista de nomes continua no Webflow, e é ela que vale.</p><p><b>Sem confirmação</b> é, quase sempre, robô que finge ser navegador. Também entra aqui quem sai em menos de 2 segundos ou usa o navegador sem JavaScript. Um robô mais caprichado, que abre a página num navegador de verdade, ainda pode passar por gente.</p><p><b>Contagem antiga</b> são as visitas de antes de a confirmação existir. Não dá para saber quais eram de robô, por isso o painel só avisa e não tira nada.</p><p>O Google Analytics mostra números menores, porque só conta quem aceita os cookies.</p><p id="desde"></p></section>
+<section class="c ler"><h2>Como ler</h2><p><b>Visita</b> é cada chegada de fora: alguém que digitou o endereço, tocou num link ou veio de uma busca. Quem volta mais tarde conta de novo. O painel não reconhece pessoas, por isso não diz quantas pessoas diferentes vieram.</p><p><b>Inscrições</b> são os formulários enviados com sucesso, contados na hora. A lista de nomes continua no Webflow, e é ela que vale.</p><p><b>Sem confirmação</b> é, quase sempre, robô que finge ser navegador. Também entra aqui quem sai em menos de 2 segundos ou usa o navegador sem JavaScript. Um robô mais caprichado, que abre a página num navegador de verdade, ainda pode passar por gente.</p><p><b>Contagem antiga</b> são as visitas de antes de a confirmação existir. Não dá para saber quais eram de robô, por isso o painel só avisa e não tira nada.</p><p><b>Tempo de permanência</b> só conta com a página à vista. Para quando a pessoa troca de aba, bloqueia o celular ou passa 2 minutos sem mexer em nada (vídeo ou áudio com som continua contando), e vai até 30 minutos por página. O tempo médio por visita é o tempo de todas as páginas somado e dividido pelas visitas medidas: o painel não segue ninguém de uma página para outra. Nem todo aparelho avisa a saída, por isso as visitas medidas são menos que as confirmadas.</p><p>O Google Analytics mostra números menores, porque só conta quem aceita os cookies.</p><p id="desde"></p></section>
 </div>
 </main>
 <script>
@@ -217,7 +219,28 @@ function ranking(){
   cx.appendChild(u)}
 D.querySelectorAll('[data-per]').forEach(function(b){b.onclick=function(){per=b.getAttribute('data-per');quer=10;ranking()}});
 $('r-mais').onclick=function(){var n=dado.ranking[per].itens.length;if(quer<Math.min(50,n))quer+=20;else{quer=10;$('ranking').scrollIntoView({block:'start'})}ranking()};
-if(real)fetch('/v1/painel/nomes-1.0.0.json',{credentials:'omit'}).then(function(r){if(!r.ok)throw 1;return r.json()}).then(function(j){if(j&&typeof j==='object'){nomes=j;ranking()}}).catch(function(){});
+if(real)fetch('/v1/painel/nomes-1.0.0.json',{credentials:'omit'}).then(function(r){if(!r.ok)throw 1;return r.json()}).then(function(j){if(j&&typeof j==='object'){nomes=j;ranking();tempo()}}).catch(function(){});
+
+/* 1/1/2027: tempo de permanência. Em cada período: visitas e páginas medidas, médias e mediana em segundos, e as páginas com mais tempo */
+var tper='dia';
+function dura(s){if(s<60)return s+' s';var m=Math.floor(s/60),r=s%60,z=function(x){return(x<10?'0':'')+x};return m<60?m+' min'+(r?' '+z(r)+' s':''):Math.floor(m/60)+' h '+z(m%60)+' min'}
+function tempo(){
+  var d=dado;if(!d)return;var t=d.tempo,P=t&&t[tper],N=$('tp-nums'),cx=$('tp-lista'),dC=t?new Date(t.desde-108e5).toISOString().slice(0,10):'2027-01-01',ini=tper==='d7'?soma(d.hoje,-6):tper==='d30'?soma(d.hoje,-29):'',conta='Conta a partir de '+Number(dC.slice(8))+'/'+Number(dC.slice(5,7))+'/'+dC.slice(0,4)+'.';
+  D.querySelectorAll('[data-tper]').forEach(function(b){var p=b.getAttribute('data-tper');b.setAttribute('aria-pressed',p===tper?'true':'false');if(p==='dia')b.textContent=botaoDia()});
+  var quando=tper==='dia'?(d.dia===d.hoje?'Hoje, ':'')+dm(d.dia):tper==='tudo'?'Desde o início':'De '+dm(ini)+' a '+dm(d.hoje),tem=P&&P.paginas>0;
+  $('tp-leg').textContent=quando+(tem?': '+fala(P.visitas,'visita medida','visitas medidas')+' e '+fala(P.paginas,'página medida','páginas medidas'):'')+'. '+conta+(tper==='dia'?'':' Atualiza a cada minuto.');
+  var ativo=cx.contains(D.activeElement)?D.activeElement.getAttribute('href'):null;N.textContent='';cx.textContent='';
+  if(!tem){cx.appendChild(el('p','vazio',tper==='dia'&&d.dia<dC?'Neste dia o tempo ainda não era medido.':'Nenhuma visita medida neste período ainda. O tempo só chega quando a pessoa sai da página.'));return}
+  [['Tempo médio por visita',P.porVisita,P.visitas?'Somando todas as páginas que a pessoa abriu.':'Ainda sem visita medida desde a chegada.'],['Tempo médio por página',P.porPagina,P.mediana==null?'':'Metade das páginas ficou à vista por cerca de '+dura(P.mediana)+' ou mais.']].forEach(function(z){
+    var c=el('section','num'),h=el('h3','',z[0]);h.style.margin=0;c.appendChild(h);c.appendChild(el('b','',z[1]==null?'Sem medida':dura(z[1])));if(z[2])c.appendChild(el('span','',z[2]));N.appendChild(c)});
+  cx.appendChild(el('h3','','Páginas em que as pessoas ficam mais tempo'));
+  if(!P.itens.length){cx.appendChild(el('p','vazio','Aparecem aqui quando uma página tiver pelo menos 5 medidas.'));return}
+  cx.appendChild(el('p','leg','Tempo médio de cada uma. Só páginas com 5 medidas ou mais.'));
+  var u=el('ol','rank');u.setAttribute('role','list');P.itens.forEach(function(x,i){var li=el('li'),a=el('a'),v=el('span','v',dura(x.m)),temN=Object.prototype.hasOwnProperty.call(nomes,x.k)&&typeof nomes[x.k]==='string',tr=el('div','t'),b=el('i');
+    a.href=SITE+x.k;a.target='_blank';a.rel='noopener';if(temN)a.appendChild(el('b','',nomes[x.k]));a.appendChild(el(temN?'small':'b','',x.k));v.appendChild(el('small','',f(x.n)+' medidas'));b.style.width=100*x.m/P.itens[0].m+'%';tr.appendChild(b);
+    li.appendChild(el('span','pos'+(i<3?' podio':''),i+1));li.appendChild(a);li.appendChild(v);li.appendChild(tr);u.appendChild(li);if(ativo===a.href)a.focus({preventScroll:true})});
+  cx.appendChild(u)}
+D.querySelectorAll('[data-tper]').forEach(function(b){b.onclick=function(){tper=b.getAttribute('data-tper');tempo()}});
 
 function numero(tit,v,sub,ao,velha){var d=el('section','num'),h=el('h2','',tit);h.appendChild(el('span','selo','EXEMPLO'));d.appendChild(h);d.appendChild(el('b','',f(v)));
   if(ao!=null){var a=el('span','ao');a.appendChild(el('strong','',f(ao)));a.appendChild(D.createTextNode(' sem confirmação (provável robô)'));d.appendChild(a)}
@@ -252,7 +275,7 @@ function desenha(){
   $('t-hora').textContent=d.dia===DIA_ABRE?'Visitas por hora no dia do lançamento':'Visitas por hora '+rot;
   colunas($('g-hora'),d.horas.map(function(x,i){var b=barra(x);return{v:b.v,g:b.g,r:i+'h',d:['Das '+i+'h às '+(i+1)+'h'].concat(falas(x))}}),{alto:260,pico:1,todos:1,marca:d.dia===DIA_ABRE&&d.agora>=ABRE?20+59/60:null,pula:function(W){return W<560?4:W<900?2:1},nome:'Visitas por hora em '+dm(d.dia)});
   tabela($('tab-hora'),['Hora','Visitas confirmadas','Sem confirmação','Contagem antiga','Páginas abertas','Robôs'],d.horas.map(function(x,i){var t=trecho(x,'visitas');return[i+'h',f(t.c),f(t.s),f(t.a),f(x.paginas),f(x.robos)]}));
-  ranking();
+  ranking();tempo();
   var tops=conf&&d.topos.c?d.topos.c:d.topos,visT=conf?tv.c:T.visitas||0,nada=conf&&tv.s?'Nenhuma confirmada neste dia.':'';
   ['origem','pais','lingua','aparelho'].forEach(function(k){lista('l-'+k,k,tops[k],nada)});
   var tc=tops.cidade,comeco=d.dia===DIA_CIDADE,semc=visT-(tc?tc.itens.reduce(function(s,x){return s+x.n},tc.resto):0);
@@ -300,7 +323,8 @@ function exemplo(d){
   function seis(V,P){return{pais:top(V,[['BR',.61],['PT',.09],['US',.08],['FR',.05],['ES',.04],['AR',.03],['GB',.02],['DE',.02],['CA',.01]],14),cidade:top(V,[['Belo Horizonte|MG|BR',.14],['São Paulo|SP|BR',.12],['Rio de Janeiro|RJ|BR',.07],['Lisbon|Lisbon|PT',.045],['Brasília|DF|BR',.04],['Curitiba|PR|BR',.03],['Paris|Île-de-France|FR',.025],['New York|NY|US',.022],['Porto|Porto|PT',.02],['Brumadinho|MG|BR',.018],['Madrid|Madrid|ES',.016],['Buenos Aires|Buenos Aires F.D.|AR',.014]],96),lingua:top(P,[['pt',.7],['en',.15],['es',.08],['fr',.07]]),
       origem:top(V,[['Direto ou WhatsApp',.46],['Instagram',.27],['Google',.09],['WhatsApp',.07],['LinkedIn',.05],['Newsletter',.03],['Facebook',.02]],6),aparelho:top(V,[['Celular',.72],['Computador',.24],['Tablet',.04]])}}
   var CP=tot('cp'),S=seis(V,P),VE={visitas:356,paginas:512,ev:L?178:0,ep:L?256:0,cv:L?137:0,cp:L?215:0};
-  return{agora:agora,dia:d,hoje:hj,confirma:{desde:COM,vespera:VE},ranking:{dia:rk(L?Math.round(P*.72):0,L?Math.round(P*.28):P),d7:rk(5240,2140,4),d30:rk(6180,2380,6),tudo:rk(6430,2380,8),c:{dia:rk(L?Math.round(CP*.72):0,L?Math.round(CP*.28):CP),d7:rk(4130,900,4),d30:rk(4150,900,6),tudo:rk(4170,900,8)}},desde:Date.UTC(2026,11,27,13,15),total:{visitas:V,paginas:P,robo:Math.round(B*.7),suspeito:Math.round(B*.3),equipe:d>hj?0:48,'inscrito-teaser':Math.round(V*.018),'inscrito-portal':L?27:0},vespera:{visitas:Math.round(395*.9),paginas:512},tudo:{'inscrito-teaser':142,'inscrito-portal':27},horas:horas,minutos:min,dias:dias,
+  function tp(v,pv,pp,md){var k=Object.keys(nomes);return{visitas:v,paginas:Math.round(v*pv/pp),porVisita:pv,porPagina:pp,mediana:md,itens:[[2,418],[6,352],[5,301],[9,274],[1,236],[7,187],[10,150],[3,121],[8,96],[0,74]].map(function(x,i){return{k:k[x[0]],n:Math.max(5,Math.round(v*(.2-i*.015))),m:x[1]}})}}
+  return{tempo:{desde:COM,dia:d<dC||d>hj?{visitas:0,paginas:0,itens:[]}:tp(Math.round(tot('cv')*.9),214,83,47),d7:tp(2210,203,80,45),d30:tp(2210,203,80,45),tudo:tp(2210,203,80,45)},agora:agora,dia:d,hoje:hj,confirma:{desde:COM,vespera:VE},ranking:{dia:rk(L?Math.round(P*.72):0,L?Math.round(P*.28):P),d7:rk(5240,2140,4),d30:rk(6180,2380,6),tudo:rk(6430,2380,8),c:{dia:rk(L?Math.round(CP*.72):0,L?Math.round(CP*.28):CP),d7:rk(4130,900,4),d30:rk(4150,900,6),tudo:rk(4170,900,8)}},desde:Date.UTC(2026,11,27,13,15),total:{visitas:V,paginas:P,robo:Math.round(B*.7),suspeito:Math.round(B*.3),equipe:d>hj?0:48,'inscrito-teaser':Math.round(V*.018),'inscrito-portal':L?27:0},vespera:{visitas:Math.round(395*.9),paginas:512},tudo:{'inscrito-teaser':142,'inscrito-portal':27},horas:horas,minutos:min,dias:dias,
     topos:{c:seis(tot('cv'),CP),outro:top(Math.round(B*.07),[['SeznamBot',.34],['CCBot',.25],['archive.org',.17],['sem-nome',.1]],3),
       pais:S.pais,cidade:S.cidade,lingua:S.lingua,origem:S.origem,aparelho:S.aparelho,
       robo:top(Math.round(B*.7),[['Google',.34],['WhatsApp (prévia do link)',.21],['Bing',.12],['Varredura de invasores',.11],['Facebook e Instagram (Meta)',.09],['ChatGPT (OpenAI)',.05],['Programas e scripts',.05],['Outros',.07]],3)}}}
