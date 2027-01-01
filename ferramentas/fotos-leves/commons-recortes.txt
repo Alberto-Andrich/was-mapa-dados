@@ -180,3 +180,9 @@ Statue of Nawang Gombu Sherpa 02.jpg | 0.3034,0.0755,0.7277,0.3477 | nawang-gomb
 François Mitterrand & Alain Bombard - 1981.jpg | 0.5223,0.0633,0.9338,0.4748 | alain-bombard-busto-alta
 Raposo Tavares (Luigi Brizzolara).jpg | 0.2047,0.0907,0.658,0.381 | raposo-tavares-busto-alta
 Selenographia 1647 (122459248).jpg | 0.0916,0.4082,0.3348,0.5595 | ibn-al-haytham-busto-1647
+# 1/1/2027: exploradores dos lotes 7 a 9, bustos em alta
+Darcy Ribeiro discursa na inauguração da Universidade de Brasília.jpg | 0.4056,0.1235,0.7743,0.6173 | darcy-ribeiro-unb-1962-alta
+Darcy Ribeiro discursa na inauguração da Universidade de Brasília.jpg | 0.4535,0.1481,0.7117,0.4938 | darcy-ribeiro-busto-alta
+80-G-42356 (27048304586).jpg | 0.5429,0.0267,1.0,0.5956 | poon-lim-busto-alta
+Cecilia Helena Payne-Gaposchkin (1900-1979) - Science Service.jpg | 0.1586,0.1509,0.6521,0.791 | cecilia-payne-busto-alta
+Monument Bento de Góis Vila Franca.jpg | 0.3472,0.148,0.614,0.3481 | bento-de-gois-busto-alta
