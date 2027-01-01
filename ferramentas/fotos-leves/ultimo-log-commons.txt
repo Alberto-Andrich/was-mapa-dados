@@ -1,10 +1,8 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 4075 erros: 0
-lista: 2133; faltam: 4
+novas: 0 prontas: 4080 erros: 0
+lista: 2133; faltam: 2
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Mirador_Trincheras-7b237648 (1920, 1280)
-ok Puerto_Williams__Isla_Navarino__Canal_de_Beagle__Chile___-_p-ddd29146 (1920, 1440)
-novas: 2 prontas: 4077 erros: 2
+novas: 0 prontas: 4080 erros: 2
