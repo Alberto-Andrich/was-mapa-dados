@@ -1,28 +1,9 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 4149 erros: 0
-lista: 2173; faltam: 22
-ok Conhecendo_a_Serra-_Andorinha_1__8073696101_-87f25113 (1920, 1272)
-ok Corredeiras_no_Parque_Nacional_do_Ja__-_Amaz_nia_-_Brasil-e42450fa (1920, 1280)
+novas: 0 prontas: 4169 erros: 0
+lista: 2174; faltam: 3
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Floresta_Alagada_II-3c65f76d (1920, 1280)
-ok Fresta_de_luz_em_caverna-a6b66a87 (1920, 1280)
-ok Imensid_o_-_Rio_Paran__-_Porto_Camargo_-_Paran_-3f5778d0 (1920, 1276)
-ok Lagoa_Saraiva_localizada_no_Parque_Nacional_de_Ilha_Grande-98669a8b (1920, 1440)
+ok Flowers_of_Brazilwood__in_Bras_lia_3-51a500f8 (1920, 1440)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Pared_o_das_Araras_1_-_Rio_Paran__-_Porto_Camargo_-_Paran_-991dd469 (1920, 1276)
-ok Parque_Nacional_Saint-Hilaire_Mario_das_Chagas_Lima_03-1fb98aa7 (1920, 1080)
-ok Parque_Nacional_Saint-Hilaire_Mario_das_Chagas_Lima_06-1faab422 (1920, 1280)
-ok Parque_Nacional_da_Serra_das_Confus_es_Jos__Garcia_J_nior__0-cc9c094d (1920, 1280)
-ok Parque_Nacional_de_Ilha_Grande_Erick_Caldas_Xavier__04_-c30de851 (1920, 1080)
-ok Pau_Brasil_flor_com_abelha-8f395a40 (1920, 1280)
-ok Paubrasilia_echinata_-_Jardim_Bot_nico_de_S_o_Paulo_-_DSC_02-25521ae7 (1920, 1277)
-ok Praia_Parna_Ja_-911c3a80 (1920, 1440)
-ok Procnias_nudicollis___araponga___floresta-b64c4a43 (1920, 1079)
-ok Rio_Espelho-5ce23bb5 (1920, 1280)
-ok Sapo_de_folhi_o_-_Pristimantis_vinhai-5dc20a7c (1920, 1275)
-ok Serra_das_Confus_es-_Mirante_Janela_do_Sert_o__8089854597_-cf9f6efc (1920, 1272)
-ok Torre_da_Prata-f137d8db (1920, 823)
-ok Tririba-grande-b8c18497 (1920, 1280)
-novas: 20 prontas: 4169 erros: 2
+novas: 1 prontas: 4170 erros: 2
