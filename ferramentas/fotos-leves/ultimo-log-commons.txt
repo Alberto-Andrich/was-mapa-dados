@@ -1,9 +1,20 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 3683 erros: 0
-lista: 1876; faltam: 3
+novas: 0 prontas: 3687 erros: 0
+lista: 1888; faltam: 14
+ok A_map_of_America__between_the_latitudes_40_and_70__and_longi-70bfa528 (1920, 1107)
+ok Alexander_Mackenzie__3640894615_-9c4f8724 (1690, 1944)
+ok Dian_Fossey_Redwood_City_Tribune_10-31-68-199cb687 (1920, 1378)
+ok Dian_Fossey_s_cabin-4046e32 (1920, 1280)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
+ok FMIB_41173_Karluk_in_the_Ice-Pack_-__The_snow_formed_a_blank-98c83f79 (1242, 802)
+ok HMS_Beagle_by_Conrad_Martens-ca999c14 (1235, 821)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Pigafetta_s_map_of_the_island_of_Latrones-31b4f7db (1024, 1737)
-novas: 1 prontas: 3684 erros: 2
+ok Matterhorn_from_Domh_tte_-_2-8b2812e8 (1610, 1073)
+ok Mme_Delaroche_sur_Farman__1919_-_btv1b532420014-a40ec9aa (1920, 1466)
+ok Mme__Delaroche__i_e___de_Laroche__LCCN2014700874-965ef9ea (1920, 2653)
+ok Munztagh_Ata-6a7377cb (1920, 1277)
+ok The_Club-Room_of_Zermatt_in_1864_by_Edward_Whymper-f86b4677 (1519, 1023)
+ok The_Three_Fuegians_brought_to_England_by_Captn__Fitz-Roy__18-ca767329 (1400, 969)
+novas: 12 prontas: 3699 erros: 2
