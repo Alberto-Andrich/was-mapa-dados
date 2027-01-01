@@ -1,0 +1,331 @@
+[
+ {
+  "id": "nova78",
+  "cap": 1,
+  "n": "NOVA, PBS: a subida de 1978, passo a passo",
+  "u": "https://www.pbs.org/wgbh/nova/everest/history/firstwoo2.html",
+  "lida": "CASA: aberta em 28/12/2026 para o duelo; NÃO REABERTA agora"
+ },
+ {
+  "id": "arnette",
+  "cap": 1,
+  "n": "Alan Arnette, Everest by the Numbers: 2027 Edition (dados do Himalayan Database, 12/12/2026)",
+  "u": "https://www.alanarnette.com/2026/12/12/everest-by-the-numbers-2027/",
+  "lida": "EM PARTE: do começo até \"Female Summits\" (números, mortes e oxigênio inteiros); faltou o terço final"
+ },
+ {
+  "id": "goodman",
+  "cap": 1,
+  "n": "Martin Goodman, The high-altitude research of Mabel Purefoy FitzGerald, Notes and Records da Royal Society, 2014",
+  "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4321126/",
+  "lida": "CASA: LIDA INTEIRA em 1/1/2027 para o perfil"
+ },
+ {
+  "id": "kellas",
+  "cap": 1,
+  "n": "John B. West, Alexander M. Kellas and the Physiological Challenge of Mt. Everest",
+  "u": "https://link.springer.com/chapter/10.1007/978-1-4939-2362-5_17",
+  "lida": "EM PARTE: resumo, notas e referências inteiros; o capítulo é pago"
+ },
+ {
+  "id": "hj66",
+  "cap": 1,
+  "n": "Rodway e Windsor, Kellas Peak revisited, Himalayan Journal 66",
+  "u": "https://www.himalayanclub.org/hj/66/5/kellas-peak-revisited/",
+  "lida": "CASA: aberta em 28/12/2026 para o perfil; NÃO REABERTA agora"
+ },
+ {
+  "id": "merton",
+  "cap": 1,
+  "n": "Merton College, Oxford: Norton e Somervell, 4 de junho de 1924",
+  "u": "https://www.merton.ox.ac.uk/everest-timeline/norton-and-somervell-establish-camp-vi-at-27000-ft",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "aaj78",
+  "cap": 2,
+  "n": "American Alpine Journal, 1979: Mount Everest, Austrian Expedition (W. Nairz)",
+  "u": "https://publications.americanalpineclub.org/articles/12197926200",
+  "lida": "CASA: aberta em 28/12/2026 para o duelo e o perfil; NÃO REABERTA agora"
+ },
+ {
+  "id": "hawley88",
+  "cap": 2,
+  "n": "Elizabeth Hawley, Problems of Accuracy in Reporting Mountaineering, Himalayan Journal 44, 1988",
+  "u": "https://www.himalayanclub.org/hj/44/24/problems-of-accuracy-in-reporting-mountaineering/",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "hdb78",
+  "cap": 2,
+  "n": "Himalayan Database (cópia de consulta): Everest, primavera de 1978, expedição austríaca",
+  "u": "https://himalayan-database.climbing-history.org/expedition/EVER78102/1978",
+  "lida": "EM PARTE: notas lidas no trecho da busca"
+ },
+ {
+  "id": "aaj78b",
+  "cap": 2,
+  "n": "American Alpine Journal, 1979: Mount Everest, German-French Expedition (K. M. Herrligkoffer)",
+  "u": "https://americanalpineclub.org/publications/aaj/asia-nepal-mount-everest-german-french-expedition/",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "hdb78b",
+  "cap": 2,
+  "n": "Himalayan Database (cópia de consulta): Everest, outono de 1978, expedição alemã",
+  "u": "https://himalayan-database.climbing-history.org/expedition/EVER78301/1978",
+  "lida": "EM PARTE: notas lidas no trecho da busca"
+ },
+ {
+  "id": "uw",
+  "cap": 2,
+  "n": "Universidade de Washington, 11/7/2000: o estudo de Huey e Eguskitza na JAMA",
+  "u": "https://www.washington.edu/news/2000/07/11/extra-oxygen-improves-survival-odds-for-climbers-on-mount-everest-k2/",
+  "lida": "LIDA INTEIRA (o artigo da JAMA não foi aberto)"
+ },
+ {
+  "id": "nestler",
+  "cap": 3,
+  "n": "Stefan Nestler, Adventure Mountain: \"Snow Leopard\" Ang Rita Sherpa is dead, 21/9/2020",
+  "u": "https://abenteuer-berg.de/en/snow-leopard-ang-rita-sherpa-is-dead/",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "outbabu",
+  "cap": 3,
+  "n": "Eric Hagerman, Outside: He Ain’t Your Sherpa, 2001",
+  "u": "https://www.outsideonline.com/adventure-travel/destinations/asia/he-aint-your-sherpa",
+  "lida": "CASA: LIDA INTEIRA em 1/1/2027 para o perfil"
+ },
+ {
+  "id": "iscience",
+  "cap": 7,
+  "n": "Matthews e colegas, Into Thick(er) Air?, iScience, 2020",
+  "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7756134/",
+  "lida": "EM PARTE: do resumo às limitações do estudo, com a tabela 1 inteira; faltaram métodos e referências"
+ },
+ {
+  "id": "aaj89",
+  "cap": 4,
+  "n": "Elizabeth Hawley, American Alpine Journal, 1989: New Zealanders on Everest",
+  "u": "https://americanalpineclub.org/publications/aaj/asia-nepal-new-zealanders-on-everest/",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "hdb88",
+  "cap": 4,
+  "n": "Himalayan Database (cópia de consulta): Everest, outono de 1988, expedição neozelandesa",
+  "u": "https://himalayan-database.climbing-history.org/expedition/EVER88309/1988",
+  "lida": "LIDA a ficha inteira; as notas, EM PARTE (trecho da busca e pesquisa de 28/12)"
+ },
+ {
+  "id": "alpinist",
+  "cap": 4,
+  "n": "Katie Ives, Alpinist 62: The Mountain of Data, 2018",
+  "u": "https://alpinist.com/features/the-mountain-of-data/",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "guinnessw",
+  "cap": 4,
+  "n": "Guinness World Records: primeira mulher sem oxigênio, \"undisputed\"",
+  "u": "https://www.guinnessworldrecords.com/world-records/453616-first-ascent-of-everest-without-supplementary-oxygen-female-undisputed",
+  "lida": "NÃO ABRI: trecho da busca, pesquisa de 28/12"
+ },
+ {
+  "id": "aaj96",
+  "cap": 4,
+  "n": "Elizabeth Hawley, American Alpine Journal, 1996: pre-monsoon season, Tibet",
+  "u": "https://americanalpineclub.org/publications/aaj/asia-tibet-mount-everest-ascents-and-attempts-durimg-the-pre-monsoon-season/",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "metropoles",
+  "cap": 5,
+  "n": "Metrópoles, 30/3/2025: a história de Vitor Negrete",
+  "u": "https://www.metropoles.com/brasil/historia-alpinista-brasileiro-everest",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "gazeta",
+  "cap": 5,
+  "n": "Gazeta do Povo, 20/5/2006: A morte no topo do mundo",
+  "u": "https://www.gazetadopovo.com.br/esportes/a-morte-no-topo-do-mundo-a187o6vzewnvlizivkdy0ac0e/",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "hdb06",
+  "cap": 5,
+  "n": "Himalayan Database (cópia de consulta): Everest, primavera de 2006, expedição brasileira",
+  "u": "https://himalayan-database.climbing-history.org/expedition/EVER06146/2006",
+  "lida": "LIDA a ficha inteira; as notas da descida, EM PARTE (trecho da busca)"
+ },
+ {
+  "id": "hdb05",
+  "cap": 5,
+  "n": "Himalayan Database (cópia de consulta): Everest, primavera de 2005, Paulo e Helena Coelho",
+  "u": "https://himalayan-database.climbing-history.org/expedition/EVER05136/2005",
+  "lida": "NÃO REABRI: lida na pesquisa de 28/12"
+ },
+ {
+  "id": "hdb99",
+  "cap": 5,
+  "n": "Himalayan Database (cópia de consulta): Everest, primavera de 1999, expedição mexicana",
+  "u": "https://himalayan-database.climbing-history.org/expedition/EVER99126/1999",
+  "lida": "EM PARTE: trecho da ficha; o \"sem oxigênio\" de Orona e de Vallejo foi visto na lista de expedições de cada um"
+ },
+ {
+  "id": "vallejo",
+  "cap": 5,
+  "n": "El Comercio, Quito, 23/8/2024: Iván Vallejo, el ecuatoriano que llegó a lo más alto del mundo",
+  "u": "https://www.elcomercio.com/deportes/otros/ivan-vallejo-confesionario-montanismo-everest/",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "hdbv",
+  "cap": 5,
+  "n": "Himalayan Database (cópia de consulta): expedições de Iván Vallejo",
+  "u": "https://himalayan-database.climbing-history.org/member/search?fname=Ivan&lname=Vallejo",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "hdb13",
+  "cap": 5,
+  "n": "Himalayan Database (cópia de consulta): Everest, primavera de 2013, expedição equatoriana",
+  "u": "https://himalayan-database.climbing-history.org/expedition/EVER13135/2013",
+  "lida": "NÃO ABRI: trecho, pesquisa de 28/12"
+ },
+ {
+  "id": "carla",
+  "cap": 5,
+  "n": "El Comercio, Quito, 25/5/2016: Carla Pérez",
+  "u": "https://www.elcomercio.com/deportes/carlaperez-everest-deportes-montanismo-oxigeno/",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "arevalo",
+  "cap": 5,
+  "n": "Primicias, maio de 2025: Patricio Arévalo",
+  "u": "https://www.primicias.ec/deportes/patricio-arevalo-conquista-cumbre-everest-oxigeno-montanismo-ecuador-95992/",
+  "lida": "NÃO ABRI: trecho da busca"
+ },
+ {
+  "id": "hdb07",
+  "cap": 5,
+  "n": "Himalayan Database (cópia de consulta): Everest, primavera de 2007, Luis Felipe Ossa",
+  "u": "https://himalayan-database.climbing-history.org/expedition/EVER07121/2007",
+  "lida": "NÃO REABRI: lida na pesquisa de 28/12"
+ },
+ {
+  "id": "hdb12",
+  "cap": 5,
+  "n": "Himalayan Database (cópia de consulta): Everest, primavera de 2012, Mariano Galván",
+  "u": "https://himalayan-database.climbing-history.org/expedition/EVER12113/2012",
+  "lida": "NÃO REABRI: lida na pesquisa de 28/12"
+ },
+ {
+  "id": "rimac",
+  "cap": 5,
+  "n": "Caretas, Lima: Víctor Rímac",
+  "u": "https://caretas.pe/deportes/victor-rimac-conquista-el-everest-por-segunda-vez/",
+  "lida": "NÃO ABRI: trecho, pesquisa de 28/12"
+ },
+ {
+  "id": "hdb19",
+  "cap": 5,
+  "n": "Himalayan Database (cópia de consulta): Everest, primavera de 2019, Juan Pablo Mohr",
+  "u": "https://himalayan-database.climbing-history.org/expedition/EVER19123/2019",
+  "lida": "NÃO REABRI: lida na pesquisa de 28/12"
+ },
+ {
+  "id": "aajski",
+  "cap": 6,
+  "n": "American Alpine Journal 67: Mt. Everest, Two Major Ski Descents",
+  "u": "https://americanalpineclub.org/publications/aaj/mt-everest-two-major-ski-descents/",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "ziemski",
+  "cap": 6,
+  "n": "Angela Benavides, ExplorersWeb, 23/12/2026: Bartek Ziemski Skis Everest",
+  "u": "https://explorersweb.com/top-10-expeditions-of-2026-8-bartek-ziemski-skis-everest/",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "arnette27",
+  "cap": 6,
+  "n": "Alan Arnette, 27/5/2026: Everest 2026, Last Summits?",
+  "u": "https://www.alanarnette.com/2026/05/27/everest-2026-last-summits/",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "outjornet",
+  "cap": 6,
+  "n": "Outside, 2018: a controvérsia de Kilian Jornet",
+  "u": "https://www.outsideonline.com/outdoor-adventure/climbing/ultrarunner-kilian-jornet-everest-controversy",
+  "lida": "NÃO REABRI: lida na pesquisa de 28/12"
+ },
+ {
+  "id": "cnn",
+  "cap": 6,
+  "n": "CNN, 14/12/2018: Kilian Jornet",
+  "u": "https://amp.cnn.com/cnn/2018/12/14/sport/kilian-jornet-the-moment-climbing-running-everest-spt-intl",
+  "lida": "NÃO REABRI: lida na pesquisa de 28/12"
+ },
+ {
+  "id": "exwregra",
+  "cap": 6,
+  "n": "Angela Benavides, ExplorersWeb, 25/5/2026: Oxygen, No-Oxygen Debate",
+  "u": "https://explorersweb.com/messy-everest-fkt-attempt-raises-oxygen-no-oxygen-debate/",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "westnova",
+  "cap": 7,
+  "n": "John B. West, NOVA, PBS: a pressão no cume",
+  "u": "https://dipsy.pbs.org/wgbh/nova/everest/exposure/without.html",
+  "lida": "NÃO REABRI: lida na pesquisa de 28/12"
+ },
+ {
+  "id": "kobusch",
+  "cap": 7,
+  "n": "Angela Benavides, ExplorersWeb, 29/12/2026: Gear Failure Causes New Delay For Kobusch",
+  "u": "https://explorersweb.com/gear-failure-causes-new-delay-for-kobusch/",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "kirui",
+  "cap": 8,
+  "n": "ABC News, maio de 2024: Cheruiyot Kirui e Nawang Sherpa",
+  "u": "https://abc13.com/post/kenyan-mountaineer-dies-everest/14861379/",
+  "lida": "NÃO ABRI: trecho, pesquisa de 28/12"
+ },
+ {
+  "id": "purja",
+  "cap": 9,
+  "n": "Everest Chronicle, 2026: Nirmal Purja",
+  "u": "https://www.everestchronicle.com/nimsdai-sets-new-everest-lhotse-speed-record-without-oxygen",
+  "lida": "NÃO REABRI: lida na pesquisa de 28/12"
+ },
+ {
+  "id": "hdb92",
+  "cap": 9,
+  "n": "Himalayan Database (cópia de consulta): Everest, primavera de 1992, Juan Sebastián Montes",
+  "u": "https://himalayan-database.climbing-history.org/expedition/EVER92115/1992",
+  "lida": "NÃO REABRI: lida na pesquisa de 28/12"
+ },
+ {
+  "id": "gombu",
+  "cap": 10,
+  "n": "Mark Horrell: Nawang Gombu, Heart of a Tiger, 2016",
+  "u": "https://www.markhorrell.com/blog/2016/nawang-gombu-heart-of-a-tiger/",
+  "lida": "CASA: LIDA INTEIRA em 1/1/2027 para o perfil"
+ },
+ {
+  "id": "phanthog",
+  "cap": 10,
+  "n": "Alison Osius, Climbing: The First Three Women on Everest, 2022",
+  "u": "https://www.outsideonline.com/outdoor-adventure/climbing/the-first-three-women-on-everest/",
+  "lida": "CASA: LIDA INTEIRA em 1/1/2027 para o perfil"
+ }
+]

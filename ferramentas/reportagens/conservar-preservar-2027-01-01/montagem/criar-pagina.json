@@ -1,0 +1,55 @@
+{
+ "icone": "v1/icones-cabecalho/maos-com-planta-1.svg",
+ "leia": "Página fixa em /world/, como \"Onde é o fim do mundo?\". Guia: ../LEIA.md. H1: conferir o id do elemento na cópia.",
+ "criar": {
+  "site_id": "5c8fb586e1e6032286bcf1ef",
+  "title": "Conservar não é preservar: seis palavras que a gente confunde",
+  "slug": "conservation-and-preservation",
+  "parentFolderId": "64deae254b5dc28b31804272",
+  "duplicateOf": "6b315ecd7763a844f1d0e099",
+  "draft": true,
+  "seo": {
+   "title": "Conservar não é preservar: seis palavras explicadas | WAS",
+   "description": "Natureza, ecologia, conservação, preservação: o que cada palavra quer dizer, o que a lei do Brasil separa e o que muda na sua viagem."
+  },
+  "openGraph": {
+   "titleCopied": true,
+   "descriptionCopied": true,
+   "imageUrl": null
+  }
+ },
+ "h1": {
+  "pt": "Conservar não é preservar: seis palavras que a gente confunde",
+  "en": "Conserving is not preserving: six words we keep mixing up",
+  "es": "Conservar no es preservar: seis palabras que confundimos",
+  "fr": "Conserver n’est pas préserver : six mots que l’on confond"
+ },
+ "head": "<link rel=\"preload\" as=\"image\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/PARNA_Pico_da_Neblina_Cesar_Augusto_Chirosa_Horie__27_-44273af1-1600.webp\">\n<link rel=\"stylesheet\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/conservar-preservar/conservar-preservar-1.0.0.css\">\n<meta property=\"og:image\" content=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/conservar-preservar/og-1.0.0.jpg\">\n<meta property=\"og:image:width\" content=\"1200\">\n<meta property=\"og:image:height\" content=\"630\">",
+ "footer": "<!-- Reportagem \"Conservar não é preservar\" (2027-01-01). Guia: ferramentas/reportagens/conservar-preservar-2027-01-01/LEIA.md. Desfazer: página em rascunho. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/conservar-preservar/conservar-preservar-1.0.0.js\" defer></script>",
+ "linguas": {
+  "en": {
+   "localeId": "6b084c5316d65d07bf2c66d0",
+   "title": "Conserving is not preserving: six words we keep mixing up",
+   "seo": {
+    "title": "Conservation vs preservation: six words explained | WAS",
+    "description": "Nature, ecology, conservation, preservation: what each word means, what Brazilian law tells apart, and what it changes on your trip."
+   }
+  },
+  "es": {
+   "localeId": "6b084c5316d65d07bf2c66d1",
+   "title": "Conservar no es preservar: seis palabras que confundimos",
+   "seo": {
+    "title": "Conservar no es preservar: seis palabras explicadas | WAS",
+    "description": "Naturaleza, ecología, conservación, preservación: qué quiere decir cada palabra, qué separa la ley de Brasil y qué cambia en su viaje."
+   }
+  },
+  "fr": {
+   "localeId": "6b0db0cbbd280a2da6c9d11a",
+   "title": "Conserver n’est pas préserver : six mots que l’on confond",
+   "seo": {
+    "title": "Conserver n’est pas préserver : six mots expliqués | WAS",
+    "description": "Nature, écologie, conservation, préservation : ce que veut dire chaque mot, ce que sépare la loi du Brésil et ce qui change en voyage."
+   }
+  }
+ }
+}

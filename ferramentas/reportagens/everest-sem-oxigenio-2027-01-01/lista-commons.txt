@@ -1,0 +1,21 @@
+# Nome exato no Wikimedia Commons, um por linha. A linha de cima traz a chave que ferramentas/fotos-leves/commons.py dá (o robô pula linhas com #). São precisas as larguras 1600 e 800, em v1/leves-h.
+# [capa] Mount_Everest_from_Kala_Patthar-acda0d66 (1600 e 800 já existem)
+Mount Everest from Kala Patthar.jpg
+# [norton] European_members_of_the_1924_Everest_expedition-a4ec12c3 (1600 e 800 já existem)
+European members of the 1924 Everest expedition.jpg
+# [messner] Reinhold_Messner_in_1985_in_Pamir_Mountains__07_-2f1c35fb (1600 e 800 já existem)
+Reinhold Messner in 1985 in Pamir Mountains (07).jpg
+# [habeler] Peter_Habeler-31ca68aa (1600 e 800 já existem)
+Peter Habeler.jpg
+# [nuvens] Cloud_inversion_viewed_from_Everest_Camp_IV__South_Col___Mou-4f2abc75 (1600 e 800 já existem)
+Cloud inversion viewed from Everest Camp IV (South Col), Mount Everest.jpg
+# [bradey] Lydia_Bradey_ONZM_investiture-547bc343 (1600 e 800 já existem)
+Lydia Bradey ONZM investiture.jpg
+# [carla] Carla_P_rez_en_2017-534086ef (1600 e 800 já existem)
+Carla Pérez en 2017.jpg
+# [bargiel] 2018_-_Pol_and_Rock_Festival_-_Andrzej_Bargiel_11-23fa5923 (1600 e 800 já existem)
+2018 - Pol’and’Rock Festival - Andrzej Bargiel 11.jpg
+# [colosul] Summit_camp_Everest-6525a614 (1600 e 800 já existem)
+Summit camp Everest.jpg
+# [norte] Mount_Everest_from_Rongbuk_may_2005-9b4cbb6e (1600 e 800 já existem)
+Mount Everest from Rongbuk may 2005.JPG

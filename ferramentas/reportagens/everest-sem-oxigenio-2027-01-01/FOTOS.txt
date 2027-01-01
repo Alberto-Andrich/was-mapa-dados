@@ -1,0 +1,82 @@
+# Fotos da reportagem (1/1/2027). Arquivo exato no Wikimedia Commons, autor, licença, tamanho do original e a chave da versão leve em v1/leves-h/.
+# Autor, licença e tamanho lidos na API do Commons em 1/1/2027. Como usar cada uma: FOTOS.md. Só os nomes, para a fila: lista-commons.txt
+
+[capa]
+arquivo: Mount Everest from Kala Patthar.jpg
+página: https://commons.wikimedia.org/wiki/File:Mount_Everest_from_Kala_Patthar.jpg
+crédito: Matheus Hobold Sovernigo / Wikimedia Commons, CC BY-SA 4.0
+original: 5848 x 4387
+chave: Mount_Everest_from_Kala_Patthar-acda0d66
+já no repositório: 1600, 800
+
+[norton]
+arquivo: European members of the 1924 Everest expedition.jpg
+página: https://commons.wikimedia.org/wiki/File:European_members_of_the_1924_Everest_expedition.jpg
+crédito: autor desconhecido, no livro The Epic of Mount Everest, de Francis Younghusband, 1926 / Wikimedia Commons, domínio público
+original: 2594 x 1716
+chave: European_members_of_the_1924_Everest_expedition-a4ec12c3
+já no repositório: 1600, 800
+
+[messner]
+arquivo: Reinhold Messner in 1985 in Pamir Mountains (07).jpg
+página: https://commons.wikimedia.org/wiki/File:Reinhold_Messner_in_1985_in_Pamir_Mountains_(07).jpg
+crédito: Jaan Künnap / Wikimedia Commons, CC BY-SA 4.0
+original: 1500 x 1193
+chave: Reinhold_Messner_in_1985_in_Pamir_Mountains__07_-2f1c35fb
+já no repositório: 1600, 800
+
+[habeler]
+arquivo: Peter Habeler.jpg
+página: https://commons.wikimedia.org/wiki/File:Peter_Habeler.jpg
+crédito: Kuba Turek / Wikimedia Commons, CC BY 3.0
+original: 1024 x 752
+chave: Peter_Habeler-31ca68aa
+já no repositório: 1600, 800
+
+[nuvens]
+arquivo: Cloud inversion viewed from Everest Camp IV (South Col), Mount Everest.jpg
+página: https://commons.wikimedia.org/wiki/File:Cloud_inversion_viewed_from_Everest_Camp_IV_(South_Col),_Mount_Everest.jpg
+crédito: AngeliSherpa / Wikimedia Commons, CC BY-SA 4.0
+original: 4608 x 3072
+chave: Cloud_inversion_viewed_from_Everest_Camp_IV__South_Col___Mou-4f2abc75
+já no repositório: 1600, 800
+
+[bradey]
+arquivo: Lydia Bradey ONZM investiture.jpg
+página: https://commons.wikimedia.org/wiki/File:Lydia_Bradey_ONZM_investiture.jpg
+crédito: New Zealand Government, Office of the Governor-General / Wikimedia Commons, CC BY 4.0
+original: 4464 x 2976
+chave: Lydia_Bradey_ONZM_investiture-547bc343
+já no repositório: 1600, 800
+
+[carla]
+arquivo: Carla Pérez en 2017.jpg
+página: https://commons.wikimedia.org/wiki/File:Carla_P%C3%A9rez_en_2017.jpg
+crédito: Agencia de Noticias ANDES / Wikimedia Commons, CC BY-SA 2.0
+original: 5472 x 3648
+chave: Carla_P_rez_en_2017-534086ef
+já no repositório: 1600, 800
+
+[bargiel]
+arquivo: 2018 - Pol’and’Rock Festival - Andrzej Bargiel 11.jpg
+página: https://commons.wikimedia.org/wiki/File:2018_-_Pol%E2%80%99and%E2%80%99Rock_Festival_-_Andrzej_Bargiel_11.jpg
+crédito: Ralf Lotys (Sicherlich) / Wikimedia Commons, CC BY 4.0
+original: 1943 x 2914
+chave: 2018_-_Pol_and_Rock_Festival_-_Andrzej_Bargiel_11-23fa5923
+já no repositório: 1600, 800
+
+[colosul]
+arquivo: Summit camp Everest.jpg
+página: https://commons.wikimedia.org/wiki/File:Summit_camp_Everest.jpg
+crédito: Tirthakanji / Wikimedia Commons, CC BY-SA 3.0
+original: 4320 x 3240
+chave: Summit_camp_Everest-6525a614
+já no repositório: 1600, 800
+
+[norte]
+arquivo: Mount Everest from Rongbuk may 2005.JPG
+página: https://commons.wikimedia.org/wiki/File:Mount_Everest_from_Rongbuk_may_2005.JPG
+crédito: Ocrambo / Wikimedia Commons, domínio público
+original: 3008 x 2000
+chave: Mount_Everest_from_Rongbuk_may_2005-9b4cbb6e
+já no repositório: 1600, 800

@@ -29,6 +29,11 @@ LUGAR={
 'bonaire-marine-park':dict(n=u('Bonaire'),f=V+'6b22ab4791b1a885a70bf9f6_Shore_Diving_Bonaire__223112289_-f74a367b-1600-960.webp'),
 'citadelle-laferriere':dict(n=q('Citadelle Laferrière, Haiti','Citadelle Laferrière, Haiti','Citadelle Laferrière, Haití','Citadelle Laferrière, Haïti'),f=V+'6b1ed4716ee1c43ca537334d_Citadelle_Laferri_re_Aerial_View-b459d2d5-1600-960.webp'),
 'pico-da-neblina-national-park':dict(n=u('Pico da Neblina'),f=V+'6b16bb3701ca1e501682c6f0_6b16baf357ee58f1c1504ed3_lugar-neb-hero-960.webp'),
+# 1/1/2027, para "Conservar não é preservar"
+'itatiaia-national-park':dict(n=q('Parque Nacional do Itatiaia','Itatiaia National Park','Parque Nacional de Itatiaia','Parc national d’Itatiaia'),f=V+'6b0769548c746022265746cb_itatiaia-prateleiras-960.webp'),
+'tijuca-national-park':dict(n=q('Parque Nacional da Tijuca','Tijuca National Park','Parque Nacional da Tijuca','Parc national de la Tijuca'),f=H+'Tijuca_Mountains_with_Corcovado__the_Highest__and_Rio_de_Jan-7199a2d6-1600.webp'),
+'alter-do-chao':dict(n=u('Alter do Chão'),f=H+'Alter_do_Ch_o_488a-ca142d1e-800.webp'),
+'yosemite-national-park':dict(n=q('Parque Nacional de Yosemite','Yosemite National Park','Parque Nacional de Yosemite','Parc national de Yosemite'),f=V+'6b078b3cdce0472fbde4d42c_yosemite-hero-960.webp'),
 'ushuaia':dict(n=u('Ushuaia'),f=V+'6b097457ed0b64a00f2de845_6b097308c4704960c968948d_lugar-ush-town-960.webp'),
 'mount-teide':dict(n=q('Teide, Canárias','Teide, Canary Islands','Teide, Canarias','Teide, Canaries'),f=V+'6b08657cb212b4f6a934c209_6b085f41011415d808b1a5c3_lugar-teide-hero-960.webp'),
 'abu-simbel':dict(n=q('Abu Simbel','Abu Simbel','Abu Simbel','Abou Simbel'),f=H+'The_great_temple_of_Abu_simbel_sidew_view-fbf2a0d2-800.webp'),
@@ -39,4 +44,9 @@ LUGAR={
 'sao-luis-maranhao':dict(n=u('São Luís do Maranhão'),f=H+'Rua_Portugal_S_o_Lu_s_Maranh_o_2025-6101-ff35f08a-800.webp'),
 'jeju-hallasan':dict(n=q('Jeju e Hallasan','Jeju and Hallasan','Jeju y Hallasan','Jeju et Hallasan'),f=H+'Seongsan_Ilchulbong_from_the_air-56fe9cfc-800.webp'),
 'port-royal':dict(n=q('Port Royal, Jamaica','Port Royal, Jamaica','Port Royal, Jamaica','Port Royal, Jamaïque'),f=V+'6b1ed286c0211de1b059178d_Blue_and_John_Crow_Mountains_-_55368486359-d442ade4-1600-960.webp'),
+# 1/1/2027, para "Everest sem oxigênio"
+'sagarmatha-national-park':dict(n=q('Parque Nacional Sagarmatha','Sagarmatha National Park','Parque Nacional de Sagarmatha','Parc national de Sagarmatha'),f=V+'6b085441e3b88aa276549b29_6b083f73483d80c560f31e93_sagarmatha-hero-960.webp'),
+'kathmandu-valley':dict(n=q('Vale de Kathmandu','Kathmandu Valley','Valle de Katmandú','Vallée de Katmandou'),f=H+'Boudhanath_Stupa-IMG_7048-291c39d6-800.webp'),
+'lhotse':dict(n=u('Lhotse'),f=V+'6b09a79901ec2418d470c608_6b09a555858fc9e6795bfe82_lugar-lhotse-hero-960.webp'),
+'aconcagua':dict(n=q('Aconcágua','Aconcagua','Aconcagua','Aconcagua'),f=V+'6b087087af8603712b0c924d_5d4f3741ee94c3370a02e4b5_aa_20130325_093741__G0A7121-960.webp'),
 }

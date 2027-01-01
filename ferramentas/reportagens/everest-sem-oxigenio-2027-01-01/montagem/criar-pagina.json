@@ -1,0 +1,55 @@
+{
+ "icone": "v1/icones-cabecalho/explorar-montanhas-1.svg",
+ "leia": "Página fixa em /world/, como \"Onde é o fim do mundo?\". Guia: ../LEIA.md. H1: conferir o id do elemento na cópia.",
+ "criar": {
+  "site_id": "5c8fb586e1e6032286bcf1ef",
+  "title": "Everest sem oxigênio: quem repetiu Messner e Habeler",
+  "slug": "everest-without-oxygen",
+  "parentFolderId": "64deae254b5dc28b31804272",
+  "duplicateOf": "6b315ecd7763a844f1d0e099",
+  "draft": true,
+  "seo": {
+   "title": "Everest sem oxigênio: quem repetiu Messner e Habeler | WAS",
+   "description": "Quem subiu o Everest sem oxigênio depois de Messner e Habeler: Ang Rita, Lydia Bradey, o brasileiro Vitor Negrete, os equatorianos e as dúvidas."
+  },
+  "openGraph": {
+   "titleCopied": true,
+   "descriptionCopied": true,
+   "imageUrl": null
+  }
+ },
+ "h1": {
+  "pt": "Everest sem oxigênio: quem repetiu Messner e Habeler",
+  "en": "Everest without oxygen: who followed Messner and Habeler",
+  "es": "Everest sin oxígeno: quién repitió lo de Messner y Habeler",
+  "fr": "Everest sans oxygène : qui a refait l’exploit de Messner et Habeler"
+ },
+ "head": "<link rel=\"preload\" as=\"image\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Mount_Everest_from_Kala_Patthar-acda0d66-1600.webp\">\n<link rel=\"stylesheet\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/everest-sem-oxigenio/everest-sem-oxigenio-1.0.0.css\">\n<meta property=\"og:image\" content=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/everest-sem-oxigenio/og-1.0.0.jpg\">\n<meta property=\"og:image:width\" content=\"1200\">\n<meta property=\"og:image:height\" content=\"630\">",
+ "footer": "<!-- Reportagem \"Everest sem oxigênio\" (2027-01-01). Guia: ferramentas/reportagens/everest-sem-oxigenio-2027-01-01/LEIA.md. Desfazer: página em rascunho. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/everest-sem-oxigenio/everest-sem-oxigenio-1.0.0.js\" defer></script>",
+ "linguas": {
+  "en": {
+   "localeId": "6b084c5316d65d07bf2c66d0",
+   "title": "Everest without oxygen: who followed Messner and Habeler",
+   "seo": {
+    "title": "Everest without oxygen: after Messner and Habeler | WAS",
+    "description": "Who climbed Everest without oxygen after Messner and Habeler: Ang Rita, Lydia Bradey, the Brazilian Vitor Negrete, the Ecuadorians and the doubts."
+   }
+  },
+  "es": {
+   "localeId": "6b084c5316d65d07bf2c66d1",
+   "title": "Everest sin oxígeno: quién repitió lo de Messner y Habeler",
+   "seo": {
+    "title": "Everest sin oxígeno: tras Messner y Habeler | WAS",
+    "description": "Quién subió el Everest sin oxígeno después de Messner y Habeler: Ang Rita, Lydia Bradey, el brasileño Vitor Negrete, los ecuatorianos y las dudas."
+   }
+  },
+  "fr": {
+   "localeId": "6b0db0cbbd280a2da6c9d11a",
+   "title": "Everest sans oxygène : qui a refait l’exploit de Messner et Habeler",
+   "seo": {
+    "title": "Everest sans oxygène : après Messner et Habeler | WAS",
+    "description": "Qui a gravi l’Everest sans oxygène après Messner et Habeler : Ang Rita, Lydia Bradey, le Brésilien Vitor Negrete, les Équatoriens et les doutes."
+   }
+  }
+ }
+}

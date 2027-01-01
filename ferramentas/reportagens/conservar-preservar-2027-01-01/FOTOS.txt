@@ -1,0 +1,75 @@
+# Fotos da reportagem (1/1/2027). Arquivo exato no Wikimedia Commons, autor, licença, tamanho do original e a chave da versão leve em v1/leves-h/.
+# Autor, licença e tamanho lidos na API do Commons em 1/1/2027. Como usar cada uma: FOTOS.md. Só os nomes, para a fila: lista-commons.txt
+
+[capa]
+arquivo: PARNA Pico da Neblina Cesar Augusto Chirosa Horie (27).jpg
+página: https://commons.wikimedia.org/wiki/File:PARNA_Pico_da_Neblina_Cesar_Augusto_Chirosa_Horie_(27).jpg
+crédito: Cesar Augusto Chirosa Horie / Wikimedia Commons, CC BY-SA 4.0
+original: 2560 x 1920
+chave: PARNA_Pico_da_Neblina_Cesar_Augusto_Chirosa_Horie__27_-44273af1
+já no repositório: 1600, 800
+
+[tijuca]
+arquivo: Floresta da Tijuca 60.jpg
+página: https://commons.wikimedia.org/wiki/File:Floresta_da_Tijuca_60.jpg
+crédito: Halley Pacheco de Oliveira / Wikimedia Commons, CC BY-SA 3.0
+original: 3888 x 2592
+chave: Floresta_da_Tijuca_60-5e491be
+já no repositório: 1600, 800
+
+[bates]
+arquivo: Naturalist on the River Amazons figure 32.png
+página: https://commons.wikimedia.org/wiki/File:Naturalist_on_the_River_Amazons_figure_32.png
+crédito: Josiah Wood Whymper, 1863 / Wikimedia Commons, domínio público
+original: 2342 x 3748
+chave: Naturalist_on_the_River_Amazons_figure_32-d7a14521
+já no repositório: 1600, 800
+
+[haeckel]
+arquivo: Haeckel Discomedusae 8.jpg
+página: https://commons.wikimedia.org/wiki/File:Haeckel_Discomedusae_8.jpg
+crédito: Ernst Haeckel, 1904 / Wikimedia Commons, domínio público
+original: 2300 x 3300
+chave: Haeckel_Discomedusae_8-a045d91f
+já no repositório: 1600, 800
+
+[hetch]
+arquivo: Hetch Hetchy Valley.jpg
+página: https://commons.wikimedia.org/wiki/File:Hetch_Hetchy_Valley.jpg
+crédito: Isaiah West Taber, até 1908 / Wikimedia Commons, domínio público
+original: 4035 x 2875
+chave: Hetch_Hetchy_Valley-6700a804
+já no repositório: 1600, 800
+
+[itatiaia]
+arquivo: Pôr do sol, Agulhas Negras 2.jpg
+página: https://commons.wikimedia.org/wiki/File:P%C3%B4r_do_sol,_Agulhas_Negras_2.jpg
+crédito: Erick Yu Mikami / Wikimedia Commons, CC BY-SA 4.0
+original: 5881 x 3921
+chave: P_r_do_sol__Agulhas_Negras_2-12e98a13
+usa a versão leve que já existe: v1/leves/6b07695249482e768c9a4d5c_itatiaia-hero-1600.webp
+já no repositório: não, gerar
+
+[chico]
+arquivo: Chico Mendes at rubber tree.png
+página: https://commons.wikimedia.org/wiki/File:Chico_Mendes_at_rubber_tree.png
+crédito: Miranda Smith, Miranda Productions, Inc. / Wikimedia Commons, CC BY-SA 3.0
+original: 1800 x 1209
+chave: Chico_Mendes_at_rubber_tree-eaf5d58b
+já no repositório: 1600, 800
+
+[yaripo]
+arquivo: Pico da Neblina - Amazonas - Brasil.JPG
+página: https://commons.wikimedia.org/wiki/File:Pico_da_Neblina_-_Amazonas_-_Brasil.JPG
+crédito: Michellblind / Wikimedia Commons, CC BY-SA 3.0
+original: 2560 x 1920
+chave: Pico_da_Neblina_-_Amazonas_-_Brasil-337f6186
+já no repositório: 1600, 800
+
+[rocas]
+arquivo: ESC large ISS022 ISS022-E-79937k.JPG
+página: https://commons.wikimedia.org/wiki/File:ESC_large_ISS022_ISS022-E-79937k.JPG
+crédito: NASA, Expedição 22 / Wikimedia Commons, domínio público
+original: 1632 x 1169
+chave: ESC_large_ISS022_ISS022-E-79937k-3fc4c57c
+já no repositório: 1600, 800

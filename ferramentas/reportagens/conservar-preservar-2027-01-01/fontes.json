@@ -1,0 +1,303 @@
+[
+ {
+  "id": "trilha",
+  "cap": 0,
+  "n": "O Eco, Um caminho pelos significados da palavra socioambiental na Floresta Amazônica (2017)",
+  "u": "https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/um-caminho-pelos-significados-da-palavra-socioambiental-na-floresta-amazonica.pdf",
+  "lida": "LIDA INTEIRA (6 páginas)"
+ },
+ {
+  "id": "carson",
+  "cap": 1,
+  "n": "The New York Times, obituário de Rachel Carson (rachelcarson.org)",
+  "u": "https://www.rachelcarson.org/obituary",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "yaripo",
+  "cap": 1,
+  "n": "National Geographic Brasil, 4/5/2022, yanomamis levam turistas ao Pico da Neblina",
+  "u": "https://www.nationalgeographicbrasil.com/meio-ambiente/2022/05/pico-da-neblina-yanomamis-levam-turistas-de-volta-ao-cume-mais-alto-do-brasil",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "levis",
+  "cap": 1,
+  "n": "Levis e outros, Science 355, 2017 (PPBio/Inpa)",
+  "u": "https://ppbio.inpa.gov.br/sites/default/files/Levis_C_etal_artigo_2017.pdf",
+  "lida": "LIDA EM PARTE (páginas 1 a 6 de 7)"
+ },
+ {
+  "id": "archer",
+  "cap": 1,
+  "n": "Arquivo Nacional, Inventário Administração da Floresta da Tijuca",
+  "u": "https://www.gov.br/arquivonacional/pt-br/servicos/copy_of_instrumentos-de-pesquisa/floresta-da-tijuca-final-14-nov.pdf",
+  "lida": "LIDA EM PARTE (páginas 1 a 8 de 108, a descrição do fundo)"
+ },
+ {
+  "id": "tijuca",
+  "cap": 1,
+  "n": "Agência Brasil, 31/5/2025, placa homenageia 11 escravizados que reflorestaram a Tijuca",
+  "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2025-05/placa-homenageia-11-escravizados-que-reflorestaram-floresta-da-tijuca",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "sales",
+  "cap": 1,
+  "n": "Sales e Guedes-Bruni, Fronteiras 7(3), 2018",
+  "u": "https://periodicos.unievangelica.edu.br/index.php/fronteiras/article/view/2783",
+  "lida": "LIDO SÓ O RESUMO (o PDF não carregou)"
+ },
+ {
+  "id": "humboldt",
+  "cap": 2,
+  "n": "Humboldt, Jaguars and Electric Eels, trad. Jason Wilson, p. 31 (Portland State University)",
+  "u": "https://web.pdx.edu/~fischerw/~fischer/proj_pub/humboldt_project/SINQ/jaguars_eels_quotes/destruction_of_forests_31.html",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "bates",
+  "cap": 2,
+  "n": "Bates, soma das espécies do prefácio de 1863, reproduzida em Annals and Magazine of Natural History, 1863, p. 391 e 392",
+  "u": "https://archive.org/download/biostor-90902/biostor-90902.pdf",
+  "lida": "LIDAS as páginas 391 e 392 (a edição do Gutenberg traz outro prefácio, sem a tabela)"
+ },
+ {
+  "id": "wallace",
+  "cap": 2,
+  "n": "Alfred Russel Wallace, 1863, trecho em The Alfred Russel Wallace Page",
+  "u": "https://people.wku.edu/charles.smith/wallace/wallcon.htm",
+  "lida": "LIDO INTEIRO o trecho de 1863 (da página, só essa parte)"
+ },
+ {
+  "id": "museu",
+  "cap": 2,
+  "n": "UFRJ, 200 anos do Museu Nacional",
+  "u": "https://pantheon.ufrj.br/bitstream/11422/25805/1/200_anos_do_Museu_Nacional%20%282%29.pdf",
+  "lida": "LIDA EM PARTE (páginas 2 a 5)"
+ },
+ {
+  "id": "lutz",
+  "cap": 2,
+  "n": "Menezes Ribeiro, Senna-Valle e Medeiros, Ethnoscientia, 2021",
+  "u": "https://periodicos.ufpa.br/index.php/ethnoscientia/article/view/10363",
+  "lida": "LIDO SÓ O RESUMO (o artigo só existe para baixar)"
+ },
+ {
+  "id": "museu2",
+  "cap": 2,
+  "n": "Pesquisa Fapesp, outubro de 2018, A dor da perda",
+  "u": "https://revistapesquisa.fapesp.br/a-dor-da-perda/",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "haeckel",
+  "cap": 3,
+  "n": "Ernst Haeckel, Generelle Morphologie der Organismen, vol. 2, 1866, p. 286",
+  "u": "https://archive.org/details/generellemorphol02haec/page/286/mode/1up",
+  "lida": "p. 286 LIDA INTEIRA, no original alemão (do livro, só essa página)"
+ },
+ {
+  "id": "envsoc",
+  "cap": 3,
+  "n": "Environment and Society Portal, Ernst Haeckel coins the term Oecologia",
+  "u": "https://www.environmentandsociety.org/tools/keywords/ernst-haeckel-coins-term-oecologia-or-ecology",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "warming",
+  "cap": 3,
+  "n": "Undark, 16/12/2016, The Slow Death of Ecology’s Birthplace",
+  "u": "https://undark.org/2016/12/16/slow-death-brazil-cerrado-ecology/",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "muir",
+  "cap": 4,
+  "n": "John Muir, The Yosemite (1912), capítulo 16 (Project Gutenberg)",
+  "u": "https://www.gutenberg.org/cache/epub/7091/pg7091-images.html#chap16",
+  "lida": "LIDA EM PARTE (capítulo 1 e a citação do capítulo 16)"
+ },
+ {
+  "id": "pinchot",
+  "cap": 4,
+  "n": "Gifford Pinchot, depoimento à Câmara dos Estados Unidos, 1913 (San Diego State University)",
+  "u": "https://startrekprof.sdsu.edu/445/pinchot%20on%20hetch.htm",
+  "lida": "LIDA INTEIRA a transcrição, que tem cortes do próprio site"
+ },
+ {
+  "id": "raker",
+  "cap": 4,
+  "n": "National Archives, Hetch Hetchy Environmental Debates",
+  "u": "https://www.archives.gov/legislative/features/hetch-hetchy",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "nps",
+  "cap": 4,
+  "n": "National Park Service, Hetch Hetchy",
+  "u": "https://www.nps.gov/yose/planyourvisit/hh.htm",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "uicn",
+  "cap": 4,
+  "n": "UICN, ficha da resolução de 1956 sobre o nome",
+  "u": "https://portals.iucn.org/library/node/5954",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "itatiaia",
+  "cap": 5,
+  "n": "Decreto 1.713, de 14 de junho de 1937",
+  "u": "https://www.planalto.gov.br/ccivil_03/atos/decretos/1937/d01713.html",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "snuc",
+  "cap": 5,
+  "n": "Lei 9.985, de 18 de julho de 2000 (SNUC)",
+  "u": "https://www.planalto.gov.br/ccivil_03/leis/l9985.htm",
+  "lida": "LIDA INTEIRA na primeira etapa; na revisão, relidos os arts. 1 a 22 e 42"
+ },
+ {
+  "id": "snuc25",
+  "cap": 5,
+  "n": "Agência Gov, julho de 2025, 25 anos do SNUC",
+  "u": "https://agenciagov.ebc.com.br/noticias/202507/com-25-anos-de-existencia-snuc-se-consolida-como-um-dos-principais-instrumentos-de-protecao-ambiental-do-pais",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "chico",
+  "cap": 6,
+  "n": "Chico Mendes, A luta dos povos da floresta, Terra Livre 7 (palestra de junho de 1988)",
+  "u": "https://publicacoes.agb.org.br/terralivre/article/download/81/80/190",
+  "lida": "LIDA INTEIRA na primeira etapa (13 páginas); na revisão, conferido só o trecho da busca"
+ },
+ {
+  "id": "jurua",
+  "cap": 6,
+  "n": "Decreto 98.863, de 23 de janeiro de 1990 (Resex Alto Juruá)",
+  "u": "https://www.planalto.gov.br/ccivil_03/decreto/1990-1994/d98863.htm",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "resex",
+  "cap": 6,
+  "n": "Decreto 99.144, de 12 de março de 1990 (Resex Chico Mendes)",
+  "u": "https://www.planalto.gov.br/ccivil_03/decreto/1990-1994/d99144.htm",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "diegues",
+  "cap": 6,
+  "n": "Antonio Carlos Diegues, O mito moderno da natureza intocada (Nupaub/USP)",
+  "u": "https://nupaub.fflch.usp.br/sites/nupaub.fflch.usp.br/files/O%20mito%20moderno.compressed.pdf",
+  "lida": "LIDA EM PARTE (cerca das páginas 12 a 41 e 182 a 189)"
+ },
+ {
+  "id": "dourojeanni",
+  "cap": 6,
+  "n": "Marc Dourojeanni, Populações em unidades de conservação, O Eco",
+  "u": "https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/20341-pessoas-em-unidades-de-conservacao.pdf",
+  "lida": "LIDA INTEIRA (8 páginas)"
+ },
+ {
+  "id": "povos",
+  "cap": 6,
+  "n": "ICMBio, 21/12/2026, povos e comunidades em mais de 80% das UCs federais",
+  "u": "https://www.gov.br/icmbio/pt-br/assuntos/noticias/povos-e-comunidades-estao-presentes-em-mais-de-80-das-ucs-federais-revela-estudo-do-icmbio",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "cocar",
+  "cap": 6,
+  "n": "ICMBio, Relatório executivo de uso e ocupação, 2026",
+  "u": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/documentos/Relatorio_Executivo_Uso_e_Ocupacao_COCAR_2026_.pdf",
+  "lida": "LIDA EM PARTE (da capa à página 8, de 62)"
+ },
+ {
+  "id": "neblina",
+  "cap": 6,
+  "n": "ICMBio, edital de credenciamento de 2026, Parque Nacional do Pico da Neblina",
+  "u": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/editais-diversos/editais-diversos-2026/copy_of_SEI_023144826_Edital_de_Credenciamento.pdf",
+  "lida": "LIDA EM PARTE (4 de 8 páginas, com a contextualização)"
+ },
+ {
+  "id": "brundtland",
+  "cap": 7,
+  "n": "Relatório Brundtland (1987), capítulo 2",
+  "u": "https://en.wikisource.org/wiki/Brundtland_Report/Chapter_2._Towards_Sustainable_Development",
+  "lida": "LIDA EM PARTE (parágrafos 1 a 44)"
+ },
+ {
+  "id": "uicnhist",
+  "cap": 7,
+  "n": "UICN, história",
+  "u": "https://iucn.org/about-iucn/history",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "dobereiner",
+  "cap": 7,
+  "n": "Pesquisa Fapesp, outubro de 2000, O legado de Johanna Döbereiner",
+  "u": "https://revistapesquisa.fapesp.br/2000/10/01/o-legado-de-johanna-dobereiner/",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "idec",
+  "cap": 7,
+  "n": "Idec, pesquisa sobre maquiagem verde, 2019",
+  "u": "https://idec.org.br/print/30730",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "idec2",
+  "cap": 7,
+  "n": "Idec, CFC nos rótulos",
+  "u": "https://idec.org.br/node/27794",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "conar",
+  "cap": 7,
+  "n": "Propmark, 28/10/2025, Conar define regras contra o greenwashing",
+  "u": "https://propmark.com.br/mercado/conar-atualiza-codigo-e-define-regras-eticas-contra-o-greenwashing-na-publicidade/",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "fotos",
+  "cap": 8,
+  "n": "ICMBio, Guia Vem Passarinhar 2025",
+  "u": "https://www.gov.br/icmbio/pt-br/assuntos/observacao-de-aves/Guia_Vem_Passarinhar_2025celularbaixa.pdf",
+  "lida": "LIDA quase inteira (10 páginas), mais a página do serviço no gov.br, atualizada em 15/12/2025"
+ },
+ {
+  "id": "rocas",
+  "cap": 8,
+  "n": "Decreto 83.549, de 5 de junho de 1979 (Câmara dos Deputados)",
+  "u": "https://www2.camara.leg.br/legin/fed/decret/1970-1979/decreto-83549-5-junho-1979-432853-publicacaooriginal-1-pe.html",
+  "lida": "LIDA INTEIRA"
+ },
+ {
+  "id": "flona",
+  "cap": 8,
+  "n": "ICMBio, Portaria 511, de 17 de setembro de 2019 (Flona do Tapajós)",
+  "u": "https://www.gov.br/icmbio/pt-br/acesso-a-informacao/institucional/legislacao/portarias/portarias-2019/portaria_511_17set2019.pdf",
+  "lida": "LIDA EM PARTE (página 1 de 2)"
+ },
+ {
+  "id": "caraca",
+  "cap": 8,
+  "n": "Redalyc, estudo sobre a RPPN Santuário do Caraça",
+  "u": "https://www.redalyc.org/pdf/4675/467546196006.pdf",
+  "lida": "LIDA EM PARTE (páginas 71 a 74, 4 de 13)"
+ },
+ {
+  "id": "restaurar",
+  "cap": 9,
+  "n": "Restore Hetch Hetchy, história do vale",
+  "u": "https://hetchhetchy.org/history-of-the-valley/",
+  "lida": "LIDA INTEIRA"
+ }
+]

@@ -1,0 +1,222 @@
+{
+ "capa": {
+  "arquivo": "Mount Everest from Kala Patthar.jpg",
+  "autor": "Matheus Hobold Sovernigo",
+  "licenca": "CC BY-SA 4.0",
+  "wh": [
+   5848,
+   4387
+  ],
+  "leg": {
+   "pt": "O Everest, a pirâmide do fundo, no centro, visto de Kala Patthar, no Nepal, em abril de 2019. O pico maior à direita é o Nuptse, mais perto.",
+   "en": "Everest, the pyramid at the back, in the centre, seen from Kala Patthar, Nepal, in April 2019. The larger peak on the right is Nuptse, which is closer.",
+   "es": "El Everest, la pirámide del fondo, en el centro, visto desde Kala Patthar, en Nepal, en abril de 2019. El pico mayor de la derecha es el Nuptse, más cercano.",
+   "fr": "L’Everest, la pyramide du fond, au centre, vu de Kala Patthar, au Népal, en avril 2019. Le grand pic à droite est le Nuptse, plus proche."
+  },
+  "alt": {
+   "pt": "Montanhas cobertas de neve sob céu azul, com uma geleira cinzenta e branca descendo entre elas",
+   "en": "Snow-covered mountains under a blue sky, with a grey and white glacier running down between them",
+   "es": "Montañas cubiertas de nieve bajo un cielo azul, con un glaciar gris y blanco que baja entre ellas",
+   "fr": "Montagnes enneigées sous un ciel bleu, avec un glacier gris et blanc qui descend entre elles"
+  },
+  "uso": "Abertura. Aguenta 16:9 e 4:3: o Everest fica no terço de cima, no centro; cortar embaixo, não em cima."
+ },
+ "norton": {
+  "arquivo": "European members of the 1924 Everest expedition.jpg",
+  "autor": "autor desconhecido, no livro The Epic of Mount Everest, de Francis Younghusband, 1926",
+  "licenca": "pd",
+  "wh": [
+   2594,
+   1716
+  ],
+  "leg": {
+   "pt": "Parte da equipe de 1924. Na frente, Norton é o segundo da esquerda para a direita. Atrás, Somervell é o do meio, entre Hingston e Beetham.",
+   "en": "Part of the 1924 team. In front, Norton is second from the left. Behind, Somervell is in the middle, between Hingston and Beetham.",
+   "es": "Parte del equipo de 1924. Delante, Norton es el segundo por la izquierda. Detrás, Somervell es el del medio, entre Hingston y Beetham.",
+   "fr": "Une partie de l’équipe de 1924. Devant, Norton est le deuxième en partant de la gauche. Derrière, Somervell est au milieu, entre Hingston et Beetham."
+  },
+  "alt": {
+   "pt": "Nove homens de chapéu e roupa de lã, quatro sentados e cinco de pé, num terreno de pedras; foto antiga em preto e branco",
+   "en": "Nine men in hats and woollen clothes, four seated and five standing, on stony ground; old black and white photograph",
+   "es": "Nueve hombres con sombrero y ropa de lana, cuatro sentados y cinco de pie, en un terreno de piedras; foto antigua en blanco y negro",
+   "fr": "Neuf hommes en chapeau et vêtements de laine, quatre assis et cinq debout, sur un sol de pierres ; ancienne photo en noir et blanc"
+  },
+  "uso": "Foto de página de livro: RECORTAR a margem e a legenda impressa. Ninguém perde a cabeça no recorte da moldura."
+ },
+ "messner": {
+  "arquivo": "Reinhold Messner in 1985 in Pamir Mountains (07).jpg",
+  "autor": "Jaan Künnap",
+  "licenca": "CC BY-SA 4.0",
+  "wh": [
+   1500,
+   1193
+  ],
+  "leg": {
+   "pt": "Reinhold Messner nas montanhas do Pamir, em 1985, sete anos depois da subida com Habeler.",
+   "en": "Reinhold Messner in the Pamir Mountains in 1985, seven years after the climb with Habeler.",
+   "es": "Reinhold Messner en las montañas del Pamir, en 1985, siete años después de la subida con Habeler.",
+   "fr": "Reinhold Messner dans les montagnes du Pamir, en 1985, sept ans après l’ascension avec Habeler."
+  },
+  "alt": {
+   "pt": "Retrato em preto e branco de um homem de barba e cabelo comprido e ondulado, de gola alta clara",
+   "en": "Black and white portrait of a bearded man with long wavy hair, in a light polo neck",
+   "es": "Retrato en blanco y negro de un hombre con barba y pelo largo y ondulado, con cuello alto claro",
+   "fr": "Portrait en noir et blanc d’un homme barbu aux longs cheveux ondulés, en col roulé clair"
+  },
+  "uso": "Um pouco menor que 1600. O cabelo quase encosta no alto: usar inteira, sem cortar em cima."
+ },
+ "habeler": {
+  "arquivo": "Peter Habeler.jpg",
+  "autor": "Kuba Turek",
+  "licenca": "CC BY 3.0",
+  "wh": [
+   1024,
+   752
+  ],
+  "leg": {
+   "pt": "Peter Habeler em Praga, em março de 2017.",
+   "en": "Peter Habeler in Prague in March 2017.",
+   "es": "Peter Habeler en Praga, en marzo de 2017.",
+   "fr": "Peter Habeler à Prague, en mars 2017."
+  },
+  "alt": {
+   "pt": "Homem de cabelo grisalho, de perfil, de paletó escuro e camisa xadrez, conversa e gesticula numa sala cheia",
+   "en": "Grey-haired man in profile, in a dark jacket and checked shirt, talking and gesturing in a crowded room",
+   "es": "Hombre de pelo canoso, de perfil, con chaqueta oscura y camisa de cuadros, conversa y gesticula en una sala llena",
+   "fr": "Homme aux cheveux gris, de profil, en veste sombre et chemise à carreaux, parle en gesticulant dans une salle pleine"
+  },
+  "uso": "Pequena (1024 px): usar no tamanho menor. Já há uma versão no perfil dele (peter-habeler-2017-cartao)."
+ },
+ "nuvens": {
+  "arquivo": "Cloud inversion viewed from Everest Camp IV (South Col), Mount Everest.jpg",
+  "autor": "AngeliSherpa",
+  "licenca": "CC BY-SA 4.0",
+  "wh": [
+   4608,
+   3072
+  ],
+  "leg": {
+   "pt": "O mar de nuvens visto do Colo Sul do Everest, a uns 7.900 metros, em 19 de maio de 2026. A foto é de AngeliSherpa.",
+   "en": "A sea of clouds seen from Everest’s South Col, at about 7,900 metres, on 19 May 2026. The photo is by AngeliSherpa.",
+   "es": "El mar de nubes visto desde el Collado Sur del Everest, a unos 7.900 metros, el 19 de mayo de 2026. La foto es de AngeliSherpa.",
+   "fr": "La mer de nuages vue du col Sud de l’Everest, vers 7 900 mètres, le 19 mai 2026. La photo est d’AngeliSherpa."
+  },
+  "alt": {
+   "pt": "Nuvens escuras enchem um vale entre encostas de neve, com uma faixa laranja no horizonte",
+   "en": "Dark clouds fill a valley between snowy slopes, with an orange band on the horizon",
+   "es": "Nubes oscuras llenan un valle entre laderas de nieve, con una franja naranja en el horizonte",
+   "fr": "Des nuages sombres remplissent une vallée entre des pentes de neige, avec une bande orange à l’horizon"
+  },
+  "uso": "Escura; conferir no tema escuro. O nome de usuária indica autoria sherpa: confirmar antes de dizer isso na página."
+ },
+ "bradey": {
+  "arquivo": "Lydia Bradey ONZM investiture.jpg",
+  "autor": "New Zealand Government, Office of the Governor-General",
+  "licenca": "CC BY 4.0",
+  "wh": [
+   4464,
+   2976
+  ],
+  "leg": {
+   "pt": "Lydia Bradey, à direita, recebe uma condecoração da Nova Zelândia por serviços ao montanhismo, em agosto de 2020, da governadora-geral Patsy Reddy.",
+   "en": "Lydia Bradey, on the right, receives a New Zealand honour for services to mountaineering in August 2020 from the governor-general, Patsy Reddy.",
+   "es": "Lydia Bradey, a la derecha, recibe una condecoración de Nueva Zelanda por servicios al montañismo, en agosto de 2020, de la gobernadora general Patsy Reddy.",
+   "fr": "Lydia Bradey, à droite, reçoit une décoration néo-zélandaise pour services rendus à l’alpinisme, en août 2020, des mains de la gouverneure générale Patsy Reddy."
+  },
+  "alt": {
+   "pt": "Duas mulheres sorriem lado a lado numa sala; a da direita, mais alta, usa vestido verde-azulado com uma medalha",
+   "en": "Two women smile side by side in a room; the taller one on the right wears a teal dress with a medal",
+   "es": "Dos mujeres sonríen juntas en una sala; la de la derecha, más alta, lleva un vestido verde azulado con una medalla",
+   "fr": "Deux femmes sourient côte à côte dans une salle ; celle de droite, plus grande, porte une robe bleu-vert avec une médaille"
+  },
+  "uso": "Recorte na metade direita também serve. Cabeças com respiro. Há duas pessoas de longe, desfocadas, à direita."
+ },
+ "carla": {
+  "arquivo": "Carla Pérez en 2017.jpg",
+  "autor": "Agencia de Noticias ANDES",
+  "licenca": "CC BY-SA 2.0",
+  "wh": [
+   5472,
+   3648
+  ],
+  "leg": {
+   "pt": "Carla Pérez em 2017, um ano depois do cume sem oxigênio engarrafado.",
+   "en": "Carla Pérez in 2017, a year after her summit without bottled oxygen.",
+   "es": "Carla Pérez en 2017, un año después de la cumbre sin oxígeno embotellado.",
+   "fr": "Carla Pérez en 2017, un an après son sommet sans oxygène en bouteille."
+  },
+  "alt": {
+   "pt": "Mulher de trança comprida e casaco azul sorri ao falar num microfone, à noite",
+   "en": "Woman with a long plait and a blue jacket smiles as she speaks into a microphone, at night",
+   "es": "Mujer de trenza larga y chaqueta azul sonríe al hablar ante un micrófono, de noche",
+   "fr": "Femme à longue tresse et veste bleue, souriante, parle dans un micro, la nuit"
+  },
+  "uso": "Marca-d’água da agência embaixo à direita: manter o crédito; dá para cortar. Há uma cantora brasileira de mesmo nome no Commons: não trocar o arquivo."
+ },
+ "bargiel": {
+  "arquivo": "2018 - Pol’and’Rock Festival - Andrzej Bargiel 11.jpg",
+  "autor": "Ralf Lotys (Sicherlich)",
+  "licenca": "CC BY 4.0",
+  "wh": [
+   1943,
+   2914
+  ],
+  "leg": {
+   "pt": "Andrzej Bargiel num festival na Polônia, em agosto de 2018, sete anos antes da descida do Everest.",
+   "en": "Andrzej Bargiel at a festival in Poland in August 2018, seven years before his descent of Everest.",
+   "es": "Andrzej Bargiel en un festival en Polonia, en agosto de 2018, siete años antes del descenso del Everest.",
+   "fr": "Andrzej Bargiel dans un festival en Pologne, en août 2018, sept ans avant la descente de l’Everest."
+  },
+  "alt": {
+   "pt": "Homem de boné azul e camisa branca fala num microfone",
+   "en": "Man in a blue cap and white shirt speaks into a microphone",
+   "es": "Hombre con gorra azul y camisa blanca habla ante un micrófono",
+   "fr": "Homme en casquette bleue et chemise blanche parle dans un micro"
+  },
+  "uso": "Vertical. O boné traz a marca de um patrocinador. Busto com respiro em cima."
+ },
+ "colosul": {
+  "arquivo": "Summit camp Everest.jpg",
+  "autor": "Tirthakanji",
+  "licenca": "CC BY-SA 3.0",
+  "wh": [
+   4320,
+   3240
+  ],
+  "leg": {
+   "pt": "O último acampamento do lado nepalês, no Colo Sul, em maio de 2013. Atrás das barracas, a pirâmide final do Everest.",
+   "en": "The last camp on the Nepalese side, on the South Col, in May 2013. Behind the tents, Everest’s final pyramid.",
+   "es": "El último campamento del lado nepalí, en el Collado Sur, en mayo de 2013. Detrás de las tiendas, la pirámide final del Everest.",
+   "fr": "Le dernier camp du côté népalais, au col Sud, en mai 2013. Derrière les tentes, la pyramide finale de l’Everest."
+  },
+  "alt": {
+   "pt": "Barracas amarelas e uma vermelha e branca num chão de pedras, diante de uma montanha escura com neve",
+   "en": "Yellow tents and a red and white one on stony ground, in front of a dark mountain with snow",
+   "es": "Tiendas amarillas y una roja y blanca en un suelo de piedras, ante una montaña oscura con nieve",
+   "fr": "Des tentes jaunes et une rouge et blanche sur un sol de pierres, devant une montagne sombre enneigée"
+  },
+  "uso": "Há um pouco de lixo no chão entre as pedras; não aparece ninguém."
+ },
+ "norte": {
+  "arquivo": "Mount Everest from Rongbuk may 2005.JPG",
+  "autor": "Ocrambo",
+  "licenca": "pd",
+  "wh": [
+   3008,
+   2000
+  ],
+  "leg": {
+   "pt": "A face norte do Everest vista do vale de Rongbuk, no Tibete, em 2005. Por este lado foram Norton, Hargreaves, Orona, Vallejo e Negrete.",
+   "en": "The north face of Everest seen from the Rongbuk valley, Tibet, in 2005. Norton, Hargreaves, Orona, Vallejo and Negrete went this way.",
+   "es": "La cara norte del Everest vista desde el valle de Rongbuk, en el Tíbet, en 2005. Por este lado fueron Norton, Hargreaves, Orona, Vallejo y Negrete.",
+   "fr": "La face nord de l’Everest vue de la vallée de Rongbuk, au Tibet, en 2005. Norton, Hargreaves, Orona, Vallejo et Negrete passèrent de ce côté."
+  },
+  "alt": {
+   "pt": "Montanha de pedra e neve no fim de um vale seco e pedregoso, sob céu azul-escuro",
+   "en": "Mountain of rock and snow at the end of a dry, stony valley under a dark blue sky",
+   "es": "Montaña de roca y nieve al final de un valle seco y pedregoso, bajo un cielo azul oscuro",
+   "fr": "Montagne de roche et de neige au bout d’une vallée sèche et pierreuse, sous un ciel bleu sombre"
+  },
+  "uso": "Autoria presumida pelo Commons, a partir de quem enviou."
+ }
+}

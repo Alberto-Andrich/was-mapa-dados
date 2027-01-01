@@ -1,0 +1,11 @@
+# Fotos da reportagem "Conservar não é preservar". Nome exato no Wikimedia Commons, um por linha; a linha de cima traz a chave que ferramentas/fotos-leves/commons.py dá (o robô pula linhas com #). São precisas as larguras 1600 e 800, em v1/leves-h.
+# Já existem, não precisam do robô:
+# [capa] PARNA Pico da Neblina Cesar Augusto Chirosa Horie (27).jpg > v1/leves-h/PARNA_Pico_da_Neblina_Cesar_Augusto_Chirosa_Horie__27_-44273af1-1600.webp
+# [tijuca] Floresta da Tijuca 60.jpg > v1/leves-h/Floresta_da_Tijuca_60-5e491be-1600.webp
+# [bates] Naturalist on the River Amazons figure 32.png > v1/leves-h/Naturalist_on_the_River_Amazons_figure_32-d7a14521-1600.webp
+# [haeckel] Haeckel Discomedusae 8.jpg > v1/leves-h/Haeckel_Discomedusae_8-a045d91f-1600.webp
+# [hetch] Hetch Hetchy Valley.jpg > v1/leves-h/Hetch_Hetchy_Valley-6700a804-1600.webp
+# [itatiaia] Pôr do sol, Agulhas Negras 2.jpg > v1/leves/6b07695249482e768c9a4d5c_itatiaia-hero-1600.webp
+# [chico] Chico Mendes at rubber tree.png > v1/leves-h/Chico_Mendes_at_rubber_tree-eaf5d58b-1600.webp
+# [yaripo] Pico da Neblina - Amazonas - Brasil.JPG > v1/leves-h/Pico_da_Neblina_-_Amazonas_-_Brasil-337f6186-1600.webp
+# [rocas] ESC large ISS022 ISS022-E-79937k.JPG > v1/leves-h/ESC_large_ISS022_ISS022-E-79937k-3fc4c57c-1600.webp
