@@ -11,3 +11,6 @@
 
 ## Regra do dono, 1/1/2027, 1h50: leitura completa antes de levar dúvida
 Dúvida que nasce de ler só resumo ou trecho não vai para o Alberto. Volte à fonte e leia o texto INTEIRO (navegador da nuvem: browser_navigate e browser_snapshot com offset até o fim; WebFetch com offset; PDF aberto página a página). Só se a dúvida continuar depois da leitura completa ela é levada a ele. No registro, marque cada fonte: LIDA INTEIRA, LIDA EM PARTE (qual parte) ou NÃO ABRIU.
+
+## Fotos de abertura (1/1/2027, 3h25)
+Perrengues e Mistérios mostram a abertura em 16:9 no computador (4:3 no celular), cortada a 60% da altura. Foto de pessoa em pé ou quase quadrada perde a cabeça. Antes de gravar, fazer a abertura já em 16:9, com busto e respiro (modelo: ferramentas/fotos-leves/aberturas-16x9.py), e simular o corte de todas.
