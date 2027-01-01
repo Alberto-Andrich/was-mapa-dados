@@ -53,4 +53,4 @@ Ensaio da abertura: não rodou nesta conta, porque o miniflare não está instal
 
 ## Plantão WAS (tarefa agendada, 8h40 e 17h40)
 - 01/01/2027, 09h31–09h55: a tarefa agendada do Plantão acrescentou 4 notas aprovadas pelo Alberto em `v1/plantao/notas.json` (h-ceres-1801, h-bouvet-1739, k0bu5c4mp2, 4811db8ae0) e as fotos em `v1/plantao/img/` pelos workflows plantao-ilustrar. Nada no Webflow. A página /news-now (espelho e oficial) lê esse arquivo direto do Worker.
-- Regra pendente de decisão do Alberto: se a tarefa do Plantão continua gravando só `v1/plantao/notas.json` (exceção ao bastão) ou se passa a deixar as aprovadas numa fila em `ferramentas/plantao/` para a conta do bastão publicar.
+- **EXCEÇÃO AO BASTÃO (decisão do Alberto, 01/01/2027, ~10h20):** a tarefa do Plantão publica direto. Ela grava SÓ `v1/plantao/notas.json`, `ferramentas/plantao/*` e `ferramentas/buscar-commons/consultas.txt` (as fotos vêm pelos workflows). Nunca mexe no Webflow, no Worker nem em outros arquivos de `v1/`. A conta do bastão não precisa publicar as notas, e não deve reescrever `v1/plantao/notas.json` sem antes fazer `git pull`. Cada rodada deixa uma linha aqui.
