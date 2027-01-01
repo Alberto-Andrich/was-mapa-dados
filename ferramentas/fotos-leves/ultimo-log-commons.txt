@@ -1,11 +1,17 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 3443 erros: 0
-lista: 1693; faltam: 5
+novas: 0 prontas: 3446 erros: 0
+lista: 1702; faltam: 11
+ok Aerial_image_of_Finsteraarhorn__view_from_the_east_-3d07e72d (1920, 1257)
+ok Alfred_R__Wallace_Map_of_Amazon_river_1853-8c2cf3ca (1603, 978)
+ok Departure_of_Blanchard_and_Jeffries_Balloon_from_Dover__Janu-52954102 (1920, 1369)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Kuta_Bali_Indonesia_Pura-Luhur-Uluwatu-07-1f87f8c9 (1920, 1280)
-ok Malacca_in_1550-1563-4f11cf18 (1915, 959)
+ok F_rsta_svenska_Antarktisexpeditionen_1901-1904-_Andersson__D-6da72be1 (1920, 1430)
+ok Kinthup-db49cce3 (1039, 1519)
+ok Lockheed_Vega_5B__Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987-595af597 (1920, 1301)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Winter_Morning_Sunrise_Tunnel_View_Yosemite_Valley_-_Yosemit-dbf621fc (1920, 1300)
-novas: 3 prontas: 3446 erros: 2
+ok Sun-grabbing_Sunita_Williams-56716bbb (1920, 1275)
+ok The_Return_of_the_Ten_Thousand_under_Xenophon-cde57706 (1600, 970)
+ok The_zoology_of_the_voyage_of_H_M_S__Beagle__Birds_Pl__47___8-10c33e2b (1282, 1795)
+novas: 9 prontas: 3454 erros: 2
