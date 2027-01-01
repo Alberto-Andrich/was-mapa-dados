@@ -7,6 +7,16 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Widget de atualizações (19/12/2026):** cada linha daqui vira um item de `atualizacoes/atualizacoes.json`, lido pelo widget "Atualizações WAS" no iPhone do Alberto (workflow "Registro de atualizações", sozinho a cada push deste arquivo). Para sair bem no widget: comece a linha com `- DD/MM HHhMM · Seção · `, ponha logo depois uma frase curta e clara sobre o que mudou, diga "espelho publicado" quando publicar e inclua o endereço da página (/explorers/slug).
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 01/01 · Destinos · Serra do Gandarela · /destinations/serra-do-gandarela-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Albardão · /destinations/albardao-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Serra do Itajaí · /destinations/serra-do-itajai-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Montanhas do Tumucumaque · /destinations/tumucumaque-mountains-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Sempre-Vivas · /destinations/sempre-vivas-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Biscayne · /destinations/biscayne-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · North Cascades · /destinations/north-cascades-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Wrangell-St. Elias · /destinations/wrangell-st-elias-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Voyageurs · /destinations/voyageurs-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Isle Royale · /destinations/isle-royale-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
 - 01/01 · Destinos · Amazônia · /destinations/amazonia-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
 - 01/01 · Destinos · Cabo Orange · /destinations/cabo-orange-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
 - 01/01 · Destinos · Serra do Teixeira · /destinations/serra-do-teixeira-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
