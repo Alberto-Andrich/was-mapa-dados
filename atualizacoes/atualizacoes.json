@@ -1,10 +1,10 @@
 {
- "at": "2027-01-01T16:04:23Z",
+ "at": "2027-01-01T17:10:22Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2027-01-01": 251,
+  "2027-01-01": 261,
   "2026-12-31": 17,
   "2026-12-30": 0,
   "2026-12-29": 32,
@@ -20,6 +20,86 @@
   "2026-12-19": 86
  },
  "itens": [
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Amazônia",
+   "link": "https://was-mirror.webflow.io/destinations/amazonia-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Cabo Orange",
+   "link": "https://was-mirror.webflow.io/destinations/cabo-orange-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Serra do Teixeira",
+   "link": "https://was-mirror.webflow.io/destinations/serra-do-teixeira-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Furna Feia",
+   "link": "https://was-mirror.webflow.io/destinations/furna-feia-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Araucárias",
+   "link": "https://was-mirror.webflow.io/destinations/araucarias-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "New River Gorge",
+   "link": "https://was-mirror.webflow.io/destinations/new-river-gorge-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Congaree",
+   "link": "https://was-mirror.webflow.io/destinations/congaree-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Pinnacles",
+   "link": "https://was-mirror.webflow.io/destinations/pinnacles-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Montanhas Guadalupe",
+   "link": "https://was-mirror.webflow.io/destinations/guadalupe-mountains-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Wind Cave",
+   "link": "https://was-mirror.webflow.io/destinations/wind-cave-national-park",
+   "publicado": false
+  },
   {
    "t": "2027-01-01T12:00-03:00",
    "hora": false,
@@ -258,86 +338,6 @@
    "secao": "Grandes exploradores",
    "titulo": "Adelmar Coimbra-Filho",
    "link": "https://was-mirror.webflow.io/explorers/adelmar-coimbra-filho",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Antonio Raimondi",
-   "link": "https://was-mirror.webflow.io/explorers/antonio-raimondi",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Bernard Moitessier",
-   "link": "https://was-mirror.webflow.io/explorers/bernard-moitessier",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Ella Cara Deloria",
-   "link": "https://was-mirror.webflow.io/explorers/ella-deloria",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Heródoto",
-   "link": "https://was-mirror.webflow.io/explorers/herodotus",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "João Barbosa Rodrigues",
-   "link": "https://was-mirror.webflow.io/explorers/joao-barbosa-rodrigues",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Katsuko Saruhashi",
-   "link": "https://was-mirror.webflow.io/explorers/katsuko-saruhashi",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Marie Dorion",
-   "link": "https://was-mirror.webflow.io/explorers/marie-dorion",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Tatiana Proskouriakoff",
-   "link": "https://was-mirror.webflow.io/explorers/tatiana-proskouriakoff",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Afanasy Nikitin",
-   "link": "https://was-mirror.webflow.io/explorers/afanasy-nikitin",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Carlos Finlay",
-   "link": "https://was-mirror.webflow.io/explorers/carlos-finlay",
    "publicado": false
   }
  ]
