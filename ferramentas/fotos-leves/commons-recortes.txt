@@ -187,3 +187,6 @@ Darcy Ribeiro discursa na inauguração da Universidade de Brasília.jpg | 0.453
 Cecilia Helena Payne-Gaposchkin (1900-1979) - Science Service.jpg | 0.1586,0.1509,0.6521,0.791 | cecilia-payne-busto-alta
 Monument Bento de Góis Vila Franca.jpg | 0.3472,0.148,0.614,0.3481 | bento-de-gois-busto-alta
 Praia do Meio em Trindade vista de trilha de acesso.jpg | 0.345,0.08,0.99,0.56 | bocaina-trindade-morro
+Left to right- Anesia Pinheiro Machado (1902-1999) and Pilot Dean E. Robinson (8492315930).jpg | 0.0536,0.3024,0.3060,0.6946 | anesia-pinheiro-machado-busto
+Left to right- Anesia Pinheiro Machado (1902-1999) and Pilot Dean E. Robinson (8492315930).jpg | 0.0155,0.2802,0.5576,0.7288 | anesia-pinheiro-machado-cartao
+Left to right- Anesia Pinheiro Machado (1904-1999) and Donald Dionne (8492316156).jpg | 0.0160,0.0250,0.9850,0.9750 | anesia-donald-dionne-pan-american
