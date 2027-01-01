@@ -10,7 +10,7 @@ const HASH = 'a50fde3d3c1ba2458b20425f12cba1f96f4a00ba3a36f1ef910417ae60bb1c10';
 const LIXO = /^\/(wp-|wordpress|xmlrpc|cgi-bin|phpmyadmin|vendor\/|\.env|\.git|\.aws|\.vscode)|\.(php\d?|aspx?|jsp|cgi|env|sql|bak)$/i;
 // Cópia para treino de IA e ferramentas comerciais de SEO: 403 na borda depois da abertura, sem chegar ao Webflow. Mesma lista do robots.txt.
 // Buscadores (Google, Bing, DuckDuckGo, Yandex) e buscas de IA que citam o site (OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-User) passam.
-const COPIA = /GPTBot|ClaudeBot|anthropic-ai|CCBot|Bytespider|meta-externalagent|FacebookBot|Amazonbot|cohere-ai|Diffbot|ImagesiftBot|Omgili|Timpibot|PetalBot|AhrefsBot|SemrushBot|MJ12bot|DotBot|DataForSeoBot|BLEXBot/i;
+const COPIA = /GPTBot|ClaudeBot|anthropic-ai|CCBot|Bytespider|meta-externalagent|FacebookBot|Amazonbot|cohere-ai|Diffbot|ImagesiftBot|Omgili|Timpibot|PetalBot|AhrefsBot|SemrushBot|MJ12bot|DotBot|DataForSeoBot|BLEXBot|ExaSearchBot|LinkupBot|ShapBot/i; // os três últimos: 1/1/2027, 15h54, com o sim do Alberto
 // endereços do tradutor antigo (Weglot): vão para a mesma página no site novo
 const ANTIGOS = { 'en.worldadventuresociety.org': '/en', 'pt.worldadventuresociety.org': '' };
 const MEDICAO = '/v1/site/medicao-1.0.3.js';
@@ -474,7 +474,7 @@ const SCRIPTS_NOVOS = [['mini-mapa-reportagens-v8.js', 'mini-mapa-reportagens-v9
   ['menu-3.88.js', 'menu-3.96.js', ''],
   ['menu-3.95.js', 'menu-3.96.js', ''],
   ['home-registrados-1.0.2.js', 'home-registrados-1.0.3.js', 'sha384-JpqCUcjjnRgua7yiKSgJWr6Y95ufUnVF39ejgPpztUTAeXhy6ZEyBHyEh3+EKMUL'],
-  ['destinos-atlas-1.0.44.js', 'destinos-atlas-1.0.52.js', ''],
+  ['destinos-atlas-1.0.44.js', 'destinos-atlas-1.0.53.js', ''],
   ['recordes-1.0.3.js', 'recordes-1.0.5.js', 'sha384-slH+EvTENxCRjHb1SNogbpU2Rx1oVOeSV0hHCTZnUkEI9arYE9EsHdGutwbdF25s'],
   ['gehomerodizio5-2.2.0.js', 'gehomerodizio5-2.3.1.js', 'sha384-kaB/s06KHhIUUEd2r+72EatmM9v7an8rjk3WhJImC/RmlNEh2hpxXadum4LiC0mp'],
   ['rodizio-capas-2.6.0.js', 'rodizio-capas-2.8.0.js', ''],
