@@ -1,4 +1,29 @@
 {
+ "h-ceres-1801": {
+  "termo": "File:Ceres - RC3 - Haulani Crater (22381131691).jpg",
+  "candidatas": [],
+  "recusadas": [
+   [
+    "File:Ceres - RC3 - Haulani Crater (22381131691).jpg",
+    "largura 950"
+   ]
+  ]
+ },
+ "h-bouvet-1739": {
+  "termo": "File:Bouvet Island west coast glacier.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Bouvet Island west coast glacier.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Bouvet_Island_west_coast_glacier.jpg/1920px-Bouvet_Island_west_coast_glacier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bouvet_Island_west_coast_glacier.jpg",
+    "lic": "CC BY-SA 3.0",
+    "autor": "François Guerraz",
+    "w": 4928,
+    "h": 3264
+   }
+  ],
+  "recusadas": []
+ },
  "a3c4d5794f": {
   "termo": "File:Cassiopeia A (MIRI Image).jpg",
   "candidatas": [
@@ -40,6 +65,21 @@
     "autor": "Mark Marathon",
     "w": 2772,
     "h": 1875
+   }
+  ],
+  "recusadas": []
+ },
+ "4811db8ae0": {
+  "termo": "File:Early risers (potw2646a).jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Early risers (potw2646a).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Early_risers_%28potw2646a%29.jpg/1920px-Early_risers_%28potw2646a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Early_risers_(potw2646a).jpg",
+    "lic": "CC BY 4.0",
+    "autor": "L. Sbordone/ESO",
+    "w": 6996,
+    "h": 3935
    }
   ],
   "recusadas": []
@@ -115,6 +155,21 @@
     "autor": "Thealimir",
     "w": 4928,
     "h": 3264
+   }
+  ],
+  "recusadas": []
+ },
+ "k0bu5c4mp2": {
+  "termo": "File:Everest West Ridge, Mount Everest, Himalayas.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Everest West Ridge, Mount Everest, Himalayas.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Everest_West_Ridge,_Mount_Everest,_Himalayas.jpg",
+    "lic": "CC BY 4.0",
+    "autor": "Vyacheslav Argenberg",
+    "w": 3409,
+    "h": 2688
    }
   ],
   "recusadas": []
