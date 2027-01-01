@@ -1152,3 +1152,5 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 31/12, 22h19: a Linha do Tempo precisa ter foto em todos os marcos: feitos os 22 que faltavam (1.10.6).
 - 31/12, 22h50: aprovados os 10 perrengues sugeridos (1, 2, 4, 5, 6, 7, 8, 10, 15 e 16); publicar.
 - 1/1/2027, 0h38: REGRA: o selo "novo" do menu dura 7 dias depois da última novidade de cada seção e some sozinho (menu 3.93: marca n + data da última novidade).
+- 1/1/2027, 0h31: corrigidos os perfis de Kintup, Otto Nordenskjöld e Wallace.
+- 1/1/2027, 0h46: fazer os 26 mistérios (lista em ferramentas/series/misterios-26-ids.json), nessa ordem, sem parar; caso travado vai para o fim da fila; um assistente escreve e outro confere; autorizado abrir sites para isso.

@@ -7,6 +7,11 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Widget de atualizações (19/12/2026):** cada linha daqui vira um item de `atualizacoes/atualizacoes.json`, lido pelo widget "Atualizações WAS" no iPhone do Alberto (workflow "Registro de atualizações", sozinho a cada push deste arquivo). Para sair bem no widget: comece a linha com `- DD/MM HHhMM · Seção · `, ponha logo depois uma frase curta e clara sobre o que mudou, diga "espelho publicado" quando publicar e inclua o endereço da página (/explorers/slug).
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 01/01 · Perrengues · O telescópio que perdeu o foco no eclipse · /mishaps/sobral-eclipse-focus · alimenta: série, menu, home
+- 01/01 · Perrengues · Mirou Paris, pousou no pasto · /mishaps/earhart-culmore-pasture · alimenta: série, menu, home
+- 01/01 · Perrengues · Dois dias na corda, debaixo de raios · /mishaps/gertrude-bell-finsteraarhorn · alimenta: série, menu, home
+- 01/01 · Perrengues · A escova de dentes que consertou a estação espacial · /mishaps/toothbrush-space-station · alimenta: série, menu, home
+- 01/01 · Perrengues · O exército derrubado pelo mel · /mishaps/xenophon-mad-honey · alimenta: série, menu, home
 - 31/12 · Perrengues · Três desconhecidos pretos de fuligem · /mishaps/antarctic-sooty-strangers · alimenta: série, menu, home
 - 31/12 · Perrengues · As toras que ninguém viu passar · /mishaps/kintup-logs-nobody-saw · alimenta: série, menu, home
 - 31/12 · Perrengues · A Amazônia de Wallace em chamas · /mishaps/wallace-burning-ship · alimenta: série, menu, home
