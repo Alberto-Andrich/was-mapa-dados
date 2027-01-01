@@ -1,0 +1,1307 @@
+{
+ "v": 1,
+ "feito": "2027-01-01",
+ "eventos": [
+  {
+   "id": "lt10p-e01",
+   "n": "gil-eanes",
+   "d": "1434",
+   "k": "marco",
+   "th": "oceanos",
+   "imp": 4,
+   "x": [
+    "Numa barca, Gil Eanes passa o cabo Bojador, na costa do Saara, que os marinheiros portugueses temiam. Traz de volta um punhado de ervas.",
+    "In a small ship, Gil Eanes passes Cape Bojador, on the Saharan coast, which Portuguese sailors feared. He brings back a handful of herbs.",
+    "En una barca, Gil Eanes pasa el cabo Bojador, en la costa del Sáhara, que los marineros portugueses temían. Trae de vuelta un puñado de hierbas.",
+    "Sur une barque, Gil Eanes passe le cap Bojador, sur la côte du Sahara, que les marins portugais redoutaient. Il rapporte une poignée d’herbes."
+   ],
+   "h": [
+    "Gil Eanes passa o cabo Bojador",
+    "Gil Eanes passes Cape Bojador",
+    "Gil Eanes pasa el cabo Bojador",
+    "Gil Eanes passe le cap Bojador"
+   ],
+   "lx": [
+    "Numa barca, Gil Eanes passa o cabo Bojador, na costa do Saara, que os marinheiros portugueses temiam. Traz de volta um punhado de ervas.\n\nO Bojador é uma ponta baixa de areia, no atual Saara Ocidental. Durante uns 12 anos, o infante mandou navios para lá. Nenhum passou. Zurara anotou os motivos dos marinheiros: depois do cabo não havia gente, água nem árvores. A uma légua da praia, o mar teria só uma braça de fundo, cerca de dois metros. E a corrente seria tão forte que nenhum navio conseguiria voltar.\n\nO infante mandou que ele voltasse lá. Disse que não devia acreditar na opinião de quatro marinheiros que nem sabiam usar a bússola ou a carta de navegar. Em 1434, outra vez numa barca, Gil Eanes passou o cabo. Desceu num bote e achou a terra vazia. Para provar que esteve ali, trouxe ervas que em Portugal chamavam de rosas de Santa Maria. Na volta, foi feito cavaleiro.",
+    "In a small ship, Gil Eanes passes Cape Bojador, on the Saharan coast, which Portuguese sailors feared. He brings back a handful of herbs.\n\nBojador is a low, sandy point in what is now Western Sahara. For some 12 years the prince sent ships there. None went past. Zurara wrote down the sailors’ reasons: beyond the cape there were no people, no water and no trees. A league from the beach the sea was said to be only a fathom deep, about two metres. And the current was said to be so strong that no ship could ever return.\n\nThe prince told him to go back. He said Gil Eanes should not trust the opinion of four sailors who could not even use a compass or a chart. In 1434, again in a barca, he passed the cape. He went ashore in a boat and found the land empty. To prove he had been there, he brought back herbs known in Portugal as roses of Saint Mary. On his return he was made a knight.",
+    "En una barca, Gil Eanes pasa el cabo Bojador, en la costa del Sáhara, que los marineros portugueses temían. Trae de vuelta un puñado de hierbas.\n\nEl Bojador es una punta baja de arena, en el actual Sáhara Occidental. Durante unos 12 años, el infante envió barcos hasta allí. Ninguno pasó. Zurara anotó los motivos de los marineros: más allá del cabo no había gente, ni agua, ni árboles. A una legua de la playa, el mar tendría solo una braza de fondo, unos dos metros. Y la corriente sería tan fuerte que ningún barco podría volver.\n\nEl infante le mandó volver. Le dijo que no debía creer la opinión de cuatro marineros que ni sabían usar la brújula o la carta de navegar. En 1434, también en barca, Gil Eanes pasó el cabo. Bajó en un bote y halló la tierra vacía. Para probar que había estado allí, trajo hierbas que en Portugal llamaban rosas de Santa María. A la vuelta fue armado caballero.",
+    "Sur une barque, Gil Eanes passe le cap Bojador, sur la côte du Sahara, que les marins portugais redoutaient. Il rapporte une poignée d’herbes.\n\nLe Bojador est une pointe basse et sableuse, dans l’actuel Sahara occidental. Pendant une douzaine d’années, l’infant y envoya des navires. Aucun ne passa. Zurara nota les raisons des marins : au-delà du cap, il n’y avait ni gens, ni eau, ni arbres. À une lieue de la plage, la mer n’aurait eu qu’une brasse de fond, environ deux mètres. Et le courant aurait été si fort qu’aucun navire n’aurait pu revenir.\n\nL’infant lui ordonna d’y retourner. Il ne fallait pas croire, disait-il, l’avis de quatre marins qui ne savaient même pas se servir d’une boussole ou d’une carte. En 1434, encore sur une barca, Gil Eanes passa le cap. Il débarqua en canot et trouva la terre vide. Pour prouver son passage, il rapporta des herbes qu’on appelait au Portugal roses de sainte Marie. À son retour, il fut fait chevalier."
+   ],
+   "l": [
+    {
+     "u": "/explorers/gil-eanes",
+     "n": [
+      "Gil Eanes",
+      "Gil Eanes",
+      "Gil Eanes",
+      "Gil Eanes"
+     ]
+    },
+    {
+     "u": "/explorers/prince-henry-the-navigator",
+     "n": [
+      "Infante D. Henrique",
+      "Prince Henry the Navigator",
+      "Infante Enrique",
+      "Infant Henri"
+     ]
+    }
+   ],
+   "img": "Admiralty Chart No 1229 Sta. Cruz to Cape Bojador, Published 1844.jpg",
+   "a": "British Admiralty",
+   "c": "Public domain",
+   "alt": [
+    "Carta náutica antiga da costa da África em frente às Canárias, com muitas medidas de profundidade junto à terra",
+    "Old nautical chart of the African coast facing the Canary Islands, with many depth soundings near the shore",
+    "Carta náutica antigua de la costa de África frente a Canarias, con muchas medidas de profundidad junto a la tierra",
+    "Carte marine ancienne de la côte d’Afrique face aux Canaries, avec de nombreuses sondes près du rivage"
+   ],
+   "lug": [
+    -14.5,
+    26.13,
+    "e"
+   ]
+  },
+  {
+   "id": "lt10p-e02",
+   "n": "gil-eanes",
+   "d": "1444-08-08",
+   "k": "marco",
+   "th": "terras",
+   "imp": 3,
+   "x": [
+    "Em Lagos, 235 africanos capturados na costa da atual Mauritânia são repartidos. Famílias são separadas. Gil Eanes comandava um dos navios.",
+    "In Lagos, 235 Africans captured on the coast of present-day Mauritania are shared out. Families are split up. Gil Eanes commanded one of the ships.",
+    "En Lagos reparten a 235 africanos capturados en la costa de la actual Mauritania. Separan a las familias. Gil Eanes mandaba uno de los barcos.",
+    "À Lagos, 235 Africains capturés sur la côte de l’actuelle Mauritanie sont partagés. Des familles sont séparées. Gil Eanes commandait l’un des navires."
+   ],
+   "h": [
+    "A partilha dos cativos em Lagos",
+    "The sharing out of the captives in Lagos",
+    "El reparto de los cautivos en Lagos",
+    "Le partage des captifs à Lagos"
+   ],
+   "lx": [
+    "Em Lagos, 235 africanos capturados na costa da atual Mauritânia são repartidos. Famílias são separadas. Gil Eanes comandava um dos navios.\n\nA crônica fica nove anos sem falar dele. Gil Eanes volta em 1444, como capitão de um dos seis navios de Lançarote, de Lagos. Não era viagem de descoberta. Era um ataque às ilhas da baía de Arguim, na atual Mauritânia. Na ilha de Naar, tomaram 165 pessoas. Em Tider, o plano da busca foi de Gil Eanes. Ele não queria ficar para trás, mas recebeu ordem de guardar os botes. Dias depois, foi dele a ideia de voltar à ilha. Dessa vez, uns 300 moradores defenderam a terra e obrigaram os portugueses a fugir para os botes.\n\nEm 8 de agosto de 1444, num campo fora de Lagos, os 235 cativos foram repartidos. Pais foram separados dos filhos, mulheres dos maridos. Uns olhavam para o chão, com o rosto molhado de lágrimas. Outros gemiam olhando para o céu. Alguns cantavam um lamento na sua língua. Mães se jogavam no chão com as crianças nos braços e apanhavam para não soltá-las. Moradores vieram olhar, e a multidão atrapalhava a divisão. O próprio Zurara, que elogiava o infante, escreveu que chorou de pena. Ao infante coube um quinto, 46 pessoas, que ele logo distribuiu. Zurara não dá o nome de nenhum cativo.",
+    "In Lagos, 235 Africans captured on the coast of present-day Mauritania are shared out. Families are split up. Gil Eanes commanded one of the ships.\n\nFor nine years the chronicle says nothing about him. Gil Eanes reappears in 1444 as captain of one of the six ships led by Lançarote, of Lagos. This was not a voyage of discovery. It was a raid on the islands of the Bay of Arguin, in present-day Mauritania. On the island of Naar they seized 165 people. At Tider, the plan of the search was Gil Eanes’s. He did not want to stay behind, but was ordered to guard the boats. Days later it was his idea to go back to the island. This time some 300 islanders defended their land and drove the Portuguese back to the boats.\n\nOn 8 August 1444, in a field outside Lagos, the 235 captives were shared out. Fathers were parted from sons, wives from husbands. Some stared at the ground, their faces wet with tears. Others groaned, looking up at the sky. Some sang a lament in their own language. Mothers threw themselves to the ground with their children in their arms and took blows rather than let go. Townspeople came to watch, and the crowd got in the way of the sharing. Zurara himself, who admired the prince, wrote that he wept with pity. The prince’s share was one fifth, 46 people, whom he soon gave away. Zurara does not name a single captive.",
+    "En Lagos reparten a 235 africanos capturados en la costa de la actual Mauritania. Separan a las familias. Gil Eanes mandaba uno de los barcos.\n\nLa crónica pasa nueve años sin hablar de él. Gil Eanes reaparece en 1444 como capitán de uno de los seis barcos de Lançarote, de Lagos. No era un viaje de descubrimiento. Era un ataque a las islas de la bahía de Arguin, en la actual Mauritania. En la isla de Naar tomaron a 165 personas. En Tider, el plan de la búsqueda fue de Gil Eanes. No quería quedarse atrás, pero recibió la orden de guardar los botes. Días después fue suya la idea de volver a la isla. Esa vez, unos 300 isleños defendieron su tierra y obligaron a los portugueses a huir hacia los botes.\n\nEl 8 de agosto de 1444, en un campo fuera de Lagos, repartieron a los 235 cautivos. Separaron a padres de hijos y a mujeres de maridos. Unos miraban al suelo, con la cara mojada de lágrimas. Otros gemían mirando al cielo. Algunos cantaban un lamento en su lengua. Las madres se tiraban al suelo con los niños en brazos y recibían golpes por no soltarlos. Los vecinos fueron a mirar, y el gentío estorbaba el reparto. El propio Zurara, que elogiaba al infante, escribió que lloró de pena. Al infante le tocó un quinto, 46 personas, que enseguida repartió. Zurara no da el nombre de ningún cautivo.",
+    "À Lagos, 235 Africains capturés sur la côte de l’actuelle Mauritanie sont partagés. Des familles sont séparées. Gil Eanes commandait l’un des navires.\n\nPendant neuf ans, la chronique ne dit rien de lui. Gil Eanes reparaît en 1444, capitaine de l’un des six navires de Lançarote, de Lagos. Ce n’était pas un voyage de découverte. C’était un raid sur les îles de la baie d’Arguin, dans l’actuelle Mauritanie. Sur l’île de Naar, ils prirent 165 personnes. À Tider, le plan de la recherche fut celui de Gil Eanes. Il ne voulait pas rester en arrière, mais reçut l’ordre de garder les canots. Quelques jours plus tard, l’idée de retourner sur l’île vint de lui. Cette fois, quelque 300 habitants défendirent leur terre et forcèrent les Portugais à fuir vers les canots.\n\nLe 8 août 1444, dans un champ hors de Lagos, les 235 captifs furent partagés. On sépara les pères des fils, les femmes des maris. Les uns fixaient le sol, le visage mouillé de larmes. D’autres gémissaient, les yeux au ciel. Certains chantaient une plainte dans leur langue. Des mères se jetaient à terre, leurs enfants dans les bras, et recevaient des coups plutôt que de les lâcher. Les habitants de la ville vinrent regarder, et la foule gênait le partage. Zurara lui-même, admirateur de l’infant, écrivit qu’il avait pleuré de pitié. L’infant reçut un cinquième, 46 personnes, qu’il distribua aussitôt. Zurara ne nomme aucun captif."
+   ],
+   "l": [
+    {
+     "u": "/explorers/gil-eanes",
+     "n": [
+      "Gil Eanes",
+      "Gil Eanes",
+      "Gil Eanes",
+      "Gil Eanes"
+     ]
+    },
+    {
+     "u": "/explorers/prince-henry-the-navigator",
+     "n": [
+      "Infante D. Henrique",
+      "Prince Henry the Navigator",
+      "Infante Enrique",
+      "Infant Henri"
+     ]
+    }
+   ],
+   "img": "Catalan Atlas BNF Sheet 6 Western Sahara.jpg",
+   "a": "Abraham Cresques",
+   "c": "Public domain",
+   "alt": [
+    "Mapa medieval do Saara com um cavaleiro de camelo, um rei negro de coroa com uma esfera de ouro, cidades e bandeiras",
+    "Medieval map of the Sahara with a camel rider, a crowned Black king holding a golden sphere, towns and flags",
+    "Mapa medieval del Sáhara con un jinete en camello, un rey negro con corona y una esfera de oro, ciudades y banderas",
+    "Carte médiévale du Sahara avec un homme à dos de chameau, un roi noir couronné tenant une sphère d’or, des villes et des drapeaux"
+   ],
+   "lug": [
+    -8.67,
+    37.1,
+    "c"
+   ]
+  },
+  {
+   "id": "lt10p-e03",
+   "n": "rene-caillie",
+   "d": "1799-11-19",
+   "k": "nasc",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Nasce em Mauzé, na França, René Caillié, que iria a Tombuctu disfarçado de egípcio e voltaria com um relato.",
+    "René Caillié is born in Mauzé, France. He would go to Timbuktu disguised as an Egyptian and come back with an account.",
+    "Nace en Mauzé, Francia, René Caillié, que iría a Tombuctú disfrazado de egipcio y volvería con un relato.",
+    "Naissance à Mauzé, en France, de René Caillié, qui ira à Tombouctou déguisé en Égyptien et en reviendra avec un récit."
+   ],
+   "h": [
+    "Nasce René Caillié",
+    "René Caillié is born",
+    "Nace René Caillié",
+    "Naissance de René Caillié"
+   ],
+   "lx": [
+    "Nasce em Mauzé, na França, René Caillié, que iria a Tombuctu disfarçado de egípcio e voltaria com um relato.\n\nO pai de Caillié, padeiro, foi condenado a 12 anos de trabalhos forçados perto do nascimento do filho. Morreu na prisão. A mãe morreu em 1811. Criado pela avó, René aprendeu o ofício de sapateiro e lia relatos de viagem. Aos 16 anos, embarcou para o Senegal com 60 francos.\n\nInventou então uma história: era Abdallahi, egípcio de Alexandria, levado criança para a França, e agora voltava para casa. Com ela, entrou em terras onde um cristão viajando sozinho seria suspeito. Foi a coragem dele. Foi também uma mentira contada, dia após dia, a quem o hospedava.",
+    "René Caillié is born in Mauzé, France. He would go to Timbuktu disguised as an Egyptian and come back with an account.\n\nCaillié’s father, a baker, was sentenced to 12 years of hard labour at around the time his son was born. He died a prisoner. The mother died in 1811. Raised by his grandmother, René learned the shoemaker’s trade and read travel books. At 16 he sailed for Senegal with 60 francs.\n\nThen he made up a story: he was Abdallahi, an Egyptian from Alexandria, taken to France as a child and now on his way home. With it he entered lands where a lone Christian would have been suspect. It took courage. It was also a lie told, day after day, to the people who took him in.",
+    "Nace en Mauzé, Francia, René Caillié, que iría a Tombuctú disfrazado de egipcio y volvería con un relato.\n\nEl padre de Caillié, panadero, fue condenado a 12 años de trabajos forzados hacia la época en que nació su hijo. Murió preso. La madre murió en 1811. Criado por la abuela, René aprendió el oficio de zapatero y leía relatos de viajes. A los 16 años embarcó hacia Senegal con 60 francos.\n\nInventó entonces una historia: era Abdallahi, egipcio de Alejandría, llevado de niño a Francia, y ahora volvía a casa. Con ella entró en tierras donde un cristiano solo habría sido sospechoso. Hizo falta valor. Fue también una mentira contada, día tras día, a quienes lo acogían.",
+    "Naissance à Mauzé, en France, de René Caillié, qui ira à Tombouctou déguisé en Égyptien et en reviendra avec un récit.\n\nLe père de Caillié, boulanger, fut condamné à 12 ans de travaux forcés vers l’époque de la naissance de son fils. Il mourut au bagne. La mère mourut en 1811. Élevé par sa grand-mère, René apprit le métier de cordonnier et lisait des récits de voyage. À 16 ans, il embarqua pour le Sénégal avec 60 francs.\n\nIl inventa alors une histoire : il était Abdallahi, Égyptien d’Alexandrie, emmené enfant en France, et il rentrait chez lui. Elle lui ouvrit des terres où un chrétien voyageant seul aurait été suspect. Il y fallait du courage. C’était aussi un mensonge répété, jour après jour, à ceux qui l’accueillaient."
+   ],
+   "l": [
+    {
+     "u": "/explorers/rene-caillie",
+     "n": [
+      "René Caillié",
+      "René Caillié",
+      "René Caillié",
+      "René Caillié"
+     ]
+    },
+    {
+     "u": "/explorers/heinrich-barth",
+     "n": [
+      "Heinrich Barth",
+      "Heinrich Barth",
+      "Heinrich Barth",
+      "Heinrich Barth"
+     ]
+    }
+   ],
+   "img": "René Caillié.jpg",
+   "a": "Amélie Legrand de Saint-Aubin",
+   "c": "Public domain",
+   "alt": [
+    "Retrato pintado de um homem de cabelo escuro e gravata branca",
+    "Painted portrait of a dark-haired man in a white cravat",
+    "Retrato pintado de un hombre de pelo oscuro y corbata blanca",
+    "Portrait peint d’un homme aux cheveux sombres et à la cravate blanche"
+   ],
+   "lug": [
+    -0.67,
+    46.2,
+    "c"
+   ]
+  },
+  {
+   "id": "lt10p-e04",
+   "n": "rene-caillie",
+   "d": "1828-09-07",
+   "k": "exped",
+   "th": "terras",
+   "imp": 3,
+   "x": [
+    "René Caillié chega a Tânger à noite, em farrapos, depois de ir a Tombuctu e cruzar o Saara com uma caravana.",
+    "René Caillié reaches Tangier at night, in rags, after going to Timbuktu and crossing the Sahara with a caravan.",
+    "René Caillié llega a Tánger de noche, en harapos, después de ir a Tombuctú y cruzar el Sáhara con una caravana.",
+    "René Caillié arrive à Tanger la nuit, en haillons, après être allé à Tombouctou et avoir traversé le Sahara avec une caravane."
+   ],
+   "h": [
+    "Caillié chega a Tânger",
+    "Caillié reaches Tangier",
+    "Caillié llega a Tánger",
+    "Caillié arrive à Tanger"
+   ],
+   "lx": [
+    "René Caillié chega a Tânger à noite, em farrapos, depois de ir a Tombuctu e cruzar o Saara com uma caravana.\n\nSaiu em 4 de maio, com uma caravana de uns 600 camelos. Em Araouane, o grupo cresceu: 1.400 camelos e 400 homens. Ia também gente escravizada, levada para o norte como mercadoria. Ninguém sofreu mais de sede, escreveu ele, do que as crianças escravizadas, que choravam pedindo água. Os companheiros zombavam de Caillié. A crônica desta viagem conta esses dias.\n\nChegou a Fez em 12 de agosto e a Tânger na noite de 7 de setembro, em farrapos. O vice-cônsul francês, Delaporte, o escondeu em casa e cuidou dele. Em 28 de setembro, o navio La Légère o levou para a França.",
+    "René Caillié reaches Tangier at night, in rags, after going to Timbuktu and crossing the Sahara with a caravan.\n\nHe left on 4 May, with a caravan of about 600 camels. At Araouane the group grew to 1,400 camels and 400 men. Enslaved people went with it too, taken north as merchandise. Nobody suffered more from thirst, he wrote, than the enslaved children, who cried for water. His companions mocked Caillié. The story of this journey tells of those days.\n\nHe reached Fez on 12 August and Tangier on the evening of 7 September, in rags. The French vice-consul, Delaporte, hid him in his house and looked after him. On 28 September the ship La Légère took him to France.",
+    "René Caillié llega a Tánger de noche, en harapos, después de ir a Tombuctú y cruzar el Sáhara con una caravana.\n\nSalió el 4 de mayo, con una caravana de unos 600 camellos. En Araouane el grupo creció: 1.400 camellos y 400 hombres. Iba también gente esclavizada, llevada al norte como mercancía. Nadie sufrió más la sed, escribió, que los niños esclavizados, que lloraban pidiendo agua. Los compañeros se burlaban de Caillié. La crónica de este viaje cuenta esos días.\n\nLlegó a Fez el 12 de agosto y a Tánger la noche del 7 de septiembre, en harapos. El vicecónsul francés, Delaporte, lo escondió en su casa y lo cuidó. El 28 de septiembre, el barco La Légère lo llevó a Francia.",
+    "René Caillié arrive à Tanger la nuit, en haillons, après être allé à Tombouctou et avoir traversé le Sahara avec une caravane.\n\nIl partit le 4 mai, avec une caravane d’environ 600 chameaux. À Araouane, le groupe grossit : 1 400 chameaux et 400 hommes. Il y avait aussi des personnes réduites en esclavage, emmenées vers le nord comme marchandise. Nul ne souffrit plus de la soif, écrivit-il, que les enfants esclaves, qui pleuraient pour avoir de l’eau. Ses compagnons se moquaient de Caillié. Le récit de ce voyage raconte ces journées.\n\nIl atteignit Fès le 12 août et Tanger le soir du 7 septembre, en haillons. Le vice-consul de France, Delaporte, le cacha chez lui et le soigna. Le 28 septembre, le navire La Légère l’emmena en France."
+   ],
+   "l": [
+    {
+     "u": "/explorers/rene-caillie",
+     "n": [
+      "René Caillié",
+      "René Caillié",
+      "René Caillié",
+      "René Caillié"
+     ]
+    },
+    {
+     "u": "/mishaps/rene-caillie-timbuktu",
+     "n": [
+      "A crônica desta viagem",
+      "The story of this journey",
+      "La crónica de este viaje",
+      "La chronique de ce voyage"
+     ]
+    },
+    {
+     "u": "/destinations/mali",
+     "n": [
+      "Mali",
+      "Mali",
+      "Mali",
+      "Mali"
+     ]
+    }
+   ],
+   "img": "René Caillié.jpg",
+   "a": "Amélie Legrand de Saint-Aubin",
+   "c": "Public domain",
+   "alt": [
+    "Retrato pintado de um homem de cabelo escuro e gravata branca",
+    "Painted portrait of a dark-haired man in a white cravat",
+    "Retrato pintado de un hombre de pelo oscuro y corbata blanca",
+    "Portrait peint d’un homme aux cheveux sombres et à la cravate blanche"
+   ],
+   "lug": [
+    -5.81,
+    35.76,
+    "c"
+   ]
+  },
+  {
+   "id": "lt10p-e05",
+   "n": "ludwig-leichhardt",
+   "d": "1845-06-28",
+   "k": "morte",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "O coletor de aves John Gilbert morre num ataque ao acampamento de Leichhardt, no norte de Queensland. Um dos atacantes também morre.",
+    "The bird collector John Gilbert is killed in an attack on Leichhardt’s camp in northern Queensland. One of the attackers dies too.",
+    "El recolector de aves John Gilbert muere en un ataque al campamento de Leichhardt, en el norte de Queensland. También muere un atacante.",
+    "Le collecteur d’oiseaux John Gilbert meurt lors d’une attaque du camp de Leichhardt, dans le nord du Queensland. Un assaillant meurt aussi."
+   ],
+   "h": [
+    "Morre John Gilbert",
+    "John Gilbert dies",
+    "Muere John Gilbert",
+    "Mort de John Gilbert"
+   ],
+   "lx": [
+    "O coletor de aves John Gilbert morre num ataque ao acampamento de Leichhardt, no norte de Queensland. Um dos atacantes também morre.\n\nPerto do rio Nassau, no norte de Queensland, moradores da região atacaram o acampamento já de noite. O coletor de aves John Gilbert morreu, atingido por uma lança. John Roper e James Calvert ficaram feridos. Brown e Charley atiraram e puseram os atacantes em fuga. Um destes morreu.\n\nPor muito tempo, contou-se o caso como ataque sem motivo. O historiador B. J. Dalton releu os diários. Dias antes, o grupo tinha levado sementes de lótus colhidas por moradores e deixado ferro em troca, o que ali era ofensa grave. Houve também um encontro tenso de Brown com um velho e duas mulheres. Para Dalton, foi um castigo, e não a intenção de matar. Há quem diga que os guias abusaram de mulheres. Dalton não achou prova e deixa a dúvida.",
+    "The bird collector John Gilbert is killed in an attack on Leichhardt’s camp in northern Queensland. One of the attackers dies too.\n\nNear the Nassau River, in northern Queensland, local people attacked the camp after dark. The bird collector John Gilbert was killed by a spear. John Roper and James Calvert were wounded. Brown and Charley fired and drove the attackers off. One of these died.\n\nFor a long time the story was told as an attack without cause. The historian B. J. Dalton went back to the diaries. Days earlier the party had taken lotus seeds gathered by local people and left iron in exchange, a grave offence there. Brown had also had a tense meeting with an old man and two women. For Dalton it was a punishment, not an attempt to kill. Some say the guides abused women. Dalton found no proof and leaves the question open.",
+    "El recolector de aves John Gilbert muere en un ataque al campamento de Leichhardt, en el norte de Queensland. También muere un atacante.\n\nCerca del río Nassau, en el norte de Queensland, habitantes de la región atacaron el campamento ya de noche. El recolector de aves John Gilbert murió, alcanzado por una lanza. John Roper y James Calvert quedaron heridos. Brown y Charley dispararon y pusieron en fuga a los atacantes. Uno de estos murió.\n\nDurante mucho tiempo se contó como un ataque sin motivo. El historiador B. J. Dalton releyó los diarios. Días antes, el grupo se había llevado semillas de loto recogidas por habitantes y dejado hierro a cambio, lo que allí era una ofensa grave. Hubo también un encuentro tenso de Brown con un anciano y dos mujeres. Para Dalton fue un castigo, no la intención de matar. Hay quien dice que los guías abusaron de mujeres. Dalton no halló prueba y deja la duda.",
+    "Le collecteur d’oiseaux John Gilbert meurt lors d’une attaque du camp de Leichhardt, dans le nord du Queensland. Un assaillant meurt aussi.\n\nPrès de la rivière Nassau, dans le nord du Queensland, des habitants de la région attaquèrent le camp, la nuit tombée. Le collecteur d’oiseaux John Gilbert mourut, frappé par une lance. John Roper et James Calvert furent blessés. Brown et Charley tirèrent et mirent les assaillants en fuite. L’un de ceux-ci mourut.\n\nOn raconta longtemps l’affaire comme une attaque sans motif. L’historien B. J. Dalton a relu les journaux. Quelques jours plus tôt, le groupe avait pris des graines de lotus récoltées par des habitants et laissé du fer en échange, ce qui était là-bas une offense grave. Il y avait eu aussi une rencontre tendue entre Brown, un vieil homme et deux femmes. Pour Dalton, ce fut un châtiment, non l’intention de tuer. Certains disent que les guides abusèrent de femmes. Dalton n’a pas trouvé de preuve et laisse le doute."
+   ],
+   "l": [
+    {
+     "u": "/explorers/ludwig-leichhardt",
+     "n": [
+      "Ludwig Leichhardt",
+      "Ludwig Leichhardt",
+      "Ludwig Leichhardt",
+      "Ludwig Leichhardt"
+     ]
+    }
+   ],
+   "img": "Ludwig Leichhardt6.jpeg",
+   "a": "Samuel Augustus Perry",
+   "c": "Public domain",
+   "alt": [
+    "Mapa antigo colorido do nordeste da Austrália, com a rota da expedição e o retrato de Leichhardt num canto",
+    "Old coloured map of north-eastern Australia, with the route of the expedition and Leichhardt’s portrait in a corner",
+    "Mapa antiguo en color del nordeste de Australia, con la ruta de la expedición y el retrato de Leichhardt en una esquina",
+    "Carte ancienne en couleurs du nord-est de l’Australie, avec l’itinéraire de l’expédition et le portrait de Leichhardt dans un coin"
+   ],
+   "lug": [
+    141.8,
+    -15.9,
+    "a"
+   ]
+  },
+  {
+   "id": "lt10p-e06",
+   "n": "ludwig-leichhardt",
+   "d": "1845-12-17",
+   "k": "exped",
+   "th": "terras",
+   "imp": 3,
+   "x": [
+    "Dado por morto em Sydney, o grupo de Ludwig Leichhardt entra em Port Essington, no norte da Austrália, guiado em boa parte por dois homens aborígenes.",
+    "Given up for dead in Sydney, Ludwig Leichhardt’s party walks into Port Essington, in northern Australia, guided much of the way by two Aboriginal men.",
+    "Dado por muerto en Sídney, el grupo de Ludwig Leichhardt entra en Port Essington, en el norte de Australia, guiado en buena parte por dos aborígenes.",
+    "Tenu pour mort à Sydney, le groupe de Ludwig Leichhardt entre à Port Essington, au nord de l’Australie, guidé en bonne partie par deux Aborigènes."
+   ],
+   "h": [
+    "Leichhardt chega a Port Essington",
+    "Leichhardt reaches Port Essington",
+    "Leichhardt llega a Port Essington",
+    "Leichhardt atteint Port Essington"
+   ],
+   "lx": [
+    "Dado por morto em Sydney, o grupo de Ludwig Leichhardt entra em Port Essington, no norte da Austrália, guiado em boa parte por dois homens aborígenes.\n\nNo fim, passaram pelos rios da atual região de Kakadu, onde moradores aborígenes lhes deram comida e os guiaram por suas trilhas. O diário guarda alguns nomes: Eooanberry, Minorelli, Apirk. Em 17 de dezembro de 1845, chegaram a Port Essington, um pequeno posto militar britânico. Leichhardt escreveu que mal conseguia falar.\n\nHarry Brown era um homem aborígene de Newcastle, de uns 25 anos. Charley Fisher vinha de Bathurst. Os dois iam à frente, achavam água, caçavam e traziam de volta quem se perdia. Em janeiro de 1845, Leichhardt e Brown se perderam do acampamento. “Estamos perdidos”, disse Brown. Comeram os pombos que ele caçou, com ossos e tudo, e foi ele quem reconheceu o caminho.",
+    "Given up for dead in Sydney, Ludwig Leichhardt’s party walks into Port Essington, in northern Australia, guided much of the way by two Aboriginal men.\n\nNear the end they crossed the rivers of what is now the Kakadu region, where Aboriginal people gave them food and led them along their footpaths. The journal keeps some of their names: Eooanberry, Minorelli, Apirk. On 17 December 1845 they reached Port Essington, a small British military post. Leichhardt wrote that he could scarcely speak.\n\nHarry Brown was an Aboriginal man from Newcastle, aged about 25. Charley Fisher came from Bathurst. The two rode ahead, found water, hunted and brought back anyone who got lost. In January 1845 Leichhardt and Brown could not find the camp. “We are lost, we are lost,” said Brown. They ate the pigeons he shot, bones and all, and it was he who recognised the way.",
+    "Dado por muerto en Sídney, el grupo de Ludwig Leichhardt entra en Port Essington, en el norte de Australia, guiado en buena parte por dos aborígenes.\n\nAl final cruzaron los ríos de la actual región de Kakadu, donde los aborígenes les dieron comida y los guiaron por sus senderos. El diario guarda algunos nombres: Eooanberry, Minorelli, Apirk. El 17 de diciembre de 1845 llegaron a Port Essington, un pequeño puesto militar británico. Leichhardt escribió que apenas podía hablar.\n\nHarry Brown era un hombre aborigen de Newcastle, de unos 25 años. Charley Fisher venía de Bathurst. Los dos iban delante, hallaban agua, cazaban y traían de vuelta a quien se perdía. En enero de 1845, Leichhardt y Brown no encontraban el campamento. “Estamos perdidos”, dijo Brown. Comieron las palomas que él cazó, con huesos y todo, y fue él quien reconoció el camino.",
+    "Tenu pour mort à Sydney, le groupe de Ludwig Leichhardt entre à Port Essington, au nord de l’Australie, guidé en bonne partie par deux Aborigènes.\n\nVers la fin, ils traversèrent les rivières de l’actuelle région de Kakadu, où des Aborigènes leur donnèrent à manger et les guidèrent sur leurs sentiers. Le journal garde quelques noms : Eooanberry, Minorelli, Apirk. Le 17 décembre 1845, ils atteignirent Port Essington, petit poste militaire britannique. Leichhardt écrivit qu’il pouvait à peine parler.\n\nHarry Brown était un Aborigène de Newcastle, d’environ 25 ans. Charley Fisher venait de Bathurst. Tous deux partaient en avant, trouvaient l’eau, chassaient et ramenaient ceux qui s’égaraient. En janvier 1845, Leichhardt et Brown ne retrouvaient plus le camp. « Nous sommes perdus », dit Brown. Ils mangèrent les pigeons qu’il avait tués, os compris, et c’est lui qui reconnut le chemin."
+   ],
+   "l": [
+    {
+     "u": "/explorers/ludwig-leichhardt",
+     "n": [
+      "Ludwig Leichhardt",
+      "Ludwig Leichhardt",
+      "Ludwig Leichhardt",
+      "Ludwig Leichhardt"
+     ]
+    },
+    {
+     "u": "/destinations/kakadu-national-park",
+     "n": [
+      "Kakadu",
+      "Kakadu",
+      "Kakadu",
+      "Kakadu"
+     ]
+    },
+    {
+     "u": "/unsolved-mysteries/leichhardt-expedition-1848",
+     "n": [
+      "O mistério de Leichhardt",
+      "The Leichhardt mystery",
+      "El misterio de Leichhardt",
+      "Le mystère Leichhardt"
+     ]
+    }
+   ],
+   "img": "Ludwig Leichhardt by Isobel Fox 1846 SL DG P1-4.jpg",
+   "a": "Isobel Fox",
+   "c": "Public domain",
+   "alt": [
+    "Desenho a lápis de um homem de perfil, de barba e topete, com paletó e gravata",
+    "Pencil drawing of a bearded man in profile, with a quiff, jacket and tie",
+    "Dibujo a lápiz de un hombre de perfil, con barba y tupé, chaqueta y corbata",
+    "Dessin au crayon d’un homme de profil, barbu, la mèche relevée, en veste et cravate"
+   ],
+   "lug": [
+    132.15,
+    -11.36,
+    "e"
+   ]
+  },
+  {
+   "id": "lt10p-e07",
+   "n": "maria-graham",
+   "d": "1785-07-19",
+   "k": "nasc",
+   "th": "ciencia",
+   "imp": 1,
+   "x": [
+    "Nasce em Papcastle, na Inglaterra, Maria Graham, que escreveria os diários do Brasil e do Chile.",
+    "Maria Graham is born in Papcastle, England. She would write the journals of Brazil and Chile.",
+    "Nace en Papcastle, Inglaterra, Maria Graham, que escribiría los diarios de Brasil y de Chile.",
+    "Naissance à Papcastle, en Angleterre, de Maria Graham, qui écrira les journaux du Brésil et du Chili."
+   ],
+   "h": [
+    "Nasce Maria Graham",
+    "Maria Graham is born",
+    "Nace Maria Graham",
+    "Naissance de Maria Graham"
+   ],
+   "lx": [
+    "Nasce em Papcastle, na Inglaterra, Maria Graham, que escreveria os diários do Brasil e do Chile.\n\nFilha de um oficial da Marinha britânica, Maria Dundas cresceu em casas de parentes e num internato. Aos 20 anos, já tinha tuberculose. Em 1809, chegou à Índia com o pai e, em dezembro, casou com um tenente que conhecera no navio, Thomas Graham. Viajou pelo país e em 1812 publicou o primeiro diário.\n\nDepois veio a Itália. Em 1819, o casal passou meses nas montanhas perto de Roma, e daí saiu outro livro. Ela desenhava, lia várias línguas e escrevia sobre arte. Quando a Marinha deu a Thomas o comando do navio Doris, com destino à América do Sul, ela foi junto.",
+    "Maria Graham is born in Papcastle, England. She would write the journals of Brazil and Chile.\n\nThe daughter of a British naval officer, Maria Dundas grew up in the houses of relatives and at a boarding school. By the age of 20 she had tuberculosis. In 1809 she reached India with her father and in December married a lieutenant she had met on the ship, Thomas Graham. She travelled in the country and in 1812 published her first journal.\n\nThen came Italy. In 1819 the couple spent months in the mountains near Rome, and another book came of it. She drew, read several languages and wrote about art. When the Navy gave Thomas command of the ship Doris, bound for South America, she went too.",
+    "Nace en Papcastle, Inglaterra, Maria Graham, que escribiría los diarios de Brasil y de Chile.\n\nHija de un oficial de la Marina británica, Maria Dundas creció en casas de parientes y en un internado. A los 20 años ya tenía tuberculosis. En 1809 llegó a la India con su padre y en diciembre se casó con un teniente al que había conocido en el barco, Thomas Graham. Viajó por el país y en 1812 publicó su primer diario.\n\nDespués vino Italia. En 1819, la pareja pasó meses en las montañas cerca de Roma, y de ahí salió otro libro. Ella dibujaba, leía varias lenguas y escribía sobre arte. Cuando la Marina dio a Thomas el mando del buque Doris, rumbo a América del Sur, ella fue también.",
+    "Naissance à Papcastle, en Angleterre, de Maria Graham, qui écrira les journaux du Brésil et du Chili.\n\nFille d’un officier de la marine britannique, Maria Dundas grandit chez des parents et dans un pensionnat. À 20 ans, elle avait déjà la tuberculose. En 1809, elle arriva en Inde avec son père et épousa en décembre un lieutenant rencontré à bord, Thomas Graham. Elle voyagea dans le pays et publia en 1812 son premier journal.\n\nPuis vint l’Italie. En 1819, le couple passa des mois dans les montagnes près de Rome, et un autre livre en sortit. Elle dessinait, lisait plusieurs langues et écrivait sur l’art. Quand la marine confia à Thomas le commandement du Doris, à destination de l’Amérique du Sud, elle partit aussi."
+   ],
+   "l": [
+    {
+     "u": "/explorers/maria-graham",
+     "n": [
+      "Maria Graham",
+      "Maria Graham",
+      "Maria Graham",
+      "Maria Graham"
+     ]
+    },
+    {
+     "u": "/explorers/charles-darwin",
+     "n": [
+      "Charles Darwin",
+      "Charles Darwin",
+      "Charles Darwin",
+      "Charles Darwin"
+     ]
+    }
+   ],
+   "img": "Maria, Lady Callcott by Sir Thomas Lawrence.jpg",
+   "a": "Thomas Lawrence",
+   "c": "Public domain",
+   "alt": [
+    "Retrato pintado de uma mulher de cabelo escuro, com turbante branco, olhando para o lado",
+    "Painted portrait of a dark-haired woman in a white turban, looking to one side",
+    "Retrato pintado de una mujer de pelo oscuro, con turbante blanco, mirando hacia un lado",
+    "Portrait peint d’une femme aux cheveux sombres, coiffée d’un turban blanc, regardant de côté"
+   ],
+   "lug": [
+    -3.38,
+    54.67,
+    "c"
+   ]
+  },
+  {
+   "id": "lt10p-e08",
+   "n": "maria-graham",
+   "d": "1822-11-19",
+   "k": "natureza",
+   "th": "natureza",
+   "imp": 3,
+   "x": [
+    "Um terremoto arrasa a costa do Chile. Em Quintero, Maria Graham anota a hora e vê depois o fundo do mar no seco. Um geólogo duvidaria dela.",
+    "An earthquake wrecks the coast of Chile. At Quintero, Maria Graham notes the time and later sees the sea bed high and dry. A geologist would doubt her.",
+    "Un terremoto arrasa la costa de Chile. En Quintero, Maria Graham anota la hora y ve después el fondo del mar en seco. Un geólogo dudaría de ella.",
+    "Un séisme ravage la côte du Chili. À Quintero, Maria Graham note l’heure, puis voit le fond de la mer à sec. Un géologue doutera d’elle."
+   ],
+   "h": [
+    "O terremoto que ergueu a costa do Chile",
+    "The earthquake that raised the coast of Chile",
+    "El terremoto que levantó la costa de Chile",
+    "Le séisme qui souleva la côte du Chili"
+   ],
+   "lx": [
+    "Um terremoto arrasa a costa do Chile. Em Quintero, Maria Graham anota a hora e vê depois o fundo do mar no seco. Um geólogo duvidaria dela.\n\nEm 19 de novembro de 1822, um terremoto arrasou a costa. Ela estava em Quintero, na casa do almirante Thomas Cochrane, com um primo doente. Maria anotou a hora e a duração e viu depois o antigo fundo do mar no seco, com ostras presas às pedras. A Sociedade Geológica de Londres publicou a carta dela em 1824. Foi o primeiro texto de uma mulher na revista da sociedade, que não aceitava mulheres como sócias.\n\nO geólogo Charles Lyell usou o relato. Em 1834, George Greenough, presidente da sociedade, pôs em dúvida a palavra dela. Maria respondeu ponto por ponto. No ano seguinte, Charles Darwin viu a costa chilena subir em outro terremoto. Um estudo chileno de 2024 confirma o que ela contou. A crônica da praia que subiu está aqui.",
+    "An earthquake wrecks the coast of Chile. At Quintero, Maria Graham notes the time and later sees the sea bed high and dry. A geologist would doubt her.\n\nOn 19 November 1822 an earthquake wrecked the coast. She was at Quintero, in the house of Admiral Thomas Cochrane, with a sick cousin. Maria noted the time and the duration, and later saw the old sea bed high and dry, with oysters still fixed to the rocks. The Geological Society of London published her letter in 1824. It was the first text by a woman in the journal of the society, which did not admit women as members.\n\nThe geologist Charles Lyell made use of her account. In 1834 George Greenough, president of the society, cast doubt on her word. Maria replied point by point. The following year Charles Darwin found the Chilean coast raised by another earthquake. A Chilean study of 2024 confirms what she reported. The story of the beach that rose is here.",
+    "Un terremoto arrasa la costa de Chile. En Quintero, Maria Graham anota la hora y ve después el fondo del mar en seco. Un geólogo dudaría de ella.\n\nEl 19 de noviembre de 1822, un terremoto arrasó la costa. Ella estaba en Quintero, en casa del almirante Thomas Cochrane, con un primo enfermo. Maria anotó la hora y la duración, y después vio el antiguo fondo del mar en seco, con ostras pegadas a las rocas. La Sociedad Geológica de Londres publicó su carta en 1824. Fue el primer texto de una mujer en la revista de la sociedad, que no aceptaba mujeres como socias.\n\nEl geólogo Charles Lyell usó el relato. En 1834, George Greenough, presidente de la sociedad, puso en duda su palabra. Maria respondió punto por punto. Al año siguiente, Charles Darwin vio la costa chilena levantada por otro terremoto. Un estudio chileno de 2024 confirma lo que ella contó. La crónica de la playa que subió está aquí.",
+    "Un séisme ravage la côte du Chili. À Quintero, Maria Graham note l’heure, puis voit le fond de la mer à sec. Un géologue doutera d’elle.\n\nLe 19 novembre 1822, un séisme ravagea la côte. Elle était à Quintero, chez l’amiral Thomas Cochrane, avec un cousin malade. Maria nota l’heure et la durée, puis vit l’ancien fond de la mer à sec, des huîtres encore fixées aux rochers. La Société géologique de Londres publia sa lettre en 1824. C’était le premier texte d’une femme dans la revue de la société, qui n’admettait pas les femmes comme membres.\n\nLe géologue Charles Lyell utilisa son récit. En 1834, George Greenough, président de la société, mit sa parole en doute. Maria répondit point par point. L’année suivante, Charles Darwin vit la côte chilienne soulevée par un autre séisme. Une étude chilienne de 2024 confirme ce qu’elle avait raconté. La chronique de la plage qui s’éleva est ici."
+   ],
+   "l": [
+    {
+     "u": "/explorers/maria-graham",
+     "n": [
+      "Maria Graham",
+      "Maria Graham",
+      "Maria Graham",
+      "Maria Graham"
+     ]
+    },
+    {
+     "u": "/mishaps/maria-graham-raised-beach",
+     "n": [
+      "Ela viu a praia subir, e ele duvidou",
+      "She saw the beach rise, and he doubted her",
+      "Ella vio subir la playa, y él dudó",
+      "Elle vit la plage monter, et il en douta"
+     ]
+    }
+   ],
+   "img": "Maria, Lady Callcott by Sir Thomas Lawrence.jpg",
+   "a": "Thomas Lawrence",
+   "c": "Public domain",
+   "alt": [
+    "Retrato pintado de uma mulher de cabelo escuro, com turbante branco, olhando para o lado",
+    "Painted portrait of a dark-haired woman in a white turban, looking to one side",
+    "Retrato pintado de una mujer de pelo oscuro, con turbante blanco, mirando hacia un lado",
+    "Portrait peint d’une femme aux cheveux sombres, coiffée d’un turban blanc, regardant de côté"
+   ],
+   "lug": [
+    -71.53,
+    -32.78,
+    "c"
+   ]
+  },
+  {
+   "id": "lt10p-e09",
+   "n": "maria-graham",
+   "d": "1823-08-29",
+   "k": "marco",
+   "th": "terras",
+   "imp": 2,
+   "x": [
+    "No Rio, Maria Graham recebe Maria Quitéria de Jesus, que se vestira de homem para lutar pela independência. O diário dela guarda o encontro.",
+    "In Rio, Maria Graham receives Maria Quitéria de Jesus, who had dressed as a man to fight for independence. Her journal records the meeting.",
+    "En Río, Maria Graham recibe a Maria Quitéria de Jesus, que se vistió de hombre para luchar por la independencia. Su diario guarda el encuentro.",
+    "À Rio, Maria Graham reçoit Maria Quitéria de Jesus, qui s’était habillée en homme pour se battre pour l’indépendance. Son journal garde la rencontre."
+   ],
+   "h": [
+    "Maria Quitéria visita Maria Graham",
+    "Maria Quitéria visits Maria Graham",
+    "Maria Quitéria visita a Maria Graham",
+    "Maria Quitéria rend visite à Maria Graham"
+   ],
+   "lx": [
+    "No Rio, Maria Graham recebe Maria Quitéria de Jesus, que se vestira de homem para lutar pela independência. O diário dela guarda o encontro.\n\nEm 13 de março de 1823, Maria voltou ao Rio com Cochrane, que vinha comandar a marinha do Brasil. Em agosto, recebeu a visita de Maria Quitéria de Jesus, que se vestira de homem para lutar na Bahia pela independência. O diário é um dos principais relatos sobre ela feitos em vida.",
+    "In Rio, Maria Graham receives Maria Quitéria de Jesus, who had dressed as a man to fight for independence. Her journal records the meeting.\n\nOn 13 March 1823 Maria returned to Rio with Cochrane, who was coming to command Brazil’s navy. In August she was visited by Maria Quitéria de Jesus, who had dressed as a man to fight for independence in Bahia. The journal is one of the main accounts of her written in her lifetime.",
+    "En Río, Maria Graham recibe a Maria Quitéria de Jesus, que se vistió de hombre para luchar por la independencia. Su diario guarda el encuentro.\n\nEl 13 de marzo de 1823, Maria volvió a Río con Cochrane, que venía a mandar la marina de Brasil. En agosto recibió la visita de Maria Quitéria de Jesus, que se había vestido de hombre para luchar en Bahía por la independencia. El diario es uno de los principales relatos sobre ella hechos en vida.",
+    "À Rio, Maria Graham reçoit Maria Quitéria de Jesus, qui s’était habillée en homme pour se battre pour l’indépendance. Son journal garde la rencontre.\n\nLe 13 mars 1823, Maria revint à Rio avec Cochrane, qui venait commander la marine du Brésil. En août, elle reçut la visite de Maria Quitéria de Jesus, qui s’était habillée en homme pour se battre à Bahia pour l’indépendance. Le journal est l’un des principaux récits écrits sur elle de son vivant."
+   ],
+   "l": [
+    {
+     "u": "/explorers/maria-graham",
+     "n": [
+      "Maria Graham",
+      "Maria Graham",
+      "Maria Graham",
+      "Maria Graham"
+     ]
+    }
+   ],
+   "img": "Rio de Janeiro 11 AN.tif",
+   "a": "Maria Graham / Edward Finden",
+   "c": "Public domain",
+   "alt": [
+    "Gravura antiga da baía do Rio de Janeiro, com barcos a vela, casario, um morro e um aqueduto de arcos",
+    "Old engraving of the bay of Rio de Janeiro, with sailing boats, houses, a hill and an arched aqueduct",
+    "Grabado antiguo de la bahía de Río de Janeiro, con barcos de vela, casas, un cerro y un acueducto de arcos",
+    "Gravure ancienne de la baie de Rio de Janeiro, avec des voiliers, des maisons, une colline et un aqueduc à arches"
+   ],
+   "lug": [
+    -43.19,
+    -22.91,
+    "c"
+   ]
+  },
+  {
+   "id": "lt10p-e10",
+   "n": "johann-baptist-von-spix",
+   "d": "1817-07-15",
+   "k": "exped",
+   "th": "natureza",
+   "imp": 3,
+   "x": [
+    "Os bávaros Johann Baptist von Spix e Carl von Martius chegam ao Rio de Janeiro. Em três anos, cruzariam o Brasil até o Amazonas.",
+    "The Bavarians Johann Baptist von Spix and Carl von Martius arrive in Rio de Janeiro. In three years they would cross Brazil as far as the Amazon.",
+    "Los bávaros Johann Baptist von Spix y Carl von Martius llegan a Río de Janeiro. En tres años cruzarían Brasil hasta el Amazonas.",
+    "Les Bavarois Johann Baptist von Spix et Carl von Martius arrivent à Rio de Janeiro. En trois ans, ils traverseront le Brésil jusqu’à l’Amazone."
+   ],
+   "h": [
+    "Spix e Martius chegam ao Rio",
+    "Spix and Martius arrive in Rio",
+    "Spix y Martius llegan a Río",
+    "Spix et Martius arrivent à Rio"
+   ],
+   "lx": [
+    "Os bávaros Johann Baptist von Spix e Carl von Martius chegam ao Rio de Janeiro. Em três anos, cruzariam o Brasil até o Amazonas.\n\nEm 1817, a arquiduquesa Leopoldina da Áustria veio ao Brasil casar com dom Pedro. O rei da Baviera aproveitou a viagem e mandou Spix e Martius com os cientistas austríacos. Eles saíram de Trieste em abril e chegaram ao Rio em 15 de julho.\n\nEm dezembro, seguiram por terra: São Paulo, as minas de Ouro Preto, o rio São Francisco. Chegaram a Salvador em novembro de 1818. Cruzaram então a caatinga, o Piauí e o Maranhão, com sede e febre. Foram mais de 10 mil km.",
+    "The Bavarians Johann Baptist von Spix and Carl von Martius arrive in Rio de Janeiro. In three years they would cross Brazil as far as the Amazon.\n\nIn 1817 Archduchess Leopoldina of Austria came to Brazil to marry Prince Pedro. The king of Bavaria seized the chance and sent Spix and Martius with the Austrian scientists. They left Trieste in April and reached Rio on 15 July.\n\nIn December they set off overland: São Paulo, the mines of Ouro Preto, the São Francisco River. They reached Salvador in November 1818. Then they crossed the dry caatinga, Piauí and Maranhão, in thirst and fever. They covered more than 10,000 km.",
+    "Los bávaros Johann Baptist von Spix y Carl von Martius llegan a Río de Janeiro. En tres años cruzarían Brasil hasta el Amazonas.\n\nEn 1817, la archiduquesa Leopoldina de Austria vino a Brasil a casarse con don Pedro. El rey de Baviera aprovechó el viaje y mandó a Spix y a Martius con los científicos austríacos. Salieron de Trieste en abril y llegaron a Río el 15 de julio.\n\nEn diciembre siguieron por tierra: São Paulo, las minas de Ouro Preto, el río São Francisco. Llegaron a Salvador en noviembre de 1818. Cruzaron después la caatinga, Piauí y Maranhão, con sed y fiebre. Fueron más de 10.000 km.",
+    "Les Bavarois Johann Baptist von Spix et Carl von Martius arrivent à Rio de Janeiro. En trois ans, ils traverseront le Brésil jusqu’à l’Amazone.\n\nEn 1817, l’archiduchesse Léopoldine d’Autriche vint au Brésil épouser le prince Pedro. Le roi de Bavière saisit l’occasion et envoya Spix et Martius avec les savants autrichiens. Ils quittèrent Trieste en avril et arrivèrent à Rio le 15 juillet.\n\nEn décembre, ils partirent par voie de terre : São Paulo, les mines d’Ouro Preto, le fleuve São Francisco. Ils atteignirent Salvador en novembre 1818. Ils traversèrent ensuite la caatinga, le Piauí et le Maranhão, dans la soif et la fièvre. Ils firent plus de 10 000 km."
+   ],
+   "l": [
+    {
+     "u": "/explorers/johann-baptist-von-spix",
+     "n": [
+      "Johann Baptist von Spix",
+      "Johann Baptist von Spix",
+      "Johann Baptist von Spix",
+      "Johann Baptist von Spix"
+     ]
+    },
+    {
+     "u": "/explorers/carl-von-martius",
+     "n": [
+      "Carl von Martius",
+      "Carl von Martius",
+      "Carl von Martius",
+      "Carl von Martius"
+     ]
+    }
+   ],
+   "img": "Spix Stich HS 1400px.jpg",
+   "a": "Hanfstaengl / J. A. Rhomberg",
+   "c": "CC0",
+   "alt": [
+    "Retrato antigo de um homem jovem de cabelo cacheado, com casaco, lenço branco no pescoço e uma medalha no peito",
+    "Old portrait of a young man with curly hair, wearing a coat, a white neckcloth and a medal on his chest",
+    "Retrato antiguo de un hombre joven de pelo rizado, con abrigo, pañuelo blanco al cuello y una medalla en el pecho",
+    "Portrait ancien d’un homme jeune aux cheveux bouclés, en manteau, foulard blanc au cou et médaille sur la poitrine"
+   ],
+   "lug": [
+    -43.19,
+    -22.91,
+    "c"
+   ]
+  },
+  {
+   "id": "lt10p-e11",
+   "n": "johann-baptist-von-spix",
+   "d": "1820-01-09",
+   "k": "exped",
+   "th": "natureza",
+   "imp": 2,
+   "x": [
+    "Subindo o Solimões sem Martius, Johann Baptist von Spix chega a Tabatinga, na fronteira do Peru.",
+    "Going up the Solimões without Martius, Johann Baptist von Spix reaches Tabatinga, on the border of Peru.",
+    "Remontando el Solimões sin Martius, Johann Baptist von Spix llega a Tabatinga, en la frontera del Perú.",
+    "En remontant le Solimões sans Martius, Johann Baptist von Spix atteint Tabatinga, à la frontière du Pérou."
+   ],
+   "h": [
+    "Spix chega a Tabatinga",
+    "Spix reaches Tabatinga",
+    "Spix llega a Tabatinga",
+    "Spix atteint Tabatinga"
+   ],
+   "lx": [
+    "Subindo o Solimões sem Martius, Johann Baptist von Spix chega a Tabatinga, na fronteira do Peru.\n\nEm agosto de 1819, entraram no Amazonas. Passaram por Manaus, então um vilarejo chamado Barra do Rio Negro. Em Tefé, separaram-se. Martius foi pelo Japurá. Spix subiu o Solimões e chegou a Tabatinga em 9 de janeiro de 1820. Depois, explorou o rio Negro até Barcelos. Nada disso se fez sem os povos indígenas. Só para o Japurá, Martius levou um grande grupo de indígenas e soldados. Os colonos da região usavam indígenas cativos para remar, e o próprio Martius escreveu sobre isso. Quase nenhum deles aparece com nome.",
+    "Going up the Solimões without Martius, Johann Baptist von Spix reaches Tabatinga, on the border of Peru.\n\nIn August 1819 they entered the Amazon. They passed Manaus, then a village called Barra do Rio Negro. At Tefé they parted. Martius went up the Japurá. Spix went up the Solimões and reached Tabatinga on 9 January 1820. Afterwards he explored the Rio Negro as far as Barcelos. None of this was done without Indigenous peoples. For the Japurá alone, Martius took a large group of Indigenous men and soldiers. The settlers of the region used Indigenous captives as rowers, and Martius himself wrote about it. Hardly any of them appear by name.",
+    "Remontando el Solimões sin Martius, Johann Baptist von Spix llega a Tabatinga, en la frontera del Perú.\n\nEn agosto de 1819 entraron en el Amazonas. Pasaron por Manaos, entonces una aldea llamada Barra do Rio Negro. En Tefé se separaron. Martius fue por el Japurá. Spix remontó el Solimões y llegó a Tabatinga el 9 de enero de 1820. Después exploró el río Negro hasta Barcelos. Nada de esto se hizo sin los pueblos indígenas. Solo para el Japurá, Martius llevó un gran grupo de indígenas y soldados. Los colonos de la región usaban indígenas cautivos para remar, y el propio Martius escribió sobre ello. Casi ninguno aparece con nombre.",
+    "En remontant le Solimões sans Martius, Johann Baptist von Spix atteint Tabatinga, à la frontière du Pérou.\n\nEn août 1819, ils entrèrent sur l’Amazone. Ils passèrent par Manaus, alors un village nommé Barra do Rio Negro. À Tefé, ils se séparèrent. Martius prit le Japurá. Spix remonta le Solimões et atteignit Tabatinga le 9 janvier 1820. Il explora ensuite le rio Negro jusqu’à Barcelos. Rien de tout cela ne se fit sans les peuples autochtones. Pour le seul Japurá, Martius emmena un grand groupe d’autochtones et de soldats. Les colons de la région se servaient de captifs autochtones pour ramer, et Martius lui-même l’a écrit. Presque aucun n’apparaît avec son nom."
+   ],
+   "l": [
+    {
+     "u": "/explorers/johann-baptist-von-spix",
+     "n": [
+      "Johann Baptist von Spix",
+      "Johann Baptist von Spix",
+      "Johann Baptist von Spix",
+      "Johann Baptist von Spix"
+     ]
+    },
+    {
+     "u": "/explorers/carl-von-martius",
+     "n": [
+      "Carl von Martius",
+      "Carl von Martius",
+      "Carl von Martius",
+      "Carl von Martius"
+     ]
+    },
+    {
+     "u": "/destinations/manaus-meeting-of-waters",
+     "n": [
+      "Manaus",
+      "Manaus",
+      "Manaos",
+      "Manaus"
+     ]
+    }
+   ],
+   "img": "Mesoprion Uninotatus by Johann Baptist Ritter von Spix.jpg",
+   "a": "Wilfredo Rodríguez",
+   "c": "CC0",
+   "alt": [
+    "Desenho antigo de um peixe de costas azuis, com listras amarelas e vermelhas e uma mancha preta",
+    "Old drawing of a fish with a blue back, yellow and red stripes and a black spot",
+    "Dibujo antiguo de un pez de lomo azul, con rayas amarillas y rojas y una mancha negra",
+    "Dessin ancien d’un poisson au dos bleu, rayé de jaune et de rouge, avec une tache noire"
+   ],
+   "lug": [
+    -69.94,
+    -4.25,
+    "c"
+   ]
+  },
+  {
+   "id": "lt10p-e12",
+   "n": "auguste-de-saint-hilaire",
+   "d": "1779-10-04",
+   "k": "nasc",
+   "th": "natureza",
+   "imp": 1,
+   "x": [
+    "Nasce em Orléans, na França, Auguste de Saint-Hilaire, botânico que percorreria o Brasil por seis anos.",
+    "Auguste de Saint-Hilaire is born in Orléans, France, the botanist who would travel through Brazil for six years.",
+    "Nace en Orleans, Francia, Auguste de Saint-Hilaire, botánico que recorrería Brasil durante seis años.",
+    "Naissance à Orléans, en France, d’Auguste de Saint-Hilaire, botaniste qui parcourra le Brésil pendant six ans."
+   ],
+   "h": [
+    "Nasce Auguste de Saint-Hilaire",
+    "Auguste de Saint-Hilaire is born",
+    "Nace Auguste de Saint-Hilaire",
+    "Naissance d’Auguste de Saint-Hilaire"
+   ],
+   "lx": [
+    "Nasce em Orléans, na França, Auguste de Saint-Hilaire, botânico que percorreria o Brasil por seis anos.\n\nA família queria que Saint-Hilaire seguisse o comércio. Ele preferia insetos e plantas. Em 1816, a França mandou ao Rio um novo embaixador, o duque de Luxemburgo, e o botânico pediu para ir junto. Embarcou na fragata Hermione em 1º de abril e chegou em 1º de junho. Tinha 36 anos.",
+    "Auguste de Saint-Hilaire is born in Orléans, France, the botanist who would travel through Brazil for six years.\n\nHis family wanted Saint-Hilaire to go into trade. He preferred insects and plants. In 1816 France sent a new ambassador to Rio, the Duke of Luxembourg, and the botanist asked to go with him. He boarded the frigate Hermione on 1 April and arrived on 1 June. He was 36.",
+    "Nace en Orleans, Francia, Auguste de Saint-Hilaire, botánico que recorrería Brasil durante seis años.\n\nLa familia quería que Saint-Hilaire se dedicara al comercio. Él prefería los insectos y las plantas. En 1816, Francia envió a Río un nuevo embajador, el duque de Luxemburgo, y el botánico pidió ir con él. Embarcó en la fragata Hermione el 1 de abril y llegó el 1 de junio. Tenía 36 años.",
+    "Naissance à Orléans, en France, d’Auguste de Saint-Hilaire, botaniste qui parcourra le Brésil pendant six ans.\n\nSa famille destinait Saint-Hilaire au commerce. Il préférait les insectes et les plantes. En 1816, la France envoya à Rio un nouvel ambassadeur, le duc de Luxembourg, et le botaniste demanda à l’accompagner. Il embarqua sur la frégate Hermione le 1er avril et arriva le 1er juin. Il avait 36 ans."
+   ],
+   "l": [
+    {
+     "u": "/explorers/auguste-de-saint-hilaire",
+     "n": [
+      "Auguste de Saint-Hilaire",
+      "Auguste de Saint-Hilaire",
+      "Auguste de Saint-Hilaire",
+      "Auguste de Saint-Hilaire"
+     ]
+    },
+    {
+     "u": "/explorers/carl-von-martius",
+     "n": [
+      "Carl von Martius",
+      "Carl von Martius",
+      "Carl von Martius",
+      "Carl von Martius"
+     ]
+    }
+   ],
+   "img": "Busto de Saint-Hilaire (Jardim Botânico, cidade do Rio de Janeiro, Brasil) .jpg",
+   "a": "Eugenio Hansen, OFS",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Busto de bronze esverdeado de Auguste de Saint-Hilaire, de cabelos longos, diante de palmeiras",
+    "Greenish bronze bust of Auguste de Saint-Hilaire, with long hair, in front of palm trees",
+    "Busto de bronce verdoso de Auguste de Saint-Hilaire, de pelo largo, ante unas palmeras",
+    "Buste en bronze verdi d’Auguste de Saint-Hilaire, aux cheveux longs, devant des palmiers"
+   ],
+   "lug": [
+    1.9,
+    47.9,
+    "c"
+   ]
+  },
+  {
+   "id": "lt10p-e13",
+   "n": "auguste-de-saint-hilaire",
+   "d": "1816-06-01",
+   "k": "exped",
+   "th": "natureza",
+   "imp": 2,
+   "x": [
+    "O botânico francês Auguste de Saint-Hilaire chega ao Rio de Janeiro. Levaria milhares de plantas e escreveria como se vivia no interior do Brasil.",
+    "The French botanist Auguste de Saint-Hilaire arrives in Rio de Janeiro. He would take home thousands of plants and describe life in inland Brazil.",
+    "El botánico francés Auguste de Saint-Hilaire llega a Río de Janeiro. Se llevaría miles de plantas y contaría cómo se vivía en el interior de Brasil.",
+    "Le botaniste français Auguste de Saint-Hilaire arrive à Rio de Janeiro. Il emportera des milliers de plantes et décrira la vie à l’intérieur du Brésil."
+   ],
+   "h": [
+    "Saint-Hilaire chega ao Rio",
+    "Saint-Hilaire arrives in Rio",
+    "Saint-Hilaire llega a Río",
+    "Saint-Hilaire arrive à Rio"
+   ],
+   "lx": [
+    "O botânico francês Auguste de Saint-Hilaire chega ao Rio de Janeiro. Levaria milhares de plantas e escreveria como se vivia no interior do Brasil.\n\nA família queria que Saint-Hilaire seguisse o comércio. Ele preferia insetos e plantas. Em 1816, a França mandou ao Rio um novo embaixador, o duque de Luxemburgo, e o botânico pediu para ir junto. Embarcou na fragata Hermione em 1º de abril e chegou em 1º de junho. Tinha 36 anos.\n\nEm 7 de dezembro, partiu para Minas Gerais e ficou cerca de quinze meses. Passou pela antiga Vila Rica, hoje Ouro Preto. Escreveu que ali os escravizados morriam nos desabamentos das minas e que faltava dinheiro para comprar outros. No Tijuco, hoje Diamantina, um acidente o prendeu por um mês. Hospedou-se com o intendente dos diamantes, Manoel Ferreira da Câmara.",
+    "The French botanist Auguste de Saint-Hilaire arrives in Rio de Janeiro. He would take home thousands of plants and describe life in inland Brazil.\n\nHis family wanted Saint-Hilaire to go into trade. He preferred insects and plants. In 1816 France sent a new ambassador to Rio, the Duke of Luxembourg, and the botanist asked to go with him. He boarded the frigate Hermione on 1 April and arrived on 1 June. He was 36.\n\nOn 7 December he set out for Minas Gerais and stayed about fifteen months. He passed through the old Vila Rica, now Ouro Preto. He wrote that enslaved people died there when the mines collapsed, and that there was no money to buy others. At Tijuco, now Diamantina, an accident held him up for a month. He stayed with the intendant of the diamond fields, Manoel Ferreira da Câmara.",
+    "El botánico francés Auguste de Saint-Hilaire llega a Río de Janeiro. Se llevaría miles de plantas y contaría cómo se vivía en el interior de Brasil.\n\nLa familia quería que Saint-Hilaire se dedicara al comercio. Él prefería los insectos y las plantas. En 1816, Francia envió a Río un nuevo embajador, el duque de Luxemburgo, y el botánico pidió ir con él. Embarcó en la fragata Hermione el 1 de abril y llegó el 1 de junio. Tenía 36 años.\n\nEl 7 de diciembre partió hacia Minas Gerais y se quedó unos quince meses. Pasó por la antigua Vila Rica, hoy Ouro Preto. Escribió que allí los esclavizados morían en los derrumbes de las minas y que faltaba dinero para comprar otros. En Tijuco, hoy Diamantina, un accidente lo retuvo un mes. Se alojó con el intendente de los diamantes, Manoel Ferreira da Câmara.",
+    "Le botaniste français Auguste de Saint-Hilaire arrive à Rio de Janeiro. Il emportera des milliers de plantes et décrira la vie à l’intérieur du Brésil.\n\nSa famille destinait Saint-Hilaire au commerce. Il préférait les insectes et les plantes. En 1816, la France envoya à Rio un nouvel ambassadeur, le duc de Luxembourg, et le botaniste demanda à l’accompagner. Il embarqua sur la frégate Hermione le 1er avril et arriva le 1er juin. Il avait 36 ans.\n\nLe 7 décembre, il partit pour le Minas Gerais et y resta une quinzaine de mois. Il passa par l’ancienne Vila Rica, aujourd’hui Ouro Preto. Il écrivit que les personnes esclavisées y mouraient dans les éboulements des mines et que l’argent manquait pour en acheter d’autres. À Tijuco, aujourd’hui Diamantina, un accident l’immobilisa un mois. Il logea chez l’intendant des diamants, Manoel Ferreira da Câmara."
+   ],
+   "l": [
+    {
+     "u": "/explorers/auguste-de-saint-hilaire",
+     "n": [
+      "Auguste de Saint-Hilaire",
+      "Auguste de Saint-Hilaire",
+      "Auguste de Saint-Hilaire",
+      "Auguste de Saint-Hilaire"
+     ]
+    },
+    {
+     "u": "/destinations/serra-da-canastra-national-park",
+     "n": [
+      "Serra da Canastra",
+      "Serra da Canastra",
+      "Serra da Canastra",
+      "Serra da Canastra"
+     ]
+    }
+   ],
+   "img": "Gomphrena macrocephala.jpg",
+   "a": "E. Blanchard / Langlumé",
+   "c": "Public domain",
+   "alt": [
+    "Prancha botânica antiga de uma flor do cerrado com brácteas finas e peludas",
+    "Old botanical plate of a savanna flower with thin, hairy bracts",
+    "Lámina botánica antigua de una flor del cerrado con brácteas finas y velludas",
+    "Planche botanique ancienne d’une fleur de savane aux bractées fines et velues"
+   ],
+   "lug": [
+    -43.2,
+    -22.91,
+    "c"
+   ]
+  },
+  {
+   "id": "lt10p-e14",
+   "n": "johann-ludwig-burckhardt",
+   "d": "1813-03-22",
+   "k": "descob",
+   "th": "origens",
+   "imp": 3,
+   "x": [
+    "Na Núbia, Johann Ludwig Burckhardt vê quatro estátuas enormes quase cobertas de areia. A Europa saberia de Abu Simbel por ele.",
+    "In Nubia, Johann Ludwig Burckhardt sees four huge statues almost covered in sand. Europe would learn of Abu Simbel through him.",
+    "En Nubia, Johann Ludwig Burckhardt ve cuatro estatuas enormes casi cubiertas de arena. Europa sabría de Abu Simbel por él.",
+    "En Nubie, Johann Ludwig Burckhardt voit quatre statues énormes presque couvertes de sable. L’Europe connaîtra Abou Simbel par lui."
+   ],
+   "h": [
+    "Burckhardt vê os gigantes de Abu Simbel",
+    "Burckhardt sees the giants of Abu Simbel",
+    "Burckhardt ve los gigantes de Abu Simbel",
+    "Burckhardt voit les géants d’Abou Simbel"
+   ],
+   "lx": [
+    "Na Núbia, Johann Ludwig Burckhardt vê quatro estátuas enormes quase cobertas de areia. A Europa saberia de Abu Simbel por ele.\n\nNo Cairo, a caravana para o oeste não saía. Burckhardt subiu o Nilo pela Núbia, com guias da região. Na volta, em 22 de março de 1813, deixou o guia com os camelos no alto do monte e desceu sozinho para ver o templo menor de Abu Simbel. Os moradores de Ballyane, ali perto, conheciam bem o lugar: refugiavam-se nele, com o gado, quando vinham saqueadores.\n\nJá ia embora quando andou um pouco para o sul. Viu quatro estátuas enormes cortadas na rocha, quase sumidas na areia. De uma, só aparecia a cabeça e parte do peito. De outras duas, só o alto da coroa. Não conseguiu entrar. No Cairo, contou o achado a Giovanni Belzoni, que abriu a entrada anos depois.",
+    "In Nubia, Johann Ludwig Burckhardt sees four huge statues almost covered in sand. Europe would learn of Abu Simbel through him.\n\nIn Cairo the caravan for the west did not leave. Burckhardt travelled up the Nile through Nubia, with local guides. On the way back, on 22 March 1813, he left the guide with the camels on top of the hill and went down alone to see the smaller temple of Abu Simbel. The people of nearby Ballyane knew the place well: they took refuge in it, with their cattle, when raiders came.\n\nHe was about to leave when he walked a little to the south. He saw four huge statues cut in the rock, almost lost in the sand. Of one, only the head and part of the chest showed. Of two others, only the top of the crown. He could not get in. In Cairo he told Giovanni Belzoni, who opened the entrance a few years later.",
+    "En Nubia, Johann Ludwig Burckhardt ve cuatro estatuas enormes casi cubiertas de arena. Europa sabría de Abu Simbel por él.\n\nEn El Cairo, la caravana hacia el oeste no salía. Burckhardt remontó el Nilo por Nubia, con guías de la región. A la vuelta, el 22 de marzo de 1813, dejó al guía con los camellos en lo alto del monte y bajó solo a ver el templo menor de Abu Simbel. Los vecinos de Ballyane, allí cerca, conocían bien el lugar: se refugiaban en él, con el ganado, cuando venían saqueadores.\n\nYa se iba cuando anduvo un poco hacia el sur. Vio cuatro estatuas enormes talladas en la roca, casi perdidas en la arena. De una solo asomaban la cabeza y parte del pecho. De otras dos, solo lo alto de la corona. No pudo entrar. En El Cairo se lo contó a Giovanni Belzoni, que abrió la entrada unos años después.",
+    "En Nubie, Johann Ludwig Burckhardt voit quatre statues énormes presque couvertes de sable. L’Europe connaîtra Abou Simbel par lui.\n\nAu Caire, la caravane de l’ouest ne partait pas. Burckhardt remonta le Nil par la Nubie, avec des guides de la région. Au retour, le 22 mars 1813, il laissa le guide avec les chameaux en haut de la colline et descendit seul voir le petit temple d’Abou Simbel. Les habitants de Ballyane, tout près, connaissaient bien le lieu : ils s’y réfugiaient avec leur bétail quand venaient des pillards.\n\nIl allait partir quand il fit quelques pas vers le sud. Il vit quatre statues énormes taillées dans le roc, presque perdues dans le sable. De l’une, on ne voyait que la tête et une partie de la poitrine. De deux autres, seulement le haut de la couronne. Il ne put entrer. Au Caire, il en parla à Giovanni Belzoni, qui dégagea l’entrée quelques années plus tard."
+   ],
+   "l": [
+    {
+     "u": "/explorers/johann-ludwig-burckhardt",
+     "n": [
+      "Johann Ludwig Burckhardt",
+      "Johann Ludwig Burckhardt",
+      "Johann Ludwig Burckhardt",
+      "Johann Ludwig Burckhardt"
+     ]
+    },
+    {
+     "u": "/destinations/abu-simbel",
+     "n": [
+      "Abu Simbel",
+      "Abu Simbel",
+      "Abu Simbel",
+      "Abou Simbel"
+     ]
+    }
+   ],
+   "img": "Bildnis Johann Ludwig Burckhardt HMB 1947-221.jpg",
+   "a": "Maurice Babey / Historisches Museum Basel",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Pintura de Johann Ludwig Burckhardt de barba, turbante branco e manto claro",
+    "Painting of Johann Ludwig Burckhardt with a beard, white turban and pale cloak",
+    "Pintura de Johann Ludwig Burckhardt con barba, turbante blanco y manto claro",
+    "Peinture de Johann Ludwig Burckhardt barbu, en turban blanc et manteau clair"
+   ],
+   "lug": [
+    31.63,
+    22.34,
+    "e"
+   ]
+  },
+  {
+   "id": "lt10p-e15",
+   "n": "johann-ludwig-burckhardt",
+   "d": "1817-10-15",
+   "k": "morte",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Morre no Cairo, aos 32 anos, Johann Ludwig Burckhardt, o xeique Ibrahim. Esperava a caravana que o levaria ao Níger.",
+    "Johann Ludwig Burckhardt, or Sheikh Ibrahim, dies in Cairo aged 32. He was waiting for the caravan that would take him to the Niger.",
+    "Muere en El Cairo, a los 32 años, Johann Ludwig Burckhardt, el jeque Ibrahim. Esperaba la caravana que lo llevaría al Níger.",
+    "Mort au Caire, à 32 ans, de Johann Ludwig Burckhardt, le cheikh Ibrahim. Il attendait la caravane qui le mènerait au Niger."
+   ],
+   "h": [
+    "Morre Johann Ludwig Burckhardt",
+    "Johann Ludwig Burckhardt dies",
+    "Muere Johann Ludwig Burckhardt",
+    "Mort de Johann Ludwig Burckhardt"
+   ],
+   "lx": [
+    "Morre no Cairo, aos 32 anos, Johann Ludwig Burckhardt, o xeique Ibrahim. Esperava a caravana que o levaria ao Níger.\n\nNo fim de 1814, fez a peregrinação a Meca, entre dezenas de milhares de fiéis. Recebeu um certificado em nome de Ibrahim. Muitos autores dizem que se converteu ao islã. Ele nunca falou disso nas cartas à família, segundo a House of Switzerland. Dois juristas, a mando do governante Mohammed Ali, examinaram o que ele sabia do Alcorão e o deram por muçulmano instruído. Descreveu a cidade com cuidado, décadas antes de Richard Burton. Em Medina, passou meses de cama, com febre.\n\nEm 1816, fugiu da peste do Cairo para o Sinai. Ajudou o cônsul Henry Salt a mandar para Londres, com Belzoni, a cabeça de Ramsés II que está no Museu Britânico. Em 1817, a caravana do oeste parecia enfim próxima. A disenteria voltou, e ele morreu na noite de 15 de outubro, aos 32 anos. Horas antes, ditou o testamento. Deixou mais de 300 manuscritos árabes à Universidade de Cambridge. Deixou também as pessoas escravizadas que tinha em casa, a Osman, um britânico que ele mesmo tinha ajudado a libertar da escravidão. Foi sepultado como muçulmano, no cemitério de Bab el-Nasr.",
+    "Johann Ludwig Burckhardt, or Sheikh Ibrahim, dies in Cairo aged 32. He was waiting for the caravan that would take him to the Niger.\n\nAt the end of 1814 he made the pilgrimage to Mecca, among tens of thousands of the faithful. He received a certificate in the name of Ibrahim. Many authors say he converted to Islam. He never spoke of it in letters to his family, according to House of Switzerland. Two jurists, on the orders of the ruler Mohammed Ali, tested his knowledge of the Koran and judged him a learned Muslim. He described the city with care, decades before Richard Burton. In Medina he spent months in bed with fever.\n\nIn 1816 he fled the plague in Cairo for Sinai. He helped the consul Henry Salt to send to London, with Belzoni, the head of Ramesses II now in the British Museum. In 1817 the western caravan at last seemed near. Dysentery came back, and he died on the night of 15 October, aged 32. Hours before, he dictated his will. He left more than 300 Arabic manuscripts to the University of Cambridge. He also left the enslaved people in his house to Osman, a Briton whom he himself had helped to free from slavery. He was buried as a Muslim, in the cemetery of Bab el-Nasr.",
+    "Muere en El Cairo, a los 32 años, Johann Ludwig Burckhardt, el jeque Ibrahim. Esperaba la caravana que lo llevaría al Níger.\n\nA finales de 1814 hizo la peregrinación a La Meca, entre decenas de miles de fieles. Recibió un certificado a nombre de Ibrahim. Muchos autores dicen que se convirtió al islam. Él nunca habló de eso en las cartas a su familia, según House of Switzerland. Dos juristas, por orden del gobernante Mohammed Alí, examinaron lo que sabía del Corán y lo dieron por musulmán instruido. Describió la ciudad con cuidado, décadas antes que Richard Burton. En Medina pasó meses en cama, con fiebre.\n\nEn 1816 huyó de la peste de El Cairo al Sinaí. Ayudó al cónsul Henry Salt a enviar a Londres, con Belzoni, la cabeza de Ramsés II que está en el Museo Británico. En 1817, la caravana del oeste parecía por fin cercana. La disentería volvió, y murió la noche del 15 de octubre, a los 32 años. Horas antes dictó su testamento. Dejó más de 300 manuscritos árabes a la Universidad de Cambridge. Dejó también las personas esclavizadas que tenía en casa a Osman, un británico al que él mismo había ayudado a liberar de la esclavitud. Fue enterrado como musulmán, en el cementerio de Bab el-Nasr.",
+    "Mort au Caire, à 32 ans, de Johann Ludwig Burckhardt, le cheikh Ibrahim. Il attendait la caravane qui le mènerait au Niger.\n\nÀ la fin de 1814, il fit le pèlerinage de La Mecque, parmi des dizaines de milliers de fidèles. Il reçut un certificat au nom d’Ibrahim. Beaucoup d’auteurs disent qu’il se convertit à l’islam. Il n’en parla jamais dans ses lettres à sa famille, selon House of Switzerland. Deux juristes, sur ordre du souverain Méhémet Ali, éprouvèrent sa connaissance du Coran et le jugèrent musulman instruit. Il décrivit la ville avec soin, des décennies avant Richard Burton. À Médine, il resta des mois alité, fiévreux.\n\nEn 1816, il fuit la peste du Caire pour le Sinaï. Il aida le consul Henry Salt à envoyer à Londres, avec Belzoni, la tête de Ramsès II aujourd’hui au British Museum. En 1817, la caravane de l’ouest semblait enfin proche. La dysenterie revint, et il mourut dans la nuit du 15 octobre, à 32 ans. Quelques heures plus tôt, il dicta son testament. Il laissa plus de 300 manuscrits arabes à l’université de Cambridge. Il légua aussi les personnes esclavisées de sa maison à Osman, un Britannique qu’il avait lui-même aidé à sortir de l’esclavage. Il fut enterré en musulman, au cimetière de Bab el-Nasr."
+   ],
+   "l": [
+    {
+     "u": "/explorers/johann-ludwig-burckhardt",
+     "n": [
+      "Johann Ludwig Burckhardt",
+      "Johann Ludwig Burckhardt",
+      "Johann Ludwig Burckhardt",
+      "Johann Ludwig Burckhardt"
+     ]
+    },
+    {
+     "u": "/destinations/petra",
+     "n": [
+      "Petra",
+      "Petra",
+      "Petra",
+      "Pétra"
+     ]
+    }
+   ],
+   "img": "Haddsch-Urkunde von Scheich Ibrahim.jpg",
+   "a": "",
+   "c": "Public domain",
+   "alt": [
+    "Folha antiga com desenho colorido da mesquita de Meca e da Caaba e, embaixo, texto em árabe",
+    "Old sheet with a coloured drawing of the mosque at Mecca and the Kaaba, with Arabic text below",
+    "Hoja antigua con un dibujo en color de la mezquita de La Meca y la Kaaba y, debajo, texto en árabe",
+    "Feuille ancienne avec un dessin en couleurs de la mosquée de La Mecque et de la Kaaba et, dessous, un texte en arabe"
+   ],
+   "lug": [
+    31.24,
+    30.04,
+    "c"
+   ]
+  },
+  {
+   "id": "lt10p-e16",
+   "n": "hester-stanhope",
+   "d": "1776-03-12",
+   "k": "nasc",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Nasce em Chevening, na Inglaterra, Lady Hester Stanhope, que entraria em Palmira com uma escolta beduína.",
+    "Lady Hester Stanhope is born at Chevening, England. She would enter Palmyra with a Bedouin escort.",
+    "Nace en Chevening, Inglaterra, Lady Hester Stanhope, que entraría en Palmira con una escolta beduina.",
+    "Naissance à Chevening, en Angleterre, de Lady Hester Stanhope, qui entrera à Palmyre avec une escorte bédouine."
+   ],
+   "h": [
+    "Nasce Lady Hester Stanhope",
+    "Lady Hester Stanhope is born",
+    "Nace Lady Hester Stanhope",
+    "Naissance de Lady Hester Stanhope"
+   ],
+   "lx": [
+    "Nasce em Chevening, na Inglaterra, Lady Hester Stanhope, que entraria em Palmira com uma escolta beduína.\n\nHester perdeu a mãe aos 4 anos e cresceu com um pai de ideias radicais. Em 1803, foi morar com o tio, William Pitt. Cuidou da casa dele, do jardim do castelo de Walmer e das conversas políticas. Pitt morreu em 1806. O Estado deu a ela uma pensão de 1.200 libras por ano. Em janeiro de 1809, um irmão e o general John Moore, de quem era próxima, morreram na batalha de Corunha.\n\nEla partiu em fevereiro de 1810, com o jovem médico Charles Meryon. No caminho, juntou-se a eles Michael Bruce, seu companheiro nos três anos seguintes. Na viagem para o Egito, em 1811, o navio naufragou perto de Rodes, e ela perdeu quase tudo. Passou então a usar roupas de homem turco: a história está aqui. Nunca mais voltou ao vestido inglês.",
+    "Lady Hester Stanhope is born at Chevening, England. She would enter Palmyra with a Bedouin escort.\n\nHester lost her mother at 4 and grew up with a father of radical ideas. In 1803 she went to live with her uncle, William Pitt. She ran his household, the garden of Walmer Castle and the political talk at his table. Pitt died in 1806. The state gave her a pension of £1,200 a year. In January 1809 a brother and General John Moore, to whom she was close, were killed at the battle of Corunna.\n\nShe left in February 1810 with the young physician Charles Meryon. On the way they were joined by Michael Bruce, her companion for the next three years. On the way to Egypt in 1811 their ship was wrecked near Rhodes, and she lost almost everything. From then on she wore the clothes of a Turkish man: the story is here. She did not go back to English dress.",
+    "Nace en Chevening, Inglaterra, Lady Hester Stanhope, que entraría en Palmira con una escolta beduina.\n\nHester perdió a su madre a los 4 años y creció con un padre de ideas radicales. En 1803 fue a vivir con su tío, William Pitt. Llevó su casa, el jardín del castillo de Walmer y las charlas políticas. Pitt murió en 1806. El Estado le dio una pensión de 1.200 libras al año. En enero de 1809, un hermano y el general John Moore, al que era cercana, murieron en la batalla de La Coruña.\n\nPartió en febrero de 1810, con el joven médico Charles Meryon. En el camino se les unió Michael Bruce, su compañero durante los tres años siguientes. Camino de Egipto, en 1811, el barco naufragó cerca de Rodas, y ella perdió casi todo. Desde entonces usó ropa de hombre turco: la historia está aquí. No volvió al vestido inglés.",
+    "Naissance à Chevening, en Angleterre, de Lady Hester Stanhope, qui entrera à Palmyre avec une escorte bédouine.\n\nHester perdit sa mère à 4 ans et grandit auprès d’un père aux idées radicales. En 1803, elle alla vivre chez son oncle, William Pitt. Elle tint sa maison, le jardin du château de Walmer et les conversations politiques. Pitt mourut en 1806. L’État lui accorda une pension de 1 200 livres par an. En janvier 1809, un frère et le général John Moore, dont elle était proche, furent tués à la bataille de La Corogne.\n\nElle partit en février 1810 avec le jeune médecin Charles Meryon. En chemin, Michael Bruce les rejoignit ; il fut son compagnon pendant trois ans. En route pour l’Égypte, en 1811, le navire fit naufrage près de Rhodes, et elle perdit presque tout. Elle porta dès lors des habits d’homme turc : l’histoire est ici. Elle ne revint pas à la robe anglaise."
+   ],
+   "l": [
+    {
+     "u": "/explorers/hester-stanhope",
+     "n": [
+      "Hester Stanhope",
+      "Hester Stanhope",
+      "Hester Stanhope",
+      "Hester Stanhope"
+     ]
+    },
+    {
+     "u": "/destinations/palmyra",
+     "n": [
+      "Palmira",
+      "Palmyra",
+      "Palmira",
+      "Palmyre"
+     ]
+    }
+   ],
+   "img": "Lady Hester Stanhope on horseback Wellcome L0041138.jpg",
+   "a": "Wellcome Collection",
+   "c": "CC BY 4.0",
+   "alt": [
+    "Litografia colorida de Lady Hester Stanhope a cavalo, de turbante vermelho e casaco com pele",
+    "Coloured lithograph of Lady Hester Stanhope on horseback, in a red turban and a fur-trimmed coat",
+    "Litografía en color de Lady Hester Stanhope a caballo, con turbante rojo y abrigo de piel",
+    "Lithographie en couleurs de Lady Hester Stanhope à cheval, en turban rouge et manteau bordé de fourrure"
+   ],
+   "lug": [
+    0.13,
+    51.3,
+    "c"
+   ]
+  },
+  {
+   "id": "lt10p-e17",
+   "n": "hester-stanhope",
+   "d": "1839-06-23",
+   "k": "morte",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Morre em Joun, no Líbano, Lady Hester Stanhope, sem dinheiro, na casa que tinha aberto a muitos refugiados.",
+    "Lady Hester Stanhope dies at Joun, Lebanon, without money, in the house she had opened to many refugees.",
+    "Muere en Joun, Líbano, Lady Hester Stanhope, sin dinero, en la casa que había abierto a muchos refugiados.",
+    "Mort à Joun, au Liban, de Lady Hester Stanhope, sans argent, dans la maison qu’elle avait ouverte à de nombreux réfugiés."
+   ],
+   "h": [
+    "Morre Lady Hester Stanhope",
+    "Lady Hester Stanhope dies",
+    "Muere Lady Hester Stanhope",
+    "Mort de Lady Hester Stanhope"
+   ],
+   "lx": [
+    "Morre em Joun, no Líbano, Lady Hester Stanhope, sem dinheiro, na casa que tinha aberto a muitos refugiados.\n\nA mesma casa foi abrigo. Recebeu europeus com medo em 1827, gente que fugia do cerco de Acre em 1831 e 1832 e, em 1834, dezenas de protegidos durante uma revolta. Trabalhavam ali muitos criados, e também pessoas escravizadas; uma delas era Hanýfy, menina de 13 anos mandada de presente do Cairo por Nasýfa, viúva de Murad Bey. Com os anos, Hester ficou dura e violenta com quem a servia.\n\nA pensão não pagava tanta gente. As dívidas cresceram. Em 1838, o governo britânico mandou reter a pensão até que ela pagasse os credores. Hester escreveu à rainha Vitória e ao duque de Wellington, em tom de igual para igual. O jornal The Times publicou as cartas. Ela ameaçou murar a porta de casa e mandou Meryon embora.\n\nMorreu em 23 de junho de 1839, aos 63 anos. Os criados já tinham partido, diz o English Heritage. O cônsul inglês a enterrou no jardim. Nem assim descansou: o túmulo foi danificado, os restos mudaram de lugar em 1989 e, em 2004, as cinzas foram espalhadas sobre as ruínas da casa, em Joun.",
+    "Lady Hester Stanhope dies at Joun, Lebanon, without money, in the house she had opened to many refugees.\n\nThe same house was a shelter. It took in frightened Europeans in 1827, people fleeing the siege of Acre in 1831 and 1832 and, in 1834, dozens under her protection during a revolt. Many servants worked there, and enslaved people too; one of them was Hanýfy, a girl of 13 sent from Cairo as a gift by Nasýfa, the widow of Murad Bey. As the years passed, Hester grew harsh and violent towards those who served her.\n\nThe pension could not pay for so many people. The debts grew. In 1838 the British government had it held back until she paid her creditors. Hester wrote to Queen Victoria and to the Duke of Wellington as an equal to equals. The Times printed the letters. She threatened to wall up her door, and sent Meryon away.\n\nShe died on 23 June 1839, aged 63. The servants had already gone, says English Heritage. The British consul buried her in the garden. Even then she had no rest: the tomb was damaged, her remains were moved in 1989 and, in 2004, her ashes were scattered over the ruins of the house at Joun.",
+    "Muere en Joun, Líbano, Lady Hester Stanhope, sin dinero, en la casa que había abierto a muchos refugiados.\n\nLa misma casa fue refugio. Acogió a europeos con miedo en 1827, a gente que huía del sitio de Acre en 1831 y 1832 y, en 1834, a decenas de protegidos durante una revuelta. Trabajaban allí muchos criados, y también personas esclavizadas; una de ellas era Hanýfy, niña de 13 años enviada de regalo desde El Cairo por Nasýfa, viuda de Murad Bey. Con los años, Hester se volvió dura y violenta con quienes la servían.\n\nLa pensión no alcanzaba para tanta gente. Las deudas crecieron. En 1838, el gobierno británico mandó retenerla hasta que pagara a los acreedores. Hester escribió a la reina Victoria y al duque de Wellington, de igual a igual. The Times publicó las cartas. Ella amenazó con tapiar la puerta de su casa y despidió a Meryon.\n\nMurió el 23 de junio de 1839, a los 63 años. Los criados ya se habían ido, dice English Heritage. El cónsul inglés la enterró en el jardín. Ni así descansó: la tumba sufrió daños, los restos cambiaron de lugar en 1989 y, en 2004, las cenizas se esparcieron sobre las ruinas de la casa, en Joun.",
+    "Mort à Joun, au Liban, de Lady Hester Stanhope, sans argent, dans la maison qu’elle avait ouverte à de nombreux réfugiés.\n\nLa même maison fut un refuge. Elle accueillit des Européens apeurés en 1827, des gens fuyant le siège d’Acre en 1831 et 1832 et, en 1834, des dizaines de protégés pendant une révolte. Beaucoup de domestiques y travaillaient, et aussi des personnes esclavisées ; l’une d’elles était Hanýfy, une fille de 13 ans envoyée du Caire en cadeau par Nasýfa, veuve de Mourad Bey. Avec les années, Hester devint dure et violente envers ceux qui la servaient.\n\nLa pension ne suffisait pas à tant de monde. Les dettes grossirent. En 1838, le gouvernement britannique la fit retenir jusqu’au paiement des créanciers. Hester écrivit à la reine Victoria et au duc de Wellington, d’égale à égal. Le Times publia les lettres. Elle menaça de murer sa porte et renvoya Meryon.\n\nElle mourut le 23 juin 1839, à 63 ans. Les domestiques étaient déjà partis, dit English Heritage. Le consul anglais l’enterra dans le jardin. Même alors, pas de repos : la tombe fut endommagée, les restes déplacés en 1989 et, en 2004, les cendres dispersées sur les ruines de la maison, à Joun."
+   ],
+   "l": [
+    {
+     "u": "/explorers/hester-stanhope",
+     "n": [
+      "Hester Stanhope",
+      "Hester Stanhope",
+      "Hester Stanhope",
+      "Hester Stanhope"
+     ]
+    },
+    {
+     "u": "/destinations/palmyra",
+     "n": [
+      "Palmira",
+      "Palmyra",
+      "Palmira",
+      "Palmyre"
+     ]
+    },
+    {
+     "u": "/explorers/gertrude-bell",
+     "n": [
+      "Gertrude Bell",
+      "Gertrude Bell",
+      "Gertrude Bell",
+      "Gertrude Bell"
+     ]
+    }
+   ],
+   "img": "MU Wa 63 C 25 - 27 - Memoirs of the Lady Hester Stanhope - Maastricht University Library p 193 (cropped).jpg",
+   "a": "Maastricht University Library",
+   "c": "Public domain",
+   "alt": [
+    "Litografia de uma sala em que Lady Hester e um homem de turbante fumam cachimbos longos, e uma criada negra traz uma bandeja",
+    "Lithograph of a room where Lady Hester and a man in a turban smoke long pipes while a Black maidservant brings a tray",
+    "Litografía de una sala donde Lady Hester y un hombre con turbante fuman pipas largas, y una criada negra trae una bandeja",
+    "Lithographie d’une pièce où Lady Hester et un homme en turban fument de longues pipes, une servante noire apportant un plateau"
+   ],
+   "lug": [
+    35.45,
+    33.57,
+    "c"
+   ]
+  },
+  {
+   "id": "lt10p-e18",
+   "n": "alexine-tinne",
+   "d": "1835-10-17",
+   "k": "nasc",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Nasce em Haia Alexine Tinne, que subiria o Nilo Branco com a mãe e a tia e fotografaria Gondokoro.",
+    "Alexine Tinne is born in The Hague. She would go up the White Nile with her mother and aunt and photograph Gondokoro.",
+    "Nace en La Haya Alexine Tinne, que remontaría el Nilo Blanco con su madre y su tía y fotografiaría Gondokoro.",
+    "Naissance à La Haye d’Alexine Tinne, qui remontera le Nil Blanc avec sa mère et sa tante et photographiera Gondokoro."
+   ],
+   "h": [
+    "Nasce Alexine Tinne",
+    "Alexine Tinne is born",
+    "Nace Alexine Tinne",
+    "Naissance d’Alexine Tinne"
+   ],
+   "lx": [
+    "Nasce em Haia Alexine Tinne, que subiria o Nilo Branco com a mãe e a tia e fotografaria Gondokoro.\n\nO pai de Alexine tinha terras de café e açúcar na atual Guiana e uma firma em Liverpool, a Sandbach, Tinne & Co. A firma negociou pessoas escravizadas e recebeu uma grande indenização do governo britânico quando a escravidão acabou. Ele morreu em 1844.\n\nA filha aprendeu línguas, desenho e fotografia. Recusou o pedido de casamento de um duque. Viajou com a mãe, Henriette, da Noruega à Itália. Em 1856, as duas subiram o Nilo até Assuã. Numa carta, Alexine contou que, desde menina, sonhava em ver o grande espaço vazio que os mapas deixavam no meio da África. Vazio, é claro, só para quem fazia os mapas.",
+    "Alexine Tinne is born in The Hague. She would go up the White Nile with her mother and aunt and photograph Gondokoro.\n\nAlexine’s father had coffee and sugar lands in present-day Guyana and a firm in Liverpool, Sandbach, Tinne & Co. The firm dealt in enslaved people and received a large compensation from the British government when slavery ended. He died in 1844.\n\nHis daughter learned languages, drawing and photography. She turned down a duke’s offer of marriage. She travelled with her mother, Henriette, from Norway to Italy. In 1856 the two went up the Nile to Aswan. In a letter Alexine said that since childhood she had longed to see the great empty space that maps left in the middle of Africa. Empty, of course, only to those who made the maps.",
+    "Nace en La Haya Alexine Tinne, que remontaría el Nilo Blanco con su madre y su tía y fotografiaría Gondokoro.\n\nEl padre de Alexine tenía tierras de café y azúcar en la actual Guyana y una firma en Liverpool, Sandbach, Tinne & Co. La firma comerció con personas esclavizadas y recibió una gran indemnización del gobierno británico cuando acabó la esclavitud. Murió en 1844.\n\nLa hija aprendió idiomas, dibujo y fotografía. Rechazó la propuesta de matrimonio de un duque. Viajó con su madre, Henriette, de Noruega a Italia. En 1856, las dos remontaron el Nilo hasta Asuán. En una carta, Alexine contó que desde niña soñaba con ver el gran espacio vacío que los mapas dejaban en medio de África. Vacío, claro, solo para quienes hacían los mapas.",
+    "Naissance à La Haye d’Alexine Tinne, qui remontera le Nil Blanc avec sa mère et sa tante et photographiera Gondokoro.\n\nLe père d’Alexine possédait des terres de café et de sucre dans l’actuel Guyana et une maison à Liverpool, Sandbach, Tinne & Co. Elle fit commerce d’esclaves et reçut une forte indemnité du gouvernement britannique à la fin de l’esclavage. Il mourut en 1844.\n\nSa fille apprit les langues, le dessin et la photographie. Elle refusa la demande en mariage d’un duc. Elle voyagea avec sa mère, Henriette, de la Norvège à l’Italie. En 1856, toutes deux remontèrent le Nil jusqu’à Assouan. Dans une lettre, Alexine raconta qu’elle rêvait depuis l’enfance de voir le grand espace vide que les cartes laissaient au milieu de l’Afrique. Vide, bien sûr, seulement pour ceux qui faisaient les cartes."
+   ],
+   "l": [
+    {
+     "u": "/explorers/alexine-tinne",
+     "n": [
+      "Alexine Tinne",
+      "Alexine Tinne",
+      "Alexine Tinne",
+      "Alexine Tinne"
+     ]
+    },
+    {
+     "u": "/explorers/isabelle-eberhardt",
+     "n": [
+      "Isabelle Eberhardt",
+      "Isabelle Eberhardt",
+      "Isabelle Eberhardt",
+      "Isabelle Eberhardt"
+     ]
+    }
+   ],
+   "img": "Alexandrine Tinne gefotografeerd door Robert Jefferson Bingham.jpg",
+   "a": "Robert Jefferson Bingham",
+   "c": "Public domain",
+   "alt": [
+    "Fotografia antiga de Alexine Tinne sentada, de chapéu e vestido escuro, com a mão no rosto",
+    "Old photograph of Alexine Tinne seated, in a hat and dark dress, her hand to her face",
+    "Fotografía antigua de Alexine Tinne sentada, con sombrero y vestido oscuro, la mano en el rostro",
+    "Photographie ancienne d’Alexine Tinne assise, en chapeau et robe sombre, la main au visage"
+   ],
+   "lug": [
+    4.31,
+    52.08,
+    "c"
+   ]
+  },
+  {
+   "id": "lt10p-e19",
+   "n": "alexine-tinne",
+   "d": "1869-08-01",
+   "k": "morte",
+   "th": "tragedias",
+   "imp": 2,
+   "x": [
+    "A oeste de Murzuq, na atual Líbia, Alexine Tinne é morta com dois marinheiros holandeses. As testemunhas se contradizem, e ninguém foi punido.",
+    "West of Murzuq, in present-day Libya, Alexine Tinne is killed along with two Dutch sailors. The witnesses contradict each other, and no one was punished.",
+    "Al oeste de Murzuq, en la actual Libia, matan a Alexine Tinne y a dos marineros holandeses. Los testigos se contradicen y nadie fue castigado.",
+    "À l’ouest de Mourzouq, dans l’actuelle Libye, Alexine Tinne est tuée avec deux marins néerlandais. Les témoins se contredisent, et personne ne fut puni."
+   ],
+   "h": [
+    "Alexine Tinne é morta no Saara",
+    "Alexine Tinne is killed in the Sahara",
+    "Matan a Alexine Tinne en el Sáhara",
+    "Alexine Tinne est tuée au Sahara"
+   ],
+   "lx": [
+    "A oeste de Murzuq, na atual Líbia, Alexine Tinne é morta com dois marinheiros holandeses. As testemunhas se contradizem, e ninguém foi punido.\n\nEm Murzuq, na atual Líbia, encontrou o alemão Gustav Nachtigal, que seguia os passos de Heinrich Barth rumo a Bornu. Os dois adoeceram. Combinaram cruzar o deserto juntos, mais tarde. Antes, ela quis visitar os tuaregues. O velho chefe Ikhenukhen prometeu protegê-la e mandou uma escolta. Em 21 de julho, ela partiu para o oeste. Dias depois, outro grupo de tuaregues se juntou à caravana. Entre eles estava Bu-Bekr, sobrinho do chefe.\n\nO que as fontes têm em comum: houve uma briga no acampamento, a alguns dias de Murzuq. Oostmans e Jacobse foram mortos. Alexine saiu da tenda para saber o que acontecia, foi ferida e morreu. A bagagem foi saqueada. Uma jovem negra do grupo foi levada pelos tuaregues. Não sabemos o nome dela.\n\nO resto muda. A hora: de manhã, para uns; à noite, no relato do cônsul holandês. Quem bateu: um tuaregue, segundo a maioria; um homem de Athman el-Baddi, segundo outra versão. O motivo também. Nachtigal, que estava longe, no Tibesti, apurou o caso e falou em cobiça. Correu a história de que os tanques de ferro levavam ouro, e não água. Gottlob Krause, que tinha trabalhado para ela, escreveu em 1888 que Bu-Bekr quis desmoralizar o tio, matando a hóspede que ele protegia. Houve um processo em Trípoli, entre o fim de 1869 e o começo de 1870. Ninguém foi punido.",
+    "West of Murzuq, in present-day Libya, Alexine Tinne is killed along with two Dutch sailors. The witnesses contradict each other, and no one was punished.\n\nIn Murzuq, in present-day Libya, she met the German Gustav Nachtigal, who was following in the steps of Heinrich Barth towards Bornu. Both fell ill. They agreed to cross the desert together later. First she wanted to visit the Tuareg. The old chief Ikhenukhen promised to protect her and sent an escort. On 21 July she set out for the west. Days later another group of Tuareg joined the caravan. Among them was Bu-Bekr, the chief’s nephew.\n\nWhat the sources share: a quarrel broke out in the camp, a few days from Murzuq. Oostmans and Jacobse were killed. Alexine came out of her tent to find out what was happening, was wounded and died. The baggage was looted. A young Black woman of the party was carried off by the Tuareg. We do not know her name.\n\nThe rest varies. The hour: morning, for some; evening, in the Dutch consul’s report. Who struck: a Tuareg, according to most; a man of Athman el-Baddi’s, in another version. So does the motive. Nachtigal, who was far away in Tibesti, looked into the case and spoke of greed. A story went round that the iron tanks held gold, not water. Gottlob Krause, who had worked for her, wrote in 1888 that Bu-Bekr wanted to discredit his uncle by killing the guest under his protection. There was a trial in Tripoli between late 1869 and early 1870. No one was punished.",
+    "Al oeste de Murzuq, en la actual Libia, matan a Alexine Tinne y a dos marineros holandeses. Los testigos se contradicen y nadie fue castigado.\n\nEn Murzuq, en la actual Libia, encontró al alemán Gustav Nachtigal, que seguía los pasos de Heinrich Barth hacia Bornu. Los dos enfermaron. Acordaron cruzar juntos el desierto más adelante. Antes, ella quiso visitar a los tuareg. El viejo jefe Ikhenukhen prometió protegerla y envió una escolta. El 21 de julio partió hacia el oeste. Días después, otro grupo de tuareg se unió a la caravana. Entre ellos estaba Bu-Bekr, sobrino del jefe.\n\nLo que las fuentes tienen en común: hubo una pelea en el campamento, a unos días de Murzuq. Oostmans y Jacobse fueron muertos. Alexine salió de la tienda para saber qué pasaba, fue herida y murió. Saquearon el equipaje. Una joven negra del grupo fue llevada por los tuareg. No sabemos su nombre.\n\nEl resto cambia. La hora: por la mañana, para unos; por la noche, en el relato del cónsul neerlandés. Quién golpeó: un tuareg, según la mayoría; un hombre de Athman el-Baddi, según otra versión. También el motivo. Nachtigal, que estaba lejos, en el Tibesti, averiguó el caso y habló de codicia. Corrió la historia de que los tanques de hierro llevaban oro, y no agua. Gottlob Krause, que había trabajado para ella, escribió en 1888 que Bu-Bekr quiso desacreditar a su tío matando a la huésped que este protegía. Hubo un proceso en Trípoli, entre finales de 1869 y comienzos de 1870. Nadie fue castigado.",
+    "À l’ouest de Mourzouq, dans l’actuelle Libye, Alexine Tinne est tuée avec deux marins néerlandais. Les témoins se contredisent, et personne ne fut puni.\n\nÀ Mourzouq, dans l’actuelle Libye, elle retrouva l’Allemand Gustav Nachtigal, qui marchait sur les traces de Heinrich Barth vers le Bornou. Tous deux tombèrent malades. Ils convinrent de traverser le désert ensemble plus tard. Elle voulut d’abord voir les Touaregs. Le vieux chef Ikhenukhen promit de la protéger et envoya une escorte. Le 21 juillet, elle partit vers l’ouest. Quelques jours après, un autre groupe de Touaregs rejoignit la caravane. Parmi eux, Bu-Bekr, neveu du chef.\n\nCe que les sources ont en commun : une dispute éclata dans le camp, à quelques jours de Mourzouq. Oostmans et Jacobse furent tués. Alexine sortit de sa tente pour savoir ce qui se passait, fut blessée et mourut. Les bagages furent pillés. Une jeune femme noire du groupe fut emmenée par les Touaregs. Nous ignorons son nom.\n\nLe reste varie. L’heure : le matin, pour les uns ; le soir, dans le rapport du consul néerlandais. Qui frappa : un Touareg, selon la plupart ; un homme d’Athman el-Baddi, selon une autre version. Le motif aussi. Nachtigal, alors au loin, au Tibesti, enquêta et parla de cupidité. Le bruit courut que les réservoirs de fer contenaient de l’or, et non de l’eau. Gottlob Krause, qui avait travaillé pour elle, écrivit en 1888 que Bu-Bekr voulait discréditer son oncle en tuant l’hôte que celui-ci protégeait. Un procès eut lieu à Tripoli, entre la fin de 1869 et le début de 1870. Personne ne fut puni."
+   ],
+   "l": [
+    {
+     "u": "/explorers/alexine-tinne",
+     "n": [
+      "Alexine Tinne",
+      "Alexine Tinne",
+      "Alexine Tinne",
+      "Alexine Tinne"
+     ]
+    },
+    {
+     "u": "/destinations/libya",
+     "n": [
+      "Líbia",
+      "Libya",
+      "Libia",
+      "Libye"
+     ]
+    }
+   ],
+   "img": "Alexandrine Tinne gefotografeerd door Robert Jefferson Bingham.jpg",
+   "a": "Robert Jefferson Bingham",
+   "c": "Public domain",
+   "alt": [
+    "Fotografia antiga de Alexine Tinne sentada, de chapéu e vestido escuro, com a mão no rosto",
+    "Old photograph of Alexine Tinne seated, in a hat and dark dress, her hand to her face",
+    "Fotografía antigua de Alexine Tinne sentada, con sombrero y vestido oscuro, la mano en el rostro",
+    "Photographie ancienne d’Alexine Tinne assise, en chapeau et robe sombre, la main au visage"
+   ],
+   "lug": [
+    12.9,
+    26.3,
+    "a"
+   ]
+  },
+  {
+   "id": "lt10p-e20",
+   "n": "pytheas",
+   "d": "-325",
+   "k": "exped",
+   "th": "oceanos",
+   "imp": 4,
+   "x": [
+    "Píteas, grego de Massália, hoje Marselha, chega à Grã-Bretanha e ouve falar de Thule. O livro dele se perdeu; a data é aproximada.",
+    "Pytheas, a Greek from Massalia, now Marseille, reaches Britain and tells of Thule. His book is lost; the date is approximate.",
+    "Piteas, griego de Masalia, hoy Marsella, llega a Gran Bretaña y habla de Thule. Su libro se perdió; la fecha es aproximada.",
+    "Pythéas, Grec de Massalia, aujourd’hui Marseille, atteint la Grande-Bretagne et parle de Thulé. Son livre est perdu ; la date est approximative."
+   ],
+   "h": [
+    "Píteas chega à Grã-Bretanha",
+    "Pytheas reaches Britain",
+    "Piteas llega a Gran Bretaña",
+    "Pythéas atteint la Grande-Bretagne"
+   ],
+   "lx": [
+    "Píteas, grego de Massália, hoje Marselha, chega à Grã-Bretanha e ouve falar de Thule. O livro dele se perdeu; a data é aproximada.\n\nNão sabemos em que barco foi, nem com quem. Alguns estudiosos pensam que comandava um navio a remo e vela; outros, que pegava carona em barcos locais. O caminho mais aceito passa pelas Colunas de Hércules, o atual estreito de Gibraltar, e sobe a costa até a Bretanha francesa. Ele falou da ilha de Uxisame, hoje Ouessant.\n\nUma frase parece ser dele mesmo. Quem a guardou foi o astrônomo Gêmino: os moradores “nos mostravam onde o Sol dorme”. Ali, a noite durava duas ou três horas, e logo o Sol nascia de novo. Píteas punha Thule a seis dias de mar ao norte da Grã-Bretanha.",
+    "Pytheas, a Greek from Massalia, now Marseille, reaches Britain and tells of Thule. His book is lost; the date is approximate.\n\nWe do not know what ship he sailed in, or with whom. Some scholars think he commanded a vessel with oars and sail; others, that he took passage on local boats. The most accepted route goes through the Pillars of Hercules, the present Strait of Gibraltar, and up the coast to Brittany. He spoke of the island of Uxisame, now Ushant.\n\nOne sentence seems to be his own. The astronomer Geminus preserved it: the local people “showed us where the Sun sleeps”. There the night lasted two or three hours, and soon the Sun rose again. Pytheas placed Thule six days’ sail north of Britain.",
+    "Piteas, griego de Masalia, hoy Marsella, llega a Gran Bretaña y habla de Thule. Su libro se perdió; la fecha es aproximada.\n\nNo sabemos en qué barco fue, ni con quién. Algunos estudiosos piensan que mandaba una nave de remo y vela; otros, que viajaba en barcos locales. La ruta más aceptada pasa por las Columnas de Hércules, el actual estrecho de Gibraltar, y sube la costa hasta la Bretaña francesa. Habló de la isla de Uxisame, hoy Ouessant.\n\nUna frase parece ser suya. La guardó el astrónomo Gémino: los habitantes “nos mostraban dónde duerme el Sol”. Allí la noche duraba dos o tres horas, y pronto el Sol salía de nuevo. Piteas ponía Thule a seis días de mar al norte de Gran Bretaña.",
+    "Pythéas, Grec de Massalia, aujourd’hui Marseille, atteint la Grande-Bretagne et parle de Thulé. Son livre est perdu ; la date est approximative.\n\nNous ignorons sur quel navire il partit, et avec qui. Certains savants pensent qu’il commandait un bateau à rames et à voile ; d’autres, qu’il embarquait sur des bateaux locaux. La route la plus admise passe les Colonnes d’Hercule, l’actuel détroit de Gibraltar, et remonte la côte jusqu’à la Bretagne. Il parla de l’île d’Uxisamé, aujourd’hui Ouessant.\n\nUne phrase semble être de lui. L’astronome Géminos l’a conservée : les habitants « nous montraient où dort le Soleil ». Là, la nuit durait deux ou trois heures, puis le Soleil se levait de nouveau. Pythéas plaçait Thulé à six jours de mer au nord de la Grande-Bretagne."
+   ],
+   "l": [
+    {
+     "u": "/explorers/pytheas",
+     "n": [
+      "Píteas",
+      "Pytheas",
+      "Piteas",
+      "Pythéas"
+     ]
+    },
+    {
+     "u": "/explorers/eratosthenes",
+     "n": [
+      "Eratóstenes",
+      "Eratosthenes",
+      "Eratóstenes",
+      "Ératosthène"
+     ]
+    }
+   ],
+   "img": "Thule & Orkney & Feroe Carta Marina Olaus Magnus.jpg",
+   "a": "Olaus Magnus / Kevregourez",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Mapa antigo colorido com uma ilha chamada Tile, monstros marinhos e as ilhas Faroé",
+    "Old coloured map with an island named Tile, sea monsters and the Faroe Islands",
+    "Mapa antiguo en color con una isla llamada Tile, monstruos marinos y las islas Feroe",
+    "Carte ancienne en couleurs avec une île nommée Tile, des monstres marins et les îles Féroé"
+   ],
+   "lug": [
+    -5.6,
+    50.1,
+    "a"
+   ],
+   "dl": [
+    "c. 325 a.C.",
+    "c. 325 BC",
+    "c. 325 a. C.",
+    "v. 325 av. J.-C."
+   ]
+  }
+ ],
+ "ligar": [
+  {
+   "n": "rene-caillie",
+   "lt": "n220",
+   "nd": "04-20 1828",
+   "tem": "Caillié",
+   "l": {
+    "u": "/explorers/rene-caillie",
+    "n": [
+     "René Caillié",
+     "René Caillié",
+     "René Caillié",
+     "René Caillié"
+    ]
+   }
+  },
+  {
+   "n": "rene-caillie",
+   "lt": "n275",
+   "nd": "05-17 1838",
+   "tem": "Caillié",
+   "l": {
+    "u": "/explorers/rene-caillie",
+    "n": [
+     "René Caillié",
+     "René Caillié",
+     "René Caillié",
+     "René Caillié"
+    ]
+   }
+  },
+  {
+   "n": "ludwig-leichhardt",
+   "lt": "n596",
+   "nd": "10-23 1813",
+   "tem": "Leichhardt",
+   "l": {
+    "u": "/explorers/ludwig-leichhardt",
+    "n": [
+     "Ludwig Leichhardt",
+     "Ludwig Leichhardt",
+     "Ludwig Leichhardt",
+     "Ludwig Leichhardt"
+    ]
+   }
+  },
+  {
+   "n": "johann-baptist-von-spix",
+   "lt": "n78",
+   "nd": "02-09 1781",
+   "tem": "Spix",
+   "l": {
+    "u": "/explorers/johann-baptist-von-spix",
+    "n": [
+     "Johann Baptist von Spix",
+     "Johann Baptist von Spix",
+     "Johann Baptist von Spix",
+     "Johann Baptist von Spix"
+    ]
+   }
+  },
+  {
+   "n": "johann-ludwig-burckhardt",
+   "lt": "",
+   "nd": "08-22 1812",
+   "tem": "Burckhardt",
+   "l": {
+    "u": "/explorers/johann-ludwig-burckhardt",
+    "n": [
+     "Johann Ludwig Burckhardt",
+     "Johann Ludwig Burckhardt",
+     "Johann Ludwig Burckhardt",
+     "Johann Ludwig Burckhardt"
+    ]
+   }
+  }
+ ]
+}

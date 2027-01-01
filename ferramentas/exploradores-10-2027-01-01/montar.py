@@ -1,0 +1,117 @@
+"""Montagem dos 10 exploradores (1/1/2027), a partir do montar.py dos 23. Não usa rede, não mexe nos .py dos textos e só grava em saida/ (instalar.py copia para o lugar).
+Aceita nasc e morte vazios (Gil Eanes, Píteas; morte de Leichhardt): a ficha mostra o texto, e os dados para o Google ficam sem a data.
+Na raiz, com P=ferramentas/exploradores-10-2027-01-01. A, B ou AB; sem letra, os 10:
+  python3 -B $P/montar.py conferir      só confere os textos
+  python3 -B $P/montar.py filas         confere e grava: criar-lote.json, filas com marcador (ID:slug), leitura dos guias e textos/. Foto ausente e perfil sem OK só dão aviso
+  python3 -B $P/montar.py ids           depois de preencher ids.json: as mesmas filas, com id. Exige OK PARA PUBLICAR, todas as fotos e todos os recortes vistos. Guarda os textos usados em perfis/
+  python3 -B $P/montar.py lugares       depois do "teste" da leitura dos guias: soma os exploradores a quem já está em cada guia"""
+import glob, gzip, html, json, os, re, shutil, sys
+import comum, gerar, lote, recortes10 as recortes
+from PIL import Image
+from comum import B, CFG, G, LG, ORDEM, R, S, W, ajustes, grava
+MODO = sys.argv[1] if len(sys.argv) > 1 else ''; NS = comum.nomes()
+RESERVA = W + 'mini/reserva-1.0.0.svg'  # regra de 27/12: explorador nenhum com mapa desenhado; se o mapa da WAS não abrir, aparece um desenho neutro
+RESERVA_ALT = ajustes.L('Desenho de um globo, no lugar do mapa interativo', 'Drawing of a globe, in place of the interactive map', 'Dibujo de un globo, en lugar del mapa interactivo', 'Dessin d’un globe, à la place de la carte interactive')
+FILA = 'ferramentas/cms/fila'; nome_fila = lambda: f"exploradores-10{''.join(comum.quais()).lower()}-1.json"; nome_ler = lambda: f"exploradores-10{''.join(comum.quais()).lower()}-lugares-ler.json"
+Ps = comum.carrega(); CH = {}; AVISOS = ajustes.AVISOS
+for n, P in Ps.items(): CH[n], a = recortes.chaves(n, P); AVISOS += a; recortes.legendas(n, P)
+guias = lambda n: {s: G[s] for s in CFG['lugares'].get(n, [])}
+cfg = dict(lote='10', data=CFG['data'], perfis=ORDEM, lugares={n: guias(n) for n in ORDEM}, livros={}, livros_ids={}, nome_cms=ajustes.NOME_CMS, variantes=ajustes.VARIANTES, chaves=CH)
+def existe(k, w=1600): return comum.tem(k, w)
+def foto(k, w=1600): return comum.acha(f'v1/leves-h/{k}-{w}.webp')
+
+def confere(ns):
+    er = [x for x in lote.confere(cfg, Ps) if 'não está em "Prontos e conferidos"' not in x and x.split(':')[0] in ns]  # a conferência destes 10 está nos conf-<slug>.md
+    for n in ns:
+        P = Ps[n]
+        if sum(1 for s in P['secoes'] if s.get('foto')) != 1: er.append(f'{n}: a segunda foto precisa de 1 seção')
+        if not P['nasc'] and not all(P['fatos'][1][l].strip() for l in LG): er.append(f'{n}: sem data de nascimento e sem o texto na ficha')
+        if not P['morte'] and not all(P['fatos'][2][l].strip() for l in LG): er.append(f'{n}: sem data de morte e sem o texto na ficha')
+        for c in ('nasc', 'morte'):
+            if P[c] and not re.fullmatch(r'\d{4}(-\d\d-\d\d)?', P[c]): er.append(f'{n} {c}: data fora do formato: {P[c]}')
+        for cam, o in lote.textos(P):
+            if '.mapa.spec' in cam: continue
+            for l in LG:
+                for x in ([o[l]] if isinstance(o[l], str) else o[l]):
+                    if not isinstance(x, str): continue
+                    if re.search("—|  |<|'", x): er.append(f'{n} {cam} {l}: travessão, espaço duplo, etiqueta ou apóstrofo reto: {x[:60]}')
+                    if re.search(r'creditos|foto', cam) and re.search('a conferir|be checked|por comprobar|à vérifier', x): er.append(f'{n} {cam} {l}: ainda diz "a conferir": {x[:80]}')
+                a, b = (sorted(re.findall(r'\|([^\]]+)\]\]', ' '.join([o[y]] if isinstance(o[y], str) else o[y]))) for y in ('pt', l))
+                if a != b: er.append(f'{n} {cam} {l}: links diferentes do português')
+        for l in LG:
+            if len(P['seo_t'][l]) > 60: er.append(f"{n} seo_t {l}: {len(P['seo_t'][l])} letras")
+            if not 120 <= len(P['seo_d'][l]) <= 160: er.append(f"{n} seo_d {l}: {len(P['seo_d'][l])} letras")
+        for s, i in guias(n).items():
+            if '/destinations/' + s not in str([s['ps'] for s in P['secoes']]) + str(P['lead']): AVISOS.append(f'{n}: o guia {s} está na lista, mas o texto não tem link para ele')
+    if 'maria-graham' in ns:
+        for l in LG:
+            if sum(x.count(ajustes.CRONICA) for s in Ps['maria-graham']['secoes'] for x in s['ps'][l]) != 1: er.append(f'maria-graham {l}: falta o link da crônica da praia')
+    return er
+
+DE = r"\bde (Auguste|Alexine|Alexandr|Ibrahim|Eanes|Amélie|Isobel|Edward|Eugenio|Abraham|Olaus)\b"
+def campos(n, P, l):
+    fd = lote.campos(cfg, n, P, l); c = fd['corpo']
+    a = html.escape(P['mapa']['alt'][l], quote=True).replace('&#x27;', '&#39;')
+    c, k = re.subn(r"<img src='[^']+/exploradores/mapas/[^']+\.svg' loading='lazy' alt='[^']*' class='dw-img'>", lambda _: f"<img src='{RESERVA}' width='1200' height='800' loading='lazy' alt='{html.escape(RESERVA_ALT[l], quote=True)}' data-mapa-alt='{a}' class='dw-img'>", c); assert k == 1, n
+    for ch in lote.chaves(cfg, n, P):  # foto menor que a coluna do corpo não é ampliada
+        t = f"<img src='{W}leves-h/{ch}-1600.webp' "; assert c.count(t) == 1, (n, ch)
+        if existe(ch):
+            w = Image.open(foto(ch)).width
+            if w < 1100: c = c.replace(t, t + f"style='max-width:{w}px' ")
+    if l == 'fr': assert not re.search(DE, c), (n, 'francês sem elisão', re.search('.{30}' + DE + '.{20}', c)[0])
+    m = re.search(r"<script type='application/ld\+json'>(.*?)</script>", c); ld = json.loads(m[1]); nome = ajustes.NOME_CMS.get(n, {}).get(l)
+    if nome and ld['about']['name'] != nome:  # nome na língua da página; o do texto fica como outro nome
+        ld['about']['alternateName'] = ld['about']['name']; ld['about']['name'] = nome; c = c.replace(m[0], "<script type='application/ld+json'>" + json.dumps(ld, ensure_ascii=False) + '</script>')
+    for k, v in (('birthDate', P['nasc']), ('deathDate', P['morte'])): assert ld['about'].get(k, '') == v, (n, k)
+    fd['corpo'] = c; fd['publicado-em'] = P['publicado_em']; fd['atualizado-em'] = P['publicado_em'] + '.000Z'; fd[lote.CAMPO_FOTO] = W + f"leves-h/{CH[n]['card']}-1600.webp"; return fd
+
+def filas(ns, ids=None): grava(f'{FILA}/{nome_fila()}', {'colecao': lote.COL, 'itens': [{'id': ids[n] if ids else 'ID:' + n, 'cmsLocaleId': gerar.LOC[y], 'fieldData': campos(n, Ps[n], y)} for n in ns for y in LG]})
+def falta_foto(ns): return [f"{n} {pos} {k} ({recortes.nc(Ps[n], pos)})" for n in ns for pos, k in CH[n].items() if not existe(k) or (pos == 'card' and not existe(k, 800))]
+def destinos(ns): return sorted({i for n in ns for i in guias(n).values()})
+def lugares_ler(ns): grava(f'{FILA}/{nome_ler()}', {'colecao': lote.DEST, 'itens': [{'id': i, 'cmsLocaleId': c, 'fieldData': {}} for i in destinos(ns) for c in gerar.LOC.values()]})
+def lugares(ns, ids):
+    CAMPO = 'exploradores-que-passaram-por-aqui'; it = []; b = sorted(glob.glob(f'{R}/backup-webflow/cms-gravar/{nome_ler()[:-5]}-*.json.gz'), key=os.path.getmtime)
+    if not b: raise SystemExit('rodar antes o workflow "CMS gravar" em modo teste com ' + nome_ler() + ' e trazer o backup')
+    lidos = {(x['id'], x['cmsLocaleId']): x for x in json.load(gzip.open(b[-1], 'rt', encoding='utf-8'))}
+    for i in destinos(ns):
+        novos = [ids[n] for n in ns if i in guias(n).values()]
+        for c in gerar.LOC.values():
+            x = lidos.get((i, c))
+            if not x or x.get('novo'): raise SystemExit(f'leitura incompleta: {i} {c}')
+            if x.get('isDraft'): raise SystemExit(f'{i} {c} está em rascunho: gravar tiraria do rascunho; resolver à mão')
+            it.append({'id': i, 'cmsLocaleId': c, 'fieldData': {CAMPO: list(dict.fromkeys((x['fieldData'].get(CAMPO) or []) + novos))}})
+    grava(f'{FILA}/{nome_ler().replace("-ler", "")}', {'colecao': lote.DEST, 'itens': it})
+def le_ids(ns):
+    ids = comum.le_ids(); v = [ids.get(n, '') for n in ns]
+    if len(set(v)) != len(v) or not all(re.fullmatch('[0-9a-f]{24}', x) for x in v): raise SystemExit('ids.json incompleto, repetido ou inválido')
+    return ids
+def texto():
+    "o que o leitor vai ler, nas 4 línguas, já com os ajustes"
+    t = lambda x, l: x[l] if isinstance(x, dict) else x; lim = lambda s: re.sub(r'\[\[([^|\]]+)\|([^\]]+)\]\]', r'[\1](\2)', s); os.makedirs(B + '/textos', exist_ok=True)
+    for l in LG:
+        o = []
+        for n in ORDEM:
+            P = Ps[n]; o += [f"# {lote.nome(cfg, n, P, l)}", f"/explorers/{n}", '', f"**Título de busca:** {t(P['seo_t'], l)}", f"**Descrição:** {t(P['seo_d'], l)}", f"**Resumo:** {t(P['resumo'], l)}", '', lim(t(P['lead'], l)), '']
+            for s in P['secoes']: o += [f"## {t(s['h2'], l)}", ''] + [lim(x) + '\n' for x in s['ps'][l]]
+            for k, v in P['certezas'].items(): o += [f'**{gerar.LB[l]["cc"][("confirmado", "nao", "espec").index(k)]}**', ''] + ['- ' + lim(x) for x in v[l]] + ['']
+            o += [f"## {t(P['mapa']['h2'], l)}", '', lim(t(P['mapa']['txt'], l)), '', f"## {gerar.LB[l]['tl']}", ''] + [f'- **{t(y, l)}**: {t(x, l)}' for y, x in P['tl']] + [''] + [lim(x) + '\n' for x in P['legado'][l]] + [lim(t(P['porque'], l)), '', '---', '']
+        open(f'{B}/textos/{l}.md', 'w', encoding='utf-8').write('\n'.join(o))
+def guarda_perfis(ns):
+    D = B + '/perfis'
+    if os.path.realpath(comum.TXT) == os.path.realpath(D): return
+    os.makedirs(D, exist_ok=True); [shutil.copyfile(p, f'{D}/{os.path.basename(p)}') for n in ns for p in (f'{comum.TXT}/{n}.py', f'{comum.TXT}/{n}-fontes.md', f'{comum.TXT}/conf-{n}.md') if os.path.exists(p)]; print('textos usados guardados em perfis/')
+
+if __name__ == '__main__':
+    if MODO not in ('conferir', 'filas', 'ids', 'lugares'): raise SystemExit(__doc__)
+    er = confere(NS); print('\n'.join('AVISO ' + a for a in dict.fromkeys(AVISOS)) or 'sem avisos')
+    if er: print('\n'.join('ERRO ' + x for x in er)); raise SystemExit('nada gravado')
+    sem = [n for n in NS if not comum.liberado(n)]; f = falta_foto(NS); v = recortes.nao_vistos(NS)
+    print(len(NS), 'perfis, sem erro | sem OK PARA PUBLICAR:', sem or 'nenhum', '| fotos ou recortes que faltam:', len(f), '| recortes por olhar:', len(v)); print('\n'.join('FALTA ' + x for x in f)) if f else None
+    if MODO == 'filas':
+        if os.path.exists(B + '/ids.json'): raise SystemExit('ids.json já existe: usar "ids" (sem isso os marcadores voltariam às filas)')
+        json.dump([{'name': lote.nome(cfg, n, Ps[n], 'pt'), 'slug': n} for n in ORDEM], open(B + '/criar-lote.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1); filas(NS); lugares_ler(NS); texto()
+    elif MODO == 'ids':
+        ids = le_ids(NS)
+        if sem or f or v: raise SystemExit('nada gravado. ' + ' | '.join(x for x in ('sem OK: ' + ', '.join(sem) if sem else '', f'faltam {len(f)} fotos' if f else '', 'por olhar: ' + ', '.join(v) if v else '') if x))
+        filas(NS, ids); lugares_ler(NS); texto(); guarda_perfis(NS)
+    elif MODO == 'lugares': lugares(NS, le_ids(NS))

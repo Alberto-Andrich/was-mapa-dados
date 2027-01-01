@@ -1,0 +1,302 @@
+{
+ "_leia": "Caixa = frações da imagem (esquerda, topo, direita, base). tipo: inteira (sem arquivo novo), corte, fundo (3:2 com as laterais desfocadas), ar (corte + faixa da cor do papel no alto). ar = quanto somar em cima, em fração da altura cortada. visto = alguém olhou o resultado: só true libera a gravação.",
+ "gil-eanes": {
+  "main": {
+   "arquivo": "Admiralty Chart No 1229 Sta. Cruz to Cape Bojador, Published 1844.jpg",
+   "tipo": "inteira",
+   "visto": true,
+   "nota": "o Bojador fica no canto inferior esquerdo"
+  },
+  "sec": {
+   "arquivo": "Catalan Atlas BNF Sheet 6 Western Sahara.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Admiralty Chart No 1229 Sta. Cruz to Cape Bojador, Published 1844.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0,
+    0.1135,
+    1,
+    1
+   ],
+   "chave": "bojador-carta-almirantado-1844-cartao",
+   "visto": true,
+   "nota": "só corta em cima: o canto inferior esquerdo fica inteiro"
+  }
+ },
+ "rene-caillie": {
+  "main": {
+   "arquivo": "René Caillié.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.68
+   ],
+   "chave": "rene-caillie-legrand-1830-recorte",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Illustrations de Voyage à Temboctou et à Jenné, dans l'Afrique Centrale, précédé d'observations faites chez les Maures Braknas, les Nalous et d'autres peuples, pendant les années 1824, 1825, 1826... - btv1b2300125r (6 of 8).jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.065,
+    0.07,
+    0.89,
+    0.9
+   ],
+   "chave": "tombuctu-vista-caillie-1830-recorte",
+   "visto": true,
+   "nota": "tirar só a margem de papel"
+  },
+  "card": {
+   "arquivo": "René Caillié.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0,
+    0.03,
+    1,
+    0.5119
+   ],
+   "chave": "rene-caillie-legrand-1830-cartao",
+   "visto": true
+  }
+ },
+ "ludwig-leichhardt": {
+  "main": {
+   "arquivo": "Ludwig Leichhardt by Isobel Fox 1846 SL DG P1-4.jpg",
+   "tipo": "inteira",
+   "visto": true,
+   "nota": "respiro pequeno acima do topete: não cortar em cima"
+  },
+  "sec": {
+   "arquivo": "Ludwig Leichhardt6.jpeg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Ludwig Leichhardt by Isobel Fox 1846 SL DG P1-4.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.8
+   ],
+   "ar": 0.03,
+   "chave": "leichhardt-isobel-fox-1846-cartao",
+   "visto": true,
+   "claro": true
+  }
+ },
+ "maria-graham": {
+  "main": {
+   "arquivo": "Maria, Lady Callcott by Sir Thomas Lawrence.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Rio de Janeiro 11 AN.tif",
+   "tipo": "corte",
+   "caixa": [
+    0.06,
+    0.08,
+    0.94,
+    0.9
+   ],
+   "chave": "rio-gloria-maria-graham-1824-recorte",
+   "visto": true,
+   "nota": "tirar a margem de papel"
+  },
+  "card": {
+   "arquivo": "Maria, Lady Callcott by Sir Thomas Lawrence.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.01,
+    0.03,
+    0.99,
+    0.75
+   ],
+   "chave": "maria-graham-lawrence-1819-cartao",
+   "visto": true
+  }
+ },
+ "johann-baptist-von-spix": {
+  "main": {
+   "arquivo": "Spix Stich HS 1400px.jpg",
+   "tipo": "ar",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "ar": 0.06,
+   "chave": "spix-rhomberg-hanfstaengl-respiro",
+   "visto": true,
+   "nota": "o cabelo quase toca a borda de cima: nunca cortar em cima"
+  },
+  "sec": {
+   "arquivo": "Mesoprion Uninotatus by Johann Baptist Ritter von Spix.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Spix Stich HS 1400px.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.9
+   ],
+   "ar": 0.07,
+   "claro": true,
+   "chave": "spix-rhomberg-hanfstaengl-cartao",
+   "visto": true
+  }
+ },
+ "auguste-de-saint-hilaire": {
+  "main": {
+   "arquivo": "Busto de Saint-Hilaire (Jardim Botânico, cidade do Rio de Janeiro, Brasil) .jpg",
+   "tipo": "inteira",
+   "visto": true,
+   "nota": "caixa provisória: a foto mudou na conferência"
+  },
+  "sec": {
+   "arquivo": "Gomphrena macrocephala.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Busto de Saint-Hilaire (Jardim Botânico, cidade do Rio de Janeiro, Brasil) .jpg",
+   "tipo": "corte",
+   "caixa": [
+    0,
+    0.02,
+    1,
+    0.5287
+   ],
+   "chave": "saint-hilaire-busto-jardim-botanico-rio-cartao",
+   "visto": true,
+   "nota": "caixa provisória: a foto mudou na conferência"
+  }
+ },
+ "johann-ludwig-burckhardt": {
+  "main": {
+   "arquivo": "Bildnis Johann Ludwig Burckhardt HMB 1947-221.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.02,
+    0.02,
+    0.955,
+    0.98
+   ],
+   "chave": "burckhardt-gutzwiller-1830-recorte",
+   "visto": true,
+   "nota": "tirar só a borda clara da moldura"
+  },
+  "sec": {
+   "arquivo": "Haddsch-Urkunde von Scheich Ibrahim.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Bildnis Johann Ludwig Burckhardt HMB 1947-221.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0.02,
+    0.02,
+    0.955,
+    0.78
+   ],
+   "chave": "burckhardt-gutzwiller-1830-cartao",
+   "visto": true
+  }
+ },
+ "hester-stanhope": {
+  "main": {
+   "arquivo": "Lady Hester Stanhope on horseback Wellcome L0041138.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "MU Wa 63 C 25 - 27 - Memoirs of the Lady Hester Stanhope - Maastricht University Library p 193 (cropped).jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.03,
+    0.04,
+    0.97,
+    0.96
+   ],
+   "chave": "hester-stanhope-sala-em-joun-1845-recorte",
+   "visto": true,
+   "nota": "tirar a borda do papel"
+  },
+  "card": {
+   "arquivo": "Lady Hester Stanhope on horseback Wellcome L0041138.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0,
+    0.02,
+    1,
+    0.4645
+   ],
+   "chave": "hester-stanhope-a-cavalo-1845-cartao",
+   "visto": true
+  }
+ },
+ "alexine-tinne": {
+  "main": {
+   "arquivo": "Alexandrine Tinne gefotografeerd door Robert Jefferson Bingham.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Gondokoro2.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Alexandrine Tinne gefotografeerd door Robert Jefferson Bingham.jpg",
+   "tipo": "fundo",
+   "caixa": [
+    0,
+    0.06,
+    1,
+    0.8
+   ],
+   "chave": "alexine-tinne-bingham-cartao",
+   "visto": true,
+   "nota": "muita folga acima do chapéu: pode cortar mais em cima"
+  }
+ },
+ "pytheas": {
+  "main": {
+   "arquivo": "Pythéas.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "sec": {
+   "arquivo": "Thule & Orkney & Feroe Carta Marina Olaus Magnus.jpg",
+   "tipo": "inteira",
+   "visto": true
+  },
+  "card": {
+   "arquivo": "Pythéas.jpg",
+   "tipo": "corte",
+   "caixa": [
+    0.1,
+    0.375,
+    0.9,
+    0.7079
+   ],
+   "chave": "pytheas-estatua-bolsa-marselha-cartao",
+   "visto": true,
+   "nota": "até o meio das coxas; conferir onde a cabeça começa"
+  }
+ }
+}

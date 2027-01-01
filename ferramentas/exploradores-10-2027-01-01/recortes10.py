@@ -1,0 +1,104 @@
+"""Recortes da WAS nas fotos dos 10 (1/1/2027): principal, segunda e cartão 3:2. Trabalha sobre as cópias de v1/leves-h; só corta e reduz, nunca amplia. Grava em saida/v1/leves-h.
+Regra do Alberto: nunca cortar a cabeça; retrato em busto, até o peito, com respiro acima da cabeça. As caixas estão em caixas.json, em frações da imagem.
+Na raiz, com P=ferramentas/exploradores-10-2027-01-01:
+  python3 -B $P/recortes10.py lista                 escreve FOTOS-A-PEDIR.txt (nomes do Commons que ainda não estão em v1/leves-h)
+  python3 -B $P/recortes10.py atualizar             se a conferência trocou uma foto: põe uma caixa provisória, por olhar, para a foto nova
+  python3 -B $P/recortes10.py fazer [A|B]           corta o que já chegou e diz o que falta
+  python3 -B $P/recortes10.py prova <pasta> [A|B]   folha de prova (prova-1.png...), para OLHAR: a foto inteira com a caixa em vermelho, o cartão e o corpo
+  python3 -B $P/recortes10.py visto <slug> [main|sec|card]   depois de olhar: marca como visto (sem isso "montar.py ids" não grava)"""
+import json, os, re, sys
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
+import comum, commons
+C = comum.J(comum.B + '/caixas.json'); H = comum.S + '/v1/leves-h'; POS = ('main', 'sec', 'card')
+def nc(P, pos): return P['creditos'][1 if pos == 'sec' else 0]['arquivo']
+def org(arq): return f'{comum.R}/v1/leves-h/{commons.chave(arq)}-1600.webp'
+def vale(n, P, pos): return C[n][pos]['arquivo'] == nc(P, pos)
+def cortada(n, P, pos): return vale(n, P, pos) and C[n][pos]['tipo'] != 'inteira'
+def chaves(n, P):
+    "chaves usadas: main e sec no corpo, card nos cartões. A caixa só vale para o arquivo para o qual foi medida"
+    av = [f'{n} {p}: a foto mudou para "{nc(P, p)}"; rever caixas.json' for p in POS if not vale(n, P, p)]
+    return {p: C[n][p]['chave'] if cortada(n, P, p) else commons.chave(nc(P, p)) for p in POS}, av
+def cap_card(n, P):
+    "legenda do cartão = a do corpo + como a foto foi cortada para o 3:2"
+    c = P['foto']['cap']
+    if not cortada(n, P, 'card'): return dict(c)
+    R_, D_ = comum.ajustes.REC, comum.ajustes.DESF; f = D_ if C[n]['card']['tipo'] == 'fundo' and not C[n]['card'].get('claro') else R_
+    return {l: (c[l][:-len(R_[l])] if c[l].endswith(R_[l]) else c[l]) + f[l] for l in comum.LG}
+def legendas(n, P):
+    "foto do corpo cortada: a legenda e o crédito dizem"
+    for i, p in enumerate(('main', 'sec')):
+        if cortada(n, P, p): comum.ajustes.recorte(P, i)
+    return P
+def papel(im):
+    "cor do papel: a mediana da primeira faixa do alto"
+    f = im.crop((0, 0, im.width, max(2, im.height // 60))).resize((64, 1), Image.BOX); px = [f.getpixel((i, 0)) for i in range(64)]; return tuple(sorted(p[i] for p in px)[32] for i in range(3))
+def ar(im, k):
+    "respiro acima da cabeça: faixa da cor do papel, com a emenda suavizada"
+    if not k: return im
+    h = round(im.height * k); x = Image.new('RGB', (im.width, im.height + h), papel(im)); x.paste(im, (0, h)); s = max(4, h // 3)
+    m = Image.linear_gradient('L').resize((im.width, s)); x.paste(im.crop((0, 0, im.width, s)), (0, h)); x.paste(Image.composite(im.crop((0, 0, im.width, s)), Image.new('RGB', (im.width, s), papel(im)), m), (0, h)); return x
+def fundo(im, luz=.82):
+    w, h = round(im.height * 1.5), im.height
+    if im.width >= w: x = (im.width - w) // 2; return im.crop((x, 0, x + w, h))  # já é larga: só tira dos lados
+    e = w / im.width; f = im.resize((w, round(h * e)), Image.LANCZOS); y = (f.height - h) // 2; f = f.crop((0, y, w, y + h))
+    p = f.resize((max(1, w // 4), max(1, h // 4)), Image.BILINEAR).filter(ImageFilter.GaussianBlur(h / 40)).resize((w, h), Image.BICUBIC).filter(ImageFilter.GaussianBlur(h / 60))
+    p = ImageEnhance.Brightness(p).enhance(luz) if luz else Image.new('RGB', (w, h), papel(im)); p.paste(im, ((w - im.width) // 2, 0)); return p
+def corta(c, im):
+    a, b, d, e = c['caixa']; im = im.convert('RGB').crop((round(a * im.width), round(b * im.height), round(d * im.width), round(e * im.height))); im = ar(im, c.get('ar', 0))
+    return fundo(im, 0 if c.get('claro') else .82) if c['tipo'] == 'fundo' else im
+def no_32(im):
+    "acerto fino do cartão: até 3% de sobra sai embaixo ou nos lados, nunca em cima"
+    r = im.width / im.height; assert abs(r / 1.5 - 1) < .03, ('cartão longe de 3:2', im.size, round(r, 3))
+    w, h = (im.width, round(im.width / 1.5)) if r < 1.5 else (round(im.height * 1.5), im.height); x = (im.width - w) // 2; return im.crop((x, 0, x + w, h))
+def falta(ns, Ps): return sorted({nc(Ps[n], p) for n in ns for p in POS if not os.path.exists(org(nc(Ps[n], p)))})
+def nao_vistos(ns): return [f'{n} {p}' for n in ns for p in POS if not C[n][p].get('visto')]
+def fazer(ns, Ps):
+    os.makedirs(H, exist_ok=True); ruim = []
+    for n in ns:
+        for a in chaves(n, Ps[n])[1]: print('AVISO', a)
+        for pos in POS:
+            c = C[n][pos]; o = org(nc(Ps[n], pos))
+            if not cortada(n, Ps[n], pos) or not os.path.exists(o): continue
+            try:
+                im = corta(c, Image.open(o))
+                if pos == 'card':
+                    if n == 'gil-eanes': a, b, d, e = c['caixa']; im = im.crop((0, im.height - round(im.width / 1.5), im.width, im.height)) if abs(im.width / im.height / 1.5 - 1) < .03 else im; assert a == 0 and e == 1, 'a carta de 1844 não pode perder o canto inferior esquerdo'
+                    im = no_32(im)
+            except AssertionError as x: ruim.append(f'{n} {pos}: {x}'); continue
+            for w in (1600, 800):
+                x = im if im.width <= w else im.resize((w, round(im.height * w / im.width)), Image.LANCZOS); a = f"{H}/{c['chave']}-{w}.webp"; teto = 480_000 if w == 1600 else 150_000
+                for ql, lg in ((88 if w == 1600 else 82, 1), (76, 1), (66, 1), (66, .8), (60, .7)):
+                    (x if lg == 1 else x.resize((round(x.width * lg), round(x.height * lg)), Image.LANCZOS)).save(a, 'WEBP', quality=ql, method=6)
+                    if os.path.getsize(a) <= teto: break
+                print(os.path.basename(a), Image.open(a).size, os.path.getsize(a) // 1024, 'KB')
+    f = falta(ns, Ps); print('\n'.join('FALTA em v1/leves-h: ' + a for a in f) or 'todas as fotos chegaram'); print('\n'.join('ERRO ' + x for x in ruim)); return ruim
+def prova(D, ns, Ps):
+    os.makedirs(D, exist_ok=True); F = ImageFont.load_default(size=15); tiras = []
+    for n in ns:
+        T = Image.new('RGB', (1500, 330), '#223'); d = ImageDraw.Draw(T); d.text((6, 4), n, fill='yellow', font=F); x = 6; k = chaves(n, Ps[n])[0]
+        for pos in POS:
+            c = C[n][pos]; o = org(nc(Ps[n], pos))
+            if not os.path.exists(o): d.text((x, 150), f'{pos}: falta a foto', fill='#f99', font=F); x += 250; continue
+            im = Image.open(o).convert('RGB'); im.thumbnail((240, 280)); q = ImageDraw.Draw(im)
+            if 'caixa' in c: a, b, e, f = c['caixa']; q.rectangle([a * im.width, b * im.height, e * im.width - 1, f * im.height - 1], outline='red', width=2)
+            T.paste(im, (x, 26)); d.text((x, 308), pos + (' ' + c['tipo']) + (' visto' if c.get('visto') else ' A OLHAR'), fill='white', font=F); x += im.width + 6
+            r = comum.acha(f'v1/leves-h/{k[pos]}-800.webp')
+            if c['tipo'] != 'inteira' and os.path.exists(r): z = Image.open(r).convert('RGB'); z.thumbnail((270, 180) if pos == 'card' else (200, 200)); T.paste(z, (x, 26)); x += z.width + 12
+        tiras.append(T)
+    for i in range(0, len(tiras), 5): L = Image.new('RGB', (1500, 335 * len(tiras[i:i + 5]))); [L.paste(t, (0, 335 * j)) for j, t in enumerate(tiras[i:i + 5])]; L.save(f'{D}/prova-{i // 5 + 1}.png'); print(f'{D}/prova-{i // 5 + 1}.png')
+if __name__ == '__main__':
+    m = sys.argv[1] if len(sys.argv) > 1 else ''
+    if m not in ('lista', 'atualizar', 'fazer', 'prova', 'visto'): raise SystemExit(__doc__)
+    if m == 'visto':
+        n = sys.argv[2]; [C[n][p].update(visto=True) for p in (sys.argv[3:] or POS)]; json.dump(C, open(comum.B + '/caixas.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1); print('por olhar:', nao_vistos(comum.ORDEM)); raise SystemExit
+    ns = comum.nomes(); Ps = comum.carrega()
+    if m == 'lista': f = falta(comum.ORDEM, Ps); open(comum.B + '/FOTOS-A-PEDIR.txt', 'w', encoding='utf-8').write(''.join(x + '\n' for x in f)); print(len(f), 'nomes em FOTOS-A-PEDIR.txt')
+    elif m == 'atualizar':
+        for n in comum.ORDEM:
+            for p in POS:
+                if vale(n, Ps[n], p): continue
+                k = re.sub(r'[^a-z0-9-]', '', Ps[n].get('imgs', {}).get('sec' if p == 'sec' else 'main', '')) or n + '-2'
+                C[n][p] = {'arquivo': nc(Ps[n], p), **({'tipo': 'fundo', 'caixa': [0, 0, 1, .85], 'chave': k + '-cartao'} if p == 'card' else {'tipo': 'inteira'}), 'visto': False, 'nota': 'caixa provisória: a foto mudou na conferência'}; print('nova caixa', n, p, C[n][p]['arquivo'])
+        json.dump(C, open(comum.B + '/caixas.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    elif m == 'fazer': sys.exit(bool(fazer(ns, Ps)))
+    else: prova(sys.argv[2], ns, Ps)

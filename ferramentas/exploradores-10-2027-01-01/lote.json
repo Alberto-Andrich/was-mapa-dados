@@ -1,0 +1,23 @@
+{
+ "data": "2027-01-01",
+ "hora": 12,
+ "lotes": {
+  "A": ["gil-eanes", "rene-caillie", "ludwig-leichhardt", "maria-graham", "johann-baptist-von-spix"],
+  "B": ["auguste-de-saint-hilaire", "johann-ludwig-burckhardt", "hester-stanhope", "alexine-tinne", "pytheas"]
+ },
+ "lugares": {
+  "gil-eanes": ["western-sahara"],
+  "rene-caillie": ["mali"],
+  "ludwig-leichhardt": ["kakadu-national-park"],
+  "maria-graham": ["salvador", "tijuca-national-park"],
+  "johann-baptist-von-spix": ["ouro-preto-estrada-real", "salvador", "manaus-meeting-of-waters"],
+  "auguste-de-saint-hilaire": ["ouro-preto-estrada-real", "serra-da-canastra-national-park", "jesuit-missions-of-the-guarani"],
+  "johann-ludwig-burckhardt": ["palmyra", "petra", "abu-simbel", "sudan", "mount-sinai-saint-catherine"],
+  "hester-stanhope": ["palmyra"],
+  "alexine-tinne": ["sudan", "south-sudan", "libya"]
+ },
+ "duvida": {
+  "pytheas": {"rock-of-gibraltar": "o perfil diz que é o caminho mais aceito, não que é certo", "lofoten-islands": "só citada para quem viaja hoje"},
+  "gil-eanes": {"banc-d-arguin-national-park": "Naar e Tider ficam nessa baía, mas o perfil não cita o parque"}
+ }
+}
