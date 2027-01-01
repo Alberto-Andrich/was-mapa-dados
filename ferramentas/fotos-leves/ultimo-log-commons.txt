@@ -1,9 +1,28 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 4253 erros: 0
-lista: 2257; faltam: 3
-ok Amazona_vinacea_-_Aline_Fernanda_Antunes_-_627185267-d9e03fbc (1920, 1440)
+novas: 0 prontas: 4254 erros: 0
+lista: 2277; faltam: 22
+ok Biscayne_National_Park_H-alicia_wreck-1d2eb4a (1720, 1167)
+ok Biscayne_National_Park_H-mangrove_shoreline-53e83ab (1720, 1174)
+ok Biscayne_underwater_NPS1-162123df (1920, 1285)
+ok Boca_Chita_Miami_skyline_NPS1-6ebece7c (1920, 1280)
+ok Diablo_Lake_from_Overlook_02-cef461a5 (1920, 1280)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
+ok Gfp-minnesota-voyaguers-national-park-beaver-pond-overlook-e076018 (1920, 1280)
+ok Gfp-minnesota-voyaguers-national-park-sunset-on-kabetogama-bce6cb4 (1920, 1280)
+ok Hubbard_Glacier__Alaska___27397276643_-cd06405a (1920, 1276)
+ok Isle_Royale_-_View_from_the_top_of_Mount_Franklin-99f69ecd (1920, 1425)
+ok Isle_Royale_National_Park_hiking_trail_-_Winding_through_the-d2c5c6ea (1920, 1280)
+ok Kabetogama_Lake__54789364174_-209f26bc (1920, 1280)
+ok Kabetogama_Lake__54789498670_-df91e5fb (1920, 1280)
+ok Kennecott_Mill_Town___Bonanza_Ridge-7e6431c4 (1920, 1280)
+ok Kennicott_and_Root_Glacier__Wrangell-St_Elias_National_Park_-f50acfa7 (1920, 1080)
+ok Lake_Superior_Shore_at_Isle_Royale_National_Park__4905165310-7fe0fa87 (1920, 1280)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-novas: 1 prontas: 4254 erros: 2
+ok Marmot_Chilling-cdd8b1e3 (1920, 1280)
+ok Moose_swimming_in_the_Rock_Harbor_channel-7d0e9bcc (1920, 1275)
+ok Sahale_Arm_and_Cascade_Pass_at_North_Cascades_in_Washington_-d84e7ed0 (1920, 1080)
+ok Southern_Pickets_from_Trappers_Peak-4cf590c3 (1920, 1153)
+ok Stairway_Icefall__21622674061_-f4612c1a (1920, 1280)
+novas: 20 prontas: 4274 erros: 2
