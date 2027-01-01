@@ -1,0 +1,13 @@
+diff --git a/worker/porteiro.js b/worker/porteiro.js
+index ca13e481..b34d8d53 100644
+--- a/worker/porteiro.js
++++ b/worker/porteiro.js
+@@ -469,7 +469,7 @@ const SCRIPTS_NOVOS = [['mini-mapa-reportagens-v8.js', 'mini-mapa-reportagens-v9
+   ['perfil-livros-explorador-1.0.6.js', 'perfil-livros-explorador-1.0.7.js', 'sha384-sAe+oxF//koO7jl03pXUL3mA4e5minRXCyCn5K+Z4TJTPoCfIsOMaAHCh+zqoJw1'],
+   ['reportagem-livros-1.0.5.js', 'reportagem-livros-1.0.6.js', 'sha384-EgSgF3pClUhgL+1vsZZPWiQfNmFpme/WgNIjqtwwwQQAK4ptexk+kPAAwKu5fLC6'],
+   ['bib-complemento-1.0.5.js', 'bib-complemento-1.0.6.js', 'sha384-mAPBRXole/BVKiyQgWuHb70J6T6SMtYu5WObXUhOTUNo+8wJArAqiSGh3uwIsAfL'],
+-  ['menu-3.88.js', 'menu-3.89.js', ''],
++  ['menu-3.88.js', 'menu-3.90.js', ''],
+   ['home-registrados-1.0.2.js', 'home-registrados-1.0.3.js', 'sha384-JpqCUcjjnRgua7yiKSgJWr6Y95ufUnVF39ejgPpztUTAeXhy6ZEyBHyEh3+EKMUL'],
+   ['destinos-atlas-1.0.44.js', 'destinos-atlas-1.0.45.js', ''],
+   ['recordes-1.0.3.js', 'recordes-1.0.4.js', 'sha384-yySyV4db69aVBRCgrpkg+Imkc0SddKSpnkvIPy9VtqqSTjuzjZuY1gocTBNmtIJa'],
