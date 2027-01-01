@@ -1,19 +1,18 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 3502 erros: 0
-lista: 1746; faltam: 13
-ok Boeing_767-200__Air_Canada__Kluft_Feb-2008_0374-9f327582 (1920, 1280)
-ok C-GAUN_604_Boeing_767-233_Air_Canada__the__Gimli_Glider___To-a5efc660 (1920, 1183)
-ok Conca_delle_Carsene_e_Marguareis_da_pendici_cima_della_Fasci-250dc681 (1920, 932)
-ok Costume_of_Chili-cc28774e (1920, 1445)
+novas: 0 prontas: 3517 erros: 0
+lista: 1756; faltam: 12
+ok Apollo_12_Blitzeinschlag-aa8a81fd (1920, 1329)
+ok Bathysphere-b4f847a9 (1920, 2560)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Gurgler_Ferner_in_2025-8561e61f (1920, 1215)
-ok Kutlug_Timur_Minaret__43569203850_-a3fe9512 (1920, 1270)
+ok JBN001440_-_Recep__o_aos_aviadores_do_avi_o_P_tria__Brito_Pa-fb1a0340 (1920, 2697)
+ok Junko_Tabei__Jaapani_alpinist_85-e2ad7dd1 (1415, 1174)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Maria__Lady_Callcott_by_Sir_Thomas_Lawrence-3085df68 (1920, 2361)
-ok Museu_TAM_-_Jahu-fdd766d1 (1920, 1440)
-ok Nellie_Bly_Reception_1890-69d482a4 (1536, 1146)
-ok Round_the_world_with_Nellie_Bly_1890-a7c81a7d (1920, 2284)
-ok Ruines_de_Pondichery_en_1769-a5f8847a (1128, 768)
-novas: 11 prontas: 3513 erros: 2
+ok Port_de_Jbeil-9874db66 (1920, 1440)
+ok Portret_van_Edmond_Halley__RP-P-1910-528-835e68ac (1543, 2255)
+ok RIAN_archive_612179_The_USSR_pilot-cosmonaut_Valentina_Teres-58691be4 (1024, 722)
+ok Toshodaiji_Nara_Nara_pref37s3s4140-1146fbe (1920, 1280)
+ok Vue_de_Venise__d_tail___par_Erhard_Reuwich__1486-81466c07 (1214, 637)
+ok Western_Cwm_-_14th_May_2011-66d5fc9f (1920, 1440)
+novas: 10 prontas: 3527 erros: 2
