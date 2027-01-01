@@ -1148,3 +1148,6 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 31/12, 21h45: Mistérios sem Resposta deve chegar a pelo menos 50; 10 sugestões enviadas para ele escolher os próximos 5.
 - 31/12, 21h47 a 21h52: Mistérios: fazer já Wow!, Mary Celeste, Voo 19, Vivaldi e Leichhardt; depois Roanoke, nórdicos da Groenlândia, rongorongo, Baychimo e Flor de la Mar. Conferência por assistente que nunca viu o material. Espelho e oficial.
 - 31/12, 21h52: o selo vermelho "novo" no menu volta, só para material que entrar depois da abertura.
+- 31/12, 21h53: "Jamais pare"; tarefa travada vai para o fim da fila.
+- 31/12, 22h19: a Linha do Tempo precisa ter foto em todos os marcos: feitos os 22 que faltavam (1.10.6).
+- 31/12, 22h50: aprovados os 10 perrengues sugeridos (1, 2, 4, 5, 6, 7, 8, 10, 15 e 16); publicar.

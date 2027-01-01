@@ -7,6 +7,18 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Widget de atualizações (19/12/2026):** cada linha daqui vira um item de `atualizacoes/atualizacoes.json`, lido pelo widget "Atualizações WAS" no iPhone do Alberto (workflow "Registro de atualizações", sozinho a cada push deste arquivo). Para sair bem no widget: comece a linha com `- DD/MM HHhMM · Seção · `, ponha logo depois uma frase curta e clara sobre o que mudou, diga "espelho publicado" quando publicar e inclua o endereço da página (/explorers/slug).
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 31/12 · Mistérios sem Resposta · Sinal Wow! · /unsolved-mysteries/wow-signal-1977 · alimenta: série, menu, busca (falta: Neste dia, linha do tempo)
+- 31/12 · Mistérios sem Resposta · Mary Celeste · /unsolved-mysteries/mary-celeste-1872 · alimenta: série, menu, busca (falta: Neste dia, linha do tempo)
+- 31/12 · Mistérios sem Resposta · Voo 19 · /unsolved-mysteries/flight-19-1945 · alimenta: série, menu, busca (falta: Neste dia, linha do tempo)
+- 31/12 · Mistérios sem Resposta · Roanoke · /unsolved-mysteries/roanoke-lost-colony · alimenta: série, menu, busca (falta: Neste dia, linha do tempo)
+- 31/12 · Mistérios sem Resposta · Nórdicos da Groenlândia · /unsolved-mysteries/norse-greenland-end · alimenta: série, menu, busca (falta: Neste dia, linha do tempo)
+- 31/12 · Mistérios sem Resposta · Rongorongo · /unsolved-mysteries/rongorongo-rapa-nui · alimenta: série, menu, busca (falta: Neste dia, linha do tempo)
+- 31/12 · Mistérios sem Resposta · Baychimo · /unsolved-mysteries/ss-baychimo-ghost-ship · alimenta: série, menu, busca (falta: Neste dia, linha do tempo)
+- 31/12 · Mistérios sem Resposta · Flor de la Mar · /unsolved-mysteries/flor-de-la-mar-1511 · alimenta: série, menu, busca (falta: Neste dia, linha do tempo)
+- 31/12 · Mistérios sem Resposta · Leichhardt · /unsolved-mysteries/leichhardt-expedition-1848 · alimenta: série, menu, busca (falta: Neste dia, linha do tempo)
+- 31/12 · Mistérios sem Resposta · Irmãos Vivaldi · /unsolved-mysteries/vivaldi-brothers-1291 · alimenta: série, menu, busca (falta: Neste dia, linha do tempo)
+- 31/12 · Radar · Yosemite e Vale da Morte · /radar/california-new-year-storm-parks-2026 · alimenta: Radar, home
+- 31/12 · Radar · Indonésia: área marinha · /radar/indonesia-java-bali-marine-conservation-plan · alimenta: Radar, home
 - 29/12 · Plantão · Destaques do Plantão · /world/news-highlights · alimenta: Plantão, busca
 - 29/12 · Plantão · Notícias anteriores · /world/news-archive · alimenta: Plantão, busca
 - 29/12 · Destinos · Onças de Porto Jofre · /destinations/porto-jofre-jaguars · alimenta: mapa, quando ir, busca, categorias, alerta
