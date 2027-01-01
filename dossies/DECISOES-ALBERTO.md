@@ -1182,3 +1182,5 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - FEITO (1/1, 10h30): mais 35 exploradores no ar: 505 no CMS (meta de 500 cumprida). Mini-mapa v160, cat-16.
 - EM PRODUCAO: 10 parques (Jau, Ilha Grande do rio Parana, Saint-Hilaire/Lange, Pau Brasil, Serra das Confusoes e cinco dos EUA).
 - FEITO (1/1, 11h35): mais 10 parques nacionais (5 do Brasil, 5 dos EUA), 36 guias vizinhos ligados a eles, atlas 1.0.48, gp-complemento 1.0.3 (fotos dos perfis novos). Em producao: lotes BR5 e EUA5.
+- 1/1/2027, 11h40 a 11h44: **robôs recebem a cópia guardada por até 24 horas (Google e Bing, 6 horas): SIM.** Ensaiado com 0 falhas e ligado às 11h50 (porteiro 24, commit c28ad468). Gente continua com 10 minutos. Para desfazer: tirar as duas linhas marcadas em `worker/porteiro.js`.
+- 1/1/2027, 11h42 e 11h44: mensagens às comunidades e aviso na página do encontro de Orundellico: **ainda não**. Lembrar na segunda, 4/1, às 10h. Nada enviado, página não mexida.
