@@ -539,6 +539,21 @@
   ],
   "recusadas": []
  },
+ "74ff34d002": {
+  "termo": "File:Hurricane Cliffs Near St. George, Utah (9179235143).jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Hurricane Cliffs Near St. George, Utah (9179235143).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Hurricane_Cliffs_Near_St._George%2C_Utah_%289179235143%29.jpg/1920px-Hurricane_Cliffs_Near_St._George%2C_Utah_%289179235143%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Hurricane_Cliffs_Near_St._George,_Utah_(9179235143).jpg",
+    "lic": "CC BY-SA 2.0",
+    "autor": "Ken Lund from Reno, Nevada, USA",
+    "w": 4000,
+    "h": 3000
+   }
+  ],
+  "recusadas": []
+ },
  "02d5d4f36d": {
   "termo": "File:Broad Peak from Concordia.jpg",
   "candidatas": [
@@ -1531,123 +1546,35 @@
  },
  "60a6087441": {
   "termo": "File:Camp Century trench construction.png",
-  "candidatas": [
-   {
-    "titulo": "File:Camp Century trench construction.png",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/96/Camp_Century_trench_construction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Camp_Century_trench_construction.png",
-    "lic": "Public domain",
-    "autor": "U.S. Army Corps of Engineers, Cold Regions Research and Engineering Laboratory",
-    "w": 1140,
-    "h": 956
-   }
-  ],
-  "recusadas": []
+  "erro": "<HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>"
  },
  "40fe21ecc3": {
   "termo": "File:North Shore Trip - Oct 2017 - Waves Crashing Over the Two Harbors Breakwater (26301993359).jpg",
-  "candidatas": [
-   {
-    "titulo": "File:North Shore Trip - Oct 2017 - Waves Crashing Over the Two Harbors Breakwater (26301993359).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/North_Shore_Trip_-_Oct_2017_-_Waves_Crashing_Over_the_Two_Harbors_Breakwater_%2826301993359%29.jpg/1920px-North_Shore_Trip_-_Oct_2017_-_Waves_Crashing_Over_the_Two_Harbors_Breakwater_%2826301993359%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:North_Shore_Trip_-_Oct_2017_-_Waves_Crashing_Over_the_Two_Harbors_Breakwater_(26301993359).jpg",
-    "lic": "CC BY-SA 2.0",
-    "autor": "Pete Markham from Loretto, USA",
-    "w": 3261,
-    "h": 2174
-   }
-  ],
-  "recusadas": []
+  "erro": "<HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>"
  },
  "01b5c1c2d9": {
   "termo": "File:Sargassum and Kelp.jpg",
-  "candidatas": [
-   {
-    "titulo": "File:Sargassum and Kelp.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Sargassum_and_Kelp.jpg/1920px-Sargassum_and_Kelp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Sargassum_and_Kelp.jpg",
-    "lic": "CC BY 2.0",
-    "autor": "California Sea Grant",
-    "w": 3456,
-    "h": 4608
-   }
-  ],
-  "recusadas": []
+  "erro": "<HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>"
  },
  "11c72ec59b": {
   "termo": "File:Fitz Roy framed trees (colour balans).jpg",
-  "candidatas": [
-   {
-    "titulo": "File:Fitz Roy framed trees (colour balans).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Fitz_Roy_framed_trees_%28colour_balans%29.jpg/1920px-Fitz_Roy_framed_trees_%28colour_balans%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Fitz_Roy_framed_trees_(colour_balans).jpg",
-    "lic": "CC BY 2.0",
-    "autor": "Jenny Mealing (colour balans adjusted by Lycaon)",
-    "w": 2304,
-    "h": 3072
-   }
-  ],
-  "recusadas": []
+  "erro": "<HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>"
  },
  "5f1627b64b": {
   "termo": "File:Diplodus sargus (Linnaeus, 1758).jpg",
-  "candidatas": [
-   {
-    "titulo": "File:Diplodus sargus (Linnaeus, 1758).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Diplodus_sargus_%28Linnaeus%2C_1758%29.jpg/1920px-Diplodus_sargus_%28Linnaeus%2C_1758%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Diplodus_sargus_(Linnaeus,_1758).jpg",
-    "lic": "CC BY-SA 3.0",
-    "autor": "Parent Géry",
-    "w": 2560,
-    "h": 1518
-   }
-  ],
-  "recusadas": []
+  "erro": "<HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>"
  },
  "f6aa6395ef": {
   "termo": "File:The Gulf of California separates mainland Mexico from the Baja California Peninsula (iss073e0865795).jpg",
-  "candidatas": [
-   {
-    "titulo": "File:The Gulf of California separates mainland Mexico from the Baja California Peninsula (iss073e0865795).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/The_Gulf_of_California_separates_mainland_Mexico_from_the_Baja_California_Peninsula_%28iss073e0865795%29.jpg/1920px-The_Gulf_of_California_separates_mainland_Mexico_from_the_Baja_California_Peninsula_%28iss073e0865795%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:The_Gulf_of_California_separates_mainland_Mexico_from_the_Baja_California_Peninsula_(iss073e0865795).jpg",
-    "lic": "Public domain",
-    "autor": "NASA Johnson Space Center",
-    "w": 5504,
-    "h": 8256
-   }
-  ],
-  "recusadas": []
+  "erro": "<HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>"
  },
  "ed5c717333": {
   "termo": "File:Dragonfly-landing.png",
-  "candidatas": [
-   {
-    "titulo": "File:Dragonfly-landing.png",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Dragonfly-landing.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Dragonfly-landing.png",
-    "lic": "Public domain",
-    "autor": "NASA/JHU-APL",
-    "w": 1920,
-    "h": 1080
-   }
-  ],
-  "recusadas": []
+  "erro": "<HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>"
  },
  "0fbd8fcf87": {
   "termo": "File:7 15 BroadPeak.jpg",
-  "candidatas": [
-   {
-    "titulo": "File:7 15 BroadPeak.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5b/7_15_BroadPeak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:7_15_BroadPeak.jpg",
-    "lic": "CC BY-SA 3.0",
-    "autor": "Kogo",
-    "w": 1194,
-    "h": 768
-   }
-  ],
-  "recusadas": []
+  "erro": "<HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>"
  },
  "07ee247a4e": {
   "termo": "File:Pod Monodon monoceros.jpg",
@@ -1666,167 +1593,46 @@
  },
  "4d4323725d": {
   "termo": "File:Belize Barrier Reef - 55444838772.jpg",
-  "candidatas": [
-   {
-    "titulo": "File:Belize Barrier Reef - 55444838772.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Belize_Barrier_Reef_-_55444838772.jpg/1920px-Belize_Barrier_Reef_-_55444838772.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Belize_Barrier_Reef_-_55444838772.jpg",
-    "lic": "CC BY 4.0",
-    "autor": "xiquinhosilva",
-    "w": 3000,
-    "h": 2000
-   }
-  ],
-  "recusadas": []
+  "erro": "<HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>"
  },
  "a998f36bd4": {
   "termo": "File:Indochinese leopard.jpg",
-  "candidatas": [
-   {
-    "titulo": "File:Indochinese leopard.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Indochinese_leopard.jpg/1920px-Indochinese_leopard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Indochinese_leopard.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Tomáš Najer",
-    "w": 2560,
-    "h": 1200
-   }
-  ],
-  "recusadas": []
+  "erro": "<HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>"
  },
  "4436ce95d6": {
   "termo": "File:Kangchenjunga, India.jpg",
-  "candidatas": [
-   {
-    "titulo": "File:Kangchenjunga, India.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/57/Kangchenjunga%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Kangchenjunga,_India.jpg",
-    "lic": "CC BY 2.0",
-    "autor": "My Discovery",
-    "w": 1024,
-    "h": 683
-   }
-  ],
-  "recusadas": []
+  "erro": "<HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>"
  },
  "de39b53619": {
   "termo": "File:Rainerova chata in winter, High Tatras, Slovakia.jpg",
-  "candidatas": [
-   {
-    "titulo": "File:Rainerova chata in winter, High Tatras, Slovakia.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Rainerova_chata_in_winter%2C_High_Tatras%2C_Slovakia.jpg/1920px-Rainerova_chata_in_winter%2C_High_Tatras%2C_Slovakia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Rainerova_chata_in_winter,_High_Tatras,_Slovakia.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Michal Klajban",
-    "w": 5184,
-    "h": 3456
-   }
-  ],
-  "recusadas": []
+  "erro": "<HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>"
  },
  "eb32caf762": {
   "termo": "File:Tatra mountains western side 2.jpg",
-  "candidatas": [
-   {
-    "titulo": "File:Tatra mountains western side 2.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Tatra_mountains_western_side_2.jpg/1920px-Tatra_mountains_western_side_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Tatra_mountains_western_side_2.jpg",
-    "lic": "CC BY 2.5",
-    "autor": "Piotr J",
-    "w": 2048,
-    "h": 1536
-   }
-  ],
-  "recusadas": []
+  "erro": "<HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>"
  },
  "92179a827a": {
   "termo": "File:Roman Space Telescope primary mirror.jpg",
-  "candidatas": [
-   {
-    "titulo": "File:Roman Space Telescope primary mirror.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Roman_Space_Telescope_primary_mirror.jpg/1920px-Roman_Space_Telescope_primary_mirror.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Roman_Space_Telescope_primary_mirror.jpg",
-    "lic": "Public domain",
-    "autor": "NASA/Chris Gunn",
-    "w": 6953,
-    "h": 4635
-   }
-  ],
-  "recusadas": []
+  "erro": "<HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>"
  },
  "3cc2202b04": {
   "termo": "File:SantaCruz-CuevaManos-P2210651b.jpg",
-  "candidatas": [
-   {
-    "titulo": "File:SantaCruz-CuevaManos-P2210651b.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f4/SantaCruz-CuevaManos-P2210651b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:SantaCruz-CuevaManos-P2210651b.jpg",
-    "lic": "Public domain",
-    "autor": "Mariano",
-    "w": 1600,
-    "h": 1200
-   }
-  ],
-  "recusadas": []
+  "erro": "<HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>"
  },
  "c06be56795": {
   "termo": "File:Heruclaneum Papyrus 1521 f001r, British Library 01.jpg",
-  "candidatas": [
-   {
-    "titulo": "File:Heruclaneum Papyrus 1521 f001r, British Library 01.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Heruclaneum_Papyrus_1521_f001r%2C_British_Library_01.jpg/1920px-Heruclaneum_Papyrus_1521_f001r%2C_British_Library_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Heruclaneum_Papyrus_1521_f001r,_British_Library_01.jpg",
-    "lic": "Public domain",
-    "autor": "unknown, held at British Library",
-    "w": 2000,
-    "h": 1432
-   }
-  ],
-  "recusadas": []
+  "erro": "<HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>"
  },
  "ddf7d46007": {
   "termo": "File:Pic d´Anie - Auñamendi.jpg",
-  "candidatas": [
-   {
-    "titulo": "File:Pic d´Anie - Auñamendi.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Pic_d%C2%B4Anie_-_Au%C3%B1amendi.jpg/1920px-Pic_d%C2%B4Anie_-_Au%C3%B1amendi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Pic_d%C2%B4Anie_-_Au%C3%B1amendi.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Teofrasto820",
-    "w": 4000,
-    "h": 2376
-   }
-  ],
-  "recusadas": []
+  "erro": "<HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>"
  },
  "78760fa9c9": {
   "termo": "File:Brontoscorpio anglicus material (Praearcturus gigas).png",
-  "candidatas": [
-   {
-    "titulo": "File:Brontoscorpio anglicus material (Praearcturus gigas).png",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/14/Brontoscorpio_anglicus_material_%28Praearcturus_gigas%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Brontoscorpio_anglicus_material_(Praearcturus_gigas).png",
-    "lic": "CC BY 4.0",
-    "autor": "Richard J. Howard, Russell J. Garwood, Gregory D. Edgecombe, David A. Legg",
-    "w": 1262,
-    "h": 1126
-   }
-  ],
-  "recusadas": []
+  "erro": "<HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>"
  },
  "0eb515f8a4": {
   "termo": "File:Whale Shark Ningaloo.jpg",
-  "candidatas": [
-   {
-    "titulo": "File:Whale Shark Ningaloo.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Whale_Shark_Ningaloo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Whale_Shark_Ningaloo.jpg",
-    "lic": "CC BY 2.0",
-    "autor": "NeilsPhotography",
-    "w": 1312,
-    "h": 918
-   }
-  ],
-  "recusadas": []
+  "erro": "<HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>"
  }
 }
