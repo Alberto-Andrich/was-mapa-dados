@@ -1141,3 +1141,6 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 31/12, 19h47: IDEIA GRANDE: modo cósmico no Mapa da aventura (Sistema Solar inteiro e uma visão maior do Universo, com missões espaciais e eventos dos telescópios novos). Levar proposta em 4/1.
 - 31/12, 19h50 e 19h51: menu 3.89: Programas só com os nomes; Fitz Roy ao amanhecer em "Para onde ir em cada mês".
 - 31/12, 19h52: Porto Jofre, 20 minutos "segundo as notícias" (sim); filme "Lisboa, Outras Formas de Vida" fora da lista (sim).
+- 31/12, 20h33: PENDENTE dele: novas imagens para o guia das onças de Porto Jofre (o Pantanal visto do barco).
+- 31/12, 20h40: na home, o guia do Thistlegorm dá lugar ao do Tavurvur (foto feia): rodizio-capas-2.7.0.
+- 31/12, 20h59: PORTAL ABERTO. Conferido às 21h01 nas 4 línguas.
