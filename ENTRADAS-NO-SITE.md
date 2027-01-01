@@ -7,6 +7,16 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Widget de atualizações (19/12/2026):** cada linha daqui vira um item de `atualizacoes/atualizacoes.json`, lido pelo widget "Atualizações WAS" no iPhone do Alberto (workflow "Registro de atualizações", sozinho a cada push deste arquivo). Para sair bem no widget: comece a linha com `- DD/MM HHhMM · Seção · `, ponha logo depois uma frase curta e clara sobre o que mudou, diga "espelho publicado" quando publicar e inclua o endereço da página (/explorers/slug).
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 01/01 · Destinos · Amazônia · /destinations/amazonia-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Cabo Orange · /destinations/cabo-orange-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Serra do Teixeira · /destinations/serra-do-teixeira-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Furna Feia · /destinations/furna-feia-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Araucárias · /destinations/araucarias-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · New River Gorge · /destinations/new-river-gorge-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Congaree · /destinations/congaree-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Pinnacles · /destinations/pinnacles-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Montanhas Guadalupe · /destinations/guadalupe-mountains-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
+- 01/01 · Destinos · Wind Cave · /destinations/wind-cave-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
 - 01/01 · Destinos · Serra do Divisor · /destinations/serra-do-divisor-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
 - 01/01 · Destinos · Grande Sertão Veredas · /destinations/grande-sertao-veredas-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
 - 01/01 · Destinos · Viruá · /destinations/virua-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
