@@ -183,6 +183,28 @@
    "fr": "Copia en couleurs les peintures murales de Chichén Itzá et de Teotihuacán"
   }
  },
+ "adelmar-coimbra-filho": {
+  "nasc_ano": 1924,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2016,
+   "aprox": false,
+   "lugar": null,
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Reencontrou o mico-leão-preto em 1970 e fundou o Centro de Primatologia do Rio",
+   "en": "Found the black lion tamarin again in 1970 and founded Rio’s Primate Centre",
+   "es": "Reencontró al tití león negro en 1970 y fundó el Centro de Primatología de Río",
+   "fr": "Retrouva le tamarin-lion noir en 1970 et fonda le Centre de primatologie de Rio"
+  }
+ },
  "adrien-de-gerlache": {
   "nasc_ano": 1866,
   "nasc_aprox": false,
@@ -208,6 +230,38 @@
    "en": "Leading the first expedition to winter in Antarctica, in 1898",
    "es": "Dirigir la primera expedición que invernó en la Antártida, en 1898",
    "fr": "Commander la première expédition à hiverner en Antarctique, en 1898"
+  }
+ },
+ "afanasy-nikitin": {
+  "nasc_ano": {
+   "pt": "desconhecida",
+   "en": "unknown",
+   "es": "desconocida",
+   "fr": "inconnue"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1475,
+   "aprox": true,
+   "lugar": {
+    "pt": "a caminho de Smolensk",
+    "en": "on the way to Smolensk",
+    "es": "camino de Smolensk",
+    "fr": "en route vers Smolensk"
+   },
+   "pais": {
+    "pt": "Rússia",
+    "en": "Russia",
+    "es": "Rusia",
+    "fr": "Russie"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Viajou de Tver à Índia e escreveu a Viagem além dos três mares",
+   "en": "Travelled from Tver to India and wrote the Journey Beyond Three Seas",
+   "es": "Viajó de Tver a la India y escribió el Viaje más allá de los tres mares",
+   "fr": "Voyagea de Tver à l’Inde et écrivit le Voyage au-delà des trois mers"
   }
  },
  "agustin-lizarraga": {
@@ -1197,6 +1251,33 @@
    "fr": "Data, à Pedra Pintada, des gens qui vivaient de la forêt amazonienne à la fin de l’âge glaciaire"
   }
  },
+ "anna-mani": {
+  "nasc_ano": 1918,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2001,
+   "aprox": false,
+   "lugar": {
+    "pt": "Thiruvananthapuram",
+    "en": "Thiruvananthapuram",
+    "es": "Thiruvananthapuram",
+    "fr": "Thiruvananthapuram"
+   },
+   "pais": {
+    "pt": "Índia",
+    "en": "India",
+    "es": "India",
+    "fr": "Inde"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Pôs a Índia a fabricar quase cem instrumentos de medir o tempo",
+   "en": "Set India making nearly a hundred weather instruments of its own",
+   "es": "Puso a la India a fabricar casi cien instrumentos meteorológicos",
+   "fr": "Fit fabriquer en Inde près de cent instruments météorologiques"
+  }
+ },
  "annette-laming-emperaire": {
   "nasc_ano": 1917,
   "nasc_aprox": false,
@@ -1352,6 +1433,33 @@
    "en": "Wrote the account of the first voyage round the world, 1519 to 1522",
    "es": "Escribió el relato de la primera vuelta al mundo, de 1519 a 1522",
    "fr": "Écrivit le récit du premier tour du monde, de 1519 à 1522"
+  }
+ },
+ "antonio-raimondi": {
+  "nasc_ano": 1824,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1890,
+   "aprox": false,
+   "lugar": {
+    "pt": "San Pedro de Lloc",
+    "en": "San Pedro de Lloc",
+    "es": "San Pedro de Lloc",
+    "fr": "San Pedro de Lloc"
+   },
+   "pais": {
+    "pt": "Peru",
+    "en": "Peru",
+    "es": "Perú",
+    "fr": "Pérou"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Percorreu o Peru por dezenove anos e publicou El Perú, a partir de 1874",
+   "en": "Travelled Peru for nineteen years and published El Perú, from 1874",
+   "es": "Recorrió el Perú diecinueve años y publicó El Perú, desde 1874",
+   "fr": "Parcourut le Pérou pendant dix-neuf ans et publia El Perú, à partir de 1874"
   }
  },
  "antonio-raposo-tavares": {
@@ -1597,6 +1705,28 @@
    "fr": "Quatre expéditions dans les déserts d’Asie centrale et les manuscrits de Dunhuang"
   }
  },
+ "aziz-ab-saber": {
+  "nasc_ano": 1924,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2012,
+   "aprox": false,
+   "lugar": null,
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Descreveu os grandes domínios de paisagem do Brasil",
+   "en": "Described Brazil’s great landscape domains",
+   "es": "Describió los grandes dominios de paisaje de Brasil",
+   "fr": "Décrivit les grands domaines de paysage du Brésil"
+  }
+ },
  "babu-chiri-sherpa": {
   "nasc_ano": 1965,
   "nasc_aprox": false,
@@ -1806,6 +1936,33 @@
    "en": "Went overland from India to China and confirmed that Cathay and China were the same country",
    "es": "Fue de la India a China por tierra y confirmó que Catay y China eran el mismo país",
    "fr": "Alla de l’Inde à la Chine par terre et confirma que le Cathay et la Chine étaient le même pays"
+  }
+ },
+ "bernard-moitessier": {
+  "nasc_ano": 1925,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1994,
+   "aprox": false,
+   "lugar": {
+    "pt": "Vanves",
+    "en": "Vanves",
+    "es": "Vanves",
+    "fr": "Vanves"
+   },
+   "pais": {
+    "pt": "França",
+    "en": "France",
+    "es": "Francia",
+    "fr": "France"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Navegou sozinho 37.455 milhas sem escala, de 1968 a 1969",
+   "en": "Sailed 37,455 miles alone without a stop, from 1968 to 1969",
+   "es": "Navegó solo 37.455 millas sin escala, de 1968 a 1969",
+   "fr": "Navigua seul 37 455 milles sans escale, de 1968 à 1969"
   }
  },
  "berta-ribeiro": {
@@ -2135,6 +2292,33 @@
    "fr": "Découvrit, dans l’intérieur du Minas, une maladie, son parasite et l’insecte qui la transmet"
   }
  },
+ "carlos-finlay": {
+  "nasc_ano": 1833,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1915,
+   "aprox": false,
+   "lugar": {
+    "pt": "Havana",
+    "en": "Havana",
+    "es": "La Habana",
+    "fr": "La Havane"
+   },
+   "pais": {
+    "pt": "Cuba",
+    "en": "Cuba",
+    "es": "Cuba",
+    "fr": "Cuba"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Apontou, em 1881, o mosquito transmissor da febre amarela",
+   "en": "Named, in 1881, the mosquito that carries yellow fever",
+   "es": "Señaló, en 1881, al mosquito transmisor de la fiebre amarilla",
+   "fr": "Désigna, en 1881, le moustique vecteur de la fièvre jaune"
+  }
+ },
  "carsten-borchgrevink": {
   "nasc_ano": 1864,
   "nasc_aprox": false,
@@ -2444,6 +2628,33 @@
    "fr": "Navigation à vapeur sur l’Araguaia, en 1868, et O Selvagem, en 1876"
   }
  },
+ "cristina-calderon": {
+  "nasc_ano": 1928,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2022,
+   "aprox": false,
+   "lugar": {
+    "pt": "Punta Arenas",
+    "en": "Punta Arenas",
+    "es": "Punta Arenas",
+    "fr": "Punta Arenas"
+   },
+   "pais": {
+    "pt": "Chile",
+    "en": "Chile",
+    "es": "Chile",
+    "fr": "Chili"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Registrou em livros a língua e os contos do povo yagán",
+   "en": "Recorded the language and tales of the Yagán people in books",
+   "es": "Registró en libros la lengua y los cuentos del pueblo yagán",
+   "fr": "Consigna dans des livres la langue et les contes du peuple yagán"
+  }
+ },
  "curt-nimuendaju": {
   "nasc_ano": 1883,
   "nasc_aprox": false,
@@ -2562,6 +2773,38 @@
    "en": "Crossed Africa from coast to coast and reached Victoria Falls in 1855",
    "es": "Atravesó África de costa a costa y llegó a las cataratas Victoria en 1855",
    "fr": "Il traversa l’Afrique d’une côte à l’autre et atteignit les chutes Victoria en 1855"
+  }
+ },
+ "delia-akeley": {
+  "nasc_ano": {
+   "pt": "1869 ou 1875",
+   "en": "1869 or 1875",
+   "es": "1869 o 1875",
+   "fr": "1869 ou 1875"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1970,
+   "aprox": false,
+   "lugar": {
+    "pt": "Daytona Beach, Flórida",
+    "en": "Daytona Beach, Florida",
+    "es": "Daytona Beach, Florida",
+    "fr": "Daytona Beach, Floride"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Atravessou a África equatorial em 1924 e 1925, à frente da própria expedição",
+   "en": "Crossed equatorial Africa in 1924 and 1925, leading her own expedition",
+   "es": "Atravesó el África ecuatorial en 1924 y 1925, al frente de su propia expedición",
+   "fr": "Traversa l’Afrique équatoriale en 1924 et 1925, à la tête de sa propre expédition"
   }
  },
  "dersu-uzala": {
@@ -3126,6 +3369,33 @@
    "fr": "Dessina les pinsons du livre du Beagle et plus de 600 planches d’oiseaux"
   }
  },
+ "ella-deloria": {
+  "nasc_ano": 1889,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1971,
+   "aprox": false,
+   "lugar": {
+    "pt": "Vermillion, Dakota do Sul",
+    "en": "Vermillion, South Dakota",
+    "es": "Vermillion, Dakota del Sur",
+    "fr": "Vermillion, Dakota du Sud"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Registrou histórias lakota na língua original, em Dakota Texts, de 1932",
+   "en": "Recorded Lakota stories in the original language, in Dakota Texts, 1932",
+   "es": "Registró historias lakota en la lengua original, en Dakota Texts, de 1932",
+   "fr": "Nota des récits lakotas dans la langue d’origine, dans Dakota Texts, en 1932"
+  }
+ },
  "ella-maillart": {
   "nasc_ano": 1903,
   "nasc_aprox": false,
@@ -3453,6 +3723,33 @@
    "en": "The journey up the Purus river to its sources, in 1905",
    "es": "La subida del río Purús hasta sus nacientes, en 1905",
    "fr": "La remontée du Purus jusqu’à ses sources, en 1905"
+  }
+ },
+ "eugenie-clark": {
+  "nasc_ano": 1922,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2015,
+   "aprox": false,
+   "lugar": {
+    "pt": "Sarasota, Flórida",
+    "en": "Sarasota, Florida",
+    "es": "Sarasota, Florida",
+    "fr": "Sarasota, Floride"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Mostrou que tubarões aprendem e fundou o laboratório Mote, em 1955",
+   "en": "Showed that sharks can learn and founded the Mote laboratory in 1955",
+   "es": "Mostró que los tiburones aprenden y fundó el laboratorio Mote, en 1955",
+   "fr": "Montra que les requins apprennent et fonda le laboratoire Mote, en 1955"
   }
  },
  "evliya-celebi": {
@@ -4252,6 +4549,33 @@
    "fr": "La première traversée aérienne de l’Atlantique Sud, avec Sacadura Cabral, en 1922"
   }
  },
+ "gan-ying": {
+  "nasc_ano": {
+   "pt": "desconhecida",
+   "en": "unknown",
+   "es": "desconocida",
+   "fr": "inconnue"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "desconhecida",
+    "en": "unknown",
+    "es": "desconocida",
+    "fr": "inconnue"
+   },
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Foi enviado a Roma no ano 97 e chegou ao mar, no extremo oeste da Pérsia",
+   "en": "Was sent to Rome in the year 97 and reached the sea, in the far west of Persia",
+   "es": "Fue enviado a Roma en el año 97 y llegó al mar, en el extremo oeste de Persia",
+   "fr": "Fut envoyé à Rome en l’an 97 et atteignit la mer, à l’extrême ouest de la Perse"
+  }
+ },
  "gaspar-corte-real": {
   "nasc_ano": 1450,
   "nasc_aprox": true,
@@ -4272,6 +4596,33 @@
    "en": "Reached Newfoundland and Labrador in 1501, one of the first European voyages to present-day Canada",
    "es": "Llegó a Terranova y Labrador en 1501, uno de los primeros viajes europeos al actual Canadá",
    "fr": "Il atteignit Terre-Neuve et le Labrador en 1501, l’un des premiers voyages européens vers l’actuel Canada"
+  }
+ },
+ "georg-wilhelm-steller": {
+  "nasc_ano": 1709,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1746,
+   "aprox": false,
+   "lugar": {
+    "pt": "Tiumen",
+    "en": "Tyumen",
+    "es": "Tiumén",
+    "fr": "Tioumen"
+   },
+   "pais": {
+    "pt": "Rússia",
+    "en": "Russia",
+    "es": "Rusia",
+    "fr": "Russie"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Descreveu a vaca-marinha do Pacífico Norte e desembarcou no Alasca em 1741",
+   "en": "Described the North Pacific sea cow and landed in Alaska in 1741",
+   "es": "Describió la vaca marina del Pacífico Norte y desembarcó en Alaska en 1741",
+   "fr": "Décrivit la vache de mer du Pacifique Nord et débarqua en Alaska en 1741"
   }
  },
  "george-mallory": {
@@ -4706,6 +5057,33 @@
    "fr": "Première ascension attestée du Kibo, au Kilimandjaro, avec Ludwig Purtscheller, le 6 octobre 1889"
   }
  },
+ "hans-staden": {
+  "nasc_ano": 1525,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1576,
+   "aprox": true,
+   "lugar": {
+    "pt": "Wolfhagen",
+    "en": "Wolfhagen",
+    "es": "Wolfhagen",
+    "fr": "Wolfhagen"
+   },
+   "pais": {
+    "pt": "Alemanha",
+    "en": "Germany",
+    "es": "Alemania",
+    "fr": "Allemagne"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Escreveu o primeiro livro impresso na Europa sobre o Brasil, em 1557",
+   "en": "Wrote the first book on Brazil printed in Europe, in 1557",
+   "es": "Escribió el primer libro impreso en Europa sobre Brasil, en 1557",
+   "fr": "Écrivit le premier livre sur le Brésil imprimé en Europe, en 1557"
+  }
+ },
  "harkhuf": {
   "nasc_ano": {
    "pt": "desconhecida",
@@ -5067,6 +5445,33 @@
    "en": "Travelled through the southeast of today’s United States and crossed the Mississippi River, in 1541",
    "es": "Recorrió el sudeste de los actuales Estados Unidos y cruzó el río Misisipi, en 1541",
    "fr": "Parcourut le sud-est des États-Unis actuels et traversa le Mississippi, en 1541"
+  }
+ },
+ "herodotus": {
+  "nasc_ano": {
+   "pt": "c. 484 a.C.",
+   "en": "c. 484 BC",
+   "es": "c. 484 a. C.",
+   "fr": "v. 484 av. J.-C."
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "entre 429 e 413 a.C.",
+    "en": "between 429 and 413 BC",
+    "es": "entre 429 y 413 a. C.",
+    "fr": "entre 429 et 413 av. J.-C."
+   },
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Escreveu as Histórias, com o que viu, ouviu e perguntou",
+   "en": "Wrote the Histories, with what he saw, heard and asked",
+   "es": "Escribió las Historias, con lo que vio, oyó y preguntó",
+   "fr": "Écrivit les Histoires, avec ce qu’il vit, entendit et demanda"
   }
  },
  "hester-stanhope": {
@@ -6197,6 +6602,33 @@
    "fr": "Les 14 montagnes de plus de 8 000 mètres, de 1979 à 1987"
   }
  },
+ "joao-barbosa-rodrigues": {
+  "nasc_ano": 1842,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1909,
+   "aprox": false,
+   "lugar": {
+    "pt": "Rio de Janeiro",
+    "en": "Rio de Janeiro",
+    "es": "Río de Janeiro",
+    "fr": "Rio de Janeiro"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Publicou em 1903 a grande obra sobre as palmeiras do Brasil",
+   "en": "Published the great work on Brazil’s palms in 1903",
+   "es": "Publicó en 1903 la gran obra sobre las palmeras de Brasil",
+   "fr": "Publia en 1903 le grand ouvrage sur les palmiers du Brésil"
+  }
+ },
  "joao-ribeiro-de-barros": {
   "nasc_ano": 1900,
   "nasc_aprox": false,
@@ -7053,6 +7485,33 @@
    "fr": "Analysa les gaz au cratère et documenta plus de 150 éruptions"
   }
  },
+ "katsuko-saruhashi": {
+  "nasc_ano": 1920,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2007,
+   "aprox": false,
+   "lugar": {
+    "pt": "Tóquio",
+    "en": "Tokyo",
+    "es": "Tokio",
+    "fr": "Tokyo"
+   },
+   "pais": {
+    "pt": "Japão",
+    "en": "Japan",
+    "es": "Japón",
+    "fr": "Japon"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Mediu o carbono do mar e a radiação das bombas no Pacífico",
+   "en": "Measured the sea’s carbon and the bombs’ radiation in the Pacific",
+   "es": "Midió el carbono del mar y la radiación de las bombas en el Pacífico",
+   "fr": "Mesura le carbone de la mer et la radioactivité des bombes dans le Pacifique"
+  }
+ },
  "kawahara-keiga": {
   "nasc_ano": 1786,
   "nasc_aprox": false,
@@ -7900,6 +8359,33 @@
    "fr": "Fit quinze voyages pour peindre la flore d’Amazonie sur place"
   }
  },
+ "maria-czaplicka": {
+  "nasc_ano": 1884,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1921,
+   "aprox": false,
+   "lugar": {
+    "pt": "Bristol",
+    "en": "Bristol",
+    "es": "Bristol",
+    "fr": "Bristol"
+   },
+   "pais": {
+    "pt": "Inglaterra",
+    "en": "England",
+    "es": "Inglaterra",
+    "fr": "Angleterre"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Chefiou a expedição ao Ienissei e passou o inverno de 1914–1915 com os evenques",
+   "en": "Led the Yenisei expedition and spent the winter of 1914–1915 with the Evenki",
+   "es": "Dirigió la expedición al Yeniséi y pasó el invierno de 1914–1915 con los evenki",
+   "fr": "Dirigea l’expédition de l’Ienisseï et passa l’hiver 1914–1915 chez les Évenks"
+  }
+ },
  "maria-graham": {
   "nasc_ano": 1785,
   "nasc_aprox": false,
@@ -8033,6 +8519,38 @@
    "en": "Painted plants around the world and gave Kew a gallery with over 800 pictures",
    "es": "Pintó plantas por el mundo y dio a Kew una galería con más de 800 cuadros",
    "fr": "Peignit des plantes dans le monde entier et offrit à Kew une galerie de plus de 800 tableaux"
+  }
+ },
+ "marie-dorion": {
+  "nasc_ano": {
+   "pt": "1786 ou 1790",
+   "en": "1786 or 1790",
+   "es": "1786 o 1790",
+   "fr": "1786 ou 1790"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1850,
+   "aprox": false,
+   "lugar": {
+    "pt": "French Prairie, Oregon",
+    "en": "French Prairie, Oregon",
+    "es": "French Prairie, Oregón",
+    "fr": "French Prairie, Oregon"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Sobreviveu ao inverno de 1814 nas montanhas, sozinha com dois filhos",
+   "en": "Survived the winter of 1814 in the mountains, alone with two sons",
+   "es": "Sobrevivió al invierno de 1814 en la montaña, sola con dos hijos",
+   "fr": "Survécut à l’hiver 1814 dans les montagnes, seule avec deux fils"
   }
  },
  "marie-tharp": {
@@ -8879,6 +9397,28 @@
    "fr": "Fit le tour du monde en 72 jours, en 1889 et 1890"
   }
  },
+ "nicolas-baudin": {
+  "nasc_ano": 1754,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1803,
+   "aprox": false,
+   "lugar": {
+    "pt": "Ilha de França, hoje Maurício",
+    "en": "Isle de France, now Mauritius",
+    "es": "Isla de Francia, hoy Mauricio",
+    "fr": "Île de France, aujourd’hui Maurice"
+   },
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Comandou a expedição francesa às terras austrais, de 1800 a 1803",
+   "en": "Commanded the French expedition to the southern lands, from 1800 to 1803",
+   "es": "Mandó la expedición francesa a las tierras australes, de 1800 a 1803",
+   "fr": "Commanda l’expédition française aux terres australes, de 1800 à 1803"
+  }
+ },
  "niede-guidon": {
   "nasc_ano": 1933,
   "nasc_aprox": false,
@@ -9041,6 +9581,33 @@
    "fr": "Il découvrit les sculptures préhistoriques de Montespan et explora les grands gouffres des Pyrénées"
   }
  },
+ "nuno-tristao": {
+  "nasc_ano": {
+   "pt": "desconhecida",
+   "en": "unknown",
+   "es": "desconocida",
+   "fr": "inconnue"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1446,
+   "aprox": true,
+   "lugar": {
+    "pt": "Costa do atual Senegal ou da Gâmbia",
+    "en": "Coast of present-day Senegal or The Gambia",
+    "es": "Costa del actual Senegal o de Gambia",
+    "fr": "Côte de l’actuel Sénégal ou de la Gambie"
+   },
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Chegou ao cabo Branco e a Arguim e levou africanos cativos para Portugal",
+   "en": "Reached Cape Blanc and Arguin and carried captive Africans to Portugal",
+   "es": "Llegó al cabo Blanco y a Arguin y llevó africanos cautivos a Portugal",
+   "fr": "Atteignit le cap Blanc et Arguin et emmena des Africains captifs au Portugal"
+  }
+ },
  "octavie-coudreau": {
   "nasc_ano": 1867,
   "nasc_aprox": false,
@@ -9131,6 +9698,65 @@
    "fr": "Firent avec Peary et Henson le dernier tronçon du voyage de 1909 vers le pôle Nord"
   }
  },
+ "orundellico": {
+  "nasc_ano": {
+   "pt": "entre 1815 e 1818",
+   "en": "between 1815 and 1818",
+   "es": "entre 1815 y 1818",
+   "fr": "entre 1815 et 1818"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1864,
+   "aprox": true,
+   "lugar": {
+    "pt": "na sua terra",
+    "en": "in his own land",
+    "es": "en su tierra",
+    "fr": "sur sa terre"
+   },
+   "pais": {
+    "pt": "Chile",
+    "en": "Chile",
+    "es": "Chile",
+    "fr": "Chili"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Atravessou o Atlântico duas vezes e escolheu ficar com o seu povo",
+   "en": "Crossed the Atlantic twice and chose to stay with his people",
+   "es": "Cruzó el Atlántico dos veces y eligió quedarse con su pueblo",
+   "fr": "Traversa deux fois l’Atlantique et choisit de rester avec son peuple"
+  }
+ },
+ "otto-lilienthal": {
+  "nasc_ano": 1848,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1896,
+   "aprox": false,
+   "lugar": {
+    "pt": "Berlim",
+    "en": "Berlin",
+    "es": "Berlín",
+    "fr": "Berlin"
+   },
+   "pais": {
+    "pt": "Alemanha",
+    "en": "Germany",
+    "es": "Alemania",
+    "fr": "Allemagne"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Fez mais de dois mil voos em planadores que construiu, a partir de 1891",
+   "en": "Made over two thousand flights in gliders he built, from 1891",
+   "es": "Hizo más de dos mil vuelos en planeadores que construyó, desde 1891",
+   "fr": "Fit plus de deux mille vols dans des planeurs de sa construction, à partir de 1891"
+  }
+ },
  "otto-nordenskjold": {
   "nasc_ano": 1869,
   "nasc_aprox": false,
@@ -9185,6 +9811,33 @@
    "fr": "Première Népalaise au sommet de l’Everest"
   }
  },
+ "patyegarang": {
+  "nasc_ano": {
+   "pt": "c. 1775",
+   "en": "c. 1775",
+   "es": "c. 1775",
+   "fr": "v. 1775"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "desconhecida",
+    "en": "unknown",
+    "es": "desconocida",
+    "fr": "inconnue"
+   },
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Ensinou a língua de Sydney a William Dawes, em 1790 e 1791",
+   "en": "Taught the Sydney language to William Dawes, in 1790 and 1791",
+   "es": "Enseñó la lengua de Sídney a William Dawes, en 1790 y 1791",
+   "fr": "Enseigna la langue de Sydney à William Dawes, en 1790 et 1791"
+  }
+ },
  "paul-pelliot": {
   "nasc_ano": 1878,
   "nasc_aprox": false,
@@ -9210,6 +9863,33 @@
    "en": "The Central Asia expedition (1906–1908) and the study of the Dunhuang manuscripts",
    "es": "La expedición a Asia Central (1906–1908) y el estudio de los manuscritos de Dunhuang",
    "fr": "L’expédition en Asie centrale (1906–1908) et l’étude des manuscrits de Dunhuang"
+  }
+ },
+ "paulo-vanzolini": {
+  "nasc_ano": 1924,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2013,
+   "aprox": false,
+   "lugar": {
+    "pt": "São Paulo",
+    "en": "São Paulo",
+    "es": "São Paulo",
+    "fr": "São Paulo"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Coordenou a Expedição Permanente à Amazônia, a partir de 1967",
+   "en": "Coordinated the Permanent Expedition to the Amazon, from 1967",
+   "es": "Coordinó la Expedición Permanente a la Amazonia, desde 1967",
+   "fr": "Coordonna l’Expédition permanente en Amazonie, à partir de 1967"
   }
  },
  "pedro-alvares-cabral": {
@@ -10124,6 +10804,33 @@
    "fr": "A traversé l’Ouest avec l’expédition de Lewis et Clark, de 1805 à 1806"
   }
  },
+ "salim-ali": {
+  "nasc_ano": 1896,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1987,
+   "aprox": false,
+   "lugar": {
+    "pt": "Mumbai (Bombaim)",
+    "en": "Mumbai (Bombay)",
+    "es": "Mumbai (Bombay)",
+    "fr": "Mumbai (Bombay)"
+   },
+   "pais": {
+    "pt": "Índia",
+    "en": "India",
+    "es": "India",
+    "fr": "Inde"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Levantou as aves de quase toda a Índia, entre os anos 1930 e 1970",
+   "en": "Surveyed the birds of almost all of India between the 1930s and 1970s",
+   "es": "Estudió las aves de casi toda la India, entre los años 1930 y 1970",
+   "fr": "Recensa les oiseaux de presque toute l’Inde, des années 1930 aux années 1970"
+  }
+ },
  "sally-ride": {
   "nasc_ano": 1951,
   "nasc_aprox": false,
@@ -10394,6 +11101,33 @@
    "fr": "Explora des grottes noyées et écrivit le manuel de sécurité de 1979"
   }
  },
+ "shen-kuo": {
+  "nasc_ano": 1031,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1095,
+   "aprox": false,
+   "lugar": {
+    "pt": "Zhenjiang",
+    "en": "Zhenjiang",
+    "es": "Zhenjiang",
+    "fr": "Zhenjiang"
+   },
+   "pais": {
+    "pt": "China",
+    "en": "China",
+    "es": "China",
+    "fr": "Chine"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Descreveu o desvio da agulha magnética e leu o mar antigo nas pedras",
+   "en": "Described the deviation of the magnetic needle and read an ancient sea in the rocks",
+   "es": "Describió la desviación de la aguja magnética y leyó el mar antiguo en las piedras",
+   "fr": "Décrivit la déviation de l’aiguille aimantée et lut une mer ancienne dans les roches"
+  }
+ },
  "shoqan-walikhanov": {
   "nasc_ano": 1835,
   "nasc_aprox": false,
@@ -10446,6 +11180,38 @@
    "en": "Served on 4 major expeditions across Africa, between 1857 and 1875",
    "es": "Trabajó en 4 grandes expediciones por África, entre 1857 y 1875",
    "fr": "Participa à 4 grandes expéditions en Afrique, entre 1857 et 1875"
+  }
+ },
+ "sophia-hinerangi": {
+  "nasc_ano": {
+   "pt": "entre 1830 e 1834",
+   "en": "between 1830 and 1834",
+   "es": "entre 1830 y 1834",
+   "fr": "entre 1830 et 1834"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1911,
+   "aprox": false,
+   "lugar": {
+    "pt": "Whakarewarewa",
+    "en": "Whakarewarewa",
+    "es": "Whakarewarewa",
+    "fr": "Whakarewarewa"
+   },
+   "pais": {
+    "pt": "Nova Zelândia",
+    "en": "New Zealand",
+    "es": "Nueva Zelanda",
+    "fr": "Nouvelle-Zélande"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Abrigou 62 pessoas em casa na erupção do Tarawera, em 1886",
+   "en": "Sheltered 62 people in her house during the Tarawera eruption of 1886",
+   "es": "Cobijó a 62 personas en su casa en la erupción del Tarawera, en 1886",
+   "fr": "Abrita 62 personnes dans sa maison lors de l’éruption du Tarawera, en 1886"
   }
  },
  "stephen-bishop": {
@@ -10629,6 +11395,33 @@
    "fr": "Traduisit les témoignages inuits sur l’expédition de Franklin, en 1869"
   }
  },
+ "tatiana-proskouriakoff": {
+  "nasc_ano": 1909,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1985,
+   "aprox": false,
+   "lugar": {
+    "pt": "Cambridge, Massachusetts",
+    "en": "Cambridge, Massachusetts",
+    "es": "Cambridge, Massachusetts",
+    "fr": "Cambridge, Massachusetts"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Mostrou, em 1960, que as pedras de Piedras Negras contam a vida de reis",
+   "en": "Showed in 1960 that the stones of Piedras Negras tell the lives of kings",
+   "es": "Mostró, en 1960, que las piedras de Piedras Negras cuentan la vida de reyes",
+   "fr": "Montra en 1960 que les pierres de Piedras Negras racontent la vie de rois"
+  }
+ },
  "te-rangi-hiroa": {
   "nasc_ano": 1877,
   "nasc_aprox": true,
@@ -10735,6 +11528,38 @@
    "en": "Went up the São Francisco River from its mouth to Pirapora and crossed the Chapada Diamantina, in 1879 and 1880",
    "es": "Remontó el río São Francisco desde la desembocadura hasta Pirapora y cruzó la Chapada Diamantina, en 1879 y 1880",
    "fr": "Remonta le São Francisco de l’embouchure à Pirapora et traversa la Chapada Diamantina, en 1879 et 1880"
+  }
+ },
+ "tevake": {
+  "nasc_ano": {
+   "pt": "desconhecida",
+   "en": "unknown",
+   "es": "desconocida",
+   "fr": "inconnue"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1970,
+   "aprox": false,
+   "lugar": {
+    "pt": "perto das ilhas Santa Cruz",
+    "en": "near the Santa Cruz Islands",
+    "es": "cerca de las islas Santa Cruz",
+    "fr": "près des îles Santa Cruz"
+   },
+   "pais": {
+    "pt": "Ilhas Salomão",
+    "en": "Solomon Islands",
+    "es": "Islas Salomón",
+    "fr": "Îles Salomon"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Guiou David Lewis entre as ilhas sem bússola nem mapa",
+   "en": "Guided David Lewis between the islands without compass or chart",
+   "es": "Guió a David Lewis entre las islas sin brújula ni mapa",
+   "fr": "Guida David Lewis entre les îles sans boussole ni carte"
   }
  },
  "thanadelthur": {
@@ -10870,6 +11695,33 @@
    "en": "Walked 56 km alone over the ice to save Edward Evans in February 1912",
    "es": "Caminó 56 km solo sobre el hielo para salvar a Edward Evans, en febrero de 1912",
    "fr": "Marcha 56 km seul sur la glace pour sauver Edward Evans, en février 1912"
+  }
+ },
+ "tommy-windich": {
+  "nasc_ano": 1840,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1876,
+   "aprox": false,
+   "lugar": {
+    "pt": "Esperance",
+    "en": "Esperance",
+    "es": "Esperance",
+    "fr": "Esperance"
+   },
+   "pais": {
+    "pt": "Austrália",
+    "en": "Australia",
+    "es": "Australia",
+    "fr": "Australie"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Achou água para quatro viagens com os irmãos Forrest, de 1869 a 1874",
+   "en": "Found water on four journeys with the Forrest brothers, from 1869 to 1874",
+   "es": "Halló agua en cuatro viajes con los hermanos Forrest, de 1869 a 1874",
+   "fr": "Trouva l’eau lors de quatre voyages avec les frères Forrest, de 1869 à 1874"
   }
  },
  "tupaia": {
@@ -11017,6 +11869,33 @@
    "en": "Captain of the Niña (1492); reached Brazil and the mouth of the Amazon (1500)",
    "es": "Capitán de la Niña (1492); llegó a Brasil y a la boca del Amazonas (1500)",
    "fr": "Capitaine de la Niña (1492) ; atteignit le Brésil et l’embouchure de l’Amazone (1500)"
+  }
+ },
+ "victor-hess": {
+  "nasc_ano": 1883,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1964,
+   "aprox": false,
+   "lugar": {
+    "pt": "Mount Vernon, Nova York",
+    "en": "Mount Vernon, New York",
+    "es": "Mount Vernon, Nueva York",
+    "fr": "Mount Vernon, New York"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Descobriu os raios cósmicos num balão, em 1912",
+   "en": "Discovered cosmic rays from a balloon in 1912",
+   "es": "Descubrió los rayos cósmicos en un globo, en 1912",
+   "fr": "Découvrit les rayons cosmiques en ballon, en 1912"
   }
  },
  "victor-vescovo": {
@@ -11259,6 +12138,33 @@
    "fr": "Première femme au sommet du K2, le 23 juin 1986"
   }
  },
+ "wangari-maathai": {
+  "nasc_ano": 1940,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2011,
+   "aprox": false,
+   "lugar": {
+    "pt": "Nairóbi",
+    "en": "Nairobi",
+    "es": "Nairobi",
+    "fr": "Nairobi"
+   },
+   "pais": {
+    "pt": "Quênia",
+    "en": "Kenya",
+    "es": "Kenia",
+    "fr": "Kenya"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Criou o Movimento Cinturão Verde em 1977 e ganhou o Nobel da Paz de 2004",
+   "en": "Created the Green Belt Movement in 1977 and won the 2004 Nobel Peace Prize",
+   "es": "Creó el Movimiento Cinturón Verde en 1977 y ganó el Nobel de la Paz de 2004",
+   "fr": "Créa le Mouvement de la ceinture verte en 1977 et reçut le Nobel de la paix 2004"
+  }
+ },
  "wilfred-thesiger": {
   "nasc_ano": 1910,
   "nasc_aprox": false,
@@ -11446,6 +12352,33 @@
    "en": "The first scientific exploration of Talamanca, 1873 to 1876",
    "es": "La primera exploración científica de Talamanca, de 1873 a 1876",
    "fr": "La première exploration scientifique de la Talamanca, de 1873 à 1876"
+  }
+ },
+ "william-of-rubruck": {
+  "nasc_ano": {
+   "pt": "entre 1210 e 1230",
+   "en": "between 1210 and 1230",
+   "es": "entre 1210 y 1230",
+   "fr": "entre 1210 et 1230"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "desconhecida",
+    "en": "unknown",
+    "es": "desconocida",
+    "fr": "inconnue"
+   },
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Descreveu Karakorum, a capital mongol, em 1254",
+   "en": "Described Karakorum, the Mongol capital, in 1254",
+   "es": "Describió Karakorum, la capital mongola, en 1254",
+   "fr": "Décrivit Karakorum, la capitale mongole, en 1254"
   }
  },
  "wright-brothers": {
@@ -11642,6 +12575,33 @@
    "en": "Made the whole Lewis and Clark journey, from 1804 to 1806",
    "es": "Hizo todo el viaje de Lewis y Clark, de 1804 a 1806",
    "fr": "Fit tout le voyage de Lewis et Clark, de 1804 à 1806"
+  }
+ },
+ "yuranigh": {
+  "nasc_ano": 1820,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1850,
+   "aprox": true,
+   "lugar": {
+    "pt": "perto de Molong",
+    "en": "near Molong",
+    "es": "cerca de Molong",
+    "fr": "près de Molong"
+   },
+   "pais": {
+    "pt": "Austrália",
+    "en": "Australia",
+    "es": "Australia",
+    "fr": "Australie"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Guiou a expedição de Thomas Mitchell em 1845 e 1846",
+   "en": "Guided Thomas Mitchell’s expedition in 1845 and 1846",
+   "es": "Guió la expedición de Thomas Mitchell en 1845 y 1846",
+   "fr": "Guida l’expédition de Thomas Mitchell en 1845 et 1846"
   }
  },
  "yuri-gagarin": {

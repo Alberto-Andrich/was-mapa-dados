@@ -1177,3 +1177,7 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 1/1, 8h56 a 9h00: PARQUES: icone `parque-nacional` em todos (SIM). EVEREST: icone de montanha; pediu para ler o trecho sobre Vitor Negrete antes de decidir (enviado 9h05). CONSERVAR: icone de maos com uma planta; pode sair sem entrevistas. SELIM AGA: SIM, entra a carta de 1858 com contexto. SAINT-HILAIRE: SIM, busto do Jardim Botanico. ANESIA: SIM, retratos do Smithsonian. MARGARET MEE: SIM, retrato pequeno no texto.
 - 1/1, 8h58: COMUNIDADES: perguntou por que precisamos de aprovacao, se sao fatos. Respondido: nao precisamos; proposta de publicar os cinco com aviso e sem retrato de falecido, e escrever depois. AGUARDA o sim.
 - FEITO (1/1, 9h): mapas leves nos guias (v94), aventureiros (v10) e paises (monta-v1); acertos em Aparados da Serra, Poon Lim e Raposo Tavares gravados (entram na proxima publicacao).
+- 1/1, 9h15: EVEREST: publicar sem incomodar a familia de Vitor Negrete, de forma respeitosa e enaltecendo o feito. COMUNIDADES: SIM, os cinco perfis com os fatos, aviso no comeco, sem retrato antigo; escrever as comunidades depois.
+- FEITO (1/1, 9h46): 30 parques nacionais, reportagens Everest sem oxigenio e Conservar nao e preservar, quatro perfis com fotos e texto aprovados, menu 3.96, rodizio 2.8.0, atlas 1.0.47.
+- FEITO (1/1, 10h30): mais 35 exploradores no ar: 505 no CMS (meta de 500 cumprida). Mini-mapa v160, cat-16.
+- EM PRODUCAO: 10 parques (Jau, Ilha Grande do rio Parana, Saint-Hilaire/Lange, Pau Brasil, Serra das Confusoes e cinco dos EUA).

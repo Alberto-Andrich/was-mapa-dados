@@ -7,6 +7,42 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Widget de atualizações (19/12/2026):** cada linha daqui vira um item de `atualizacoes/atualizacoes.json`, lido pelo widget "Atualizações WAS" no iPhone do Alberto (workflow "Registro de atualizações", sozinho a cada push deste arquivo). Para sair bem no widget: comece a linha com `- DD/MM HHhMM · Seção · `, ponha logo depois uma frase curta e clara sobre o que mudou, diga "espelho publicado" quando publicar e inclua o endereço da página (/explorers/slug).
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 01/01 · Grandes exploradores · Eugenie Clark · /explorers/eugenie-clark · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Anna Mani · /explorers/anna-mani · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Wangari Maathai · /explorers/wangari-maathai · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Sophia Hinerangi · /explorers/sophia-hinerangi · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Gan Ying · /explorers/gan-ying · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, ligador
+- 01/01 · Grandes exploradores · Otto Lilienthal · /explorers/otto-lilienthal · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Nuno Tristão · /explorers/nuno-tristao · perfil novo, 4 línguas; já em: mini-mapa v160, guias, categorias (cat-16), mapa dos exploradores, ligador
+- 01/01 · Grandes exploradores · Aziz Ab’Sáber · /explorers/aziz-ab-saber · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Guilherme de Rubruck · /explorers/william-of-rubruck · perfil novo, 4 línguas; já em: mini-mapa v160, guias, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Adelmar Coimbra-Filho · /explorers/adelmar-coimbra-filho · perfil novo, 4 línguas; já em: mini-mapa v160, guias, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Antonio Raimondi · /explorers/antonio-raimondi · perfil novo, 4 línguas; já em: mini-mapa v160, guias, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Bernard Moitessier · /explorers/bernard-moitessier · perfil novo, 4 línguas; já em: mini-mapa v160, guias, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Ella Cara Deloria · /explorers/ella-deloria · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Heródoto · /explorers/herodotus · perfil novo, 4 línguas; já em: mini-mapa v160, guias, categorias (cat-16), mapa dos exploradores, ligador
+- 01/01 · Grandes exploradores · João Barbosa Rodrigues · /explorers/joao-barbosa-rodrigues · perfil novo, 4 línguas; já em: mini-mapa v160, guias, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Katsuko Saruhashi · /explorers/katsuko-saruhashi · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Marie Dorion · /explorers/marie-dorion · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Tatiana Proskouriakoff · /explorers/tatiana-proskouriakoff · perfil novo, 4 línguas; já em: mini-mapa v160, guias, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Afanasy Nikitin · /explorers/afanasy-nikitin · perfil novo, 4 línguas; já em: mini-mapa v160, guias, categorias (cat-16), mapa dos exploradores, ligador
+- 01/01 · Grandes exploradores · Carlos Finlay · /explorers/carlos-finlay · perfil novo, 4 línguas; já em: mini-mapa v160, guias, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Delia Akeley · /explorers/delia-akeley · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Georg Wilhelm Steller · /explorers/georg-wilhelm-steller · perfil novo, 4 línguas; já em: mini-mapa v160, guias, categorias (cat-16), mapa dos exploradores, ligador
+- 01/01 · Grandes exploradores · Hans Staden · /explorers/hans-staden · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, ligador
+- 01/01 · Grandes exploradores · Maria Czaplicka · /explorers/maria-czaplicka · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, ligador
+- 01/01 · Grandes exploradores · Nicolas Baudin · /explorers/nicolas-baudin · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Paulo Vanzolini · /explorers/paulo-vanzolini · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Salim Ali · /explorers/salim-ali · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Shen Kuo · /explorers/shen-kuo · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, ligador
+- 01/01 · Grandes exploradores · Tevake · /explorers/tevake · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Victor Hess · /explorers/victor-hess · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, linha do tempo, Neste dia, ligador
+- 01/01 · Grandes exploradores · Orundellico · /explorers/orundellico · perfil novo, 4 línguas; já em: mini-mapa v160, guias, categorias (cat-16), mapa dos exploradores, ligador
+- 01/01 · Grandes exploradores · Yuranigh · /explorers/yuranigh · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, ligador
+- 01/01 · Grandes exploradores · Patyegarang · /explorers/patyegarang · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, ligador
+- 01/01 · Grandes exploradores · Tommy Windich · /explorers/tommy-windich · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, ligador
+- 01/01 · Grandes exploradores · Cristina Calderón · /explorers/cristina-calderon · perfil novo, 4 línguas; já em: mini-mapa v160, categorias (cat-16), mapa dos exploradores, ligador
+- 01/01 · Grandes exploradores · Anésia Pinheiro Machado · /explorers/anesia-pinheiro-machado · retrato novo no cartão das categorias (cat-16) e no mapa dos exploradores
 - 01/01 09h46 · Grandes reportagens · Everest sem oxigênio: quem repetiu Messner e Habeler · /world/everest-without-oxygen · página nova, 4 línguas
 - 01/01 09h46 · Grandes reportagens · Conservar não é preservar: seis palavras que a gente confunde · /world/conservation-and-preservation · página nova, 4 línguas
 - 01/01 · Destinos · Serra da Bocaina · /destinations/serra-da-bocaina-national-park · alimenta: mapa, quando ir, busca, categorias, alerta
