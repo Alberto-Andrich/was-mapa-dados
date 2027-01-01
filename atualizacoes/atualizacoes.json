@@ -1,10 +1,10 @@
 {
- "at": "2027-01-01T06:09:49Z",
+ "at": "2027-01-01T08:04:47Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2027-01-01": 86,
+  "2027-01-01": 109,
   "2026-12-31": 17,
   "2026-12-30": 0,
   "2026-12-29": 32,
@@ -20,6 +20,190 @@
   "2026-12-19": 86
  },
  "itens": [
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Anésia Pinheiro Machado",
+   "link": "https://was-mirror.webflow.io/explorers/anesia-pinheiro-machado",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Antonio Pigafetta",
+   "link": "https://was-mirror.webflow.io/explorers/antonio-pigafetta",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Apsley Cherry-Garrard",
+   "link": "https://was-mirror.webflow.io/explorers/apsley-cherry-garrard",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Diogo Cão",
+   "link": "https://was-mirror.webflow.io/explorers/diogo-cao",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Jacob Wainwright",
+   "link": "https://was-mirror.webflow.io/explorers/jacob-wainwright",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Jean-François de La Pérouse",
+   "link": "https://was-mirror.webflow.io/explorers/jean-francois-de-la-perouse",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Ma Huan",
+   "link": "https://was-mirror.webflow.io/explorers/ma-huan",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Margaret Mee",
+   "link": "https://was-mirror.webflow.io/explorers/margaret-mee",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Mary Anning",
+   "link": "https://was-mirror.webflow.io/explorers/mary-anning",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Mina Hubbard",
+   "link": "https://was-mirror.webflow.io/explorers/mina-hubbard",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Annie Londonderry",
+   "link": "https://was-mirror.webflow.io/explorers/annie-londonderry",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Barbara Hillary",
+   "link": "https://was-mirror.webflow.io/explorers/barbara-hillary",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Kawaguchi Ekai",
+   "link": "https://was-mirror.webflow.io/explorers/ekai-kawaguchi",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Francisco José de Caldas",
+   "link": "https://was-mirror.webflow.io/explorers/francisco-jose-de-caldas",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "James Beckwourth",
+   "link": "https://was-mirror.webflow.io/explorers/james-beckwourth",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Louise Boyd",
+   "link": "https://was-mirror.webflow.io/explorers/louise-boyd",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Luis Piedrabuena",
+   "link": "https://was-mirror.webflow.io/explorers/luis-piedrabuena",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Mamiya Rinzō",
+   "link": "https://was-mirror.webflow.io/explorers/mamiya-rinzo",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Nasir Khusraw",
+   "link": "https://was-mirror.webflow.io/explorers/nasir-khusraw",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Pedro Vicente Maldonado",
+   "link": "https://was-mirror.webflow.io/explorers/pedro-vicente-maldonado",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Selim Aga",
+   "link": "https://was-mirror.webflow.io/explorers/selim-aga",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Yijing",
+   "link": "https://was-mirror.webflow.io/explorers/yijing",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Zhou Daguan",
+   "link": "https://was-mirror.webflow.io/explorers/zhou-daguan",
+   "publicado": false
+  },
   {
    "t": "2027-01-01T12:00-03:00",
    "hora": false,
@@ -154,190 +338,6 @@
    "secao": "Grandes exploradores",
    "titulo": "Auguste de Saint-Hilaire",
    "link": "https://was-mirror.webflow.io/explorers/auguste-de-saint-hilaire",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Johann Ludwig Burckhardt",
-   "link": "https://was-mirror.webflow.io/explorers/johann-ludwig-burckhardt",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Hester Stanhope",
-   "link": "https://was-mirror.webflow.io/explorers/hester-stanhope",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Alexine Tinne",
-   "link": "https://was-mirror.webflow.io/explorers/alexine-tinne",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Píteas",
-   "link": "https://was-mirror.webflow.io/explorers/pytheas",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "O enviado que todo mundo mandava embora",
-   "link": "https://was-mirror.webflow.io/mishaps/wenamun-stolen-gold",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "Seis tentativas para atravessar um mar",
-   "link": "https://was-mirror.webflow.io/mishaps/ganjin-six-tries-to-japan",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "A peregrina que ninguém queria na mesa",
-   "link": "https://was-mirror.webflow.io/mishaps/margery-kempe-ditched-pilgrim",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "O astrônomo preso como pirata no Recife",
-   "link": "https://was-mirror.webflow.io/mishaps/halley-pirate-in-recife",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "Chegaram a Macau e passaram por cima",
-   "link": "https://was-mirror.webflow.io/mishaps/patria-overflew-macau",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "A bola de aço que voltou cheia d’água",
-   "link": "https://was-mirror.webflow.io/mishaps/beebe-flooded-bathysphere",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "Sem escova, com a nave virada para o lado errado",
-   "link": "https://was-mirror.webflow.io/mishaps/tereshkova-wrong-way-home",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "Raio na subida, martelada na câmera",
-   "link": "https://was-mirror.webflow.io/mishaps/apollo-12-lightning-and-hammer",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "Puxada pelos tornozelos para fora da avalanche",
-   "link": "https://was-mirror.webflow.io/mishaps/tabei-avalanche-by-the-ankles",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Biblioteca",
-   "titulo": "Relato de un náufrago",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/relato-de-un-naufrago",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Biblioteca",
-   "titulo": "Los cuarenta bramadores",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/los-cuarenta-bramadores",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Biblioteca",
-   "titulo": "O turista aprendiz",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/o-turista-aprendiz",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Biblioteca",
-   "titulo": "Rondônia",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/rondonia",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Biblioteca",
-   "titulo": "In Search of Flowers of the Amazon Forests",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/in-search-of-flowers-of-the-amazon-forests",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Biblioteca",
-   "titulo": "Unbowed",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/unbowed",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Biblioteca",
-   "titulo": "Oku no Hosomichi",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/oku-no-hosomichi",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Biblioteca",
-   "titulo": "Gorillas in the Mist",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/gorillas-in-the-mist",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Biblioteca",
-   "titulo": "Tracks",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/tracks",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Biblioteca",
-   "titulo": "Hidden Figures",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/hidden-figures",
    "publicado": false
   }
  ]
