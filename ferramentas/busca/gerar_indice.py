@@ -131,6 +131,12 @@ def main():
     itens.sort(key=lambda e: e['p'])
     out = {'v': 1, 'gerado': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z'), 'n': len(itens),
            'itens': itens, 'fora': sorted(fora | set(novos_fora))}
+    # 31/12/2026: fotos em reserva (ferramentas/fotos-reserva-2026-12-31/LEIA.md); o índice lê o espelho, que ainda as mostra
+    W_ = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/'
+    RESERVA_FOTO = {'64c3d345e6f4de1947619a0c': W_ + '64fa230dea0a8bbd1f082a5a_aa_20050421_103243-Enhanced-NR__16x9_-960.webp', '6b148e085aeb351dd3821dc5': W_ + '6b148e08f1dd4db8d2ea0aa5_fs-trek-960.webp'}
+    for e_ in out['itens']:
+        for k_, v_ in RESERVA_FOTO.items():
+            if k_ in (e_.get('i') or ''): e_['i'] = v_
     json.dump(out, open(OUT, 'w'), ensure_ascii=False, separators=(',', ':'))
     sem_i = [e['p'] for e in itens if not e['i']]
     sem_d = [e['p'] for e in itens if not e['l']['pt'][1]]

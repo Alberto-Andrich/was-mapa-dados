@@ -1,0 +1,25 @@
+# Diário do portal (31/12/2026, pedido do Alberto): registra todo dia o que entrou no site e monta os relatórios.
+# Todo dia às 23h40 de Brasília; domingo, também o semanal; no último dia do mês, do trimestre e do ano, também o mensal, o trimestral e o anual.
+name: Diário do portal
+on:
+  schedule: [{cron: '40 2 * * *'}]
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: diario
+jobs:
+  diario:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 400}
+      - run: |
+          # o agendamento pode atrasar: o dia do diário é o de 4 horas atrás, em Brasília
+          D=$(TZ=America/Sao_Paulo date -d '4 hours ago' +%F); A=$(date -d "$D +1 day" +%d); M=$(date -d "$D" +%-m)
+          python3 ferramentas/diario/diario.py dia $D
+          [ "$(date -d "$D" +%u)" = 7 ] && python3 ferramentas/diario/diario.py periodo semana $D
+          if [ "$A" = 01 ]; then python3 ferramentas/diario/diario.py periodo mes $D
+            [ $((M % 3)) = 0 ] && python3 ferramentas/diario/diario.py periodo trimestre $D
+            [ $M = 12 ] && python3 ferramentas/diario/diario.py periodo ano $D; fi
+          git config user.name 'WAS diario'; git config user.email 'actions@github.com'; git add dossies/diario
+          git diff --cached --quiet && exit 0
+          git commit -qm "Diário do portal: $D"; for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && exit 0; sleep 5; done; exit 1
