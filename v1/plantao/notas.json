@@ -91,7 +91,8 @@
    "img": "h-bouvet-1739",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Bouvet_Island_west_coast_glacier.jpg/1920px-Bouvet_Island_west_coast_glacier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "François Guerraz, Wikimedia Commons, CC BY-SA 3.0"
+   "img_credito": "François Guerraz, Wikimedia Commons, CC BY-SA 3.0",
+   "foco": 50
   },
   {
    "id": "ha-2027-01-01-1502",
@@ -715,7 +716,8 @@
    "img": "k0bu5c4mp2",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0"
+   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0",
+   "foco": 35
   },
   {
    "id": "0030d0c9cb",

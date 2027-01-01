@@ -1,5 +1,5 @@
 {
- "gerado": "2027-01-01T12:33+00:00",
+ "gerado": "2027-01-01T12:51+00:00",
  "status": {
   "sd-sci": "ok 29 de 60",
   "sd-env": "ok 22 de 60",
@@ -15,11 +15,23 @@
   "nasa-iotd": "ok 7 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 2 de 15",
-  "explorersweb": "ok 20 de 63",
-  "gripped": "ok 10 de 10",
+  "explorersweb": "ok 21 de 63",
+  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "319b595261",
+   "feed": "explorersweb",
+   "fonte": "ExplorersWeb",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Bartek Ziemski to Ski K2 in 2027",
+   "link": "https://explorersweb.com/bartek-ziemski-to-ski-k2-in-2027/",
+   "data": "2027-01-01T12:34:28+00:00",
+   "desc": "After skiing Everest and Lhotse last spring, Ziemski said he was done with 8,000'ers. But the lure of K2 was too alluring.",
+   "img": ""
+  },
   {
    "id": "9086f6d43c",
    "feed": "mongabay",
