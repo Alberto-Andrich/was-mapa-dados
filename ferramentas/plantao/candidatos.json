@@ -1,5 +1,5 @@
 {
- "gerado": "2027-01-01T16:51+00:00",
+ "gerado": "2027-01-01T21:07+00:00",
  "status": {
   "sd-sci": "ok 28 de 60",
   "sd-env": "ok 22 de 60",
@@ -7,16 +7,16 @@
   "mongabay": "ok 22 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 13 de 30",
+  "deeperblue": "ok 12 de 30",
   "divemag": "ok 10 de 10",
   "scubadiving": "ok 0 de 10",
-  "nasa-news": "falhou: RuntimeError('sem resposta: https://www.nasa.gov/news-release/feed/')",
+  "nasa-news": "ok 9 de 10",
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
-  "nasa-iotd": "falhou: RuntimeError('sem resposta: https://www.nasa.gov/feeds/iotd-feed/')",
+  "nasa-iotd": "ok 6 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 2 de 15",
   "explorersweb": "ok 20 de 63",
-  "gripped": "ok 10 de 10",
+  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
@@ -1602,30 +1602,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
    "data": "2026-12-22T03:47:23+00:00",
    "desc": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and molecular biology.",
-   "img": ""
-  },
-  {
-   "id": "ae7a0e5b81",
-   "feed": "nasa-iotd",
-   "fonte": "NASA Image of the Day",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "SpaceX Super Heavy Booster Heads to Launch Pad",
-   "link": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
-   "data": "2026-12-21T19:57:00+00:00",
-   "desc": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida.",
-   "img": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg"
-  },
-  {
-   "id": "6518d6135c",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "Documentary Reveals Waste In Utila’s Mangroves",
-   "link": "https://www.deeperblue.com/documentary-reveals-waste-in-utilas-mangroves/",
-   "data": "2026-12-21T18:00:00+00:00",
-   "desc": "\"A Dot in the Ocean,\" a new documentary filmed on Utila, Honduras, reveals the waste hidden in the island's mangroves, a side of Utila few divers ever see.",
    "img": ""
   },
   {
