@@ -7,6 +7,16 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Widget de atualizações (19/12/2026):** cada linha daqui vira um item de `atualizacoes/atualizacoes.json`, lido pelo widget "Atualizações WAS" no iPhone do Alberto (workflow "Registro de atualizações", sozinho a cada push deste arquivo). Para sair bem no widget: comece a linha com `- DD/MM HHhMM · Seção · `, ponha logo depois uma frase curta e clara sobre o que mudou, diga "espelho publicado" quando publicar e inclua o endereço da página (/explorers/slug).
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 01/01 · Perrengues · O balão que não queria descer · /mishaps/piccard-kipfer-stratosphere · alimenta: série, menu, home
+- 01/01 · Perrengues · O dia que sumiu do calendário · /mishaps/victoria-lost-day · alimenta: série, menu, home
+- 01/01 · Perrengues · O balão que ameaçou as cortinas do rei · /mishaps/gusmao-balloon-curtains · alimenta: série, menu, home
+- 01/01 · Perrengues · O Boeing que virou planador · /mishaps/gimli-glider · alimenta: série, menu, home
+- 01/01 · Perrengues · Onze anos atrás de Vênus, e veio uma nuvem · /mishaps/le-gentil-venus-cloud · alimenta: série, menu, home
+- 01/01 · Perrengues · Ela viu a praia subir, e ele duvidou · /mishaps/maria-graham-raised-beach · alimenta: série, menu, home
+- 01/01 · Perrengues · Sabão no tanque, malária na ilha · /mishaps/jahu-soap-in-the-tank · alimenta: série, menu, home
+- 01/01 · Perrengues · A corrida que Nellie Bly não sabia que corria · /mishaps/nellie-bly-race-time · alimenta: série, menu, home
+- 01/01 · Perrengues · O homem que perdeu 25 dias numa caverna · /mishaps/siffre-lost-days · alimenta: série, menu, home
+- 01/01 · Perrengues · A barba virou um bloco de gelo · /mishaps/ibn-fadlan-frozen-beard · alimenta: série, menu, home
 - 01/01 · Mistérios sem Resposta · Passo Dyatlov: o que tirou nove esquiadores da barraca? · /unsolved-mysteries/dyatlov-pass-1959 · alimenta: série, menu, busca
 - 01/01 · Mistérios sem Resposta · Joshua Slocum: onde foi parar o homem que deu a volta ao mundo sozinho? · /unsolved-mysteries/joshua-slocum-1909 · alimenta: série, menu, busca
 - 01/01 · Mistérios sem Resposta · Saint-Exupéry: acharam o avião. Por que ele caiu? · /unsolved-mysteries/saint-exupery-1944 · alimenta: série, menu, busca
