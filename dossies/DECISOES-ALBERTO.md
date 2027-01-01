@@ -1165,3 +1165,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 1/1, 1h52: Slocum: a prisão de 1906 ENTRA, de forma suavizada. Flannan: procurar outra foto, com direitos claros.
 - 1/1, 2h39: SIM: o episódio de Petrópolis (1846) vai para o perfil de Ida Pfeiffer, em tom sério; sai da série Perrengues.
 - 1/1, 2h41: perguntou quais grandes reportagens estão na lista; lista de 15 enviada às 2h46.
+- 1/1, 2h46: SIM: 'Conservar não é preservar' e 'Everest sem oxigênio' entram na fila depois dos exploradores; não dependem dele para começar.
