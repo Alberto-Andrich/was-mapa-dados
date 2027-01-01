@@ -1,8 +1,8 @@
 {
- "gerado": "2027-01-01T07:24+00:00",
+ "gerado": "2027-01-01T12:33+00:00",
  "status": {
-  "sd-sci": "ok 32 de 60",
-  "sd-env": "ok 24 de 60",
+  "sd-sci": "ok 29 de 60",
+  "sd-env": "ok 22 de 60",
   "conv": "ok 2 de 25",
   "mongabay": "ok 22 de 32",
   "mongabay-br": "ok 6 de 20",
@@ -15,11 +15,35 @@
   "nasa-iotd": "ok 7 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 2 de 15",
-  "explorersweb": "ok 21 de 63",
+  "explorersweb": "ok 20 de 63",
   "gripped": "ok 10 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "9086f6d43c",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Eight-year-old Miss Little Environment Kenya Marren Akeyo’s 2027 New Year’s Wishes",
+   "link": "https://news.mongabay.com/2027/01/eight-year-old-miss-little-environment-kenya-marren-akeyos-2027-new-years-wishes/",
+   "data": "2027-01-01T08:00:59+00:00",
+   "desc": "She is only eight years old, but Marren Akeyo has already addressed delegates at a United Nations climate conference, during the COP31 in Türkiye. Growing up in Kisumu, on the shores of Lake Victoria in western Kenya, she became interested in environmental protection after witnessing plastic pollution in the lake. Since then, she has been […]",
+   "img": ""
+  },
+  {
+   "id": "66d191d28d",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Snapshots of hope: 5 wildlife sightings that researchers celebrated in 2026",
+   "link": "https://news.mongabay.com/short-article/2027/01/snapshots-of-hope-5-wildlife-sightings-that-researchers-celebrated-in-2026/",
+   "data": "2027-01-01T07:50:59+00:00",
+   "desc": "Every year, Mongabay reports on wildlife sightings that have brought conservation hope: an animal spotted where it’s not been seen for decades, a bird documented in a country for the first time, or the successful photograph of a species only recorded a handful of times in the past. Below are five rare wildlife sightings Mongabay […]",
+   "img": ""
+  },
   {
    "id": "d1ccc45120",
    "feed": "mongabay",
@@ -642,30 +666,6 @@
    "link": "https://news.mongabay.com/2026/12/off-canadas-pacific-coast-scientists-and-indigenous-nations-uncover-the-secrets-of-the-deep/",
    "data": "2026-12-30T06:10:31+00:00",
    "desc": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and deep-sea nurseries holding millions of skate eggs. VICTORIA, Canada — You never know what you’ll find when you drop a remotely operated vehicle a couple […]",
-   "img": ""
-  },
-  {
-   "id": "fd8844233a",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Funai warned Brazil authorities of risk over a year before invasion of Ituna/Itatá Indigenous land",
-   "link": "https://news.mongabay.com/2026/12/funai-warned-brazil-authorities-of-risk-over-a-year-before-invasion-of-ituna-itata-indigenous-land/",
-   "data": "2026-12-30T06:00:07+00:00",
-   "desc": "Brazil’s Indigenous affairs agency (Funai) repeatedly warned federal authorities of the risk of reinvasion of the Ituna/Itatá Indigenous Territory in the Amazon more than a year before hundreds of people stormed the land in August 2026, according to official documents obtained by Mongabay through a Freedom of Information request. In correspondence dating to April 2025, […]",
-   "img": ""
-  },
-  {
-   "id": "6a56aff7a8",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Ocean conservation made progress in 2026 but 30 by 30 target remains off track, experts say",
-   "link": "https://news.mongabay.com/short-article/2026/12/ocean-conservation-made-progress-in-2026-but-30-by-30-target-remains-off-track-experts-say/",
-   "data": "2026-12-30T05:32:17+00:00",
-   "desc": "Just three years remain to meet the 30 by 30 global commitment to conserve 30% of the planet’s land and oceans by 2030. The world reached a significant milestone in 2026 for ocean conservation, but remains far off track to reach the critical biodiversity target. By the end of 2025, 9.9% of the world’s oceans […]",
    "img": ""
   },
   {
@@ -1638,54 +1638,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
    "data": "2026-12-21T13:00:53+00:00",
    "desc": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technologies.",
-   "img": ""
-  },
-  {
-   "id": "1a485c7564",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-   "data": "2026-12-21T12:31:27+00:00",
-   "desc": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
-   "img": ""
-  },
-  {
-   "id": "018a55fb9f",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
-   "data": "2026-12-21T10:18:40+00:00",
-   "desc": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
-   "img": ""
-  },
-  {
-   "id": "92a15eaca0",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-   "data": "2026-12-21T08:45:11+00:00",
-   "desc": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
-   "img": ""
-  },
-  {
-   "id": "ff2ba6cd0a",
-   "feed": "explorersweb",
-   "fonte": "ExplorersWeb",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Top 10 Expeditions of 2026: #10 - New Route on Peru's Hardest Peak",
-   "link": "https://explorersweb.com/top-10-expeditions-of-2026-10-new-route-on-perus-hardest-peak/",
-   "data": "2026-12-21T08:00:57+00:00",
-   "desc": "A small team set a new route on Chacraraju West, a peak so notorious that one climber said it would take \"siege or suicide, or perhaps both,\" to summit it.",
    "img": ""
   },
   {
