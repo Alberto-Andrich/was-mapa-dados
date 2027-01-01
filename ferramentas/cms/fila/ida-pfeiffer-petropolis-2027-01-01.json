@@ -1,0 +1,65 @@
+{
+ "colecao": "6b0837c0a87db1ef502abe95",
+ "itens": [
+  {
+   "id": "6b2dca44ed5e0ac4f2398aad",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "ida-pfeiffer",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2027-01-01T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class='dw-p'>Em 1846 tomou um navio para o Brasil. No Rio de Janeiro a escravidão a incomodou, mas ela chegou a escrever que muitos camponeses da Europa viviam pior. Num caminho de mato, um ladrão atacou-a junto com um companheiro de caminho, e os dois se defenderam. Seguiu para o Chile, o Taiti, a China, Singapura e a Índia. Voltou por Bagdá, Mossul e pela Rússia, muitas vezes na caravana mais pobre.</p>",
+     "depois": "<p class='dw-p'>Em 1846 tomou um navio para o Brasil. No Rio de Janeiro a escravidão a incomodou, mas ela chegou a escrever que muitos camponeses da Europa viviam pior. Na serra de Petrópolis, um homem atacou-a com uma faca.</p><p class='dw-p'>Foi em setembro de 1846. Ida, com 48 anos, subia a pé com o conde Berchtold, colhendo plantas pela estrada da <a href='/destinations/serra-dos-orgaos-national-park' class='dw-link'>serra</a>. Num trecho deserto, um homem que os seguia avançou com uma faca comprida e um laço. Os dois só tinham guarda-sóis. O dela quebrou, e ela se defendeu com um canivete: feriu a mão dele e saiu com dois ferimentos no braço. O barulho de cavalos acabou com a luta.</p><p class='dw-p'>O homem era escravizado. Quando o pegaram, bateram tanto nele que Ida temeu pela sua vida, e ela deixou isso escrito. Soube depois que o senhor o tinha castigado, e supôs que ele quis se vingar. Só temos o relato dela. O nome dele não aparece, nem o que lhe aconteceu depois. O Brasil só aboliu a escravidão em 1888.</p><p class='dw-p'>Seguiu para o Chile, o Taiti, a China, Singapura e a Índia. Voltou por Bagdá, Mossul e pela Rússia, muitas vezes na caravana mais pobre.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2dca44ed5e0ac4f2398aad",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "ida-pfeiffer",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2027-01-01T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class='dw-p'>En 1846 tomó un barco a Brasil. En Río de Janeiro la esclavitud la incomodó, pero llegó a escribir que muchos campesinos de Europa vivían peor. En un camino de monte, un ladrón la atacó a ella y a su acompañante, y se defendieron. Siguió a Chile, Tahití, China, Singapur y la India. Volvió por Bagdad, Mosul y Rusia, muchas veces en la caravana más pobre.</p>",
+     "depois": "<p class='dw-p'>En 1846 tomó un barco a Brasil. En Río de Janeiro la esclavitud la incomodó, pero llegó a escribir que muchos campesinos de Europa vivían peor. En la sierra de Petrópolis, un hombre la atacó con un cuchillo.</p><p class='dw-p'>Fue en septiembre de 1846. Ida, con 48 años, subía a pie con el conde Berchtold, recogiendo plantas por el camino de la <a href='/es/destinations/serra-dos-orgaos-national-park' class='dw-link'>sierra</a>. En un tramo desierto, un hombre que los seguía se les echó encima con un cuchillo largo y un lazo. Los dos solo llevaban sombrillas. La de ella se rompió, y se defendió con una navaja: le hirió la mano a él y salió con dos heridas en el brazo. El ruido de unos caballos puso fin a la pelea.</p><p class='dw-p'>El hombre era esclavizado. Cuando lo atraparon, lo golpearon tanto que Ida temió por su vida, y lo dejó escrito. Supo después que su amo lo había castigado, y supuso que quiso vengarse. Solo tenemos el relato de ella. El nombre de él no aparece, ni lo que le pasó después. Brasil no abolió la esclavitud hasta 1888.</p><p class='dw-p'>Siguió a Chile, Tahití, China, Singapur y la India. Volvió por Bagdad, Mosul y Rusia, muchas veces en la caravana más pobre.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2dca44ed5e0ac4f2398aad",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "ida-pfeiffer",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2027-01-01T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class='dw-p'>En 1846, elle prit un navire pour le Brésil. À Rio de Janeiro, l’esclavage la troubla, mais elle alla jusqu’à écrire que bien des paysans d’Europe vivaient plus mal. Sur un chemin de forêt, un voleur l’attaqua avec son compagnon de route, et ils se défendirent. Elle continua vers le Chili, Tahiti, la Chine, Singapour et l’Inde. Elle revint par Bagdad, Mossoul et la Russie, souvent dans la caravane la plus pauvre.</p>",
+     "depois": "<p class='dw-p'>En 1846, elle prit un navire pour le Brésil. À Rio de Janeiro, l’esclavage la troubla, mais elle alla jusqu’à écrire que bien des paysans d’Europe vivaient plus mal. Dans la montagne de Petrópolis, un homme l’attaqua au couteau.</p><p class='dw-p'>C’était en septembre 1846. Ida, 48 ans, montait à pied avec le comte Berchtold, en récoltant des plantes sur la route de la <a href='/fr/destinations/serra-dos-orgaos-national-park' class='dw-link'>montagne</a>. Dans un passage désert, un homme qui les suivait se jeta sur eux avec un long couteau et un lasso. Les deux n’avaient que leurs ombrelles. La sienne se brisa, et elle se défendit avec un canif : elle le blessa à la main et s’en tira avec deux blessures au bras. Un bruit de chevaux mit fin à la lutte.</p><p class='dw-p'>L’homme était esclave. Quand on le prit, on le battit si fort qu’Ida craignit pour sa vie, et elle l’a écrit. Elle apprit plus tard que son maître l’avait puni, et supposa qu’il avait voulu se venger. Nous n’avons que son récit à elle. Le nom de cet homme n’y figure pas, ni ce qu’il devint. Le Brésil n’abolit l’esclavage qu’en 1888.</p><p class='dw-p'>Elle continua vers le Chili, Tahiti, la Chine, Singapour et l’Inde. Elle revint par Bagdad, Mossoul et la Russie, souvent dans la caravane la plus pauvre.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2dca44ed5e0ac4f2398aad",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "ida-pfeiffer",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2027-01-01T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class='dw-p'>In 1846 she took a ship to Brazil. In Rio de Janeiro slavery troubled her, yet she went so far as to write that many European peasants lived worse. On a forest path a robber attacked her and a companion, and they fought back. She went on to Chile, Tahiti, China, Singapore and India. She returned by Baghdad, Mosul and Russia, often with the poorest caravan.</p>",
+     "depois": "<p class='dw-p'>In 1846 she took a ship to Brazil. In Rio de Janeiro slavery troubled her, yet she went so far as to write that many European peasants lived worse. In the hills below Petrópolis, a man attacked her with a knife.</p><p class='dw-p'>It was September 1846. Ida, aged 48, was walking up with Count Berchtold, collecting plants along the road through the <a href='/en/destinations/serra-dos-orgaos-national-park' class='dw-link'>mountains</a>. On a deserted stretch, a man who had been following them came at them with a long knife and a lasso. The two had only their parasols. Hers broke, and she defended herself with a penknife: she wounded his hand and came away with two wounds in her arm. The sound of horses ended the fight.</p><p class='dw-p'>The man was enslaved. When he was caught, he was beaten so badly that Ida feared for his life, and she put that in writing. She later learned that his master had punished him, and supposed that he wanted revenge. We have only her account. His name does not appear, nor what became of him. Brazil abolished slavery only in 1888.</p><p class='dw-p'>She went on to Chile, Tahiti, China, Singapore and India. She returned by Baghdad, Mosul and Russia, often with the poorest caravan.</p>"
+    }
+   ]
+  }
+ ]
+}

@@ -1163,3 +1163,5 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 1/1, 1h46: painel de visitas: total no topo de cada barra.
 - 1/1, 1h50 (REGRA): dúvida que vem de fonte lida só em resumo ou trecho: voltar e fazer a leitura completa; só levar a ele a dúvida que continuar.
 - 1/1, 1h52: Slocum: a prisão de 1906 ENTRA, de forma suavizada. Flannan: procurar outra foto, com direitos claros.
+- 1/1, 2h39: SIM: o episódio de Petrópolis (1846) vai para o perfil de Ida Pfeiffer, em tom sério; sai da série Perrengues.
+- 1/1, 2h41: perguntou quais grandes reportagens estão na lista; lista de 15 enviada às 2h46.
