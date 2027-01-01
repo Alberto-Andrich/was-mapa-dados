@@ -1,10 +1,10 @@
 {
- "at": "2027-01-01T06:06:14Z",
+ "at": "2027-01-01T06:09:49Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2027-01-01": 75,
+  "2027-01-01": 86,
   "2026-12-31": 17,
   "2026-12-30": 0,
   "2026-12-29": 32,
@@ -20,6 +20,94 @@
   "2026-12-19": 86
  },
  "itens": [
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "O homem que esqueceu a pá do lado de fora",
+   "link": "https://was-mirror.webflow.io/mishaps/courtauld-spade-left-outside",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "O poeta que procurava o caminho mais fácil",
+   "link": "https://was-mirror.webflow.io/mishaps/petrarch-ventoux-easy-way",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "A caixa que fazia barulho à noite",
+   "link": "https://was-mirror.webflow.io/mishaps/merian-box-of-lanterns",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "Um cochilo a cada vinte passos",
+   "link": "https://was-mirror.webflow.io/mishaps/angeville-nap-every-twenty-steps",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "As formigas que levaram a farinha",
+   "link": "https://was-mirror.webflow.io/mishaps/bates-ants-stole-the-flour",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "Jogaram tudo fora, até o cesto",
+   "link": "https://was-mirror.webflow.io/mishaps/pampero-hanging-from-the-net",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "Os espiões que moravam no parque",
+   "link": "https://was-mirror.webflow.io/mishaps/shirase-spies-in-the-garden",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "Um pouso ruim atrás do outro, até a Austrália",
+   "link": "https://was-mirror.webflow.io/mishaps/amy-johnson-wrong-field",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "Onze quilômetros para ver uma tigela de leite",
+   "link": "https://was-mirror.webflow.io/mishaps/trieste-bang-and-bowl-of-milk",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "O sanduíche que foi parar no Congresso",
+   "link": "https://was-mirror.webflow.io/mishaps/gemini-3-smuggled-sandwich",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Perrengues",
+   "titulo": "A coisa branca que saiu da bola de fogo",
+   "link": "https://was-mirror.webflow.io/mishaps/yi-so-yeon-steppe-landing",
+   "publicado": false
+  },
   {
    "t": "2027-01-01T12:00-03:00",
    "hora": false,
@@ -250,94 +338,6 @@
    "secao": "Biblioteca",
    "titulo": "Hidden Figures",
    "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/hidden-figures",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Biblioteca",
-   "titulo": "Voyage d’une Parisienne à Lhassa",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/voyage-dune-parisienne-a-lhassa",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Biblioteca",
-   "titulo": "The Coldest March",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/the-coldest-march",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Biblioteca",
-   "titulo": "Les Conquérants de l’inutile",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/les-conquerants-de-linutile",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Biblioteca",
-   "titulo": "The Right Stuff",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/the-right-stuff",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Ida Pfeiffer, o ataque em Petrópolis",
-   "link": "https://was-mirror.webflow.io/explorers/ida-pfeiffer",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "O balão que não queria descer",
-   "link": "https://was-mirror.webflow.io/mishaps/piccard-kipfer-stratosphere",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "O dia que sumiu do calendário",
-   "link": "https://was-mirror.webflow.io/mishaps/victoria-lost-day",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "O balão que ameaçou as cortinas do rei",
-   "link": "https://was-mirror.webflow.io/mishaps/gusmao-balloon-curtains",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "O Boeing que virou planador",
-   "link": "https://was-mirror.webflow.io/mishaps/gimli-glider",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "Onze anos atrás de Vênus, e veio uma nuvem",
-   "link": "https://was-mirror.webflow.io/mishaps/le-gentil-venus-cloud",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Perrengues",
-   "titulo": "Ela viu a praia subir, e ele duvidou",
-   "link": "https://was-mirror.webflow.io/mishaps/maria-graham-raised-beach",
    "publicado": false
   }
  ]
