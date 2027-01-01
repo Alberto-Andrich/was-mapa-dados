@@ -1166,3 +1166,5 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 1/1, 2h39: SIM: o episódio de Petrópolis (1846) vai para o perfil de Ida Pfeiffer, em tom sério; sai da série Perrengues.
 - 1/1, 2h41: perguntou quais grandes reportagens estão na lista; lista de 15 enviada às 2h46.
 - 1/1, 2h46: SIM: 'Conservar não é preservar' e 'Everest sem oxigênio' entram na fila depois dos exploradores; não dependem dele para começar.
+- FEITO (1/1, 3h40): Perrengues em 100, Biblioteca em 520, Mistérios em 50, dez exploradores novos (393 no CMS), visita confirmada no painel, menu 3.95. Aberturas de 13 páginas refeitas em 16:9: a cabeça aparecia cortada no computador.
+- PENDENTE: ícones dos guias de parques (perguntar); busto de Saint-Hilaire no lugar da gravura (perguntado às 3h17); leitura integral de Meryon, Burckhardt e Spix.
