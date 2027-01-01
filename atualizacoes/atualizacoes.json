@@ -1,10 +1,10 @@
 {
- "at": "2027-01-01T13:23:17Z",
+ "at": "2027-01-01T14:36:47Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2027-01-01": 231,
+  "2027-01-01": 241,
   "2026-12-31": 17,
   "2026-12-30": 0,
   "2026-12-29": 32,
@@ -20,6 +20,86 @@
   "2026-12-19": 86
  },
  "itens": [
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Jaú",
+   "link": "https://was-mirror.webflow.io/destinations/jau-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Ilha Grande",
+   "link": "https://was-mirror.webflow.io/destinations/ilha-grande-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Saint-Hilaire/Lange",
+   "link": "https://was-mirror.webflow.io/destinations/saint-hilaire-lange-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Pau Brasil",
+   "link": "https://was-mirror.webflow.io/destinations/pau-brasil-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Serra das Confusões",
+   "link": "https://was-mirror.webflow.io/destinations/serra-das-confusoes-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "White Sands",
+   "link": "https://was-mirror.webflow.io/destinations/white-sands-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Petrified Forest",
+   "link": "https://was-mirror.webflow.io/destinations/petrified-forest-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Great Sand Dunes",
+   "link": "https://was-mirror.webflow.io/destinations/great-sand-dunes-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Lassen Volcanic",
+   "link": "https://was-mirror.webflow.io/destinations/lassen-volcanic-national-park",
+   "publicado": false
+  },
+  {
+   "t": "2027-01-01T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Big Bend",
+   "link": "https://was-mirror.webflow.io/destinations/big-bend-national-park",
+   "publicado": false
+  },
   {
    "t": "2027-01-01T12:00-03:00",
    "hora": false,
@@ -258,86 +338,6 @@
    "secao": "Grandes exploradores",
    "titulo": "Victor Hess",
    "link": "https://was-mirror.webflow.io/explorers/victor-hess",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Orundellico",
-   "link": "https://was-mirror.webflow.io/explorers/orundellico",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Yuranigh",
-   "link": "https://was-mirror.webflow.io/explorers/yuranigh",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Patyegarang",
-   "link": "https://was-mirror.webflow.io/explorers/patyegarang",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Tommy Windich",
-   "link": "https://was-mirror.webflow.io/explorers/tommy-windich",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Cristina Calderón",
-   "link": "https://was-mirror.webflow.io/explorers/cristina-calderon",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Anésia Pinheiro Machado",
-   "link": "https://was-mirror.webflow.io/explorers/anesia-pinheiro-machado",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Serra da Bocaina",
-   "link": "https://was-mirror.webflow.io/destinations/serra-da-bocaina-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Restinga de Jurubatiba",
-   "link": "https://was-mirror.webflow.io/destinations/restinga-de-jurubatiba-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Ubajara",
-   "link": "https://was-mirror.webflow.io/destinations/ubajara-national-park",
-   "publicado": false
-  },
-  {
-   "t": "2027-01-01T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Parque Nacional de Brasília",
-   "link": "https://was-mirror.webflow.io/destinations/brasilia-national-park",
    "publicado": false
   }
  ]
