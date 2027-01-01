@@ -391,6 +391,38 @@
    "fr": "Le Livre de Roger et la Tabula Rogeriana (1154)"
   }
  },
+ "al-masudi": {
+  "nasc_ano": {
+   "pt": "c. 896",
+   "en": "c. 896",
+   "es": "c. 896",
+   "fr": "v. 896"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 956,
+   "aprox": false,
+   "lugar": {
+    "pt": "Fustat",
+    "en": "Fustat",
+    "es": "Fustat",
+    "fr": "Fustat"
+   },
+   "pais": {
+    "pt": "Egito",
+    "en": "Egypt",
+    "es": "Egipto",
+    "fr": "Égypte"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Escreveu “Os prados de ouro”, sobre o mundo que conhecia",
+   "en": "Wrote “The Meadows of Gold”, about the world he knew",
+   "es": "Escribió “Las praderas de oro”, sobre el mundo que conocía",
+   "fr": "Écrivit « Les Prairies d’or », sur le monde qu’il connaissait"
+  }
+ },
  "alain-bombard": {
   "nasc_ano": 1924,
   "nasc_aprox": false,
@@ -1126,6 +1158,33 @@
    "fr": "La Nanda Devi en 1934, l’Annapurna en 1950 et la voie sud de l’Everest en 1951"
   }
  },
+ "ann-davison": {
+  "nasc_ano": 1913,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1992,
+   "aprox": false,
+   "lugar": {
+    "pt": "Flórida",
+    "en": "Florida",
+    "es": "Florida",
+    "fr": "Floride"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Primeira mulher a cruzar o Atlântico sozinha a vela, em 1952 e 1953",
+   "en": "First woman to sail alone across the Atlantic, in 1952 and 1953",
+   "es": "Primera mujer en cruzar el Atlántico sola a vela, en 1952 y 1953",
+   "fr": "Première femme à traverser l’Atlantique seule à la voile, en 1952 et 1953"
+  }
+ },
  "anna-curtenius-roosevelt": {
   "nasc_ano": 1946,
   "nasc_aprox": false,
@@ -1239,6 +1298,33 @@
    "en": "Flew the airmail over the Sahara and Patagonia and told of those journeys in his books",
    "es": "Llevó el correo aéreo por el Sahara y la Patagonia y contó esos viajes en sus libros",
    "fr": "Transporta le courrier aérien au-dessus du Sahara et de la Patagonie et raconta ces voyages dans ses livres"
+  }
+ },
+ "antonio-de-andrade": {
+  "nasc_ano": 1580,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1634,
+   "aprox": false,
+   "lugar": {
+    "pt": "Goa",
+    "en": "Goa",
+    "es": "Goa",
+    "fr": "Goa"
+   },
+   "pais": {
+    "pt": "Índia",
+    "en": "India",
+    "es": "India",
+    "fr": "Inde"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Cruzou o Himalaia e entrou no Tibete, em 1624",
+   "en": "Crossed the Himalaya into Tibet, in 1624",
+   "es": "Cruzó el Himalaya y entró en el Tíbet, en 1624",
+   "fr": "Franchit l’Himalaya et entra au Tibet, en 1624"
   }
  },
  "antonio-pigafetta": {
@@ -1511,6 +1597,33 @@
    "fr": "Quatre expéditions dans les déserts d’Asie centrale et les manuscrits de Dunhuang"
   }
  },
+ "babu-chiri-sherpa": {
+  "nasc_ano": 1965,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2001,
+   "aprox": false,
+   "lugar": {
+    "pt": "Everest",
+    "en": "Everest",
+    "es": "Everest",
+    "fr": "Everest"
+   },
+   "pais": {
+    "pt": "Nepal",
+    "en": "Nepal",
+    "es": "Nepal",
+    "fr": "Népal"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Passou 21 horas no cume do Everest sem oxigênio de garrafa, em 1999",
+   "en": "Spent 21 hours on the summit of Everest without bottled oxygen, in 1999",
+   "es": "Pasó 21 horas en la cima del Everest sin oxígeno embotellado, en 1999",
+   "fr": "Passa 21 heures au sommet de l’Everest sans oxygène en bouteille, en 1999"
+  }
+ },
  "barao-de-langsdorff": {
   "nasc_ano": 1774,
   "nasc_aprox": false,
@@ -1666,6 +1779,60 @@
    "en": "Helped to create the canoe Hōkūleʻa and sailed in her from Maui to Tahiti, in 1976",
    "es": "Ayudó a crear la canoa Hōkūleʻa y fue en ella de Maui a Tahití, en 1976",
    "fr": "Aida à créer la pirogue Hōkūleʻa et alla à son bord de Maui à Tahiti, en 1976"
+  }
+ },
+ "bento-de-gois": {
+  "nasc_ano": 1562,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1607,
+   "aprox": false,
+   "lugar": {
+    "pt": "Suzhou (Jiuquan)",
+    "en": "Suzhou (Jiuquan)",
+    "es": "Suzhou (Jiuquan)",
+    "fr": "Suzhou (Jiuquan)"
+   },
+   "pais": {
+    "pt": "China",
+    "en": "China",
+    "es": "China",
+    "fr": "Chine"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Foi da Índia à China por terra e confirmou que Cataio e China eram o mesmo país",
+   "en": "Went overland from India to China and confirmed that Cathay and China were the same country",
+   "es": "Fue de la India a China por tierra y confirmó que Catay y China eran el mismo país",
+   "fr": "Alla de l’Inde à la Chine par terre et confirma que le Cathay et la Chine étaient le même pays"
+  }
+ },
+ "berta-ribeiro": {
+  "nasc_ano": 1924,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1997,
+   "aprox": false,
+   "lugar": {
+    "pt": "Rio de Janeiro",
+    "en": "Rio de Janeiro",
+    "es": "Río de Janeiro",
+    "fr": "Rio de Janeiro"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Estudou os cestos do Xingu e do rio Negro e escreveu o Dicionário do artesanato indígena",
+   "en": "Studied the baskets of the Xingu and the Rio Negro and wrote a dictionary of Indigenous crafts",
+   "es": "Estudió los cestos del Xingú y del río Negro y escribió un diccionario de la artesanía indígena",
+   "fr": "Étudia les vanneries du Xingu et du rio Negro et écrivit un dictionnaire de l’artisanat autochtone"
   }
  },
  "bertha-lutz": {
@@ -1995,6 +2162,33 @@
    "fr": "Diriger le premier hivernage à terre en Antarctique, en 1899"
   }
  },
+ "cecilia-payne": {
+  "nasc_ano": 1900,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1979,
+   "aprox": false,
+   "lugar": {
+    "pt": "Cambridge, Massachusetts",
+    "en": "Cambridge, Massachusetts",
+    "es": "Cambridge, Massachusetts",
+    "fr": "Cambridge, Massachusetts"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Mostrou, em 1925, que as estrelas são sobretudo hidrogênio e hélio",
+   "en": "Showed, in 1925, that stars are mostly hydrogen and helium",
+   "es": "Mostró, en 1925, que las estrellas son sobre todo hidrógeno y helio",
+   "fr": "Montra, en 1925, que les étoiles sont surtout faites d’hydrogène et d’hélium"
+  }
+ },
  "charles-darwin": {
   "nasc_ano": 1809,
   "nasc_aprox": false,
@@ -2314,6 +2508,33 @@
    "en": "Restored the dry forest of Guanacaste, Costa Rica, with Winnie Hallwachs",
    "es": "Restauró con Winnie Hallwachs el bosque seco de Guanacaste, en Costa Rica",
    "fr": "Restaura avec Winnie Hallwachs la forêt sèche du Guanacaste, au Costa Rica"
+  }
+ },
+ "darcy-ribeiro": {
+  "nasc_ano": 1922,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1997,
+   "aprox": false,
+   "lugar": {
+    "pt": "Brasília",
+    "en": "Brasília",
+    "es": "Brasília",
+    "fr": "Brasília"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Viveu entre os Kadiwéu e os Ka’apor e deixou diários, fotos e filme",
+   "en": "Lived among the Kadiwéu and the Ka’apor and left diaries, photos and film",
+   "es": "Vivió entre los kadiwéu y los ka’apor y dejó diarios, fotos y película",
+   "fr": "Vécut chez les Kadiwéu et les Ka’apor et laissa journaux, photos et film"
   }
  },
  "david-livingstone": {
@@ -2770,6 +2991,33 @@
    "fr": "Le voyage d’hiver au cap Crozier, en 1911, et l’arrivée au pôle Sud, en 1912"
   }
  },
+ "egeria": {
+  "nasc_ano": {
+   "pt": "século 4",
+   "en": "4th century",
+   "es": "siglo 4",
+   "fr": "4e siècle"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "desconhecida",
+    "en": "unknown",
+    "es": "desconocida",
+    "fr": "inconnue"
+   },
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Viajou anos pelo Oriente, por volta de 381 a 384, e escreveu o que viu",
+   "en": "Travelled the East for years, about 381 to 384, and wrote down what she saw",
+   "es": "Viajó años por Oriente, hacia 381 a 384, y escribió lo que vio",
+   "fr": "Voyagea des années en Orient, vers 381 à 384, et écrivit ce qu’elle vit"
+  }
+ },
  "ejnar-mikkelsen": {
   "nasc_ano": 1880,
   "nasc_aprox": false,
@@ -3038,6 +3286,65 @@
    "en": "Opened the Nanda Devi Sanctuary in 1934 and found the Everest route through Nepal in 1951",
    "es": "Abrió el Santuario del Nanda Devi en 1934 y encontró la ruta del Everest por Nepal en 1951",
    "fr": "Il ouvrit le sanctuaire de la Nanda Devi en 1934 et trouva la voie de l’Everest par le Népal en 1951"
+  }
+ },
+ "erik-the-red": {
+  "nasc_ano": {
+   "pt": "c. 950",
+   "en": "c. 950",
+   "es": "c. 950",
+   "fr": "v. 950"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "depois de 1000",
+    "en": "after 1000",
+    "es": "después de 1000",
+    "fr": "après 1000"
+   },
+   "aprox": false,
+   "lugar": {
+    "pt": "Groenlândia",
+    "en": "Greenland",
+    "es": "Groenlandia",
+    "fr": "Groenland"
+   },
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Chefiou a primeira colônia nórdica duradoura na Groenlândia",
+   "en": "Led the first lasting Norse colony in Greenland",
+   "es": "Dirigió la primera colonia nórdica duradera en Groenlandia",
+   "fr": "Dirigea la première colonie nordique durable du Groenland"
+  }
+ },
+ "ermanno-stradelli": {
+  "nasc_ano": 1852,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1926,
+   "aprox": false,
+   "lugar": {
+    "pt": "Manaus",
+    "en": "Manaus",
+    "es": "Manaos",
+    "fr": "Manaus"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Viajou pelos rios da Amazônia e escreveu um vocabulário do nheengatu",
+   "en": "Travelled the rivers of the Amazon and wrote a Nheengatu vocabulary",
+   "es": "Viajó por los ríos de la Amazonia y escribió un vocabulario del nheengatu",
+   "fr": "Parcourut les fleuves d’Amazonie et écrivit un vocabulaire du nheengatu"
   }
  },
  "ernest-shackleton": {
@@ -4254,6 +4561,33 @@
    "fr": "Dessina les plantes du sud de l’Inde pour Robert Wight, de 1845 environ à 1853"
   }
  },
+ "graziela-maciel-barroso": {
+  "nasc_ano": 1912,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2003,
+   "aprox": false,
+   "lugar": {
+    "pt": "Rio de Janeiro",
+    "en": "Rio de Janeiro",
+    "es": "Río de Janeiro",
+    "fr": "Rio de Janeiro"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Descreveu 11 gêneros e 132 espécies de plantas",
+   "en": "Described 11 genera and 132 species of plants",
+   "es": "Describió 11 géneros y 132 especies de plantas",
+   "fr": "Décrivit 11 genres et 132 espèces de plantes"
+  }
+ },
  "gudrid-thorbjarnardottir": {
   "nasc_ano": {
    "pt": "c. 980",
@@ -4289,6 +4623,33 @@
    "en": "According to the sagas, lived in America and later went to Rome",
    "es": "Según las sagas, vivió en América y después fue a Roma",
    "fr": "Selon les sagas, vécut en Amérique puis alla à Rome"
+  }
+ },
+ "hanno-the-navigator": {
+  "nasc_ano": {
+   "pt": "desconhecida",
+   "en": "unknown",
+   "es": "desconocida",
+   "fr": "inconnue"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "desconhecida",
+    "en": "unknown",
+    "es": "desconocida",
+    "fr": "inconnue"
+   },
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Levou colonos de Cartago para além do estreito de Gibraltar",
+   "en": "Led colonists from Carthage beyond the Strait of Gibraltar",
+   "es": "Llevó colonos de Cartago más allá del estrecho de Gibraltar",
+   "fr": "Mena des colons de Carthage au-delà du détroit de Gibraltar"
   }
  },
  "hans-hendrik": {
@@ -4980,6 +5341,33 @@
    "fr": "La Route polaire avec Beto Pandiani, dans l’Arctique canadien, en 2022, sur un catamaran sans cabine ni moteur"
   }
  },
+ "inge-lehmann": {
+  "nasc_ano": 1888,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1993,
+   "aprox": false,
+   "lugar": {
+    "pt": "Copenhague",
+    "en": "Copenhagen",
+    "es": "Copenhague",
+    "fr": "Copenhague"
+   },
+   "pais": {
+    "pt": "Dinamarca",
+    "en": "Denmark",
+    "es": "Dinamarca",
+    "fr": "Danemark"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Propôs, em 1936, que a Terra tem um núcleo interno",
+   "en": "Proposed, in 1936, that the Earth has an inner core",
+   "es": "Propuso, en 1936, que la Tierra tiene un núcleo interno",
+   "fr": "Proposa, en 1936, que la Terre a un noyau interne"
+  }
+ },
  "ino-tadataka": {
   "nasc_ano": 1745,
   "nasc_aprox": false,
@@ -5483,6 +5871,28 @@
    "fr": "Atteindre 74°15′ S en 1823, le point le plus au sud atteint par un navire jusqu’en 1842"
   }
  },
+ "janaki-ammal": {
+  "nasc_ano": 1897,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1984,
+   "aprox": false,
+   "lugar": null,
+   "pais": {
+    "pt": "Índia",
+    "en": "India",
+    "es": "India",
+    "fr": "Inde"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Estudou os cromossomos das plantas e defendeu a floresta de Silent Valley",
+   "en": "Studied plant chromosomes and defended the Silent Valley forest",
+   "es": "Estudió los cromosomas de las plantas y defendió la selva de Silent Valley",
+   "fr": "Étudia les chromosomes des plantes et défendit la forêt de Silent Valley"
+  }
+ },
  "jane-franklin": {
   "nasc_ano": 1791,
   "nasc_aprox": false,
@@ -5532,6 +5942,33 @@
    "fr": "Vit à Gombe, en 1960, que les chimpanzés fabriquent et utilisent des outils"
   }
  },
+ "jean-batten": {
+  "nasc_ano": 1909,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1982,
+   "aprox": false,
+   "lugar": {
+    "pt": "Palma",
+    "en": "Palma",
+    "es": "Palma",
+    "fr": "Palma"
+   },
+   "pais": {
+    "pt": "Espanha",
+    "en": "Spain",
+    "es": "España",
+    "fr": "Espagne"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Primeira mulher a cruzar o Atlântico Sul pilotando sozinha, em 1935",
+   "en": "First woman to fly solo across the South Atlantic, in 1935",
+   "es": "Primera mujer en cruzar el Atlántico Sur pilotando sola, en 1935",
+   "fr": "Première femme à traverser l’Atlantique Sud seule aux commandes, en 1935"
+  }
+ },
  "jean-de-lery": {
   "nasc_ano": 1534,
   "nasc_aprox": false,
@@ -5557,6 +5994,33 @@
    "en": "Lived near the Tupinambá in 1557 and published his account in 1578",
    "es": "Vivió cerca de los tupinambás en 1557 y publicó el relato en 1578",
    "fr": "Vécut près des Tupinambá en 1557 et publia son récit en 1578"
+  }
+ },
+ "jean-francois-champollion": {
+  "nasc_ano": 1790,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1832,
+   "aprox": false,
+   "lugar": {
+    "pt": "Paris",
+    "en": "Paris",
+    "es": "París",
+    "fr": "Paris"
+   },
+   "pais": {
+    "pt": "França",
+    "en": "France",
+    "es": "Francia",
+    "fr": "France"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Apresentou a leitura dos hieróglifos, em 1822",
+   "en": "Presented the reading of the hieroglyphs, in 1822",
+   "es": "Presentó la lectura de los jeroglíficos, en 1822",
+   "fr": "Présenta la lecture des hiéroglyphes, en 1822"
   }
  },
  "jean-francois-de-la-perouse": {
@@ -5660,6 +6124,33 @@
    "en": "First woman known to sail around the world (1766–c. 1775)",
    "es": "Primera mujer conocida en dar la vuelta al mundo (1766–c. 1775)",
    "fr": "Première femme connue à faire le tour du monde (1766–v. 1775)"
+  }
+ },
+ "jeannette-piccard": {
+  "nasc_ano": 1895,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1981,
+   "aprox": false,
+   "lugar": {
+    "pt": "Minneapolis",
+    "en": "Minneapolis",
+    "es": "Mineápolis",
+    "fr": "Minneapolis"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Primeira mulher a chegar à estratosfera, de balão, em 1934",
+   "en": "First woman to reach the stratosphere, by balloon, in 1934",
+   "es": "Primera mujer en llegar a la estratosfera, en globo, en 1934",
+   "fr": "Première femme à atteindre la stratosphère, en ballon, en 1934"
   }
  },
  "jennifer-clack": {
@@ -6050,6 +6541,33 @@
    "en": "Opened and drew the meeting of John Ross’s expedition with the Inughuit, in 1818",
    "es": "Abrió y dibujó el encuentro de la expedición de John Ross con los inughuit, en 1818",
    "fr": "Ouvrit et dessina la rencontre de l’expédition de John Ross avec les Inughuit, en 1818"
+  }
+ },
+ "john-wesley-powell": {
+  "nasc_ano": 1834,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1902,
+   "aprox": false,
+   "lugar": {
+    "pt": "Haven",
+    "en": "Haven",
+    "es": "Haven",
+    "fr": "Haven"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Desceu o Colorado de barco pelo Grand Canyon, em 1869",
+   "en": "Ran the Colorado through the Grand Canyon by boat, in 1869",
+   "es": "Bajó el Colorado en barco por el Gran Cañón, en 1869",
+   "fr": "Descendit le Colorado en bateau par le Grand Canyon, en 1869"
   }
  },
  "jose-joaquim-freire": {
@@ -6469,6 +6987,33 @@
    "fr": "Commanda le Tegetthoff dans les glaces et imagina la première Année polaire internationale"
   }
  },
+ "katherine-johnson": {
+  "nasc_ano": 1918,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2020,
+   "aprox": false,
+   "lugar": {
+    "pt": "Newport News",
+    "en": "Newport News",
+    "es": "Newport News",
+    "fr": "Newport News"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Calculou trajetórias dos primeiros voos espaciais dos Estados Unidos",
+   "en": "Calculated trajectories for the first space flights of the United States",
+   "es": "Calculó trayectorias de los primeros vuelos espaciales de Estados Unidos",
+   "fr": "Calcula des trajectoires des premiers vols spatiaux des États-Unis"
+  }
+ },
  "kathryn-sullivan": {
   "nasc_ano": 1951,
   "nasc_aprox": false,
@@ -6579,6 +7124,28 @@
    "en": "Helped to show that Tibet’s Tsangpo and India’s Brahmaputra are the same river",
    "es": "Ayudó a demostrar que el Tsangpo, del Tíbet, y el Brahmaputra, de la India, son el mismo río",
    "fr": "Aida à montrer que le Tsangpo, au Tibet, et le Brahmapoutre, en Inde, sont un même fleuve"
+  }
+ },
+ "kishen-singh": {
+  "nasc_ano": {
+   "pt": "c. 1850",
+   "en": "c. 1850",
+   "es": "c. 1850",
+   "fr": "v. 1850"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1921,
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Mediu a passos o Tibete e a Ásia Central, de 1869 a 1882",
+   "en": "Measured Tibet and Central Asia in paces, from 1869 to 1882",
+   "es": "Midió a pasos el Tíbet y Asia Central, de 1869 a 1882",
+   "fr": "Mesura en pas le Tibet et l’Asie centrale, de 1869 à 1882"
   }
  },
  "knud-rasmussen": {
@@ -6723,6 +7290,33 @@
    "en": "Led the first all-women team from the United States in Antarctica, in 1969",
    "es": "Dirigió el primer equipo estadounidense solo de mujeres en la Antártida, en 1969",
    "fr": "Dirigea la première équipe américaine entièrement féminine en Antarctique, en 1969"
+  }
+ },
+ "lotfia-el-nadi": {
+  "nasc_ano": 1907,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2002,
+   "aprox": false,
+   "lugar": {
+    "pt": "Cairo",
+    "en": "Cairo",
+    "es": "El Cairo",
+    "fr": "Le Caire"
+   },
+   "pais": {
+    "pt": "Egito",
+    "en": "Egypt",
+    "es": "Egipto",
+    "fr": "Égypte"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Primeira egípcia com licença de piloto, em 1933",
+   "en": "First Egyptian woman with a pilot’s licence, in 1933",
+   "es": "Primera egipcia con licencia de piloto, en 1933",
+   "fr": "Première Égyptienne brevetée pilote, en 1933"
   }
  },
  "louis-agassiz": {
@@ -7127,6 +7721,33 @@
    "fr": "Interprète de la flotte de Zheng He, il décrivit les ports de l’océan Indien"
   }
  },
+ "mabel-purefoy-fitzgerald": {
+  "nasc_ano": 1872,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1973,
+   "aprox": false,
+   "lugar": {
+    "pt": "Oxford",
+    "en": "Oxford",
+    "es": "Oxford",
+    "fr": "Oxford"
+   },
+   "pais": {
+    "pt": "Reino Unido",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fr": "Royaume-Uni"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Mediu a respiração de quem vive na altitude, no Colorado, em 1911",
+   "en": "Measured the breathing of people who live at altitude, in Colorado, in 1911",
+   "es": "Midió la respiración de quienes viven en la altura, en Colorado, en 1911",
+   "fr": "Mesura la respiration des habitants de l’altitude, au Colorado, en 1911"
+  }
+ },
  "malinche": {
   "nasc_ano": 1500,
   "nasc_aprox": true,
@@ -7304,6 +7925,33 @@
    "en": "Wrote the journals of Brazil and Chile, published in 1824",
    "es": "Escribió los diarios de Brasil y de Chile, publicados en 1824",
    "fr": "Écrivit les journaux du Brésil et du Chili, publiés en 1824"
+  }
+ },
+ "maria-klenova": {
+  "nasc_ano": 1898,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1976,
+   "aprox": false,
+   "lugar": {
+    "pt": "Moscou",
+    "en": "Moscow",
+    "es": "Moscú",
+    "fr": "Moscou"
+   },
+   "pais": {
+    "pt": "Rússia",
+    "en": "Russia",
+    "es": "Rusia",
+    "fr": "Russie"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Mapeou o fundo do mar de Barents e pesquisou na Antártida",
+   "en": "Mapped the floor of the Barents Sea and did research in Antarctica",
+   "es": "Cartografió el fondo del mar de Barents e investigó en la Antártida",
+   "fr": "Cartographia le fond de la mer de Barents et fit des recherches en Antarctique"
   }
  },
  "maria-reiche": {
@@ -8907,6 +9555,33 @@
    "fr": "La mappemonde de 1513 et le Livre de la mer"
   }
  },
+ "poon-lim": {
+  "nasc_ano": 1918,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1991,
+   "aprox": false,
+   "lugar": {
+    "pt": "Nova York",
+    "en": "New York",
+    "es": "Nueva York",
+    "fr": "New York"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Sobreviveu 133 dias sozinho numa jangada no Atlântico, em 1942 e 1943",
+   "en": "Survived 133 days alone on a raft in the Atlantic, in 1942 and 1943",
+   "es": "Sobrevivió 133 días solo en una balsa en el Atlántico, en 1942 y 1943",
+   "fr": "Survécut 133 jours seul sur un radeau dans l’Atlantique, en 1942 et 1943"
+  }
+ },
  "prince-henry-the-navigator": {
   "nasc_ano": 1394,
   "nasc_aprox": false,
@@ -9503,6 +10178,33 @@
    "fr": "Tenta d’atteindre le pôle Nord en ballon, en 1897"
   }
  },
+ "saman-kunan": {
+  "nasc_ano": 1980,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2018,
+   "aprox": false,
+   "lugar": {
+    "pt": "Tham Luang",
+    "en": "Tham Luang",
+    "es": "Tham Luang",
+    "fr": "Tham Luang"
+   },
+   "pais": {
+    "pt": "Tailândia",
+    "en": "Thailand",
+    "es": "Tailandia",
+    "fr": "Thaïlande"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Voluntário no resgate dos meninos da caverna de Tham Luang, em 2018",
+   "en": "Volunteer in the rescue of the boys from Tham Luang cave, in 2018",
+   "es": "Voluntario en el rescate de los niños de la cueva de Tham Luang, en 2018",
+   "fr": "Bénévole au sauvetage des enfants de la grotte de Tham Luang, en 2018"
+  }
+ },
  "samuel-ajayi-crowther": {
   "nasc_ano": 1809,
   "nasc_aprox": true,
@@ -9663,6 +10365,33 @@
    "en": "Leading artist of the Impey Album, 326 natural history paintings made in Calcutta",
    "es": "Principal artista del álbum Impey, 326 pinturas de historia natural hechas en Calcuta",
    "fr": "Principal artiste de l’album Impey, 326 peintures d’histoire naturelle faites à Calcutta"
+  }
+ },
+ "sheck-exley": {
+  "nasc_ano": 1949,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1994,
+   "aprox": false,
+   "lugar": {
+    "pt": "Zacatón",
+    "en": "Zacatón",
+    "es": "Zacatón",
+    "fr": "Zacatón"
+   },
+   "pais": {
+    "pt": "México",
+    "en": "Mexico",
+    "es": "México",
+    "fr": "Mexique"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Explorou cavernas inundadas e escreveu o manual de segurança de 1979",
+   "en": "Explored flooded caves and wrote the safety manual of 1979",
+   "es": "Exploró cuevas inundadas y escribió el manual de seguridad de 1979",
+   "fr": "Explora des grottes noyées et écrivit le manuel de sécurité de 1979"
   }
  },
  "shoqan-walikhanov": {
@@ -10339,6 +11068,33 @@
    "en": "The three brothers fought for the creation of the Xingu Park, in 1961",
    "es": "Los tres hermanos lucharon por la creación del Parque del Xingú, en 1961",
    "fr": "Les trois frères luttèrent pour la création du parc du Xingu, en 1961"
+  }
+ },
+ "vital-brazil": {
+  "nasc_ano": 1865,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1950,
+   "aprox": false,
+   "lugar": {
+    "pt": "Rio de Janeiro",
+    "en": "Rio de Janeiro",
+    "es": "Río de Janeiro",
+    "fr": "Rio de Janeiro"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Provou que cada soro vale para um grupo de cobras",
+   "en": "Proved that each antivenom works for one group of snakes",
+   "es": "Probó que cada suero sirve para un grupo de serpientes",
+   "fr": "Prouva que chaque sérum vaut pour un groupe de serpents"
   }
  },
  "vitus-bering": {
