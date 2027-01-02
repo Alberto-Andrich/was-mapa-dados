@@ -1,13 +1,13 @@
 {
- "gerado": "2027-01-01T23:57+00:00",
+ "gerado": "2027-01-02T06:54+00:00",
  "status": {
-  "sd-sci": "ok 28 de 60",
-  "sd-env": "ok 22 de 60",
+  "sd-sci": "ok 27 de 60",
+  "sd-env": "ok 21 de 60",
   "conv": "ok 2 de 25",
   "mongabay": "ok 22 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 12 de 30",
+  "deeperblue": "ok 11 de 30",
   "divemag": "ok 10 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 9 de 10",
@@ -16,10 +16,22 @@
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 2 de 15",
   "explorersweb": "ok 20 de 63",
-  "gripped": "ok 10 de 10",
+  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "f2a2d7621d",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "APOD: 2027 January 2 – Galaxies in Space",
+   "link": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+   "data": "2027-01-02T05:05:00+00:00",
+   "desc": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Galaxies in […]",
+   "img": ""
+  },
   {
    "id": "cd9af7584c",
    "feed": "gripped",
@@ -534,18 +546,6 @@
    "link": "https://explorersweb.com/rakaposhi-climbers-about-to-begin-broad-peak-update/",
    "data": "2026-12-30T19:21:29+00:00",
    "desc": "A two-man team and a soloist are trudging through deep snow to Broad Peak, while a Pakistani-Swiss duo will soon set off for 7,788m Rakaposhi.",
-   "img": ""
-  },
-  {
-   "id": "8b187759e9",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-   "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
-   "data": "2026-12-30T19:07:59+00:00",
-   "desc": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® […]",
    "img": ""
   },
   {
@@ -1566,42 +1566,6 @@
    "link": "https://explorersweb.com/top-10-expeditions-of-2026-9-cross-canada-canoeists/",
    "data": "2026-12-22T08:05:06+00:00",
    "desc": "Will Vyse, Nolan Aziz, and Georges Kirijian weren't the first to paddle across Canada in one year, but their 8,100km route might be the most interesting.",
-   "img": ""
-  },
-  {
-   "id": "80e9cb19b0",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "Halcyon Launches New TriSense Gas Analyzer",
-   "link": "https://www.deeperblue.com/halcyon-launches-new-trisense-gas-analyzer/",
-   "data": "2026-12-22T06:00:00+00:00",
-   "desc": "Halcyon Dive Systems announced this week the launch of its new TriSense Analyzer, a handheld gas analyzer that measures oxygen, helium and carbon monoxide from a single gas sample.",
-   "img": ""
-  },
-  {
-   "id": "6c2d31b95e",
-   "feed": "nasa-apod",
-   "fonte": "NASA APOD",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Stars Dance and Sing with Gaia",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-   "data": "2026-12-22T05:05:00+00:00",
-   "desc": "Explanation: How do stars move across the sky? ESA’s Gaia mission tracked the sky positions of billions of celestial objects over its 11-year mission. Today’s video shows the motion of 8000 randomly selected stars from 2014 to 2020. Two things determine their dance across the sky: 1) proper motion is a star’s movement across the sky due to its true path through the Milky Way , and 2) parallax is the apparent “twirl” ",
-   "img": ""
-  },
-  {
-   "id": "089e725800",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "This bacteria-powered computer gets more powerful as it grows",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
-   "data": "2026-12-22T03:47:23+00:00",
-   "desc": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and molecular biology.",
    "img": ""
   },
   {
