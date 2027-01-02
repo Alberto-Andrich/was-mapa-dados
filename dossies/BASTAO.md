@@ -1,9 +1,11 @@
 # Bastão: qual conta publica agora
 Só UMA conta mexe no Webflow, em `v1/`, em `worker/` e publica. É a que está nesta linha:
 
-**COM O BASTÃO: Conta 1 (chat WAS Inicial 84). Por ordem do Alberto em 31/12/2026, 13h40, só ela grava no Webflow, dispara fila, envia v1/ e worker/ e publica.**
+**COM O BASTÃO: Conta 1 (chat WAS Inicial 85). Por ordem do Alberto em 31/12/2026, 13h40, só ela grava no Webflow, dispara fila, envia v1/ e worker/ e publica.**
 **A Conta 2 (WAS Inicial 83) PAROU DE PUBLICAR em 31/12/2026, 14h05: última publicação no oficial às 14h, contagem certa nas 4 línguas às 14h01, nada gravado sem publicar. Fica com tarefas auxiliares, entregues por prompt de retorno.**
 **A Conta 1 (WAS Inicial 84) ASSUMIU em 31/12/2026, 15h17, de Brasília: cópia nova clonada, retorno do 83 lido, nenhum "CMS gravar" rodando.**
+
+**O chat WAS Inicial 85 (Conta 1) ASSUMIU em 02/01/2027, 01h20, de Brasília: cópia nova clonada, pacotes 84 e 83 lidos.**
 
 **PASSAGEM: a Conta 1 segue com o bastão. O chat WAS Inicial 84 fechou na madrugada de 2/1/2027, com tudo enviado, nenhum "CMS gravar" rodando e nenhum assistente ativo. Quem assume é o chat WAS Inicial 85, que troca o nome na linha acima e anota a hora.**
 
