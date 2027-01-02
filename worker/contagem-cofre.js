@@ -1,6 +1,7 @@
 /* WAS · Cofre da contagem: um Durable Object com SQLite, dentro do próprio Worker. Guarda só somas por hora e a senha do painel embaralhada (PBKDF2).
    Não tem endereço na internet: só o Worker fala com ele. Guia: ferramentas/painel-visitas-2026-12-26/LEIA.md */
 import { FAIXAS } from './contagem.js';
+import { cofrePaginas } from './cofre-paginas.js'; // 1/1/2027: cópia única das páginas, num objeto separado desta mesma classe
 const GERACAO = 1; // esqueceu a senha? Somar 1 e subir: o painel volta a pedir para criar uma, só a quem tem o link secreto. Os números ficam.
 const BRT = 3, SESSAO = 30 * 86400000, JANELA = 900000, MAX_TENTA = 20, MAX_INSCRITO_MIN = 60, MAX_VISTO_MIN = 600, MAX_TEMPO_MIN = 600;
 const LIMITE = { pagina: 3000, origem: 300, robo: 60, pais: 260, cidade: 400, aparelho: 5, lingua: 5, total: 20, outro: 40, 'c-pagina': 3000, 'c-origem': 300, 'c-pais': 260, 'c-cidade': 400, 'c-aparelho': 5, 'c-lingua': 5, 't-pagina': 3000, 't-soma': 3000, 't-faixa': 40, 't-total': 5 }; // nomes diferentes por hora; o resto vira "outras"
@@ -61,6 +62,7 @@ export class ContagemWAS {
 
   async fetch(req) {
     const rota = new URL(req.url).pathname.slice(1), agora = Date.now(); let c = {};
+    if (rota.startsWith('pagina-')) return cofrePaginas(this, rota, req);
     try { c = await req.json(); } catch (e) {}
     if (rota === 'soma') return this.soma(c, agora);
     if (rota === 'inscrito') {

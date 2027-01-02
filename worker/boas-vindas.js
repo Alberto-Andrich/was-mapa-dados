@@ -16,6 +16,7 @@ export const ehBoasVindas = url => url.pathname === GANCHO || url.pathname === S
 const LINGUAS = ['PT', 'EN', 'ES', 'FR'], cod = new TextEncoder();
 const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
 async function hmac(chave, texto) { const k = await crypto.subtle.importKey('raw', cod.encode(chave), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']); return hex(await crypto.subtle.sign('HMAC', k, cod.encode(texto))); }
+const diaDe = iso => new Date(iso).toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' }); // AAAA-MM-DD no dia de Brasília: às 21h18 de 1/1 em Brasília já é 2/1 em UTC
 const igual = (a, b) => { if (a.length !== b.length) return false; let d = 0; for (let i = 0; i < a.length; i++) d |= a.charCodeAt(i) ^ b.charCodeAt(i); return d === 0; };
 const j = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
 const segredo = (env, k) => String(env[k] || '').trim();
@@ -141,7 +142,7 @@ export class BoasVindasWAS {
 
   // devolve a hora de tentar de novo, ou nada quando acabou
   async atende(x) {
-    const d = JSON.parse(x.dados), dia = d.quando.slice(0, 10), alvo = '/contacts/' + encodeURIComponent(d.email) + '?identifierType=email_id';
+    const d = JSON.parse(x.dados), dia = diaDe(d.quando), alvo = '/contacts/' + encodeURIComponent(d.email) + '?identifierType=email_id';
     const campos = { LINGUA: d.lingua, ORIGEM: 'Newsletter do site', DATA_AUTORIZACAO: dia, TEXTO_AUTORIZACAO: d.versao };
     let ja = null; try { ja = await this.brevo('GET', alvo); } catch (e) { if (e.status !== 404) throw e; }
     if (ja && ja.emailBlacklisted) { // cancelou, reclamou ou o endereço voltou: não entra em lista nem recebe. Só fica o pedido, para uma pessoa decidir

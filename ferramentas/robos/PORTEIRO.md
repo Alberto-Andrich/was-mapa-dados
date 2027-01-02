@@ -44,3 +44,19 @@ Durante cerca de 1 minuto a Cloudflare serve a página nova num ponto e ainda n�
 - Não guarda: busca, formulários, endereços com outros parâmetros, respostas diferentes de 200. Marcas de campanha (utm_, fbclid etc.) usam a mesma cópia.
 - Ensaio antes da abertura: com o cookie do link secreto, abrir uma página com `?ensaio-cache=1` e ver o cabeçalho `x-was-copia` (nova, guardada, socorro).
 - Teste: `node ferramentas/robos/copia_teste.mjs` (14). Desfazer: trocar `pagina(req, url, ctx)` por `fetch(req)` nas 2 linhas de `porteiro`.
+
+## Cópia única para o mundo inteiro (porteiro 41, 1/1/2027)
+- Antes, cada cidade da Cloudflare tinha a sua cópia e buscava tudo de novo no Webflow. Agora a ordem é: cópia da cidade, cópia do mundo (`worker/cofre-paginas.js`, objeto "paginas" da ligação CONTAS, separado da contagem), Webflow.
+- Gente: continua com 10 minutos (até 1 hora para quem chega primeiro depois disso, como antes). Google e Bing, 6 horas; outros robôs, 24 horas.
+- Navegador suspeito (regra do painel de visitas): até 6 horas. Rede apressada (40 páginas diferentes em 5 minutos do mesmo provedor na mesma cidade, ou 120 da mesma cidade): até 24 horas. Ninguém é bloqueado, e nenhum IP é usado nem guardado.
+- Mapa do site: guardado por até 1 hora; o corte das páginas escondidas é feito a cada entrega.
+- `x-was-copia: mundo` = veio da cópia única.
+- Testes: `node ferramentas/robos/copia_unica_teste.mjs` e `node ferramentas/robos/copia_teste.mjs`.
+- Desfazer: `LIGADA = false` no começo de `worker/cofre-paginas.js` e subir.
+
+## Arquivos do Webflow pelo nosso domínio (porteiro 41, 1/1/2027)
+- CSS, JS e imagens do menu e do rodapé saem por `/v1/wf/...` (`worker/arquivos-wf.js`): o Worker busca cada um uma vez em cdn.prod.website-files.com e guarda na cidade; CSS e JS, também na cópia do mundo. Endereço original: trocar `/v1/wf/` por `https://cdn.prod.website-files.com/` e `~` por `%2F`.
+- Publicação nova: o nome do arquivo muda e o novo entra sozinho. Falhou a busca: 302 para o original.
+- Não passam por aqui: fotos das páginas, fontes e imagens citadas dentro do CSS, e scripts que outro script carrega pelo endereço inteiro.
+- Testes: `MF=/tmp/mf node ferramentas/robos/arquivos_wf_teste.mjs`.
+- Desligar: `TROCA = false` em `worker/arquivos-wf.js` e subir.

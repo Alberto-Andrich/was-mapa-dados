@@ -505,11 +505,23 @@ const caminho = u => { try { return new URL(u).pathname; } catch (e) { return ''
 // o que não pode aparecer no mapa do site nem no RSS (worker/rss.js)
 export const escondida = p => !!semPerfis(p) || SEM_MAPA.test(p) || soNome(p) || !!semVelhos(p) || !!semFechadas(p) || VAZIA.test(p) || APOIO.test(p) || FORA.test(p) || EM_LEITURA.test(p) || GERAIS.test(p) || HIST_FORA.test(p) || ROT_FORA.test(p) || (GUIAS !== 'desligado' && guiaRetido(p));
 export const limpaSitemap = x => x.replace(/<url>[\s\S]*?<\/url>\s*/g, b => escondida(caminho((b.match(/<loc>\s*([^<\s]+)/) || [])[1])) ? '' : b);
-async function sitemap(req) {
-  let r; try { r = await fetch(req); } catch (e) {}
-  if (!r || r.status >= 500 || r.status === 429) return texto('503', 503, { 'cache-control': 'no-store', 'retry-after': '120' });
+// 1/1/2027 (porteiro 41): o mapa do site também fica guardado, por até 1 hora. Fica o texto como veio do Webflow; o corte das páginas escondidas é feito a cada entrega, então uma lista mudada aqui vale na hora.
+const MAPA = 'https://' + OFICIAL + '/sitemap.xml', MAPA_VALE = 3600000;
+async function sitemap(req, ctx, agora = Date.now(), cofre = globalThis.caches && caches.default, mundo = null) {
+  const entrega = x => new Response(limpaSitemap(x), { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
+  const poe = (x, hora) => cofre.put(new Request(MAPA), new Response(x, { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, s-maxage=' + SOCORRO, 'x-was-hora': String(hora) } }));
+  const tras = f => { const p = Promise.resolve().then(f).catch(() => {}); if (ctx && ctx.waitUntil) ctx.waitUntil(p); return p; };
+  let velha = null, r; if (!mundo) cofre = null; // cópia única desligada: tudo como no porteiro 40
+  if (cofre) try {
+    const c = await cofre.match(new Request(MAPA)); if (c) { velha = await c.text(); if (agora - Number(c.headers.get('x-was-hora')) < MAPA_VALE) return entrega(velha); }
+    const m = await mundo.le(MAPA, false, agora); if (m && m.resp) { const x = await m.resp.text(); if (agora - m.hora < MAPA_VALE) { tras(() => poe(x, m.hora)); return entrega(x); } velha = velha || x; }
+  } catch (e) {}
+  try { r = await fetch(cofre ? new Request(MAPA, { headers: { 'user-agent': req.headers.get('user-agent') || 'WAS', accept: 'application/xml,*/*', 'accept-encoding': 'br, gzip' }, redirect: 'manual' }) : req); } catch (e) {}
+  if (!r || r.status >= 500 || r.status === 429) return velha ? entrega(velha) : texto('503', 503, { 'cache-control': 'no-store', 'retry-after': '120' });
   if (r.status !== 200) return r;
-  return new Response(limpaSitemap(await r.text()), { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
+  const x = await r.text();
+  if (cofre && x.includes('<urlset')) { tras(() => poe(x, agora)); tras(() => mundo.guarda(MAPA, agora, new Response(x, { headers: { 'content-type': 'application/xml; charset=utf-8' } }))); }
+  return entrega(x);
 }
 // Cópia das páginas na borda da Cloudflare (23/12/2026, missão tráfego): o visitante recebe a cópia guardada e o Webflow só é consultado de novo a cada 10 minutos por página.
 // Se o Webflow cair, a última cópia boa (até 7 dias) continua no ar. Buscas, formulários e outros métodos passam direto. Resposta diz x-was-copia: nova | guardada | socorro | direto.
@@ -521,42 +533,63 @@ const noPrazo = f => { let t; return Promise.race([f, new Promise((_, nao) => { 
 const PROGRAMA = /bot\b|bot\/|crawl|spider|slurp|facebookexternalhit|facebookcatalog|meta-external|whatsapp|telegram|preview|embedly|lighthouse|Google-InspectionTool|GoogleOther|Google-CloudVertexBot|(?:ChatGPT|Claude|Perplexity)-User|anthropic-ai|cohere-ai|Bytespider|Diffbot|Omgili|curl\/|wget|python|aiohttp|httpx|scrapy|go-http|java\/|okhttp|axios|node-fetch|undici|libwww|headless|phantom|puppeteer|playwright|selenium|postman|uptime|pingdom|statuscake|gtmetrix|pagespeed|scanner|monitor/i;
 const RASTRO = /^(utm_\w+|fbclid|gclid|gbraid|wbraid|msclkid|igsh|igshid|mc_cid|mc_eid|_gl|ref_src|ensaio-cache)$/i; // marcas de campanha não criam cópia nova
 const marca = (r, como) => { const s = new Response(r.body, r); s.headers.set('x-was-copia', como); s.headers.delete('x-was-hora'); if (como !== 'direto') s.headers.set('cache-control', 'public, max-age=60'); return s; };
-export async function pagina(req, url, ctx, agora = Date.now(), cofre = globalThis.caches && caches.default) {
+// 1/1/2027 (porteiro 41): cópia única para o mundo inteiro (mundo = worker/cofre-paginas.js). Ordem: cópia da cidade, cópia do mundo, Webflow. Sem ela (mundo = null), tudo como no porteiro 40.
+// Gente: nada muda no prazo. Só recebe do mundo cópia com menos de 10 minutos. Duas exceções, sem bloquear ninguém: navegador suspeito (o mesmo do painel de visitas) aceita até 6 horas, e rede apressada (muitas páginas diferentes em 5 minutos), até 24.
+const DE_SUSPEITO = 21600, DE_APRESSADA = 86400;
+export async function pagina(req, url, ctx, agora = Date.now(), cofre = globalThis.caches && caches.default, mundo = null) {
   if (!cofre || req.method !== 'GET' || /^\/(?:(?:en|es|fr)\/)?search(?:\/|$)/.test(url.pathname) || /^\/(?:\.|v1\/)/.test(url.pathname)) return fetch(req);
   const limpa = new URL(url); limpa.hash = ''; [...limpa.searchParams.keys()].forEach(k => RASTRO.test(k) && limpa.searchParams.delete(k));
   if (limpa.search) return fetch(req); // outros parâmetros: não guarda, para ninguém encher o cofre
   let velha;
   try { velha = await cofre.match(new Request(limpa.href)); } catch (e) { return fetch(req); }
   const idade = velha ? agora - Number(velha.headers.get('x-was-hora')) : Infinity;
-  // 1/1/2027 (missão tráfego, com o sim do Alberto às 11h40): robô aceita cópia mais velha. Google e Bing, até 6 horas; os outros, até 24. Gente continua com 10 minutos. Desfazer: tirar as duas linhas abaixo.
-  const quem = req.headers.get('user-agent') || '';
-  if ((ROBO.test(quem) || PROGRAMA.test(quem)) && idade < (/googlebot|bingbot|google-inspection/i.test(quem) ? 21600 : 86400) * 1000) return marca(velha, 'guardada');
-  if (idade < VALE * 1000) return marca(velha, 'guardada');
+  // 1/1/2027 (missão tráfego, com o sim do Alberto às 11h40): robô aceita cópia mais velha. Google e Bing, até 6 horas; os outros, até 24. Gente continua com 10 minutos. Desfazer: tirar o trecho "robo ?" da conta de aceita, abaixo.
+  // o navegador de dentro do Telegram e os celulares Cubot são gente, não robô
+  const ua = (req.headers.get('user-agent') || '').replace(/Telegram-Android|\bCUBOT/gi, ''), robo = ROBO.test(ua) || PROGRAMA.test(ua), suspeito = !!mundo && !robo && rede(() => mundo.suspeito(req), false);
+  const aceita = (robo ? (/googlebot|bingbot|google-inspection/i.test(ua) ? 21600 : 86400) : suspeito ? DE_SUSPEITO : VALE) * 1000, conta = !robo && !suspeito;
+  if (idade < aceita) return marca(velha, 'guardada');
   if (idade < FOLGA * 1000 && ctx && ctx.waitUntil) {
     if (!(agora - REFAZENDO.get(limpa.href) < 30000)) { // um pedido por vez para cada página
       if (REFAZENDO.size > 500) REFAZENDO.clear();
-      REFAZENDO.set(limpa.href, agora); ctx.waitUntil(daOrigem(req, limpa, agora, cofre, null, ctx).catch(() => {}));
+      REFAZENDO.set(limpa.href, agora); ctx.waitUntil((async () => {
+        const m = mundo && await mundo.le(limpa.href, conta, agora);
+        if (m && m.resp && agora - m.hora < VALE * 1000) return guardaLocal(m.resp, limpa, m.hora, cofre); // outra cidade acabou de buscar
+        if (m && m.apressada) return; // rede apressada não faz o Webflow trabalhar; a próxima pessoa de outra rede renova
+        await daOrigem(req, limpa, agora, cofre, null, ctx, mundo);
+      })().catch(() => {}));
     }
     return marca(velha, 'refazendo');
   }
-  return daOrigem(req, limpa, agora, cofre, velha, ctx);
+  const m = mundo && await mundo.le(limpa.href, conta, agora).catch(() => null);
+  if (m) {
+    const ate = m.apressada ? Math.max(aceita, DE_APRESSADA * 1000) : aceita, dela = m.resp ? agora - m.hora : Infinity;
+    if (dela < idade) { // a do mundo é mais nova que a da cidade
+      if (dela < ate) { const p = guardaLocal(m.resp.clone(), limpa, m.hora, cofre); if (ctx && ctx.waitUntil) ctx.waitUntil(p); else await p; return marca(m.resp, 'mundo'); }
+      velha = m.resp; // velha demais para mostrar, mas serve de socorro se o Webflow cair
+    } else if (idade < ate) return marca(velha, 'guardada');
+  }
+  return daOrigem(req, limpa, agora, cofre, velha, ctx, mundo);
 }
-function guardaCopia(r, limpa, agora, cofre) { // só página boa em HTML; devolve null quando não é caso de guardar
-  if (r.status !== 200 || !/^text\/html/i.test(r.headers.get('content-type') || '')) return null;
-  const g = new Response(r.clone().body, r); ['set-cookie', 'vary', 'age', 'expires'].forEach(h => g.headers.delete(h));
-  g.headers.set('cache-control', 'public, s-maxage=' + SOCORRO); g.headers.set('x-was-hora', String(agora));
+function guardaLocal(r, limpa, hora, cofre) { // a cópia da cidade leva a hora em que a página saiu do Webflow, não a hora em que chegou aqui. Guardada aberta (sem content-encoding): a Cloudflare comprime de novo na entrega
+  const g = new Response(r.body, r); ['set-cookie', 'vary', 'age', 'expires', 'content-encoding', 'content-length'].forEach(h => g.headers.delete(h));
+  g.headers.set('cache-control', 'public, s-maxage=' + SOCORRO); g.headers.set('x-was-hora', String(hora));
   return Promise.resolve(cofre.put(new Request(limpa.href), g)).catch(() => {});
 }
-async function daOrigem(req, limpa, agora, cofre, velha, ctx) {
-  const vem = fetch(new Request(limpa.href, { headers: { 'user-agent': req.headers.get('user-agent') || 'WAS', accept: 'text/html,*/*' }, redirect: 'manual' }));
+function guardaCopia(r, limpa, agora, cofre, mundo) { // só página boa em HTML; devolve null quando não é caso de guardar
+  if (r.status !== 200 || !/^text\/html/i.test(r.headers.get('content-type') || '')) return null;
+  return Promise.all([guardaLocal(r.clone(), limpa, agora, cofre), mundo ? mundo.guarda(limpa.href, agora, r.clone()).catch(() => {}) : null]);
+}
+// pede comprimido às claras (a Cloudflare já faria): é o que conta na banda do Webflow
+async function daOrigem(req, limpa, agora, cofre, velha, ctx, mundo) {
+  const vem = fetch(new Request(limpa.href, { headers: { 'user-agent': req.headers.get('user-agent') || 'WAS', accept: 'text/html,*/*', 'accept-encoding': 'br, gzip' }, redirect: 'manual' }));
   let r;
   try { r = await noPrazo(vem); }
   catch (e) {
-    if (ctx && ctx.waitUntil) ctx.waitUntil(vem.then(x => guardaCopia(x, limpa, agora, cofre)).catch(() => {})); // chegou tarde: ninguém ficou esperando, mas a próxima tentativa já encontra a cópia
+    if (ctx && ctx.waitUntil) ctx.waitUntil(vem.then(x => guardaCopia(x, limpa, agora, cofre, mundo)).catch(() => {})); // chegou tarde: ninguém ficou esperando, mas a próxima tentativa já encontra a cópia
     if (velha) return marca(velha, 'socorro'); throw e;
   }
   if ((r.status >= 500 || r.status === 429) && velha) return marca(velha, 'socorro');
-  const poe = guardaCopia(r, limpa, agora, cofre); if (!poe) return r;
+  const poe = guardaCopia(r, limpa, agora, cofre, mundo); if (!poe) return r;
   if (ctx && ctx.waitUntil) ctx.waitUntil(poe); else await poe;
   return marca(r, 'nova');
 }
@@ -587,7 +620,7 @@ export function espera(req, url, segura = false, agora = Date.now()) {
 
 // rss: o módulo worker/rss.js, que o index.js entrega. Sem ele, tudo funciona como antes do RSS.
 // segura: a chave WAS_SEGURAR da Cloudflare (Settings > Variables and Secrets, tipo Secret, valor 1). Ligada, o portal NÃO abre na hora; se já abriu, dá lugar à página de espera. O link secreto continua mostrando o portal. Apagar a chave: abre.
-export async function porteiro(req, url, agora = Date.now(), ctx, rss, segura = false) {
+export async function porteiro(req, url, agora = Date.now(), ctx, rss, segura = false, mundo = null) {
   const p = url.pathname;
   if (p.startsWith('/.well-known/')) return fetch(req); // renovação do certificado do Webflow
   if (LIXO.test(p)) return texto('404', 404, { 'cache-control': 'public, max-age=86400' }); // varredura de robô: nem chega ao Webflow
@@ -598,10 +631,10 @@ export async function porteiro(req, url, agora = Date.now(), ctx, rss, segura = 
     if (p.startsWith('/porta/')) return vai('/', 302); // quem guardou o link secreto cai no portal, e a chave não segue para o Webflow
     if (p === '/robots.txt') return texto(ROBOTS, 200, { 'cache-control': 'public, max-age=3600' });
     if (COPIA.test(req.headers.get('user-agent') || '')) return texto('403', 403, { 'cache-control': 'no-store' });
-    if (p === '/sitemap.xml' && req.method === 'GET') return sitemap(req);
+    if (p === '/sitemap.xml' && req.method === 'GET') return sitemap(req, ctx, undefined, undefined, mundo);
     const feed = rss && rede(() => rss.responde(req, url, escondida), null); if (feed) return feed;
     const d = entrada(req, url, req.cf && req.cf.country) || semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semPerfis(p) || semFechadas(p) || semVelhos(p); if (d) return d;
-    let veio; try { veio = await pagina(req, url, ctx); } catch (e) {}
+    let veio; try { veio = await pagina(req, url, ctx, undefined, undefined, mundo); } catch (e) {}
     if (!veio || veio.status >= 500 || veio.status === 429) return espera(req, url, false, agora); // sem resposta boa e sem cópia guardada
     return soDele(marcaFicha(marcaGuia(completa(await maisCartoes(await semCartoes(await umH1(await semFotos(veio, url), url), url), url), url, false, rss), p), p), req, url);
   }

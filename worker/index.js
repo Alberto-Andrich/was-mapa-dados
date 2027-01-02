@@ -5,6 +5,8 @@ import PAINEL_HTML from './painel-html.js';
 export { ContagemWAS } from './contagem-cofre.js'; // não apagar esta linha: sem ela a Cloudflare recusa o envio
 import { boasVindas, ehBoasVindas } from './boas-vindas.js'; // 1/1/2027: boas-vindas da newsletter, ferramentas/boas-vindas-2027-01-01/LEIA.md
 export { BoasVindasWAS } from './boas-vindas.js'; // idem: não apagar
+import { copiaUnica } from './cofre-paginas.js'; // 1/1/2027: uma cópia das páginas para o mundo inteiro
+import { comArquivos, arquivoWf, ROTA_WF } from './arquivos-wf.js'; // 1/1/2027: CSS e JS do Webflow pelo nosso domínio
 import { altDestino } from './alts-destinos.js';
 import * as rss from './rss.js'; // 26/12/2026: RSS nas 4 línguas, ferramentas/rss-2026-12-26/LEIA.md
 import { POR_TEXTO } from './alts.js'; // 25/12/2026: alt em português no CMS -> língua da lista
@@ -255,9 +257,10 @@ export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
     if (ehBoasVindas(url)) return boasVindas(req, url, env);
+    if (ehOficial(url.hostname) && url.pathname.startsWith(ROTA_WF)) return arquivoWf(req, url, ctx, copiaUnica(env, req.cf));
     if (ehOficial(url.hostname) && !url.pathname.startsWith('/v1/')) {
       if (ehDoPainel(url)) return painel(req, url, env, { confere, html: PAINEL_HTML, entrada, ctx });
-      const r = await comCorpo(await porteiro(req, url, Date.now(), ctx, rss, String(env.WAS_SEGURAR || '').trim() === '1'), url, env);  // 27/12: corpo das reportagens do Worker no código da página
+      const r = comArquivos(await comCorpo(await porteiro(req, url, Date.now(), ctx, rss, String(env.WAS_SEGURAR || '').trim() === '1', copiaUnica(env, req.cf)), url, env));  // 27/12: corpo das reportagens do Worker no código da página
       contaVisita(req, url, r, env, ctx, ABERTURA); // não espera nem lança erro: a página já está pronta
       return r;
     }
