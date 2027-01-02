@@ -1,0 +1,13 @@
+diff --git a/worker/porteiro.js b/worker/porteiro.js
+index f4623d72..7f7f486f 100644
+--- a/worker/porteiro.js
++++ b/worker/porteiro.js
+@@ -486,7 +486,7 @@ const SCRIPTS_NOVOS = [['mini-mapa-reportagens-v8.js', 'mini-mapa-reportagens-v9
+   ['destinos-atlas-1.0.44.js', 'destinos-atlas-1.0.54.js', ''],
+   ['recordes-1.0.3.js', 'recordes-1.0.5.js', 'sha384-slH+EvTENxCRjHb1SNogbpU2Rx1oVOeSV0hHCTZnUkEI9arYE9EsHdGutwbdF25s'],
+   ['gehomerodizio5-2.2.0.js', 'gehomerodizio5-2.3.1.js', 'sha384-kaB/s06KHhIUUEd2r+72EatmM9v7an8rjk3WhJImC/RmlNEh2hpxXadum4LiC0mp'],
+-  ['rodizio-capas-2.6.0.js', 'rodizio-capas-2.8.4.js', ''],
++  ['rodizio-capas-2.6.0.js', 'rodizio-capas-2.8.5.js', ''],
+   ['radar-home-1.0.15.js', 'radar-home-1.0.17.js', 'sha384-/yZ5bJiSiZsAEPUKQoRZZn4Y7ydsEaAv9aoB/WEPcizEPYGaQE2dYpSMGate6h0y']];
+ const TROCA_SCRIPT = { element(e) { const v = e.getAttribute('src') || ''; for (const [de, para, i] of SCRIPTS_NOVOS) if (v.includes(de)) { e.setAttribute('src', v.replace(de, para)); if (e.getAttribute('integrity')) e.setAttribute('integrity', i); } } };
+ const TIRA_PERFIL = { element(e) { const d = perfilFora(e.getAttribute('href')); if (!d) return; if (d.includes('/aventureiros-e-exploradores/')) e.setAttribute('href', d); else if (/card-link|btn/.test(e.getAttribute('class') || '')) e.remove(); else e.removeAndKeepContent(); } };
