@@ -1,0 +1,503 @@
+diff --git a/ferramentas/boas-vindas-2027-01-01/teste.mjs b/ferramentas/boas-vindas-2027-01-01/teste.mjs
+index 8f1092b2..76eda64d 100644
+--- a/ferramentas/boas-vindas-2027-01-01/teste.mjs
++++ b/ferramentas/boas-vindas-2027-01-01/teste.mjs
+@@ -63,6 +63,11 @@ for (const [n, m, l, lg, ola] of [['EN', { Idioma: 'EN' }, 12, 'en', 'Hello, Ana
+ await dorme(450);
+ for (const [n, nome, tem] of [['nome com acento, apóstrofo e hífen', 'Zoë D’Ávila-Müller', 'Zoë D’Ávila-Müller!'], ['nome com endereço: cai fora', 'Ganhe em http://golpe.com', ''], ['nome com site curto: cai fora', 'golpe.com', ''], ['nome com código: cai fora', '<img src=x>', ''], ['nome com chave da Brevo: cai fora', '{{ contact.EMAIL }}', ''], ['nome vazio', '', ''], ['nome muito longo', 'a'.repeat(60), ''], ['nome com $&', 'A$&B', '']]) { const a = 'n' + Math.random().toString(36).slice(2, 8) + '@example.com'; await manda(x, pacote({ Nome: nome, 'E-mail': a })); await ate(() => x.b.emails.some(z => z.to[0].email === a)); const z = x.b.emails.find(z => z.to[0].email === a); ok(n, z && (tem ? z.htmlContent.includes('Olá, ' + tem) : z.htmlContent.includes('>Olá!<') && x.b.contatos.get(a).attributes.FIRSTNAME === undefined)); await dorme(60); }
+ 
++console.log('== o dia é o de Brasília');
++{ const noite = new Date(); noite.setUTCHours(0, 18, 0, 0); const tarde = new Date(); tarde.setUTCHours(3, 5, 0, 0); // 21h18 e 0h05 em Brasília; o site aceita até 24 h de diferença
++  for (const [n, t, menos, a] of [['21h18 em Brasília: ainda é o dia, não o seguinte', noite, 1, 'noite@example.com'], ['0h05 em Brasília: já é o dia novo', tarde, 0, 'cedo@example.com']]) { const dia = new Date(t - menos * 86400000).toISOString().slice(0, 10); await dorme(450); await manda(x, pacote({ 'E-mail': a }, { submittedAt: t.toISOString() })); await ate(() => x.b.contatos.get(a)); const z = x.b.contatos.get(a); ok(n, z && z.attributes.DATA_AUTORIZACAO === dia, z && z.attributes.DATA_AUTORIZACAO); }
++  const bloq = 'bloq@example.com'; x.b.contatos.set(bloq, { id: 9, email: bloq, emailBlacklisted: true, listIds: [3], attributes: {} }); await dorme(450); await manda(x, pacote({ 'E-mail': bloq }, { submittedAt: noite.toISOString() })); await ate(() => x.b.contatos.get(bloq).attributes.NOVO_PEDIDO); ok('NOVO_PEDIDO: idem', x.b.contatos.get(bloq).attributes.NOVO_PEDIDO === new Date(noite - 86400000).toISOString().slice(0, 10)); x.b.contatos.delete(bloq); }
++
+ console.log('== troca de língua, contato antigo e equipe');
+ await manda(x, pacote({ 'E-mail': 'troca@example.com' })); await ate(() => x.b.emails.some(z => z.to[0].email === 'troca@example.com')); await manda(x, pacote({ 'E-mail': 'troca@example.com', Idioma: 'FR', Nome: 'Outro' })); await ate(() => x.b.contatos.get('troca@example.com').listIds.includes(14)); c = x.b.contatos.get('troca@example.com');
+ ok('inscreveu-se de novo em francês: muda de lista, sem segundo e-mail, nome mantido', c.listIds.join() === '3,14' && c.attributes.LINGUA === 'FR' && c.attributes.FIRSTNAME === 'Ana' && x.b.emails.filter(z => z.to[0].email === 'troca@example.com').length === 1, c);
+diff --git a/ferramentas/robos/PORTEIRO.md b/ferramentas/robos/PORTEIRO.md
+index 4f7da691..6333a5ee 100644
+--- a/ferramentas/robos/PORTEIRO.md
++++ b/ferramentas/robos/PORTEIRO.md
+@@ -44,3 +44,19 @@ Durante cerca de 1 minuto a Cloudflare serve a página nova num ponto e ainda n
+ - Não guarda: busca, formulários, endereços com outros parâmetros, respostas diferentes de 200. Marcas de campanha (utm_, fbclid etc.) usam a mesma cópia.
+ - Ensaio antes da abertura: com o cookie do link secreto, abrir uma página com `?ensaio-cache=1` e ver o cabeçalho `x-was-copia` (nova, guardada, socorro).
+ - Teste: `node ferramentas/robos/copia_teste.mjs` (14). Desfazer: trocar `pagina(req, url, ctx)` por `fetch(req)` nas 2 linhas de `porteiro`.
++
++## Cópia única para o mundo inteiro (porteiro 41, 1/1/2027)
++- Antes, cada cidade da Cloudflare tinha a sua cópia e buscava tudo de novo no Webflow. Agora a ordem é: cópia da cidade, cópia do mundo (`worker/cofre-paginas.js`, objeto "paginas" da ligação CONTAS, separado da contagem), Webflow.
++- Gente: continua com 10 minutos (até 1 hora para quem chega primeiro depois disso, como antes). Google e Bing, 6 horas; outros robôs, 24 horas.
++- Navegador suspeito (regra do painel de visitas): até 6 horas. Rede apressada (40 páginas diferentes em 5 minutos do mesmo provedor na mesma cidade, ou 120 da mesma cidade): até 24 horas. Ninguém é bloqueado, e nenhum IP é usado nem guardado.
++- Mapa do site: guardado por até 1 hora; o corte das páginas escondidas é feito a cada entrega.
++- `x-was-copia: mundo` = veio da cópia única.
++- Testes: `node ferramentas/robos/copia_unica_teste.mjs` e `node ferramentas/robos/copia_teste.mjs`.
++- Desfazer: `LIGADA = false` no começo de `worker/cofre-paginas.js` e subir.
++
++## Arquivos do Webflow pelo nosso domínio (porteiro 41, 1/1/2027)
++- CSS, JS e imagens do menu e do rodapé saem por `/v1/wf/...` (`worker/arquivos-wf.js`): o Worker busca cada um uma vez em cdn.prod.website-files.com e guarda na cidade; CSS e JS, também na cópia do mundo. Endereço original: trocar `/v1/wf/` por `https://cdn.prod.website-files.com/` e `~` por `%2F`.
++- Publicação nova: o nome do arquivo muda e o novo entra sozinho. Falhou a busca: 302 para o original.
++- Não passam por aqui: fotos das páginas, fontes e imagens citadas dentro do CSS, e scripts que outro script carrega pelo endereço inteiro.
++- Testes: `MF=/tmp/mf node ferramentas/robos/arquivos_wf_teste.mjs`.
++- Desligar: `TROCA = false` em `worker/arquivos-wf.js` e subir.
+diff --git a/ferramentas/robos/arquivos_wf_teste.mjs b/ferramentas/robos/arquivos_wf_teste.mjs
+new file mode 100644
+index 00000000..1fd11213
+--- /dev/null
++++ b/ferramentas/robos/arquivos_wf_teste.mjs
+@@ -0,0 +1,42 @@
++// Testa os arquivos do Webflow pelo nosso domínio (worker/arquivos-wf.js) no simulador da Cloudflare, com um CDN de mentira. Nada sai para a internet. Na raiz: MF=/tmp/mf node ferramentas/robos/arquivos_wf_teste.mjs
++import fs from 'node:fs'; import path from 'node:path'; import { createHash } from 'node:crypto'; import { createRequire } from 'node:module'; import { fileURLToPath } from 'node:url';
++import { paraNos, paraCdn } from '../../worker/arquivos-wf.js';
++const { Miniflare, Response: R } = createRequire(path.join(path.resolve(process.env.MF || '/tmp/mf'), 'x.js'))('miniflare'), PASTA = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../worker');
++let ok = 0, ruim = 0; const c = (n, x, d = '') => { x ? ok++ : (ruim++, console.log('FALHOU', n, d)); };
++const S = '5c8fb586e1e6032286bcf1ef', C = 'https://cdn.prod.website-files.com/', W = 'https://www.worldadventuresociety.org', P2 = S + '%2F689e5ba67671442434f3ca35%2F6b095c288ab6cc6fb1061683%2Fwasidiomas-1.0.0.js';
++const CSS = S + '/css/was-mirror.webflow.shared.0123456789abcdef.css', JS = S + '/js/webflow.schunk.8bcd8860e07a4086.js', JS2 = S + '/js/webflow.1a2b3c4d.aabbccddeeff0011.js', LOGO = S + '/5d1fe4f5946d402d7b64eafc_logo.webp', FOTO = '5c923f7917f49d6c349d9483/6b0837c0a87db1ef502abe95_foto.webp';
++// endereços
++for (const x of [CSS, JS, JS2, P2, S + '/6b0f0c9170a277be5f588020_wasancoras-1.0.0.js']) { const n = paraNos(C + x); c('ida e volta ' + x, n && !/%2F/i.test(n) && paraCdn(new URL(n, W).pathname)[0] === C + x, n); }
++for (const x of ['https://evil.com/' + CSS, 'http://cdn.prod.website-files.com/' + CSS, C + 'ffffffffffffffffffffffff/css/a.0123456789abcdef.css', C + S + '/js/webflow.js', C + CSS + '?v=1', C + S + '/6b0f0c9170a277be5f588020_a.json', C + S + '/../x/a.0123456789abcdef.js', C + S + '/%2e%2e/a.0123456789abcdef.js', C + S + '%2F..%2Fa.0123456789abcdef.js', '', 'https://cdn.prod.website-files.com.evil.com/' + CSS]) c('não troca ' + x, paraNos(x) === null);
++c('foto não entra pela regra de CSS e JS', paraNos(C + LOGO) === null);
++for (const x of ['https://evil.com/a.js', '//evil.com/a.js', 'ffffffffffffffffffffffff/a.js', S + '/%252e%252e/a.js', S + '%5Ca.js', '', S]) { const a = paraCdn('/v1/wf/' + x); c('rota recusa ' + x, a === null, a); }
++c('pedaço de JS e url() relativos caem na mesma rota', new URL('webflow.achunk.2f8fd4260fe41f39.js', W + paraNos(C + JS)).pathname === '/v1/wf/' + S + '/js/webflow.achunk.2f8fd4260fe41f39.js' && paraCdn(new URL('../6b0837c0a87db1ef502abe95_x.woff2', W + paraNos(C + CSS)).pathname)[1] === 'woff2');
++
++// o Worker inteiro
++const corpoCss = '.a{content:"ção";background:url(' + C + LOGO + ')}' + Array.from({ length: 9000 }, (_, i) => `.c${i * 7919 % 9973}{margin:${i}px}`).join(''), corpoJs = 'console.log("ação")', sri = t => 'sha384-' + createHash('sha384').update(t).digest('base64');
++let pub = CSS, modo = 'ok', idas = [];
++const html = () => '<!doctype html><html><head><title>x</title><link href="' + C + '" rel="preconnect" crossorigin="anonymous"><link href="' + C + pub + '" rel="stylesheet" type="text/css" integrity="' + sri(corpoCss) + '" crossorigin="anonymous"><link rel="modulepreload" href="' + C + JS + '"><link rel="preload" as="image" href="' + C + FOTO + '"></head><body><nav><img src="' + C + LOGO + '" alt="WAS"></nav><main><img src="' + C + FOTO + '" alt="a"></main><script src="' + C + JS + '" type="text/javascript" integrity="' + sri(corpoJs) + '" crossorigin="anonymous"></script><script src="' + C + P2 + '"></script><script src="https://d3e54v103j8qbb.cloudfront.net/js/jquery.min.js"></script><script src="https://was-mapa-dados.albertoandrich.workers.dev/v1/menu/menu-3.95.js"></script><footer><img src="' + C + LOGO + '" srcset="' + C + LOGO + ' 500w" alt="r"></footer></body></html>';
++const sobe = async (muda = x => x) => { const mods = fs.readdirSync(PASTA).filter(f => f.endsWith('.js')).map(f => ({ type: 'ESModule', path: f, contents: muda(fs.readFileSync(PASTA + '/' + f, 'utf8').replace('Date.UTC(2026, 11, 31, 23, 59, 0)', 'Date.UTC(2020, 0, 1)'), f) })).sort(x => x.path === 'index.js' ? -1 : 1);
++  const mf = new Miniflare({ modules: mods, compatibilityDate: '2026-07-30', durableObjects: { CONTAS: { className: 'ContagemWAS', useSQLite: true }, BOASVINDAS: { className: 'BoasVindasWAS', useSQLite: true } }, serviceBindings: { ASSETS: async () => new R('404', { status: 404 }) },
++    outboundService: async q => { const u = new URL(q.url); if (u.hostname !== 'cdn.prod.website-files.com') return new R(html(), { status: /nada/.test(u.pathname) ? 404 : 200, headers: { 'content-type': 'text/html; charset=utf-8', link: '<' + C + pub + '>; rel=preload; as=style, <' + C + '>; rel=preconnect' } });
++      idas.push(u.pathname); if (modo !== 'ok') return modo === 'cai' ? Promise.reject(new Error('x')) : new R('x', { status: +modo }); if (/sumiu/.test(u.pathname)) return new R('<Error/>', { status: 404 });
++      const t = /\.css$/.test(u.pathname) ? corpoCss : /\.js$/.test(u.pathname) ? corpoJs : 'IMG'; return new R(t, { headers: { 'content-type': /\.css$/.test(u.pathname) ? 'text/css' : /\.js$/.test(u.pathname) ? 'application/javascript' : 'image/webp' } }); } });
++  await mf.ready; return { mf, pede: async (p, o = {}) => { const r = await mf.dispatchFetch(W + p, { redirect: 'manual', headers: { 'user-agent': 'Mozilla/5.0 Chrome/140.0.0.0 Safari/537.36', 'accept-language': 'pt', 'sec-fetch-mode': 'navigate' }, ...o }), t = await r.text(); await new Promise(z => setTimeout(z, 60)); return { s: r.status, h: r.headers, t }; } }; };
++let x = await sobe(), r = await x.pede('/destinations/petra'), n = p => '/v1/wf/' + p.replace(/%2F/g, '~');
++c('CSS, JS e pré-carga trocados', r.t.includes('<link href="' + n(CSS) + '" rel="stylesheet"') && r.t.includes('rel="modulepreload" href="' + n(JS) + '"') && r.t.includes('<script src="' + n(JS) + '"') && r.t.includes('<script src="' + n(P2) + '"'), r.t);
++c('integrity e crossorigin ficam', r.t.includes('integrity="' + sri(corpoCss) + '" crossorigin="anonymous"') && r.t.includes(sri(corpoJs)));
++c('imagem do menu trocada; foto da página, com srcset e pré-carga de foto não', r.t.includes('<nav><img src="' + n(LOGO) + '"') && r.t.includes('<main><img src="' + C + FOTO) && r.t.includes('<footer><img src="' + C + LOGO) && r.t.includes('as="image" href="' + C + FOTO));
++c('jquery e scripts da Cloudflare intactos, e a troca de versões continua', r.t.includes('cloudfront.net/js/jquery') && r.t.includes('workers.dev/v1/menu/menu-3.96.js') && r.t.includes('<link href="' + C + '" rel="preconnect"'));
++c('cabeçalho Link trocado', r.h.get('link') === '<' + n(CSS) + '>; rel=preload; as=style, <' + C + '>; rel=preconnect', r.h.get('link'));
++r = await x.pede('/nada'); c('404 também, e segue 404', r.s === 404 && r.t.includes(n(CSS)));
++const todos = [...new Set([...html().matchAll(/(?:href|src)="(https:\/\/cdn[^"]+\.(?:css|js))"/g)].map(m => paraNos(m[1])))]; c('são 3', todos.length === 3);
++idas = []; for (const p of todos) { r = await x.pede(p); c('arquivo ' + p, r.s === 200 && r.h.get('x-was-copia') === 'nova' && /immutable/.test(r.h.get('cache-control')) && r.h.get('access-control-allow-origin') === '*' && sri(r.t) === sri(/css$/.test(p) ? corpoCss : corpoJs) && r.h.get('content-type') === (/css$/.test(p) ? 'text/css; charset=utf-8' : 'text/javascript; charset=utf-8'), [r.s, [...r.h]]); }
++c('o %2F chega certo ao CDN', idas.includes('/' + P2), idas); const antes = idas.length; for (let i = 0; i < 20; i++) for (const p of todos) r = await x.pede(p + '?x=' + i); c('20 páginas de robô: nenhuma ida ao Webflow', idas.length === antes && r.h.get('x-was-copia') === 'guardada');
++{ const b = (await x.mf.getCaches()).default; for (const p of todos) await b.delete(W + p); r = await x.pede(todos[0]); c('outra cidade: vem da cópia do mundo, igual byte a byte', r.h.get('x-was-copia') === 'mundo' && sri(r.t) === sri(corpoCss) && idas.length === antes); }
++r = await x.pede(todos[0], { method: 'HEAD' }); c('HEAD', r.s === 200 && r.t === ''); r = await x.pede(todos[0], { method: 'POST', body: 'x' }); c('POST: 405', r.s === 405);
++pub = S + '/css/was-mirror.webflow.shared.fedcba9876543210.css'; { const b = (await x.mf.getCaches()).default; await b.delete(W + '/destinations/petra'); } r = await x.pede('/destinations/nova'); c('publicação nova: o endereço novo entra sozinho', r.t.includes(n(pub))); r = await x.pede(n(pub)); c('e é buscado', r.s === 200 && r.h.get('x-was-copia') === 'nova');
++r = await x.pede('/v1/wf/' + S + '/js/sumiu.0123456789abcdef.js'); c('arquivo que não existe: 302 para o original, sem guardar', r.s === 302 && r.h.get('location') === C + S + '/js/sumiu.0123456789abcdef.js' && /no-store/.test(r.h.get('cache-control')));
++r = await x.pede('/v1/wf/' + S + '/6b0837c0a87db1ef502abe95_x.png'); c('outra extensão: 302', r.s === 302); for (const p of ['/v1/wf/ffffffffffffffffffffffff/a.js', '/v1/wf/https://evil.com/a.js', '/v1/wf/']) { r = await x.pede(p); c('fora da lista: 404 ' + p, r.s === 404); } await x.mf.dispose();
++for (const m of ['503', '403', 'cai']) { modo = m; x = await sobe(); r = await x.pede(n(JS)); c('CDN com ' + m + ': 302', r.s === 302 && r.h.get('location') === C + JS, r.s); if (m === '503') { for (let i = 0; i < 4; i++) await x.pede(n(JS)); r = await x.pede('/destinations/petra'); c('CDN recusando seguido: a página volta a apontar para ele', r.t.includes('src="' + C + JS)); } await x.mf.dispose(); } modo = 'ok';
++x = await sobe((t, f) => f === 'arquivos-wf.js' ? t.replace('TROCA = true', 'TROCA = false') : t); r = await x.pede('/destinations/petra'); c('desligado: página aponta para o CDN', r.t.includes('href="' + C + pub) && !r.t.includes('/v1/wf/')); r = await x.pede(n(JS)); c('e a rota ainda responde', r.s === 200); await x.mf.dispose();
++console.log('ok', ok, 'falhas', ruim, '| CSS de ensaio', corpoCss.length, 'bytes'); process.exit(ruim ? 1 : 0);
+diff --git a/ferramentas/robos/copia_unica_teste.mjs b/ferramentas/robos/copia_unica_teste.mjs
+new file mode 100644
+index 00000000..b0b5fe19
+--- /dev/null
++++ b/ferramentas/robos/copia_unica_teste.mjs
+@@ -0,0 +1,61 @@
++// Testa a cópia única para o mundo inteiro (porteiro 41: worker/cofre-paginas.js, pagina e sitemap em porteiro.js). Nada sai para a internet. Na raiz: node ferramentas/robos/copia_unica_teste.mjs
++// O cofre roda de verdade, com o SQLite do próprio Node (22 ou mais novo). Cada "cidade" tem a sua cópia de borda.
++import { DatabaseSync } from 'node:sqlite';
++import { pagina, porteiro, ABERTURA } from '../../worker/porteiro.js';
++import { ContagemWAS } from '../../worker/contagem-cofre.js';
++import { copiaUnica, apressada, redesDe } from '../../worker/cofre-paginas.js';
++let ok = 0, ruim = 0; const c = (nome, x, d = '') => { x ? ok++ : (ruim++, console.log('FALHOU', nome, d)); };
++const W = 'https://www.worldadventuresociety.org', MIN = 60000, H = 60 * MIN, T = ABERTURA + 30 * H;
++const GENTE = { 'user-agent': 'Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 Chrome/140.0.0.0 Safari/537.36', 'accept-language': 'pt-BR', 'sec-fetch-mode': 'navigate' }, SUSPEITO = { ...GENTE, 'accept-language': '' }, ROBO = { 'user-agent': 'Mozilla/5.0 (compatible; OAI-SearchBot/1.0)' }, GOOGLE = { 'user-agent': 'Mozilla/5.0 (compatible; Googlebot/2.1)' };
++const banco = () => { const d = new DatabaseSync(':memory:'); return { exec(q, ...a) { const s = d.prepare(q), l = a.map(x => x instanceof ArrayBuffer ? new Uint8Array(x) : x); return /^\s*(SELECT|WITH)/i.test(q) ? s.all(...l).map(r => { for (const k in r) if (r[k] instanceof Uint8Array) r[k] = r[k].slice().buffer; return r; }) : (s.run(...l), []); } }; };
++const conta = () => { const o = new Map(), x = { idas: 0, cai: false, sql: n => o.get(n).sql, nomes: () => [...o.keys()] }; x.env = { CONTAS: { idFromName: n => n, get: n => { if (!o.has(n)) o.set(n, new ContagemWAS({ storage: { sql: banco() } })); return { fetch: async (u, i) => { x.idas++; if (x.cai) throw new Error('fora'); return o.get(n).fetch(new Request(u, i)); } }; } } }; return x; };
++const borda = () => ({ m: new Map(), async match(q) { const x = this.m.get(q.url); return x && new Response(x.b, { headers: x.h }); }, async put(q, r) { this.m.set(q.url, { b: await r.arrayBuffer(), h: new Headers(r.headers) }); } });
++// Webflow de mentira: escreve na página a hora em que a entregou
++let n = 0, modo = 'ok', vistos = [], hora = T;
++globalThis.fetch = async q => { n++; if (modo === 'cai') throw new Error('fora'); if (modo === '503') return new Response('x', { status: 503 }); const u = q.url || String(q), p = new URL(u).pathname; vistos.push(q);
++  if (/nada/.test(p)) return new Response('404', { status: 404, headers: { 'content-type': 'text/html' } }); if (/desvio/.test(p)) return new Response(null, { status: 301, headers: { location: '/x' } });
++  if (p === '/sitemap.xml') return new Response('<urlset><url><loc>' + W + '/destinations/petra</loc></url><url><loc>' + W + '/checkout</loc></url><!--' + hora + '--></urlset>', { headers: { 'content-type': 'text/xml' } });
++  return new Response('<p>' + hora + '</p>ação é', { headers: { 'content-type': 'text/html; charset=utf-8', 'set-cookie': 'a=1', vary: 'x', 'x-frame-options': 'SAMEORIGIN' } }); };
++const CF = { SP: { asn: 1, city: 'São Paulo', country: 'BR' }, CHI: { asn: 99, city: 'Chicago', country: 'US' }, CHI2: { asn: 7, city: 'Chicago', country: 'US' }, LIS: { asn: 3, city: 'Lisbon', country: 'PT' } };
++const mundoNovo = (com = true) => { const ct = conta(), bordas = {}; return { ct, bordas, async pede(cidade, p, t, h = GENTE, o = {}) { hora = t; const esp = [], q = new Request(W + p, { headers: h, ...o }), b = bordas[cidade] ||= borda(); const r = await pagina(q, new URL(q.url), { waitUntil: x => esp.push(x) }, t, b, com ? copiaUnica(ct.env, CF[cidade]) : null); const tx = await r.text(); while (esp.length) await esp.shift(); return { como: r.headers.get('x-was-copia'), s: r.status, tx, h: r.headers, de: t - Number((tx.match(/<p>(\d+)/) || [])[1]) }; } }; };
++
++let m = mundoNovo(), r;
++r = await m.pede('SP', '/a', T); c('primeira: do Webflow', r.como === 'nova' && n === 1);
++r = await m.pede('LIS', '/a', T + 5 * MIN); c('outra cidade, 5 min depois: cópia do mundo, sem Webflow', r.como === 'mundo' && n === 1 && r.tx.includes('ação é'), r); c('sem cookie, sem hora, com os cabeçalhos da página', !r.h.get('set-cookie') && !r.h.get('x-was-hora') && !r.h.get('vary') && r.h.get('x-frame-options') === 'SAMEORIGIN' && /text\/html; charset=utf-8/.test(r.h.get('content-type')));
++r = await m.pede('LIS', '/a', T + 9 * MIN); c('depois fica na cidade', r.como === 'guardada' && n === 1);
++r = await m.pede('LIS', '/a', T + 11 * MIN); c('a cidade conta a idade desde o Webflow, não desde a chegada', r.como === 'refazendo' && n === 2, r);
++r = await m.pede('CHI', '/a', T + 22 * MIN); c('gente, cópia do mundo com 11 min: busca no Webflow', r.como === 'nova' && n === 3 && r.de === 0, r);
++r = await m.pede('SP', '/a', T + 30 * MIN); c('refazer por trás usa a cópia nova de outra cidade', r.como === 'refazendo' && n === 3, [r, n]); r = await m.pede('SP', '/a', T + 31 * MIN); c('e a cidade já a tem', r.como === 'guardada' && r.de === 9 * MIN, r);
++m = mundoNovo(); n = 0; await m.pede('SP', '/a', T); for (const [q, t, x] of [[ROBO, 23.9, 1], [GOOGLE, 5.9, 1], [SUSPEITO, 5.9, 1]]) { r = await m.pede('LIS', '/a', T + t * H, q); c('cópia do mundo para quem aceita mais velha', /mundo|guardada/.test(r.como) && n === x, [r.como, n]); delete m.bordas.LIS; }
++for (const [q, t] of [[GOOGLE, 6.1], [SUSPEITO, 12.3], [ROBO, 36.5]]) { const a = n; r = await m.pede('LIS', '/a', T + t * H, q); c('passou do prazo: Webflow de novo', r.como === 'nova' && n === a + 1, [t, r.como]); delete m.bordas.LIS; }
++
++{ m = mundoNovo(); const TG = { ...GENTE, 'user-agent': 'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/140.0.0.0 Mobile Safari/537.36 Telegram-Android/11.4' }; await m.pede('SP', '/t', T, TG); r = await m.pede('SP', '/t', T + 2 * H, TG); c('Telegram no Android é gente: 10 minutos', r.como === 'nova' && r.de === 0, r.como); r = await m.pede('SP', '/t', T + 4 * H, { 'user-agent': 'TelegramBot (like TwitterBot)' }); c('a prévia do Telegram continua robô', r.como === 'guardada'); }
++// socorro e quedas
++m = mundoNovo(); await m.pede('SP', '/a', T); modo = '503'; r = await m.pede('LIS', '/a', T + 30 * H); c('Webflow com 503 e nada na cidade: socorro do mundo', r.s === 200 && r.como === 'socorro', r); modo = 'cai'; r = await m.pede('CHI', '/a', T + 30 * H); c('Webflow fora: idem', r.como === 'socorro'); modo = 'ok';
++m = mundoNovo(); m.ct.cai = true; n = 0; r = await m.pede('SP', '/a', T); c('cofre fora do ar: a página sai', r.como === 'nova' && n === 1); r = await m.pede('SP', '/a', T + MIN); c('e a cópia da cidade funciona', r.como === 'guardada' && n === 1);
++for (let i = 0; i < 5; i++) await m.pede('SP', '/b' + i, T); { const a = m.ct.idas; await m.pede('SP', '/c', T); c('3 falhas: descansa', m.ct.idas === a && a <= 4, [a, m.ct.idas]); }
++{ const D = Date.now; Date.now = () => D() + 61000; m = mundoNovo(); await m.pede('SP', '/a', T); c('e volta depois de 1 minuto', m.ct.idas > 0); Date.now = () => D() + 200000; } // o relógio segue adiante
++
++// nada privado, nada fora do caso
++m = mundoNovo(); vistos = []; await m.pede('SP', '/a?utm_source=ig&fbclid=9', T, { ...GENTE, cookie: 'was_lg=pt; segredo=1', authorization: 'x' }); c('o Webflow não recebe cookie, senha nem marca de campanha', vistos.length === 1 && !vistos[0].headers.get('cookie') && !vistos[0].headers.get('authorization') && vistos[0].url === W + '/a');
++for (const [p, o] of [['/nada'], ['/desvio'], ['/search?query=x'], ['/en/search'], ['/a2?p_page=2'], ['/form', { method: 'POST', body: 'x' }], ['/h', { method: 'HEAD' }]]) await m.pede('SP', p, T, GENTE, o);
++{ const l = m.ct.sql('paginas').exec('SELECT u, cab FROM paginas'); c('só a página pública foi guardada', l.length === 1 && l[0].u === W + '/a' && !/cookie|segredo/i.test(decodeURIComponent(l[0].cab)), l); c('o objeto da contagem não foi tocado', m.ct.nomes().join() === 'paginas' && m.ct.sql('paginas').exec('SELECT COUNT(*) AS n FROM horas')[0].n === 0); }
++{ const a = m.ct.sql('paginas'); await copiaUnica(m.ct.env, null).guarda(W + '/a', T - H, new Response('velha', { headers: { 'content-type': 'text/html' } })); c('cópia mais velha não toma o lugar da nova', a.exec('SELECT hora FROM paginas')[0].hora === T); await copiaUnica(m.ct.env, null).guarda(W + '/z', T + 8 * 24 * H, new Response('z', { headers: { 'content-type': 'text/html' } })); c('faxina: 7 dias', a.exec('SELECT u FROM paginas').map(x => x.u).join() === W + '/z'); }
++
++// rede apressada
++c('sem cidade, sem conta', redesDe({ asn: 1 }).length === 0 && redesDe(undefined).length === 0 && redesDe(CF.SP).join() === 'p|1|São Paulo|BR,c|São Paulo|BR');
++{ const mp = new Map(); let s = 0; for (let i = 0; i < 300; i++) s += apressada(mp, redesDe(CF.SP), '/mesma', T + i * 100); c('300 pessoas na mesma página: não é apressada', s === 0); s = 0; for (let i = 0; i < 60; i++) s += apressada(mp, redesDe(CF.LIS), '/p' + i, T + i * 10000); c('6 páginas por minuto: não é', s === 0); for (let i = 0; i < 40; i++) s = apressada(mp, redesDe(CF.CHI), '/p' + i, T + i * 1500); c('40 em 1 minuto: é', s === true); c('a vizinha de outro provedor não é', !apressada(mp, redesDe(CF.CHI2), '/p1', T + MIN)); c('passou a janela: deixa de ser', !apressada(mp, redesDe(CF.CHI), '/p1', T + 7 * MIN)); }
++m = mundoNovo(); for (let i = 0; i < 100; i++) await m.pede('SP', '/p' + i, T - 20 * H + i * 400000, ROBO); n = 0; let deMundo = 0; for (let i = 0; i < 100; i++) { r = await m.pede('CHI', '/p' + i, T + i * 1400); if (r.como === 'mundo') deMundo++; } c('robô disfarçado: as primeiras 39 do Webflow, o resto da cópia do mundo', n === 39 && deMundo === 61, [n, deMundo]); c('nunca foi bloqueado', r.s === 200);
++n = 0; r = await m.pede('LIS', '/p99', T + 3 * MIN); c('ao mesmo tempo, gente de outra cidade recebe a nova', r.como === 'nova' && r.de === 0);
++
++// gente: o prazo de hoje e o novo, no mesmo tráfego sorteado (4 cidades, robôs no meio)
++for (const com of [false, true]) { let x = 7; const s = () => (x = (x * 1103515245 + 12345) % 2147483648) / 2147483648; m = mundoNovo(com); n = 0; let t = T + (com ? 1000 : 500) * H, pior = 0, acima10 = 0, tot = 0, regra = true; const cid = ['SP', 'LIS', 'CHI', 'CHI2'];
++  for (let i = 0; i < 6000; i++) { t += Math.floor(s() * 60000); const g = s() < .5, r = await m.pede(cid[Math.floor(s() * 4)], '/' + Math.floor(s() * s() * 60), t, g ? GENTE : ROBO); if (!g) continue; tot++; pior = Math.max(pior, r.de); if (r.de >= 10 * MIN) { acima10++; if (r.como !== 'refazendo') regra = false; } }
++  c('gente: acima de 10 min só quando refaz, e nunca mais de 1 hora', regra && pior < H, [com, pior]); console.log((com ? 'novo ' : 'hoje ') + 'gente: pior espera ' + (pior / MIN).toFixed(1) + ' min; acima de 10 min ' + (100 * acima10 / tot).toFixed(1) + '%; idas ao Webflow ' + n); }
++
++// mapa do site e o porteiro inteiro
++{ const ct = conta(); globalThis.caches = { default: borda() }; const D = Date.now, ida = async (p, h = GENTE, cf = CF.SP, t = T, o = {}) => { Date.now = () => t; hora = t; const esp = [], q = new Request(W + p, { headers: h, ...o }); const r = await porteiro(q, new URL(q.url), t, { waitUntil: x => esp.push(x) }, null, false, copiaUnica(ct.env, cf)), tx = await r.text(); while (esp.length) await esp.shift(); return { s: r.status, tx, h: r.headers }; };
++  const t0 = T + 5000 * H; n = 0; r = await ida('/sitemap.xml', ROBO, CF.SP, t0); c('mapa: cortado e certo', r.s === 200 && r.tx.includes('petra') && !r.tx.includes('checkout') && /application\/xml/.test(r.h.get('content-type')) && n === 1); await ida('/sitemap.xml', GOOGLE, CF.SP, t0 + 50 * MIN); c('mapa: guardado na cidade', n === 1); caches.default = borda(); r = await ida('/sitemap.xml', GOOGLE, CF.LIS, t0 + 55 * MIN); c('mapa: guardado no mundo, e cortado', n === 1 && !r.tx.includes('checkout')); await ida('/sitemap.xml', GOOGLE, CF.LIS, t0 + 61 * MIN); c('mapa: refeito depois de 1 hora', n === 2);
++  modo = '503'; r = await ida('/sitemap.xml', GOOGLE, CF.LIS, t0 + 9 * H); c('mapa: Webflow fora, vale o último', r.s === 200 && r.tx.includes('petra')); modo = 'ok';
++  r = await ida('/nada', GENTE, CF.SP, t0); c('404 segue 404', r.s === 404); r = await ida('/desvio', GENTE, CF.SP, t0); c('redirecionamento segue', r.s === 301 && r.h.get('location') === '/x'); r = await ida('/a', GENTE, CF.SP, t0); c('página pelo porteiro', r.s === 200 && r.h.get('x-was-copia') === 'nova'); r = await ida('/a', { 'user-agent': 'GPTBot' }, CF.SP, t0); c('cópia para treino de IA: 403 de sempre', r.s === 403); delete globalThis.caches; }
++console.log('ok', ok, 'falhas', ruim); process.exit(ruim ? 1 : 0);
+diff --git a/worker/arquivos-wf.js b/worker/arquivos-wf.js
+new file mode 100644
+index 00000000..205365a1
+--- /dev/null
++++ b/worker/arquivos-wf.js
+@@ -0,0 +1,64 @@
++/* WAS · Arquivos do Webflow servidos pelo nosso domínio (1/1/2027, porteiro 41).
++   Por quê: cada página carrega do CDN do Webflow uns 200 KB comprimidos de CSS, JS e imagens do menu. Robô que finge navegador, sem memória, baixa isso em CADA página, e conta na banda do Webflow.
++   O que faz: no HTML entregue, troca https://cdn.prod.website-files.com/<pasta>/... por /v1/wf/<pasta>/...; o Worker busca cada arquivo uma vez no CDN e guarda: na cidade e, se for CSS ou JS, também na cópia do mundo (cofre-paginas.js).
++   Publicação nova: o Webflow muda o nome do arquivo (o código no meio do nome), então o endereço novo é buscado sozinho. Nada a fazer. Só entra arquivo com esse código no nome: o conteúdo de um endereço nunca muda.
++   Lista fechada: só o CDN do Webflow, só as duas pastas da WAS, só as extensões abaixo. Falhou: 302 para o endereço original, e a página não quebra.
++   Os bytes saem iguais aos do CDN, então o integrity das páginas continua valendo. O caminho mantém a forma do original: pedaço de JS ou url() relativos caem aqui também.
++   Desligar: TROCA = false e subir. As páginas voltam a apontar para o CDN na hora; a rota fica, para quem está com a página aberta. */
++export const TROCA = false; // 1/1/2027, 23h48: desligada por escolha (estilos e programas são só 4% da banda dos arquivos). Ligar: true
++export const ROTA_WF = '/v1/wf/';
++const CDN = 'https://cdn.prod.website-files.com/', CASA = 'https://www.worldadventuresociety.org';
++const PASTA = /^(?:5c8fb586e1e6032286bcf1ef|5c923f7917f49d6c349d9483)(?:\/|%2F)/i; // o site e o CMS da WAS
++const TIPOS = { css: 'text/css; charset=utf-8', js: 'text/javascript; charset=utf-8', webp: 'image/webp', svg: 'image/svg+xml', woff2: 'font/woff2' };
++const FIXO = /(?:\/|%2F)[0-9a-f]{24}(?:_|%2F)[^\/]*$|\.[0-9a-f]{8,40}(?:\.min)?\.[a-z0-9]+$/i; // código do arquivo no nome
++const MAX = 8000000, PRAZO = 6000, DESCANSO = 60000;
++let falhas = 0, parada = 0;
++
++const limpo = c => PASTA.test(c) && c.length < 400 && /^[A-Za-z0-9._()%\/@+,!-]+$/.test(c) && !/\.\.|\/\/|%(?:2e|5c|00|25|0[ad])/i.test(c);
++const tipoDe = c => { const e = (c.match(/\.([a-z0-9]+)$/i) || [])[1]; return e && Object.hasOwn(TIPOS, e.toLowerCase()) ? e.toLowerCase() : ''; };
++// endereço do CDN -> caminho nosso; null quando não é caso de trocar. O %2F vira ~ para nenhuma normalização de endereço no caminho o desfazer
++export function paraNos(endereco, quais = /^(?:css|js)$/) {
++  if (!String(endereco).startsWith(CDN)) return null;
++  const c = endereco.slice(CDN.length); return limpo(c) && quais.test(tipoDe(c)) && FIXO.test(c) ? ROTA_WF + c.replace(/%2F/gi, '~') : null;
++}
++// caminho nosso -> [endereço do CDN, tipo]; tipo vazio = só desvia, não guarda; null = não é nosso
++export function paraCdn(caminho) {
++  const c = caminho.slice(ROTA_WF.length).replace(/~/g, '%2F'); if (!limpo(c)) return null;
++  return [CDN + c, FIXO.test(c) ? tipoDe(c) : ''];
++}
++
++const muda = (atr, quais) => ({ element(e) { const v = paraNos(e.getAttribute(atr) || '', quais); if (v) e.setAttribute(atr, v); } });
++const IMG = { element(e) { if (e.getAttribute('srcset')) return; const v = paraNos(e.getAttribute('src') || '', /^(?:webp|svg)$/); if (v) e.setAttribute('src', v); } }; // só as do menu e do rodapé, iguais em todas as páginas
++// depois de todas as outras reescritas da página. Vale também para a página de erro 404
++export function comArquivos(r) {
++  if (!TROCA || Date.now() < parada || typeof HTMLRewriter === 'undefined' || !/^text\/html/i.test(r.headers.get('content-type') || '')) return r;
++  try {
++    const l = r.headers.get('link'); // aviso de preload no cabeçalho: sem trocar aqui, o navegador baixaria duas vezes
++    if (l && l.includes(CDN)) { r = new Response(r.body, r); r.headers.set('link', l.replace(/<(https:[^>]+)>/g, (m, u) => '<' + (paraNos(u) || u) + '>')); }
++    if (!r.body) return r;
++    return new HTMLRewriter().on('script[src^="' + CDN + '"]', muda('src')).on('link[href^="' + CDN + '"]', muda('href'))
++      .on('nav img, footer img, [class*="menu"] img, [class*="footer"] img', IMG).transform(r);
++  } catch (e) { return r; }
++}
++
++export async function arquivoWf(req, url, ctx, mundo, cofre = globalThis.caches && caches.default) {
++  const nada = (t, s, h = {}) => new Response(t, { status: s, headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store', ...h } });
++  if (req.method !== 'GET' && req.method !== 'HEAD') return nada('405', 405, { allow: 'GET, HEAD' });
++  const alvo = paraCdn(url.pathname); if (!alvo) return nada('404', 404);
++  const [cdn, tipo] = alvo, desvia = () => new Response(null, { status: 302, headers: { location: cdn, 'cache-control': 'no-store', 'access-control-allow-origin': '*' } });
++  if (!tipo) return desvia();
++  const chave = new Request(CASA + url.pathname), util = tipo === 'css' || tipo === 'js', tras = p => { p = Promise.resolve(p).catch(() => {}); if (ctx && ctx.waitUntil) ctx.waitUntil(p); }; // sem o que vier depois de "?": ninguém enche o cofre
++  const monta = (corpo, como) => new Response(corpo, { headers: { 'content-type': TIPOS[tipo], 'cache-control': 'public, max-age=31536000, immutable', 'access-control-allow-origin': '*', 'x-content-type-options': 'nosniff', 'x-was-copia': como } });
++  const sai = r => req.method === 'HEAD' ? new Response(null, r) : r;
++  try {
++    const g = cofre && await cofre.match(chave).catch(() => null); if (g) { const s = new Response(g.body, g); s.headers.set('x-was-copia', 'guardada'); return sai(s); }
++    const m = util && mundo ? await mundo.le(cdn, false, Date.now()) : null;
++    if (m && m.resp) { const b = await m.resp.arrayBuffer(); if (cofre) tras(cofre.put(chave, monta(b, 'guardada'))); return sai(monta(b, 'mundo')); }
++    const r = await fetch(cdn, { redirect: 'manual', headers: { accept: '*/*', 'accept-encoding': 'br, gzip', 'user-agent': 'WAS-porteiro' }, signal: AbortSignal.timeout(PRAZO) });
++    if (r.status >= 500 || r.status === 429 || r.status === 403) throw new Error('cdn ' + r.status);
++    if (r.status !== 200 || /^text\/html/i.test(r.headers.get('content-type') || '') || +(r.headers.get('content-length') || 0) > MAX) { tras(r.body && r.body.cancel()); return desvia(); }
++    const b = await r.arrayBuffer(); falhas = 0; if (!b.byteLength || b.byteLength > MAX) return desvia(); // inteiro antes de guardar: nunca guarda pela metade
++    if (cofre) tras(cofre.put(chave, monta(b, 'guardada'))); if (util && mundo) tras(mundo.guarda(cdn, Date.now(), monta(b, 'mundo')));
++    return sai(monta(b, 'nova'));
++  } catch (e) { if (++falhas >= 5) { parada = Date.now() + DESCANSO; falhas = 0; } return desvia(); } // CDN recusando: as páginas voltam a apontar para ele por 1 minuto
++}
+diff --git a/worker/boas-vindas.js b/worker/boas-vindas.js
+index 43a9a6f1..9d88f788 100644
+--- a/worker/boas-vindas.js
++++ b/worker/boas-vindas.js
+@@ -16,6 +16,7 @@ export const ehBoasVindas = url => url.pathname === GANCHO || url.pathname === S
+ const LINGUAS = ['PT', 'EN', 'ES', 'FR'], cod = new TextEncoder();
+ const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
+ async function hmac(chave, texto) { const k = await crypto.subtle.importKey('raw', cod.encode(chave), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']); return hex(await crypto.subtle.sign('HMAC', k, cod.encode(texto))); }
++const diaDe = iso => new Date(iso).toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' }); // AAAA-MM-DD no dia de Brasília: às 21h18 de 1/1 em Brasília já é 2/1 em UTC
+ const igual = (a, b) => { if (a.length !== b.length) return false; let d = 0; for (let i = 0; i < a.length; i++) d |= a.charCodeAt(i) ^ b.charCodeAt(i); return d === 0; };
+ const j = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
+ const segredo = (env, k) => String(env[k] || '').trim();
+@@ -141,7 +142,7 @@ export class BoasVindasWAS {
+ 
+   // devolve a hora de tentar de novo, ou nada quando acabou
+   async atende(x) {
+-    const d = JSON.parse(x.dados), dia = d.quando.slice(0, 10), alvo = '/contacts/' + encodeURIComponent(d.email) + '?identifierType=email_id';
++    const d = JSON.parse(x.dados), dia = diaDe(d.quando), alvo = '/contacts/' + encodeURIComponent(d.email) + '?identifierType=email_id';
+     const campos = { LINGUA: d.lingua, ORIGEM: 'Newsletter do site', DATA_AUTORIZACAO: dia, TEXTO_AUTORIZACAO: d.versao };
+     let ja = null; try { ja = await this.brevo('GET', alvo); } catch (e) { if (e.status !== 404) throw e; }
+     if (ja && ja.emailBlacklisted) { // cancelou, reclamou ou o endereço voltou: não entra em lista nem recebe. Só fica o pedido, para uma pessoa decidir
+diff --git a/worker/cofre-paginas.js b/worker/cofre-paginas.js
+new file mode 100644
+index 00000000..f5f8fb2f
+--- /dev/null
++++ b/worker/cofre-paginas.js
+@@ -0,0 +1,73 @@
++/* WAS · Cópia única das páginas, para o mundo inteiro (1/1/2027, porteiro 41). Guia: o começo de pagina(), em porteiro.js.
++   Por quê: a cópia da borda (caches.default) vale só na cidade em que foi feita; cada cidade buscava tudo de novo no Webflow. Aqui fica uma cópia só, que todas as cidades consultam antes do Webflow.
++   Onde: no cofre que já existe (ligação CONTAS, classe ContagemWAS), mas num objeto separado, chamado "paginas". A contagem de visitas mora no objeto "site" e não é tocada. Nada novo no wrangler.jsonc nem no painel.
++   O que guarda: só página pública (200, HTML) e o mapa do site, buscados sem cookie, sem busca e sem parâmetros. Nenhum dado de quem visita.
++   Rede apressada: 40 páginas diferentes em 5 minutos vindas do mesmo provedor na mesma cidade, ou 120 da mesma cidade. Ninguém é bloqueado: recebe a cópia de até 24 horas. A conta usa o número do provedor e o nome da cidade, nunca o IP, e fica só na memória, por 5 minutos.
++   Desligar: LIGADA = false e subir. Tudo volta a ser como no porteiro 40. */
++import { quem } from './contagem.js';
++export const LIGADA = true;
++const JANELA = 300000, POR_REDE = 40, POR_CIDADE = 120, MAX_REDES = 500; // por provedor+cidade e por cidade
++const GUARDA = 604800000, MAX_PAGINAS = 20000, MAX_BYTES = 1500000; // 7 dias; hoje são cerca de 8 mil endereços; página comprimida maior que 1,5 MB não entra
++const PRAZO_MS = 1200, DESCANSO_MS = 60000; // cofre lento ou fora do ar: o site segue sem ele, e depois de 3 falhas descansa 1 minuto
++const NAO_LEVA = /^(?:set-cookie|vary|age|expires|date|cache-control|content-length|content-encoding|transfer-encoding|connection|server|report-to|nel|alt-svc|x-was-.*|cf-.*)$/i;
++
++/* ---- lado do site ---- */
++const passa = (corpo, filtro) => new Response(corpo).body.pipeThrough(filtro);
++export const redesDe = cf => { const c = cf && cf.city ? cf.city + '|' + (cf.country || '') : ''; return c ? [...(cf.asn ? ['p|' + cf.asn + '|' + c] : []), 'c|' + c] : []; };
++let falhas = 0, parada = 0;
++// null = desligada: pagina() faz tudo como antes
++export function copiaUnica(env, cf) {
++  if (!LIGADA || !env || !env.CONTAS) return null;
++  const pede = (rota, opcoes) => env.CONTAS.get(env.CONTAS.idFromName('paginas'), { locationHint: 'enam' }).fetch('https://cofre/' + rota, { method: 'POST', ...opcoes });
++  const tenta = async (f, prazo = PRAZO_MS) => {
++    if (Date.now() < parada) return null; let t;
++    try { const r = await Promise.race([f(), new Promise((_, nao) => { t = setTimeout(() => nao(new Error('prazo')), prazo); })]); falhas = 0; return r; }
++    catch (e) { if (++falhas >= 3) { parada = Date.now() + DESCANSO_MS; falhas = 0; } return null; } finally { clearTimeout(t); }
++  };
++  return {
++    suspeito: req => quem(req)[0] === 'suspeito', // a mesma regra do painel de visitas
++    // devolve { apressada, hora, resp }, sem resp quando não há cópia; null quando o cofre não respondeu. conta: true só para quem se apresenta como navegador
++    le: (u, conta, agora) => tenta(async () => {
++      const r = await pede('pagina-le', { body: JSON.stringify({ u, agora, redes: conta ? redesDe(cf) : [] }) }), apressada = r.headers.get('x-apressada') === '1';
++      if (r.status === 204) return { apressada }; if (r.status !== 200) throw new Error('cofre ' + r.status);
++      const h = new Headers(JSON.parse(decodeURIComponent(r.headers.get('x-cab')))), corpo = await r.arrayBuffer(); // o corpo inteiro chega dentro do prazo
++      return { apressada, hora: Number(r.headers.get('x-hora')), resp: new Response(passa(corpo, new DecompressionStream('gzip')), { status: 200, headers: h }) };
++    }),
++    // r: uma cópia da resposta, só para isto. Chamada por trás: ninguém espera
++    guarda: async (u, hora, r) => {
++      if (Date.now() < parada) return;
++      const cab = [...r.headers].filter(([k]) => !NAO_LEVA.test(k)), corpo = await new Response(passa(r.body, new CompressionStream('gzip'))).arrayBuffer(); if (corpo.byteLength > MAX_BYTES) return;
++      await tenta(async () => { const x = await pede('pagina-guarda', { body: corpo, headers: { 'x-u': u, 'x-hora': String(hora), 'x-cab': encodeURIComponent(JSON.stringify(cab)) } }); if (!x.ok) throw new Error('cofre ' + x.status); }, 5000); // por trás, sem pressa
++    },
++  };
++}
++
++/* ---- lado do cofre: chamado por ContagemWAS.fetch quando a rota começa com "pagina-" ---- */
++// quantas páginas diferentes cada rede pediu nos últimos 5 minutos
++export function apressada(mapa, chaves, u, agora) {
++  let sim = false;
++  for (const k of chaves) {
++    let m = mapa.get(k); if (!m) { if (mapa.size >= MAX_REDES) mapa.delete(mapa.keys().next().value); m = new Map(); } else mapa.delete(k);
++    mapa.set(k, m); m.delete(u); m.set(u, agora); // as mais antigas ficam na frente
++    for (const [x, t] of m) { if (agora - t < JANELA && m.size <= 400) break; m.delete(x); }
++    if (m.size >= (k[0] === 'p' ? POR_REDE : POR_CIDADE)) sim = true;
++  }
++  return sim;
++}
++export async function cofrePaginas(obj, rota, req) {
++  const sql = obj.sql; if (!obj.redes) { obj.redes = new Map(); obj.limpou = 0; sql.exec('CREATE TABLE IF NOT EXISTS paginas(u TEXT PRIMARY KEY, hora INTEGER NOT NULL, cab TEXT NOT NULL, corpo BLOB NOT NULL)'); }
++  if (rota === 'pagina-le') {
++    const c = await req.json(), h = { 'x-apressada': apressada(obj.redes, (c.redes || []).slice(0, 2), c.u, c.agora) ? '1' : '0' }, r = [...sql.exec('SELECT hora, cab, corpo FROM paginas WHERE u=?', c.u)][0];
++    return r ? new Response(r.corpo, { headers: { ...h, 'x-hora': String(r.hora), 'x-cab': r.cab } }) : new Response(null, { status: 204, headers: h });
++  }
++  if (rota === 'pagina-guarda') {
++    const u = req.headers.get('x-u') || '', hora = Number(req.headers.get('x-hora')), corpo = await req.arrayBuffer(); if (!u || !(hora > 0) || !corpo.byteLength || corpo.byteLength > MAX_BYTES) return new Response(null, { status: 400 });
++    sql.exec('INSERT INTO paginas(u,hora,cab,corpo) VALUES(?,?,?,?) ON CONFLICT(u) DO UPDATE SET hora=excluded.hora, cab=excluded.cab, corpo=excluded.corpo WHERE excluded.hora>paginas.hora', u, hora, req.headers.get('x-cab') || '%5B%5D', corpo); // a mais nova vence
++    if (hora - obj.limpou > 3600000) { // faxina, uma vez por hora
++      obj.limpou = hora; sql.exec('DELETE FROM paginas WHERE hora<?', hora - GUARDA);
++      const n = [...sql.exec('SELECT COUNT(*) AS n FROM paginas')][0].n; if (n > MAX_PAGINAS) sql.exec('DELETE FROM paginas WHERE u IN (SELECT u FROM paginas ORDER BY hora LIMIT ?)', n - MAX_PAGINAS);
++    }
++    return new Response(null, { status: 204 });
++  }
++  return new Response(null, { status: 404 });
++}
+diff --git a/worker/contagem-cofre.js b/worker/contagem-cofre.js
+index 8f0aecb3..1b356f77 100644
+--- a/worker/contagem-cofre.js
++++ b/worker/contagem-cofre.js
+@@ -1,6 +1,7 @@
+ /* WAS · Cofre da contagem: um Durable Object com SQLite, dentro do próprio Worker. Guarda só somas por hora e a senha do painel embaralhada (PBKDF2).
+    Não tem endereço na internet: só o Worker fala com ele. Guia: ferramentas/painel-visitas-2026-12-26/LEIA.md */
+ import { FAIXAS } from './contagem.js';
++import { cofrePaginas } from './cofre-paginas.js'; // 1/1/2027: cópia única das páginas, num objeto separado desta mesma classe
+ const GERACAO = 1; // esqueceu a senha? Somar 1 e subir: o painel volta a pedir para criar uma, só a quem tem o link secreto. Os números ficam.
+ const BRT = 3, SESSAO = 30 * 86400000, JANELA = 900000, MAX_TENTA = 20, MAX_INSCRITO_MIN = 60, MAX_VISTO_MIN = 600, MAX_TEMPO_MIN = 600;
+ const LIMITE = { pagina: 3000, origem: 300, robo: 60, pais: 260, cidade: 400, aparelho: 5, lingua: 5, total: 20, outro: 40, 'c-pagina': 3000, 'c-origem': 300, 'c-pais': 260, 'c-cidade': 400, 'c-aparelho': 5, 'c-lingua': 5, 't-pagina': 3000, 't-soma': 3000, 't-faixa': 40, 't-total': 5 }; // nomes diferentes por hora; o resto vira "outras"
+@@ -61,6 +62,7 @@ export class ContagemWAS {
+ 
+   async fetch(req) {
+     const rota = new URL(req.url).pathname.slice(1), agora = Date.now(); let c = {};
++    if (rota.startsWith('pagina-')) return cofrePaginas(this, rota, req);
+     try { c = await req.json(); } catch (e) {}
+     if (rota === 'soma') return this.soma(c, agora);
+     if (rota === 'inscrito') {
+diff --git a/worker/index.js b/worker/index.js
+index 28236fef..fab4ae90 100644
+--- a/worker/index.js
++++ b/worker/index.js
+@@ -5,6 +5,8 @@ import PAINEL_HTML from './painel-html.js';
+ export { ContagemWAS } from './contagem-cofre.js'; // não apagar esta linha: sem ela a Cloudflare recusa o envio
+ import { boasVindas, ehBoasVindas } from './boas-vindas.js'; // 1/1/2027: boas-vindas da newsletter, ferramentas/boas-vindas-2027-01-01/LEIA.md
+ export { BoasVindasWAS } from './boas-vindas.js'; // idem: não apagar
++import { copiaUnica } from './cofre-paginas.js'; // 1/1/2027: uma cópia das páginas para o mundo inteiro
++import { comArquivos, arquivoWf, ROTA_WF } from './arquivos-wf.js'; // 1/1/2027: CSS e JS do Webflow pelo nosso domínio
+ import { altDestino } from './alts-destinos.js';
+ import * as rss from './rss.js'; // 26/12/2026: RSS nas 4 línguas, ferramentas/rss-2026-12-26/LEIA.md
+ import { POR_TEXTO } from './alts.js'; // 25/12/2026: alt em português no CMS -> língua da lista
+@@ -255,9 +257,10 @@ export default {
+   async fetch(req, env, ctx) {
+     const url = new URL(req.url);
+     if (ehBoasVindas(url)) return boasVindas(req, url, env);
++    if (ehOficial(url.hostname) && url.pathname.startsWith(ROTA_WF)) return arquivoWf(req, url, ctx, copiaUnica(env, req.cf));
+     if (ehOficial(url.hostname) && !url.pathname.startsWith('/v1/')) {
+       if (ehDoPainel(url)) return painel(req, url, env, { confere, html: PAINEL_HTML, entrada, ctx });
+-      const r = await comCorpo(await porteiro(req, url, Date.now(), ctx, rss, String(env.WAS_SEGURAR || '').trim() === '1'), url, env);  // 27/12: corpo das reportagens do Worker no código da página
++      const r = comArquivos(await comCorpo(await porteiro(req, url, Date.now(), ctx, rss, String(env.WAS_SEGURAR || '').trim() === '1', copiaUnica(env, req.cf)), url, env));  // 27/12: corpo das reportagens do Worker no código da página
+       contaVisita(req, url, r, env, ctx, ABERTURA); // não espera nem lança erro: a página já está pronta
+       return r;
+     }
+diff --git a/worker/porteiro.js b/worker/porteiro.js
+index df3db4be..f4623d72 100644
+--- a/worker/porteiro.js
++++ b/worker/porteiro.js
+@@ -505,11 +505,23 @@ const caminho = u => { try { return new URL(u).pathname; } catch (e) { return ''
+ // o que não pode aparecer no mapa do site nem no RSS (worker/rss.js)
+ export const escondida = p => !!semPerfis(p) || SEM_MAPA.test(p) || soNome(p) || !!semVelhos(p) || !!semFechadas(p) || VAZIA.test(p) || APOIO.test(p) || FORA.test(p) || EM_LEITURA.test(p) || GERAIS.test(p) || HIST_FORA.test(p) || ROT_FORA.test(p) || (GUIAS !== 'desligado' && guiaRetido(p));
+ export const limpaSitemap = x => x.replace(/<url>[\s\S]*?<\/url>\s*/g, b => escondida(caminho((b.match(/<loc>\s*([^<\s]+)/) || [])[1])) ? '' : b);
+-async function sitemap(req) {
+-  let r; try { r = await fetch(req); } catch (e) {}
+-  if (!r || r.status >= 500 || r.status === 429) return texto('503', 503, { 'cache-control': 'no-store', 'retry-after': '120' });
++// 1/1/2027 (porteiro 41): o mapa do site também fica guardado, por até 1 hora. Fica o texto como veio do Webflow; o corte das páginas escondidas é feito a cada entrega, então uma lista mudada aqui vale na hora.
++const MAPA = 'https://' + OFICIAL + '/sitemap.xml', MAPA_VALE = 3600000;
++async function sitemap(req, ctx, agora = Date.now(), cofre = globalThis.caches && caches.default, mundo = null) {
++  const entrega = x => new Response(limpaSitemap(x), { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
++  const poe = (x, hora) => cofre.put(new Request(MAPA), new Response(x, { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, s-maxage=' + SOCORRO, 'x-was-hora': String(hora) } }));
++  const tras = f => { const p = Promise.resolve().then(f).catch(() => {}); if (ctx && ctx.waitUntil) ctx.waitUntil(p); return p; };
++  let velha = null, r; if (!mundo) cofre = null; // cópia única desligada: tudo como no porteiro 40
++  if (cofre) try {
++    const c = await cofre.match(new Request(MAPA)); if (c) { velha = await c.text(); if (agora - Number(c.headers.get('x-was-hora')) < MAPA_VALE) return entrega(velha); }
++    const m = await mundo.le(MAPA, false, agora); if (m && m.resp) { const x = await m.resp.text(); if (agora - m.hora < MAPA_VALE) { tras(() => poe(x, m.hora)); return entrega(x); } velha = velha || x; }
++  } catch (e) {}
++  try { r = await fetch(cofre ? new Request(MAPA, { headers: { 'user-agent': req.headers.get('user-agent') || 'WAS', accept: 'application/xml,*/*', 'accept-encoding': 'br, gzip' }, redirect: 'manual' }) : req); } catch (e) {}
++  if (!r || r.status >= 500 || r.status === 429) return velha ? entrega(velha) : texto('503', 503, { 'cache-control': 'no-store', 'retry-after': '120' });
+   if (r.status !== 200) return r;
+-  return new Response(limpaSitemap(await r.text()), { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
++  const x = await r.text();
++  if (cofre && x.includes('<urlset')) { tras(() => poe(x, agora)); tras(() => mundo.guarda(MAPA, agora, new Response(x, { headers: { 'content-type': 'application/xml; charset=utf-8' } }))); }
++  return entrega(x);
+ }
+ // Cópia das páginas na borda da Cloudflare (23/12/2026, missão tráfego): o visitante recebe a cópia guardada e o Webflow só é consultado de novo a cada 10 minutos por página.
+ // Se o Webflow cair, a última cópia boa (até 7 dias) continua no ar. Buscas, formulários e outros métodos passam direto. Resposta diz x-was-copia: nova | guardada | socorro | direto.
+@@ -521,42 +533,63 @@ const noPrazo = f => { let t; return Promise.race([f, new Promise((_, nao) => {
+ const PROGRAMA = /bot\b|bot\/|crawl|spider|slurp|facebookexternalhit|facebookcatalog|meta-external|whatsapp|telegram|preview|embedly|lighthouse|Google-InspectionTool|GoogleOther|Google-CloudVertexBot|(?:ChatGPT|Claude|Perplexity)-User|anthropic-ai|cohere-ai|Bytespider|Diffbot|Omgili|curl\/|wget|python|aiohttp|httpx|scrapy|go-http|java\/|okhttp|axios|node-fetch|undici|libwww|headless|phantom|puppeteer|playwright|selenium|postman|uptime|pingdom|statuscake|gtmetrix|pagespeed|scanner|monitor/i;
+ const RASTRO = /^(utm_\w+|fbclid|gclid|gbraid|wbraid|msclkid|igsh|igshid|mc_cid|mc_eid|_gl|ref_src|ensaio-cache)$/i; // marcas de campanha não criam cópia nova
+ const marca = (r, como) => { const s = new Response(r.body, r); s.headers.set('x-was-copia', como); s.headers.delete('x-was-hora'); if (como !== 'direto') s.headers.set('cache-control', 'public, max-age=60'); return s; };
+-export async function pagina(req, url, ctx, agora = Date.now(), cofre = globalThis.caches && caches.default) {
++// 1/1/2027 (porteiro 41): cópia única para o mundo inteiro (mundo = worker/cofre-paginas.js). Ordem: cópia da cidade, cópia do mundo, Webflow. Sem ela (mundo = null), tudo como no porteiro 40.
++// Gente: nada muda no prazo. Só recebe do mundo cópia com menos de 10 minutos. Duas exceções, sem bloquear ninguém: navegador suspeito (o mesmo do painel de visitas) aceita até 6 horas, e rede apressada (muitas páginas diferentes em 5 minutos), até 24.
++const DE_SUSPEITO = 21600, DE_APRESSADA = 86400;
++export async function pagina(req, url, ctx, agora = Date.now(), cofre = globalThis.caches && caches.default, mundo = null) {
+   if (!cofre || req.method !== 'GET' || /^\/(?:(?:en|es|fr)\/)?search(?:\/|$)/.test(url.pathname) || /^\/(?:\.|v1\/)/.test(url.pathname)) return fetch(req);
+   const limpa = new URL(url); limpa.hash = ''; [...limpa.searchParams.keys()].forEach(k => RASTRO.test(k) && limpa.searchParams.delete(k));
+   if (limpa.search) return fetch(req); // outros parâmetros: não guarda, para ninguém encher o cofre
+   let velha;
+   try { velha = await cofre.match(new Request(limpa.href)); } catch (e) { return fetch(req); }
+   const idade = velha ? agora - Number(velha.headers.get('x-was-hora')) : Infinity;
+-  // 1/1/2027 (missão tráfego, com o sim do Alberto às 11h40): robô aceita cópia mais velha. Google e Bing, até 6 horas; os outros, até 24. Gente continua com 10 minutos. Desfazer: tirar as duas linhas abaixo.
+-  const quem = req.headers.get('user-agent') || '';
+-  if ((ROBO.test(quem) || PROGRAMA.test(quem)) && idade < (/googlebot|bingbot|google-inspection/i.test(quem) ? 21600 : 86400) * 1000) return marca(velha, 'guardada');
+-  if (idade < VALE * 1000) return marca(velha, 'guardada');
++  // 1/1/2027 (missão tráfego, com o sim do Alberto às 11h40): robô aceita cópia mais velha. Google e Bing, até 6 horas; os outros, até 24. Gente continua com 10 minutos. Desfazer: tirar o trecho "robo ?" da conta de aceita, abaixo.
++  // o navegador de dentro do Telegram e os celulares Cubot são gente, não robô
++  const ua = (req.headers.get('user-agent') || '').replace(/Telegram-Android|\bCUBOT/gi, ''), robo = ROBO.test(ua) || PROGRAMA.test(ua), suspeito = !!mundo && !robo && rede(() => mundo.suspeito(req), false);
++  const aceita = (robo ? (/googlebot|bingbot|google-inspection/i.test(ua) ? 21600 : 86400) : suspeito ? DE_SUSPEITO : VALE) * 1000, conta = !robo && !suspeito;
++  if (idade < aceita) return marca(velha, 'guardada');
+   if (idade < FOLGA * 1000 && ctx && ctx.waitUntil) {
+     if (!(agora - REFAZENDO.get(limpa.href) < 30000)) { // um pedido por vez para cada página
+       if (REFAZENDO.size > 500) REFAZENDO.clear();
+-      REFAZENDO.set(limpa.href, agora); ctx.waitUntil(daOrigem(req, limpa, agora, cofre, null, ctx).catch(() => {}));
++      REFAZENDO.set(limpa.href, agora); ctx.waitUntil((async () => {
++        const m = mundo && await mundo.le(limpa.href, conta, agora);
++        if (m && m.resp && agora - m.hora < VALE * 1000) return guardaLocal(m.resp, limpa, m.hora, cofre); // outra cidade acabou de buscar
++        if (m && m.apressada) return; // rede apressada não faz o Webflow trabalhar; a próxima pessoa de outra rede renova
++        await daOrigem(req, limpa, agora, cofre, null, ctx, mundo);
++      })().catch(() => {}));
+     }
+     return marca(velha, 'refazendo');
+   }
+-  return daOrigem(req, limpa, agora, cofre, velha, ctx);
++  const m = mundo && await mundo.le(limpa.href, conta, agora).catch(() => null);
++  if (m) {
++    const ate = m.apressada ? Math.max(aceita, DE_APRESSADA * 1000) : aceita, dela = m.resp ? agora - m.hora : Infinity;
++    if (dela < idade) { // a do mundo é mais nova que a da cidade
++      if (dela < ate) { const p = guardaLocal(m.resp.clone(), limpa, m.hora, cofre); if (ctx && ctx.waitUntil) ctx.waitUntil(p); else await p; return marca(m.resp, 'mundo'); }
++      velha = m.resp; // velha demais para mostrar, mas serve de socorro se o Webflow cair
++    } else if (idade < ate) return marca(velha, 'guardada');
++  }
++  return daOrigem(req, limpa, agora, cofre, velha, ctx, mundo);
+ }
+-function guardaCopia(r, limpa, agora, cofre) { // só página boa em HTML; devolve null quando não é caso de guardar
+-  if (r.status !== 200 || !/^text\/html/i.test(r.headers.get('content-type') || '')) return null;
+-  const g = new Response(r.clone().body, r); ['set-cookie', 'vary', 'age', 'expires'].forEach(h => g.headers.delete(h));
+-  g.headers.set('cache-control', 'public, s-maxage=' + SOCORRO); g.headers.set('x-was-hora', String(agora));
++function guardaLocal(r, limpa, hora, cofre) { // a cópia da cidade leva a hora em que a página saiu do Webflow, não a hora em que chegou aqui. Guardada aberta (sem content-encoding): a Cloudflare comprime de novo na entrega
++  const g = new Response(r.body, r); ['set-cookie', 'vary', 'age', 'expires', 'content-encoding', 'content-length'].forEach(h => g.headers.delete(h));
++  g.headers.set('cache-control', 'public, s-maxage=' + SOCORRO); g.headers.set('x-was-hora', String(hora));
+   return Promise.resolve(cofre.put(new Request(limpa.href), g)).catch(() => {});
+ }
+-async function daOrigem(req, limpa, agora, cofre, velha, ctx) {
+-  const vem = fetch(new Request(limpa.href, { headers: { 'user-agent': req.headers.get('user-agent') || 'WAS', accept: 'text/html,*/*' }, redirect: 'manual' }));
++function guardaCopia(r, limpa, agora, cofre, mundo) { // só página boa em HTML; devolve null quando não é caso de guardar
++  if (r.status !== 200 || !/^text\/html/i.test(r.headers.get('content-type') || '')) return null;
++  return Promise.all([guardaLocal(r.clone(), limpa, agora, cofre), mundo ? mundo.guarda(limpa.href, agora, r.clone()).catch(() => {}) : null]);
++}
++// pede comprimido às claras (a Cloudflare já faria): é o que conta na banda do Webflow
++async function daOrigem(req, limpa, agora, cofre, velha, ctx, mundo) {
++  const vem = fetch(new Request(limpa.href, { headers: { 'user-agent': req.headers.get('user-agent') || 'WAS', accept: 'text/html,*/*', 'accept-encoding': 'br, gzip' }, redirect: 'manual' }));
+   let r;
+   try { r = await noPrazo(vem); }
+   catch (e) {
+-    if (ctx && ctx.waitUntil) ctx.waitUntil(vem.then(x => guardaCopia(x, limpa, agora, cofre)).catch(() => {})); // chegou tarde: ninguém ficou esperando, mas a próxima tentativa já encontra a cópia
++    if (ctx && ctx.waitUntil) ctx.waitUntil(vem.then(x => guardaCopia(x, limpa, agora, cofre, mundo)).catch(() => {})); // chegou tarde: ninguém ficou esperando, mas a próxima tentativa já encontra a cópia
+     if (velha) return marca(velha, 'socorro'); throw e;
+   }
+   if ((r.status >= 500 || r.status === 429) && velha) return marca(velha, 'socorro');
+-  const poe = guardaCopia(r, limpa, agora, cofre); if (!poe) return r;
++  const poe = guardaCopia(r, limpa, agora, cofre, mundo); if (!poe) return r;
+   if (ctx && ctx.waitUntil) ctx.waitUntil(poe); else await poe;
+   return marca(r, 'nova');
+ }
+@@ -587,7 +620,7 @@ export function espera(req, url, segura = false, agora = Date.now()) {
+ 
+ // rss: o módulo worker/rss.js, que o index.js entrega. Sem ele, tudo funciona como antes do RSS.
+ // segura: a chave WAS_SEGURAR da Cloudflare (Settings > Variables and Secrets, tipo Secret, valor 1). Ligada, o portal NÃO abre na hora; se já abriu, dá lugar à página de espera. O link secreto continua mostrando o portal. Apagar a chave: abre.
+-export async function porteiro(req, url, agora = Date.now(), ctx, rss, segura = false) {
++export async function porteiro(req, url, agora = Date.now(), ctx, rss, segura = false, mundo = null) {
+   const p = url.pathname;
+   if (p.startsWith('/.well-known/')) return fetch(req); // renovação do certificado do Webflow
+   if (LIXO.test(p)) return texto('404', 404, { 'cache-control': 'public, max-age=86400' }); // varredura de robô: nem chega ao Webflow
+@@ -598,10 +631,10 @@ export async function porteiro(req, url, agora = Date.now(), ctx, rss, segura =
+     if (p.startsWith('/porta/')) return vai('/', 302); // quem guardou o link secreto cai no portal, e a chave não segue para o Webflow
+     if (p === '/robots.txt') return texto(ROBOTS, 200, { 'cache-control': 'public, max-age=3600' });
+     if (COPIA.test(req.headers.get('user-agent') || '')) return texto('403', 403, { 'cache-control': 'no-store' });
+-    if (p === '/sitemap.xml' && req.method === 'GET') return sitemap(req);
++    if (p === '/sitemap.xml' && req.method === 'GET') return sitemap(req, ctx, undefined, undefined, mundo);
+     const feed = rss && rede(() => rss.responde(req, url, escondida), null); if (feed) return feed;
+     const d = entrada(req, url, req.cf && req.cf.country) || semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semPerfis(p) || semFechadas(p) || semVelhos(p); if (d) return d;
+-    let veio; try { veio = await pagina(req, url, ctx); } catch (e) {}
++    let veio; try { veio = await pagina(req, url, ctx, undefined, undefined, mundo); } catch (e) {}
+     if (!veio || veio.status >= 500 || veio.status === 429) return espera(req, url, false, agora); // sem resposta boa e sem cópia guardada
+     return soDele(marcaFicha(marcaGuia(completa(await maisCartoes(await semCartoes(await umH1(await semFotos(veio, url), url), url), url), url, false, rss), p), p), req, url);
+   }
