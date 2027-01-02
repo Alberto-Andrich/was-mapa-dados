@@ -69,8 +69,9 @@ export class Cofre extends DurableObject {
     if (oque === 'pdf' || oque === 'assinado') return this.guardaPdf(n, x, oque === 'assinado');
     if (oque === 'imagem') return this.guardaImagem(n, x); if (oque === 'conselho') return this.criaConselho(x);
     if (oque === 'enviado') { let q = 0; for (const i of Array.isArray(x) ? x.slice(0, 500) : []) if (this.um("SELECT 1 x FROM pessoa WHERE n=? AND g<>'' AND enviado IS NULL", String(i))) { this.muda(String(i), 'enviado', true); q++; } return { marcados: q }; }
+    if (oque === 'avisado') { let q = 0; for (const i of Array.isArray(x) ? x.slice(0, 500) : []) if (this.um("SELECT 1 x FROM pessoa WHERE n=? AND g='' AND avisado IS NULL", String(i))) { this.muda(String(i), 'avisado', 'mensagem'); q++; } return { marcados: q }; }
     if (oque === 'mensagem') return this.mensagem(n, x); // 28/12/2026: o Alberto pede no chat a mensagem de uma pessoa
-    return { pessoas: this.sql.exec('SELECT n,nome,lingua,lista,g,pdf IS NOT NULL pdf,assinado IS NOT NULL assinado,enviado IS NOT NULL enviado FROM pessoa ORDER BY n').toArray(), correcoes: this.sql.exec("SELECT id,n,nome,texto,t FROM pedido WHERE tipo='nome' AND estado='aberto' ORDER BY id").toArray() };
+    return { pessoas: this.sql.exec('SELECT n,nome,lingua,lista,g,pdf IS NOT NULL pdf,assinado IS NOT NULL assinado,enviado IS NOT NULL enviado,mem,trava,avisado IS NOT NULL avisado,abriu IS NOT NULL abriu,baixou IS NOT NULL baixou FROM pessoa ORDER BY n').toArray(), correcoes: this.sql.exec("SELECT id,n,nome,texto,t FROM pedido WHERE tipo='nome' AND estado='aberto' ORDER BY id").toArray() };
   }
 
   mensagem(n, base) {
