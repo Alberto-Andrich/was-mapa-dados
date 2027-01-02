@@ -1,6 +1,20 @@
 {
- "atualizado": "2027-01-02T00:05:27Z",
+ "atualizado": "2027-01-02T07:02:48Z",
  "sem_texto_revisado": [
+  {
+   "p": "ae",
+   "nome": "Emirados Árabes Unidos",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.are.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates"
+    }
+   ]
+  },
   {
    "p": "af",
    "nome": "Afeganistão",
@@ -170,6 +184,20 @@
    ]
   },
   {
+   "p": "kw",
+   "nome": "Kuwait",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.kwt.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/kuwait"
+    }
+   ]
+  },
+  {
    "p": "lb",
    "nome": "Líbano",
    "fontes": [
@@ -240,6 +268,16 @@
    ]
   },
   {
+   "p": "om",
+   "nome": "Omã",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html"
+    }
+   ]
+  },
+  {
    "p": "ps",
    "nome": "Palestina",
    "fontes": [
@@ -254,6 +292,20 @@
    ]
   },
   {
+   "p": "qa",
+   "nome": "Catar",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.qat.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/qatar"
+    }
+   ]
+  },
+  {
    "p": "ru",
    "nome": "Rússia",
    "fontes": [
@@ -264,6 +316,20 @@
     {
      "n": "UK FCDO",
      "u": "https://www.gov.uk/foreign-travel-advice/russia"
+    }
+   ]
+  },
+  {
+   "p": "sa",
+   "nome": "Arábia Saudita",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
     }
    ]
   },
@@ -380,7 +446,7 @@
   {
    "p": "ae",
    "nome": "Emirados Árabes Unidos",
-   "porque": "fonte mudou em 2027-01-01",
+   "porque": "fonte mudou em 2027-01-02",
    "fontes": [
     {
      "n": "U.S. Department of State",
@@ -395,7 +461,7 @@
   {
    "p": "bh",
    "nome": "Barein",
-   "porque": "fonte mudou em 2027-01-01",
+   "porque": "fonte mudou em 2027-01-02",
    "fontes": [
     {
      "n": "U.S. Department of State",
@@ -436,7 +502,7 @@
   {
    "p": "il",
    "nome": "Israel",
-   "porque": "fonte mudou em 2027-01-01",
+   "porque": "fonte mudou em 2027-01-02",
    "fontes": [
     {
      "n": "U.S. Department of State",
@@ -481,7 +547,7 @@
   {
    "p": "jo",
    "nome": "Jordânia",
-   "porque": "fonte mudou em 2027-01-01",
+   "porque": "fonte mudou em 2027-01-02",
    "fontes": [
     {
      "n": "U.S. Department of State",
@@ -511,7 +577,7 @@
   {
    "p": "kw",
    "nome": "Kuwait",
-   "porque": "fonte mudou em 2027-01-01",
+   "porque": "fonte mudou em 2027-01-02",
    "fontes": [
     {
      "n": "U.S. Department of State",
@@ -526,7 +592,7 @@
   {
    "p": "lb",
    "nome": "Líbano",
-   "porque": "fonte mudou em 2027-01-01",
+   "porque": "fonte mudou em 2027-01-02",
    "fontes": [
     {
      "n": "U.S. Department of State",
@@ -550,6 +616,17 @@
    ]
   },
   {
+   "p": "om",
+   "nome": "Omã",
+   "porque": "fonte mudou em 2026-12-31",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html"
+    }
+   ]
+  },
+  {
    "p": "pk",
    "nome": "Paquistão",
    "porque": "fonte mudou em 2026-12-31",
@@ -567,7 +644,7 @@
   {
    "p": "ps",
    "nome": "Palestina",
-   "porque": "fonte mudou em 2027-01-01",
+   "porque": "fonte mudou em 2027-01-02",
    "fontes": [
     {
      "n": "U.S. Department of State",
@@ -582,7 +659,7 @@
   {
    "p": "qa",
    "nome": "Catar",
-   "porque": "fonte mudou em 2027-01-01",
+   "porque": "fonte mudou em 2027-01-02",
    "fontes": [
     {
      "n": "U.S. Department of State",
@@ -597,7 +674,7 @@
   {
    "p": "sa",
    "nome": "Arábia Saudita",
-   "porque": "fonte mudou em 2027-01-01",
+   "porque": "fonte mudou em 2027-01-02",
    "fontes": [
     {
      "n": "U.S. Department of State",
