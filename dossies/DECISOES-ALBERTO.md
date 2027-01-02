@@ -1226,3 +1226,6 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 2/1/2027, 0h56: remetente do Gmail da WAS trocado por ele para "World Adventure Society"; conferido salvo.
 - **2/1/2027, 1h: SIM AO ENVIO do convite de confirmação** aos 154 inscritos antigos, pelo Gmail da WAS, em grupos de uns 40 por dia, a partir de 2/1, 9h. Palavras dele, em resposta à pergunta: "Você vai poder fazer isso sim." Na conferência, 5 saíram (só digitaram o e-mail em um formulário de 2017 e 2018, sem pedir notícias): ficam 149. Quem envia é o WAS Inicial 85.
 - 2/1/2027, 1h: passar tudo para a conversa WAS Inicial 85, com prompt conferido.
+
+- FEITO (2/1/2027, 9h43 a 10h03): convite de confirmação da newsletter, grupo 1: 40 enviados pelo Gmail da WAS, 4 devolvidos (endereço não existe mais). Sem aviso de limite nem de spam. Regra dele: parar se voltarem mais de 4 em um grupo.
+- 2/1/2027, 1h20: o WAS Inicial 85 assumiu o bastão; os sete lembretes e os quatro grupos do convite foram recriados no chat 85. Dos sete antigos, dois desligados (Yosemite e Eduardo); faltam desligar cinco (cada um pede autorização).
