@@ -14,7 +14,8 @@ Pedido dele (25/12/2026, 19h49): "Manter um tracking de tudo que eu decido e de 
 | Doações, apoio, associação, campanhas | janeiro (não lembrar antes) |
 | Aplicativo da WAS | janeiro (não lembrar antes do lançamento) |
 | Exploradores da WAS: divisões | janeiro |
-| Migrações humanas (não aprovadas ainda) | depois do lançamento |
+| Migrações humanas: APROVADAS em 31/12, 15h29, para a Conta 2 produzir | em produção |
+| Galeria do Afeganistão (em reserva desde 31/12, 17h38) | com autorização ou quando ele escolher as fotos |
 | Guia da Ilha de Moçambique | sem data |
 | Menu de pesquisa | quando houver termo assinado e material |
 | Página de agradecimento aos fotógrafos | janeiro |
@@ -1222,3 +1223,6 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 2/1/2027, 0h47: pediu para resolver os e-mails escondidos no Mail do Mac. FEITO: categorias desligadas nas 3 contas da WAS (AA | WAS, Contact | WAS, WAS | Gmail). Para voltar: menu View > Show Mail Categories.
 - 2/1/2027, 1h: folhas escaneadas de eventos ACHADAS no SSD-01 (Adventure Sports Fair 2017 e 2018). Dados so na area particular, nunca no repositorio. Nada cadastrado. FALTA ele dizer: de quem sao as listas que parecem do CAP e se o Festival Alegria (7/10/2017) era evento da WAS.
 - 2/1/2027, 0h52: (1) SIM para trocar o nome do remetente do Gmail da WAS de "WAS" para "World Adventure Society" (a janela do Gmail abre fora do alcance do Claude: passo a passo dado a ele; conferir). (2) Listas que parecem do CAP e (3) Festival Alegria (era evento da WAS): NAO usar por enquanto; lembrar na segunda 4/1, 10h40 (trig_01FNdm178jd4b5MnGZfaT9pG). (4) FEITO: aba "Folhas da feira" na planilha dele, 177 pessoas das feiras de 2017 e 2018.
+- 2/1/2027, 0h56: remetente do Gmail da WAS trocado por ele para "World Adventure Society"; conferido salvo.
+- **2/1/2027, 1h: SIM AO ENVIO do convite de confirmação** aos 154 inscritos antigos, pelo Gmail da WAS, em grupos de uns 40 por dia, a partir de 2/1, 9h. Palavras dele, em resposta à pergunta: "Você vai poder fazer isso sim." Na conferência, 5 saíram (só digitaram o e-mail em um formulário de 2017 e 2018, sem pedir notícias): ficam 149. Quem envia é o WAS Inicial 85.
+- 2/1/2027, 1h: passar tudo para a conversa WAS Inicial 85, com prompt conferido.

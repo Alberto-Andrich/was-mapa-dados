@@ -41,7 +41,7 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 125 | Média | 27/12 12h33 | Master plans: os cinco programas de 2027 são History, Lives, Embaixadores, Aventura Segura e um mutirão do Conservation? Os cinco verbos (Encontrar, Explorar, Conhecer, Ensinar, Cuidar) organizam a página "O que fazemos"? | RESPONDIDA 27/12 12h56: sim, os cinco como base (pode trocar algum); os verbos organizam a página |
 | 163 | **Alta** (até 30/12) | 28/12 18h | Menu Exploradores em três colunas (aprovado): falta dizer em que grupo fica cada pessoa da WAS (Exploradores, Mestres, Referências, Especialistas, Documentaristas, Autores, Fotógrafos). Proposta no chat do lembrete de 28/12 14h | Confirmar ou corrigir a lista nome a nome |
 | 173 | **Alta** (quando o WhatsApp voltar) | 28/12 18h45 | 13 mensagens aos exploradores, prontas em arquivo no chat 81; começar por Kodja, João Allievi e Chicco | Mandar uma a uma |
-| 180 | **Alta** (30/12) | 30/12 00h30 | Brevo: montar as 4 campanhas do e-mail da abertura e testar | Pedir "vamos à Brevo" no chat 83, no computador |
+| 180 | Resolvida 1/1 | 30/12 00h30 | Brevo: montar as 4 campanhas do e-mail da abertura e testar | Nada: abertura enviada e boas-vindas ligadas |
 | 182 | **Alta** (30/12) | 29/12 17h30 | Relato do Aconcágua no espelho: https://was-mirror.webflow.io/world/hanging-over-aconcagua | Ler, dizer se libera e mandar a foto na porta ou com a câmera |
 | 183 | **Alta** (30/12) | 29/12 17h30 | Uyuni: texto da versão 4, foto 8 e a das barracas com o carro (no Mac, pasta "WAS Inicial 80") | Mandar no chat 83 |
 | 184 | Média (30/12) | 29/12 | Flávio Leão (material do perfil). Fotos de Marrakech: enviadas na outra conta em 31/12 | Mandar o material do Flávio no chat 83 |
@@ -51,6 +51,12 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 188 | Média (lembrar depois) | 31/12 13h | Povos tradicionais no WAS Culture: ele tem autorização de alguns indígenas para publicar imagens; o direito de imagem é complexo. Pediu: "me lembra isso depois" | Dizer de quais povos/pessoas tem autorização e como ela está registrada |
 | 189 | Depois do lançamento (PARADO desde 31/12 14h) | 31/12 13h | Revisão dos guias por IA: só 2 feitos e conferidos (Fish River Canyon e Cabo Polonio), já passados ao WAS Inicial 83 (outra conta) para aplicar. Os outros ~510 ficam para o sistema de revisão depois do lançamento. Planilha "Releitura dos guias" já com etapas. Pacotes em revisao/ia/ | Avisar quando o 83 publicar os dois (o Claude marca a etapa 4). Em janeiro: retomar a revisão |
 | 190 | Janeiro | 31/12 13h40 | Fernão de Loronha (Noronha): NÃO entra em Exploradores. Aprovado como história curta na linha "quem deu nome ao lugar" (comerciante de Lisboa, cristão-novo, financiou o pau-brasil, recebeu a ilha como capitania em 1504; provavelmente nunca esteve lá). Ligar ao guia de Fernando de Noronha | Nada; o Claude escreve e mostra a prévia |
+| 191 | **Alta** (2 a 5/1) | 2/1 1h | Convite de confirmação da newsletter a 149 inscritos antigos, em 4 grupos, um por dia (2 e 3/1 às 9h; 4 e 5/1 às 11h), pelo Gmail da WAS | Deixar o Mac ligado e o Chrome aberto nesses horários |
+| 192 | **Alta** (até 3/1) | 1/1 23h46 | Banda do Webflow depois da defesa nova | Print de "Bandwidth details" na noite de 2/1 e outro em 3/1 |
+| 193 | Média | 1/1 21h43 | Conta de e-mail antiga da WAS que só existe no iPad | Print de Ajustes > Apps > Mail > Contas do Mail |
+| 194 | Média | 31/12 19h26 | Galeria de Marrakech pronta (ramificação conta2-j/marrakech) | Dizer se publica |
+| 195 | Média | 1/1 17h33 | Instagram: em que línguas postar | Print das localizações dos seguidores |
+| 196 | Média | 1/1 1h31 | Freio de rajadas na Cloudflare, só preparado | Dizer se liga |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
 
